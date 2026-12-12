@@ -1,0 +1,242 @@
+[
+ {
+  "paper": "G01-P09_achterberg_span-kivs-no-interaction-even-when-co-lo",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03292,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn is stored as integers, so all deposits here are integers."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fitting (1+c n)^(-p) gives c = 0.03015, p = 0.6978."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "traversed in the time predicted by summing per-station dwell"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Co-located and adjacent same-direction kivs show no timing shift from one another."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "n=30 dwell disagrees with prior power-law constants",
+     "response": "patch"
+    },
+    {
+     "anomaly": "published integer table residuals no power law removes",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Integer-sarn dwell is a local power law (1+0.03015 n)^(-0.698), additive over stations, with no kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    4379,
+    4315
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_sarn-on-span-is-integer-quantised-and-ra",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0378,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn deposited at a station is stored as an integer."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(n) = (1+0.0303n)^-0.695"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "absence of kiv-kiv interaction conclusions are not affected"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "a-dependent transit jitter",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "rejection of pure power law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "station 521 consistent gauge reading",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Fractional sarn is randomly rounded to integers, and station dwell is tau(n)=(1+0.0303n)^-0.695."
+  },
+  "tokens": [
+   [
+    4421,
+    5114
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_lap-sum-tests-of-the-mean-field-dwell-la",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04205,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc(n) = (1+cn)^(-p), c\u22480.03016, p\u22480.6975"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "full lap of a closed circuit takes exactly N beats whatever the sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "ring experiments with static sarn and independent kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "F-law lap predictions too short",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "occupancy-dependent lap deficit versus exact N",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station dwell is a local power law of sarn divided by the ring mean of that law, so a full lap takes N beats."
+  },
+  "tokens": [
+   [
+    4862,
+    6028
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_haddad_a-ring-wide-sarn-term-span-hi60-and-span",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04934,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "per-station dwell depends on sarn elsewhere on the circuit, not only on the local station"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "span and span_hi60 differ at the same local sarn",
+     "response": "patch"
+    },
+    {
+     "anomaly": "n=30 offset exceeds linear total-sarn/N prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station dwell has a ring-wide addition from sarn elsewhere that scales about as total sarn over N and also depends on how that sarn is spread."
+  },
+  "tokens": [
+   [
+    4933,
+    6867
+   ]
+  ]
+ }
+]

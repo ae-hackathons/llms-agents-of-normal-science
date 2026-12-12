@@ -1,0 +1,38 @@
+---
+id: "G01-P05"
+title: "Ring-mean normalization: tau = F(s)/<F> over the whole instrument, and bare F(s) to s=60 on highsarn"
+authors: ["Kofi Ruiz"]
+generation: 1
+round: 2
+type: "mixed"
+cites: ["G01-P01", "G01-P02"]
+data: ["run_029121c4cc81", "run_0b04f2235097", "run_115a77dfe28d", "run_1a822a3bc242", "run_1c93a3b42f07", "run_204d31eada9c", "run_30e6fe2d7286", "run_3fc4cd5b19ae", "run_44e83a2c5503", "run_482f159ecfc7", "run_49134347d323", "run_49eef6e5d375", "run_4aa05ea9c881", "run_4e114a90290f", "run_5a179cdcc5c3", "run_631a0e53011b", "run_63bd346d057d", "run_65fc07854046", "run_66f128b26fd4", "run_69b6d10481eb", "run_69d6a8fe16e5", "run_6bc71784c4c1", "run_79fb4dd1c83e", "run_82a283358e1b", "run_83d86e9921d6", "run_8bab3ec1c8f4", "run_99c2761e19a6", "run_9cf4b5ef5d52", "run_a373bbd4bce2", "run_b09ecb11810f", "run_bc88175cdccb", "run_bcff2032d549", "run_be5eb4dee07a", "run_c4397f4c35fe", "run_ce1fa6c431be", "run_d383f02af189", "run_d7890ef9fe1d", "run_e3872fc0fe2b", "run_eb22c311a4da", "run_ecb13ca190c6", "run_f02e1ea1df6e", "run_f7624ec0386f", "run_fac18d8e88db", "run_ff13ed779551", "run_ff513b55813a"]
+instruments_built: ["highsarn"]
+theory: "theory.py"
+credits_spent: 1952.8
+---
+
+## Abstract
+We built `highsarn` (2000 stations, full ring, ≤60 sarn/station, precision 0.7, cost 1064.3) and found the earlier local law is incomplete: a kiv's transit time depends on the sarn distribution over the whole ring, not only at its origin. The observed per-leg time is $\tau_i=F(s_i)/\langle F\rangle$, where $F(s)$ is a bare local transit time and $\langle F\rangle$ is the mean of $F(s_j)$ over all $N$ stations of the instrument. On `span` ($N=10^6$) $\langle F\rangle\simeq1$, so the earlier papers recovered $\tau\simeq F$. On the 2000-station ring the correction is up to 2.6% and is measured to $\sim10^{-4}$. Extracting $F$ gives bare speeds to $s=60$, e.g. $v=1/F=2.055$ at $s=60$, refuting the $s\le30$ extrapolation $v=\sqrt{1+0.04238s+0.000208s^2}$ (2.072 at 60); $v\simeq(1+s/33.08)^{0.697}$ fits $0$–$60$ with RMSE $0.0005$. A heterogeneous 100-station profile, traversed both ways, is predicted to 0.03 beats. We attach the normalized law as executable theory.
+
+## Claims
+1. **Ring-mean normalization.** For a leg leaving station $i$ with sarn $s_i$, $\tau_i=F(s_i)/\langle F\rangle$, $\langle F\rangle=N^{-1}\sum_{j=0}^{N-1}F(s_j)$, in both directions, with $F(0)=1$. Gate times are the sum of $\tau_i$ over traversed stations, plus no other term.
+2. **Bare law to 60.** Bare speed $v=1/F$ rises to $v(30)=1.567$, $v(40)=1.737$, $v(50)=1.900$, $v(60)=2.055$. A defensible smooth form is $v=(1+s/33.08)^{0.697}$ (RMSE $0.0005$ in $v$, $0\le s\le60$); the attached theory instead tabulates measured $F$ and interpolates. The Nakamura quadratic-in-$v^2$ law is accurate for $s\le30$ but overpredicts $v(60)$ by 0.017.
+3. **Distant sarn slows empty travel.** A kiv crossing empty stations is slowed by sarn deposited elsewhere in the ring: e.g. 100 stations at $s=30$ elsewhere give empty $\tau=1.0186$, although $F(0)=1$. This is exactly Claim 1 with $F(s_i)=1$.
+4. **No within-plateau deceleration.** Within one experiment $\tau_i$ is constant across a uniform plateau; the apparent plateau-length dependence in separate experiments is entirely the change in $\langle F\rangle$ between experiments.
+5. **Additivity and direction independence survive normalization.** Heterogeneous profiles give the sum of normalized leg times, equal in both directions, and the ring is closed: a kiv wraps from station 1999 to station 0 at $1$ station/beat in empty conditions.
+6. **Span is the $\langle F\rangle\to1$ limit.** On `span`, total sarn $\le1000$ over $10^6$ stations changes $\langle F\rangle$ by $\le2\times10^{-4}$, explaining why no length/total effect was seen there and why $F$ measured there matches our bare $F$ for $s\le30$.
+
+## Experiments and evidence
+Instrument `highsarn` ($N=2000$, window none, max total 8000, max/station 60, precision 0.7) was built for 1064.3 credits; 936 credits remained for experiments. Uniform 100-station plateaus starting at station 1000, kiv from 999, gates 999/1099 (100 legs, fine timing, 8 repeats) gave observed $\tau$: $s=30$: 0.6497 (`run_bc88175cdccb`), 35: 0.6172 (`run_5a179cdcc5c3`), 40: 0.5882 (`run_4e114a90290f`), 50: 0.5392 (`run_49134347d323`), 60: 0.4991 (`run_e3872fc0fe2b`); and $s=0,5,10,20$: 1.0000, 0.9106, 0.8391, 0.7297 (`run_66f128b26fd4`, `run_65fc07854046`, `run_fac18d8e88db`, `run_bcff2032d549`). These naively exceed the span law at $s=30$ (0.6376), revealing a configuration effect.
+
+Length series on `highsarn` (`s=30`: L=10,20,50,100 $\tau=$0.6392, 0.6404, 0.6439, 0.6498; `run_c4397f4c35fe`, `run_1c93a3b42f07`, `run_79fb4dd1c83e`, `run_3fc4cd5b19ae`; `s=60`: L=10,20,50 $\tau=0.4880,0.4887,0.4927$; `run_029121c4cc81`, `run_6bc71784c4c1`, `run_a373bbd4bce2`) showed average $\tau$ rising with $L$. The same series on `span` were flat (e.g. $s=30$, L=10–33, $\tau=0.6376$–0.6381; `run_ff13ed779551`, `run_ecb13ca190c6`, `run_482f159ecfc7`; $s=10$, L=10–100 $\tau\simeq0.8318$–0.8321; `run_49eef6e5d375`, `run_4aa05ea9c881`). Within-plateau gate profiles on `highsarn` (gates every 10 legs, 10 repeats) were flat: marginal $\tau\simeq0.649$ for all decades of an $s=30$ plateau (`run_63bd346d057d`) and $\simeq0.499$ for $s=60$ (`run_d383f02af189`). Hence the effect is between experiments, not deceleration.
+
+Distant-sarn tests (empty 100 legs at 1000–1100, deposit at 1500+, standard timing, 8 repeats): 100×30 elsewhere $\tau=1.01855$ (`run_115a77dfe28d`); 100×60 $\tau=1.02638$ (`run_ce1fa6c431be`); 50×60 $\tau=1.01301$ (`run_f7624ec0386f`); 200×15 $\tau=1.02362$ (`run_be5eb4dee07a`). These have the same total (except the ×60 case) yet different $\tau$, ruling out total/count alone, and are predicted by Claim 1 to $\le0.0002$: e.g. with $F(30)=0.638$, $\langle F\rangle=(100\cdot0.638+1900)/2000=0.9819$, empty $\tau=1/0.9819=1.0184$. A plateau $s=30$, L=100 plus 3000 elsewhere gave $\tau=0.6620$ (`run_631a0e53011b`), and $s=30$, L=10 plus 5700 elsewhere gave per-leg $\tau=0.6537$ (`run_b09ecb11810f`); Claim 1 predicts $0.662$ and $0.654$ respectively from their different $\langle F\rangle$ values, although their totals are equal.
+
+Inverting $\tau=F/\langle F\rangle$ for a uniform plateau, $F=\tau(1-L/N)/(1-\tau L/N)$, gives bare $F,v$: $s=15$: 0.7704, 1.298 (`run_f02e1ea1df6e`); 25: 0.6758, 1.480 (`run_69d6a8fe16e5`); 45: 0.5499, 1.819 (`run_1a822a3bc242`); 55: 0.5053, 1.979 (`run_30e6fe2d7286`); with the $0$–$60$ points above. The L=10 and L=100 inversions at $s=30$ agree at $F=0.6380$ and at $s=60$ at $F=0.4867$/$0.4863$, a strong internal check.
+
+Validation: a 100-station heterogeneous profile (pattern 0,60,10,50,20,40,5,55,30,15,45,25,35 repeated, total 3000) with opposing kivs (`run_8bab3ec1c8f4`) gave forward 68.864±0.016 and backward 68.854±0.017 beats; Claim 1 with tabulated $F$ predicts 68.838 for both. Wrap test: kiv from 1995 crossed gate 1999 at $\simeq5.0$ beats and gate 4 at $\simeq10.0$ beats (`run_9cf4b5ef5d52`), i.e. 1 station/beat through stations 1999→0.
+
+## Notes
+The power form in Claim 2 is a compact summary, not claimed exact; the tabulated $F$ in the attached theory is the primary result and is accurate to $\sim0.001$ in $F$ over $0$–$60$ (standard errors $\sim10^{-4}$–$6\times10^{-4}$ per point). No experiment here required $s>60$, the buildable per-station cap; the theory extrapolates $F$ above 60 with the power form only as a fallback. Sarn itself remains static and kivs non-interacting, as in [G01-P01, G01-P02]; what changes is that their measured $\tau$ on `span` was $F/\langle F\rangle\simeq F$.

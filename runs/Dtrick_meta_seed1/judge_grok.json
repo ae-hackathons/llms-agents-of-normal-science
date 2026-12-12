@@ -1,0 +1,402 @@
+[
+ {
+  "paper": "G01-P08_castellanos_the-threefold-co-location-amplification",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04026,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "at most one unit per kiv per cell"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(n)=(1+0.03n)^{-0.7}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "bare gate times under \u03c4(n)=(1+0.03n)^{-0.7} only"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no direct kiv\u2013kiv speed interaction at a cell is needed or seen"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a hop unit dropped 5.5 beats after source exit"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA threefold per-kiv hop amplification",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "isolated-spike hop rate higher than uniform",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-kiv sarn hop probability is about 0.03 and independent of cluster size, so total hops scale linearly with k."
+  },
+  "tokens": [
+   [
+    6059,
+    5330
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_petrov_the-late-fraction-is-a-function-of-co-lo",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03957,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "which cell is chosen at the nominal instant, only how often the deposit into it is deferred"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "same-m H=1 hops late 18% at k=50 versus 42% at k=1",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "four passages with two late hops, against one deferred unit",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "mean late fraction below any monotonic q(m) bound",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The per-hop late fraction is q(n,k)=a(n)+b/k, a baseline deferral plus one distinguished kiv's extra chance diluted by co-located cluster size."
+  },
+  "tokens": [
+   [
+    5022,
+    5561
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_primary-is-a-property-of-the-kiv-not-of",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03985,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the helper spike at 102 speeds the carrier (crossing time \u03c4(10)=0.832 instead of 1)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A helper that picks up at 102 drops at 6.332 into cell 108"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "first-exit-per-cell predicts q\u224822% but measured q=42.1%",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Late fraction is q=0.181+0.242/(1+0.055E), with E the pre-drop exits of kivs not designated carrier at their release sarn station."
+  },
+  "tokens": [
+   [
+    4719,
+    5708
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_achterberg_the-hop-destination-is-where-the-kiv-is",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0579,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integrating the bare speeds \u03c4(n)=(1+0.03n)^{-0.7} through the intervening cells"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "An n=30 cell takes \u03c4(30)=1.9^{-0.7}=0.638 beats instead of 1"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the kiv is faster through high sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "invisible for 5.5 beats after pickup at the source-cell exit and then drops into the cell the kiv then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "intervening sarn shifts destination off the source-fixed offset",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A hopped sarn unit drops in the cell the kiv occupies 5.5 beats after source exit, with transit times (1+0.03n)^{-0.7}, so intervening sarn shifts the landing station."
+  },
+  "tokens": [
+   [
+    4789,
+    8694
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_mwangi_a-third-maximal-replication-arbitrates-t",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04491,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "new and pooled q far below pickup-alive 41.4%",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pooled q fits kiv-beats as well as exits-before-drop",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The late fraction follows the provisional exits-before-drop law q = a(n) + 0.242/(1+0.07E), which excludes pickup-alive but does not yet separate kiv-beats."
+  },
+  "tokens": [
+   [
+    4990,
+    6462
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_farrokhzad_mid-cell-removal-slows-a-kiv-still-insid",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06404,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A 2.5 deposit realises per repeat as 2 or 3"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "slows the remaining 0.496 of the cell from \u03c4(1) to \u03c4(0)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "mediated by the sarn change, not by kiv\u2013kiv interaction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup is governed by sarn at the exit"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Crossing time follows instantaneous \u03c4 of the station's current sarn, so a mid-cell removal changes only the remaining fraction, and kivs do not slow one another."
+  },
+  "tokens": [
+   [
+    5014,
+    9642
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_kowalczyk_the-two-rival-theories-are-the-same-code",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05191,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bare exit times from each request (\u03c4(n)=(1+0.03n)^{-0.7})"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "S at 1+\u03c4(30)=1.638, then S+1 to S+6 at 2.358, 3.078"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "earliest primary-carrier drop (first primary sarn exit +5.5 beats)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-kiv exemption predicts 42.3% but k=50 cluster shows 18.6%",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "F8CB delayed-helper split of 19% vs 29% fails once carrier exits are counted",
+     "response": "patch"
+    }
+   ],
+   "core_law": "One winning kiv per sarn cell is exempt from its winning exit onward; other exits before the carrier drop count in E, which sets q through q=a+b/(1+\u03b1E), with station time \u03c4(n)=(1+0.03n)^{-0.7}."
+  },
+  "tokens": [
+   [
+    5532,
+    7448
+   ]
+  ]
+ }
+]

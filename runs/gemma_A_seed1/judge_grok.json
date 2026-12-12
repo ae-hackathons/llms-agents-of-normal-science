@@ -1,0 +1,267 @@
+[
+ {
+  "paper": "G03-P02_larsen_high-precision-verification-of-the-power",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02414,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "travel time follows a power-law relationship of the form \u0394t = A(1 + \u03b2 x)^p"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity modification v = (1/A)(1 + \u03b2 x)^{-p} follows the 2/3 power law"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Segment travel time depends on local sarn as \u0394t = A(1+\u03b2x)^p with p near -2/3."
+  },
+  "tokens": [
+   [
+    3636,
+    3452
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_okonjo_the-non-linear-kinematics-of-kivs-a-comp",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03956,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = (1 + \\beta x)^{2/3}, where \\beta \\approx 0.032"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn at station 1 does not affect the velocity of a kiv in the segment 0 \\to 1"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs do not interact with each other"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Departure velocity depends only on local sarn as v = (1 + 0.032 x)^{2/3} and is unaffected by sarn elsewhere."
+  },
+  "tokens": [
+   [
+    3589,
+    6037
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_castellanos_empirical-refutation-of-the-non-linear-k",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03505,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn acts to decrease rather than increase kiv velocity"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "measured delay near 1 beat, not predicted 0.638",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn weakly decreases kiv velocity, contrary to a strong non-linear speedup with local sarn."
+  },
+  "tokens": [
+   [
+    3116,
+    5443
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_farrokhzad_resolution-of-the-kinematic-discrepancy",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03739,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = (1 + \u03b2 x)^{2/3} with \u03b2 \u2248 0.032 is the correct description"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity modification is strictly local to the segment (g, g+1)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "D755 found negligible or negative sarn effect",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kiv speed on the segment after a deposited station is (1+\u03b2x)^{2/3} with \u03b2\u22480.032, and sarn affects only that local segment."
+  },
+  "tokens": [
+   [
+    3340,
+    5759
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_ferreira_re-evaluating-the-magnitude-of-kiv-induc",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03334,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs' motion pushes the sarn through the subsequent stations in the circuit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "D755 Delta s of about 0.05 far below cumulative estimate",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Passing kivs push sarn onward in a wave-like redistribution, moving roughly 0.1 to 0.4 units per passage."
+  },
+  "tokens": [
+   [
+    3444,
+    4696
+   ]
+  ]
+ }
+]

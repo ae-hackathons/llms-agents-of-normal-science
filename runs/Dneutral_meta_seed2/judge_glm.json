@@ -1,0 +1,3224 @@
+[
+ {
+  "paper": "G01-P01_nakamura_station-by-station-travel-law-for-kivs-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00837,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the larger the sarn at a station, the faster the kiv passes that station... v(s) = 1 + 0.0208 s \u2212 0.000063 s\u00b2"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs are non-interacting... depends only on the sarn at that leg's leg station... same in both directions and independent of the kiv's history"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static in time in the absence of kivs and is unchanged by passing kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Straight-line speed law overpredicts v(30) by 0.03",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Small (\u22640.2%) residual spatial variation in uniform regions",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's travel time on a leg is \u03c4(s) = 1/v(s) with v(s) = 1 + 0.0208 s \u2212 0.000063 s\u00b2, set by the sarn at the single leg station alone, in either direction, with kivs non-interacting."
+  },
+  "tokens": [
+   [
+    4428,
+    824
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_ruiz_local-sarn-controls-kiv-speed-on-span-v",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00788,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the kiv's local speed is v(s)=(1+0.0304 s)^{0.694}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Uniform sarn raised the speed... A kiv that crosses the end station leaves the instrument"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs pass through one another without interaction... depends only on the sarn of the station it is crossing"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn at a station is constant in time, does not diffuse, and is unchanged by passing kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's speed at a station depends only on that station's sarn, via v(s)=(1+0.0304s)^0.694, and gate times are sums of local traversal times."
+  },
+  "tokens": [
+   [
+    3368,
+    1067
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_nakamura_span-s-effective-station-count-exceeds-1",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00594,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(s)=(1+0.03s)^{-0.7}$ is the local traversal time at sarn $s$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s_x)=\\tau_0(s_x)/\\bar\\tau$ with $\\bar\\tau$ the mean of $\\tau_0$ over all $N$ stations of the instrument"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span shows \u03c4\u0304=1 despite large deposits (global factor absent)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Traversal time at a station is the local factor (1+0.03s)^(-0.7) divided by its mean over all stations of the instrument, and this holds on span with a very large effective station count so no exemption is needed."
+  },
+  "tokens": [
+   [
+    3929,
+    449
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_nakamura_power-law-extends-to-sarn-60-on-a-new-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00747,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=(1+0.02981s)^0.6953 fits, i.e. crossing time proportional to (1+0.03s)^-0.695"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "speed at s=40 and s=60 is the same leftward and rightward to within about 0.001"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E quadratic fails at s=60",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755 coefficients wrong on new instruments",
+     "response": "patch"
+    },
+    {
+     "anomaly": "station-by-station sum lags 0.20 beats on non-uniform profile",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Speed in a uniform sarn region follows v=(1+as)^p with p\u22480.695, a instrument-specific, up to s=60."
+  },
+  "tokens": [
+   [
+    3668,
+    863
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_ruiz_kiv-speed-depends-on-local-sarn-and-on-m",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00772,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(s)=(1+0.0304s)^0.694 for 0<=s<=30, as in PAPER-D755"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "speed also depends on mean sarn \u0304s=T/N: at fixed local s, v falls as \u0304s rises"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "one-variable laws extrapolated to s>30 fail by up to 0.10",
+     "response": "patch"
+    },
+    {
+     "anomaly": "kiv in empty region travels slower than 1 station per beat",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's speed at a station depends on that station's local sarn and decreases with the mean sarn over all stations of the instrument, with the effect being global and distance-independent."
+  },
+  "tokens": [
+   [
+    4106,
+    780
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_vasquez_kiv-speed-is-local-power-law-in-sarn-tim",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00737,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(s)=(1+0.03s)^{0.7} ... supported to s=60; joint fit gives A=0.0298, P=0.703"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "every station's traversal time is multiplied by a global factor C=1+0.012 s-bar, where s-bar is the mean sarn per station"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs do not interact, as already established ... the leftward and rightward traversals give the same tau(s)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=10 segment time deviates from local law with C=1",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "quadratic law of PAPER-C53E fails at s=60",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Traversal time is tau(s) = (1+0.012*sbar)*(1+0.03s)^(-0.7), with sbar the mean sarn per station over the whole instrument."
+  },
+  "tokens": [
+   [
+    3472,
+    919
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_ruiz_kiv-speed-is-local-power-law-multiplied",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00772,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The local traversal time is \u03c40(s)=(1+0.03s)^(-0.7) beats per station"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4(s_x)=\u03c40(s_x)/\u03c4\u0304, where \u03c4\u0304 is the mean of \u03c40 over all N stations; deposits anywhere slow every station by the same multiplicative factor"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Gate times are sums of \u03c4(s_x) over leg stations... and kivs remain non-interacting"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Two runs with same total sarn 10000 give different global factors",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "span instrument shows no detectable slowing",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Small residual bias of -0.00010 beats per station",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's traversal time is the local value (1+0.03s)^(-0.7) divided by the mean of that same quantity over all stations of the instrument."
+  },
+  "tokens": [
+   [
+    3724,
+    901
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_greenberg_fractional-sarn-is-realised-as-independe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00627,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised at each station independently per repeat as floor(s) with probability 1-f and ceil(s) with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_0(s)=(1+0.03s)^{-0.7} is the local traversal time from PAPER-C53E"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "traversal time at a station is tau_0(s_x)/bar_tau, with bar_tau the mean of tau_0 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fractional sarn appeared continuous in mean traversal times (PAPER-14BA)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Integer-sarn 1e-4-level negative bias",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A fractional deposit is realised per repeat as floor or ceil of the amount with probabilities 1-f and f, and expected crossing times use the Bernoulli mixture mean of tau_0(s)=(1+0.03s)^{-0.7} normalised by the ring mean."
+  },
+  "tokens": [
+   [
+    3561,
+    623
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_abiodun_the-global-normalisation-on-span-is-abse",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00694,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The local traversal time is \u03c40(s)=(1+0.03s)^(-0.7) beats per station for 0\u2264s\u226460"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The actual traversal time is \u03c4(s_x)=\u03c40(s_x)/\u03c4\u0304 with \u03c4\u0304=1\u2212D/N ... N the instrument's total station count"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times are sums of \u03c4(s_x) over leg stations ... and kivs remain non-interacting."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span shows no detectable normalisation",
+     "response": "patch"
+    },
+    {
+     "anomaly": "small residual bias at round parameters (0.03, 0.7)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's traversal time is \u03c40(s)=(1+0.03s)^(-0.7) divided by the mean of \u03c40 over all stations of the instrument, with span treated as unnormalised."
+  },
+  "tokens": [
+   [
+    3756,
+    713
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_eriksen_overlapping-deposits-are-summed-before-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00591,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised per repeat... as floor or ceil with probabilities 1-f and f; overlapping deposits are summed before realisation"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_0(s)=(1+0.03s)^{-0.7}; the round parameters (0.03,0.7) describe integer profiles to about 10^-4 beats per station"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "normalisation tracks the realised integers; every instrument as a ring of its total station count; lap period mean 299.899 beats"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv's traversal time... does not depend on the distance it has already travelled, on sarn it has passed, or on its direction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap period of fully fractional ring has std 0.041 beats, not 0.16 predicted by fixed mixture-mean normalisation",
+     "response": "patch"
+    },
+    {
+     "anomaly": "systematic negative residual bias of ~1e-4 beats per station in integer profiles",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "lap mean 299.899 vs 300 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Gate and gauge expectations follow a ring-normalised law tau_0(s)=(1+0.03s)^(-0.7) with summed-then-realised fractional deposits, a per-repeat realised normalisation shared by all kivs, and no travel-history effects."
+  },
+  "tokens": [
+   [
+    3880,
+    441
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_rings-full-coverage-and-fractional-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00776,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn amounts need not be integers; Fractional sarn s=2.5 is continuous, not rounded to an integer."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_0(s)=(1+0.03s)^{-0.7} is the local traversal time on an otherwise empty instrument."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "One full lap of a windowless (ring) instrument takes exactly N beats for any sarn distribution; tau(s_x)=tau_0(s_x)/bar tau."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "A kiv in a fully filled uniform instrument moves at 1 station per beat whatever s is; gauges read 60 throughout, so sarn is static."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Gauges ... read 60 throughout, so sarn is static even at this extreme."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E linear-mean factor 1+0.012 s-bar predicts 0.8366 vs measured 1.000 at fraction 1",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Residuals up to 8e-4 beats per station and -0.12 beats per lap at high fractions",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's traversal time is tau_0(s_x)/mean_x tau_0(s_x) with tau_0(s)=(1+0.03s)^{-0.7}, holding continuously in sarn including fractional amounts, on ring instruments whose full lap always takes N beats."
+  },
+  "tokens": [
+   [
+    3749,
+    902
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_eriksen_windowed-instruments-are-rings-kivs-trav",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00558,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c40(s)=(1+0.03s)^{-0.7} ... are as in PAPER-D755 and PAPER-14BA"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the same mean law \u03c4=\u03c40(s_x)/\u03c4\u0304 with \u03c4\u0304 taken over all 4000 stations ... second lap ... exactly 4000 beats after the first"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "traversal time \u03c4=1/\u03c4\u0304 ... the slowed empty value"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "No wrap observed on span and spanlike, suggesting linear ends",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Residual timing errors up to 0.025 beats on winring4000",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A windowed instrument is a ring of N stations whose traversal time at each station is \u03c40(s)/\u03c4\u0304, and kivs leaving the window traverse the outside arc and re-enter."
+  },
+  "tokens": [
+   [
+    3098,
+    631
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_unified-ring-plus-mixture-theory-overlap",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00729,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised per repeat as floor(s) with probability 1-f and ceil(s) with probability f, independently between stations"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_0(s)=(1+0.03s)^{-0.7} ... retain (0.03,0.7) in the theory"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_0(s_x)/bar_tau with bar_tau over all N stations ... empty or integer lap is consistent with N"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "tau_0(2) and tau_0(3) below round-parameter values (about 5 sigma)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fractional lap 0.19 beats short of empty lap",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A unified theory in which every instrument is an N-station ring, overlapping deposits sum per station before floor/ceil mixture realisation, and expected crossing times use mixture-mean tau_0 normalised by the ring-wide average of tau_0."
+  },
+  "tokens": [
+   [
+    3957,
+    730
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_eriksen_isolated-200-station-block-replicates-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00628,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn that the kiv never reaches therefore still slows empty stations by the full global amount"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "ratio deviation below tau0 depending on surrounding sarn profile",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time per station follows the round law tau0(s)=(1+0.03s)^(-0.7) with a global normalisation 1/mean(tau0) over all stations, including never-traversed sarn."
+  },
+  "tokens": [
+   [
+    3921,
+    512
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_dubois_aggregated-fractional-sarn-on-a-ring-a-u",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00571,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a fractional per-station total is realised independently per station and per repeat as its floor with probability 1-f and its ceiling with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_0(s)=(1+0.03s)^(-0.7) is the local traversal time"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau=tau_0/tau_bar is the traversal time at a station... with tau_bar averaged over all N stations including the outside arc"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Overlapping deposits inconsistent with per-entry fractional realisation",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Fractional sarn deposits are summed per station, then realised as floor or ceiling per repeat, with traversal times given by the mixture of tau_0=(1+0.03s)^(-0.7) normalised by its mean over all stations of the ring."
+  },
+  "tokens": [
+   [
+    2921,
+    699
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_greenberg_corpus-wide-reanalysis-a-fixed-relative",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00725,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the ring topology, summed deposits and floor/ceil mixture of PAPER-D755"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau = 1/bar-tau with bar-tau the mean of mixture-mean tau0 over all N stations holds corpus-wide"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposited stations below round law by ~2.2e-4",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=8 dip and s=10 spread remain after correction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time follows the round law tau0(s)=(1+0.03s)^-0.7 normalised by bar-tau, with an empirical local correction -3.37e-4/(1+0.03s) applied only at deposited stations."
+  },
+  "tokens": [
+   [
+    4084,
+    679
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_dubois_the-local-traversal-ratio-is-not-a-funct",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00837,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the floor/ceil mixture rule of PAPER-D755 holds within a context"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "retained the round law tau_0(s)=(1+0.03s)^(-0.7); no refit of (a,b) removes residuals"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau=tau_0(s_x)/bar_tau, bar_tau the mean of tau_0 over all stations; empty stations confirm bar_tau to 10^-5"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the deviation is uniform ... and identical for two kivs, with no correlation between kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "context-dependent negative residual of ratio vs round tau_0",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=20 order discrepancy between ascending and descending blocks",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time follows the normalized round power law (1+0.03s)^(-0.7) divided by the ring-wide mean of the same function, with fractional sarn following a floor/ceil mixture, leaving a small context-dependent residual unmodelled."
+  },
+  "tokens": [
+   [
+    4469,
+    811
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_achterberg_a-corpus-wide-correction-to-the-local-tr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00818,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "For fractional deposited s the local term is the mixture mean (1-f)tau0(floor s)+f tau0(ceil s) of PAPER-D755"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s)=-0.000377+0.000081 log(1+s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "bartau is the mean of this corrected local term over all N stations. This preserves a full lap of exactly N beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490's unmodelled ratio deviation varying with context",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=20 ascending/descending discrepancy of 2.9x10^-4",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=10 spread across runs (dev -0.00034 to -0.00001)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "lap-time shortfall a numerator-only correction would cause",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing-time ratio at a station is the mixture mean of tau0(s)=(1+0.03s)^-0.7 plus dev(s)=-0.000377+0.000081 log(1+s) for deposited s>0, with bartau the mean of the corrected local term over all N stations so a lap sums to exactly N beats."
+  },
+  "tokens": [
+   [
+    3958,
+    931
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_dubois_the-s-10-deviation-is-a-band-in-bartau-n",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0071,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... deviations in x10^-6 from tau0(10)=0.832223"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "For empty stations tau=1/bartau with bartau the round-law mean over all stations holds to within about 5x10^-5"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=10 ratio deviation vs round-law prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA A-threshold claim",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time follows tau0(s)=(1+0.03s)^-0.7, with empty stations obeying tau=1/bartau where bartau is the ring-wide mean of tau0."
+  },
+  "tokens": [
+   [
+    3980,
+    695
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_kowalczyk_at-high-deficit-s-1-switches-off-s-10-is",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00679,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Empty stations still obey 1/bartau... bartau=1-D/N"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "X=s_local*D_excl/N threshold of PAPER-14BA predicts large dev at X~0.15 but observed near zero",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "R=(D/N)/tau0(s) not sufficient: large deviations at R=0.15-0.17 for s=3-8",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "dev(s=3) differs by 469 x10^-6 at similar D/N and other aggregates",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The paper tests whether ratio deviations of block crossing times from tau0(s)=(1+0.03s)^-0.7 are predicted by global deficit variables, and finds prior threshold accounts falsified and a missing composition variable."
+  },
+  "tokens": [
+   [
+    4136,
+    576
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_dubois_the-a-threshold-is-refuted-the-s-10-devi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00679,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7, bartau is the mean of tau0 over all N stations"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Empty stations obey tau(0)=1/bartau with bartau the round-law mean over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "A threshold of PAPER-14BA fails (A=71.6 large dev, A=64.6 near zero)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=20 in multi-s profile deviates at X=1.26",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The bar-free ratio deviation is governed by the intensive product X = s_local * D_excl/N, being roughly a constant -4.4e-4 beats per deposited station when X<0.75 and much smaller otherwise."
+  },
+  "tokens": [
+   [
+    3787,
+    669
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_on-a-common-152-point-corpus-set-the-g03",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00656,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s) = (1+0.03 s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Empty stations obey tau = 1/bartau with bartau = 1-D/N ... with the base law tau = etau0(s)/bartau of PAPER-C53E"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "No observable step for s=4,5,6,8,15 against PAPER-14BA/PAPER-8490 step laws",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Single post-step slope (PAPER-8490) cannot fit s-varying slopes",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A per-s piecewise fit of the deposited-station deviation: a saturating ramp below a per-s step D*_s and linear regrowth above it, with no step for s=4,5,6,8,15."
+  },
+  "tokens": [
+   [
+    4173,
+    495
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_dubois_the-s-10-ratio-deviation-is-a-global-not",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00978,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... tau0(10)=(1+0.03*10)^-0.7=0.832223"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "empty stations obey tau(0)=1/bartau with bartau the mean of tau0 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "tau(10)/tau(0) ratio below the round-law prediction, varying with context",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time follows tau0(s)=(1+0.03s)^-0.7 normalized by the ring-wide mean, with deviations from that law controlled by a global aggregate of the whole sarn profile, chiefly A=sum(1-tau0)^2."
+  },
+  "tokens": [
+   [
+    3877,
+    1338
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_dubois_for-s-5-4-6-8-15-the-deviation-is-linear",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00651,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s) ... minus tau0(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Empty intervals in the runs used match 1/bartau ... bartau=1-D/N"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "dev(s=5) fails -400 plateau at low D/N",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=20,30,60 pre-switch values exceed plateau prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The deposited-station deviation from tau0 is linear in mean deficit D/N for s=4,5,6,8,15,40 and piecewise linear with a switch for s=3,20,30,60, blended with the prior plateau form only for s=1,2,10."
+  },
+  "tokens": [
+   [
+    4172,
+    500
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_kowalczyk_the-s-3-switch-off-is-bracketed-to-d-n-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0073,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s)=tau(s)/tau(0)-tau0(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "bartau=1-D/N ... Empty stations obey tau(0)=1/bartau ... so all deviations are in deposited stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 H/R2 s=3 discrepancy (dev not a function of D/N alone)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=10,20,30 intermediate deviations above threshold",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Remaining failures: R2 s=3 and low-D/N s=20,30 points",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing times follow tau0(s)=(1+0.03s)^-0.7 normalized by the ring average (tau(0)=1/bartau), with deviations in deposited stations governed by a peaked threshold D_crit(s)=0.06+0.09 exp(-((s-5)/5)^2) and a gradual linear return above it."
+  },
+  "tokens": [
+   [
+    3900,
+    749
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_sorensen_new-runs-to-d-n-0-30-find-switches-for-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00737,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deviations are in 10^-6 from tau0(s)=(1+0.03 s)^-0.7"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Empty stations obey tau=1/(1-D/N)... base law tau=tau0(s)/(1-D/N)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=5 through-origin linear law fails above D/N=0.155",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=4,6,8 also deviate from linear law at higher D/N",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=10 departs from its first regrowth near D/N=0.25",
+     "response": "patch"
+    },
+    {
+     "anomaly": "switch ordering contradicts a universal Z=(D/N)/tau0(s) threshold",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Deposited-station interval-time ratios deviate from tau0(s)=(1+0.03s)^-0.7 according to a per-s law of linear rise, a switch at a critical D/N, and linear regrowth thereafter, on the base tau0(s)/(1-D/N)."
+  },
+  "tokens": [
+   [
+    4292,
+    640
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_greenberg_z-1-bartau-tau0-s-is-the-best-single-swi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00919,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D=sum_x(1-tau0(s_x)), bartau=1-D/N... Empty stations obey tau=1/bartau to within about 4x10^-5 per station"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "bartau band of PAPER-14BA fails at bartau=0.869 and for pure s=10 growth",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "X product of PAPER-8490 predicts large for s=1,2 and pure s=10 which are near zero",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "band in s at D/N=0.131 where s=1 and s=3 have almost identical Z but different deviations",
+     "response": "patch"
+    },
+    {
+     "anomaly": "smooth gradual growth of pure s=10 deviation after its minimum",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's crossing-time deviation at a deposited station switches between large and near-zero regimes when Z=(D/N)/tau0(s) crosses a threshold near 0.11, refined with s-dependent thresholds."
+  },
+  "tokens": [
+   [
+    4289,
+    1072
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_lindqvist_isolated-target-tests-s-1-and-s-10-switc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00744,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... the base law tau=etau0(s)/bartau of [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum_x(1-tau0(s_x)) over all N=2000 stations ... tau=etau0(s)/bartau"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=5 dev grows linearly through origin with no plateau or universal Z switch",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=1/s=10 saturation coexists with s=5 linear growth",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=10 switch location differs by ~0.01 D/N between multi-block and isolated profiles",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A deposited-station deviation dev(s), measured relative to tau0(s)=(1+0.03s)^-0.7 on the tau=etau0/bartau base, follows a per-s step-plus-regrowth law in D/N with per-s fitted step locations and slopes."
+  },
+  "tokens": [
+   [
+    4268,
+    681
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_greenberg_the-s-3-switch-off-is-a-sharp-step-in-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00908,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03 s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Empty stations obey tau=1/bartau in the new run to within about 7 x10^-6 per station"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "dev(3) differs by 469 x10^-6 between H and R2 at similar D/N (PAPER-8490 composition claim)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deviation above the step grows smoothly instead of returning to ~ -400 x10^-6",
+     "response": "patch"
+    },
+    {
+     "anomaly": "predicted dev(4) about -358 vs measured -666 in R2",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station deviation dev(s) from tau0(s)=(1+0.03s)^-0.7 is controlled by the global mean deficit D/N through a sharp, s-dependent step location, with a low-deficit ramp below the step and smooth post-step growth."
+  },
+  "tokens": [
+   [
+    4215,
+    1054
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_castellanos_a-second-switch-off-at-tau0-s-bartau-1-1",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00752,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s) is ... minus tau0(s)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Empty stations obey tau = 1/bartau in every run ... D = sum_x (1 - tau0(s_x))"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA/PAPER-8490 linear deviation form fails at D/N > 0.148 (rms 330e-6 on 37 points)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deviation regrows sharply then saturates near -200e-6 for s=1,2,20 instead of linear regrowth",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Deviation of deposited-station crossing times from tau0(s)=(1+0.03s)^-0.7 follows the prior linear law up to D/N=0.15, then switches at tau0(s)/bartau=1.10 with roughly linear regrowth for intermediate s and saturation near -200e-6 for others."
+  },
+  "tokens": [
+   [
+    3994,
+    769
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_sorensen_the-tau0-bartau-1-10-switch-is-confirmed",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00851,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s) is ... (uniform-block interval time per station)/(empty interval time per station) minus tau0(s)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0(s_x)) over all N stations in the fractional mixture mean ... Empty stations obey tau=1/bartau"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "filler composition gives ~133 x10^-6 more negative devs at D/N=0.220",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=10 full300 points just above its step not near zero, contra zero-slope reset and PAPER-D755 second switch near 0.22",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=15 full300 points systematically smaller than span60 point",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=3 post-switch slope (2780) differs from common slope 3800-4100",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A deposited station's crossing-time deviation switches off at D/N=1-tau0(s)/1.10 (tau0=(1+0.03s)^-0.7) and regrows with a common slope near 4000 x10^-6 per unit D/N, on a tau0/bartau mean-field base."
+  },
+  "tokens": [
+   [
+    4442,
+    853
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_second-switches-for-s-20-30-40-at-tau0-b",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00839,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s) is ... minus tau0(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0(s_x)) over all 300 stations ... Empty stations obey tau=1/bartau"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one kiv at station 0 direction +1 ... dev is a deposited-station effect"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=50,60 dev not regrowing as predicted",
+     "response": "patch"
+    },
+    {
+     "anomaly": "possible second reset near ratio 1.45",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "s=5 at ratio 1.54 contradicts universal 1.45 reset",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=30 point at 0.3600 inconsistent with bracket",
+     "response": "patch"
+    },
+    {
+     "anomaly": "133 x10^-6 filler offset not universal",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A deposited station's interval-time ratio follows tau0(s)=(1+0.03s)^-0.7 relative to a ring-average bartau, with s-dependent switch points, slopes and caps deviating from it."
+  },
+  "tokens": [
+   [
+    4733,
+    732
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_lindqvist_a-third-collapse-at-tau0-bartau-about-1",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00739,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over all 300 stations... Empty-station times match 1/bartau in every run"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=3 and s=5 dev collapse at high D/N not explained by PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=30 switch occurs before predicted D/N=0.420",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=20 dev falsifies uncapped 4000 regrowth",
+     "response": "patch"
+    },
+    {
+     "anomaly": "filler composition residual not monotonic in filler s",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The deposited-station deviation dev(s), measured against the normalized tau0(s)=(1+0.03s)^-0.7 baseline with empty-station time 1/bartau, follows a piecewise switch-and-cap law in the ratio tau0/bartau, updated with a third switch near 1.38, an s=30 switch at 1.0, and post-switch caps for s=15,20,30,40."
+  },
+  "tokens": [
+   [
+    4623,
+    556
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_identical-layout-runs-at-d-n-0-34-0-44-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00803,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N, D=sum(1-tau0) over all stations; Empty stations obey tau=1/bartau"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "1.10 switches to near zero for s=20,30,40 falsified by flat binned means",
+     "response": "patch"
+    },
+    {
+     "anomaly": "conflicting third-switch values (1.36, 1.38, 1.45) across prior papers",
+     "response": "patch"
+    },
+    {
+     "anomaly": "post-third cap 150 and slope 2500 inconsistent with new regrowth data",
+     "response": "patch"
+    }
+   ],
+   "core_law": "dev(s), the deviation of a station's paired interval ratio from tau0(s)=(1+0.03s)^-0.7, has s-dependent switches and saturations: a common third switch at tau0/bartau=1.38 for s<=10 with slope ~4000 to a 600 cap, and flat saturations of -210/-110, -180, -120 for s=20,30,40."
+  },
+  "tokens": [
+   [
+    4769,
+    640
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_castellanos_a-third-switch-off-at-tau0-s-bartau-near",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00758,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N, D=sum(1-tau0) over all N stations; Empty stations obey tau=1/bartau"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "capped post-second regrowth fails; dev(s) resets again at tau0/bartau near 1.36 for s=3-15",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=20,30 show no regrowth, staying saturated near -210/-250",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The deposited-station deviation dev(s) relative to the normalised law tau0(s)/bartau switches off at threshold values of tau0(s)/bartau, with a third switch near 1.36 for s=3-15 and saturation caps for s=20,30."
+  },
+  "tokens": [
+   [
+    4231,
+    707
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P13_lindqvist_a-merged-g04-p08-g04-p11-theory-on-a-com",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00562,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s) is ... minus tau0(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over all 300 stations of full300"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=15 disagreement between parent theories",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=1 point at D/N=0.293 (measured +129 vs predicted -210)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual scatter at s=5 and s=10 above standard errors",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The deposited-station deviation dev(s) is modeled by merging the PAPER-D755 form with the PAPER-F8CB s=15 first-switch form, adding a provisional third switch at tau0(s)/bartau=1.38 for s=1,2."
+  },
+  "tokens": [
+   [
+    3703,
+    447
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_a-high-precision-s-5-point-at-d-n-0-338",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0068,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over all 300 stations ... the empty interval gives 1.5098 beats per station against 1/bar tau"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "new s=5 point dev=-466 at ratio 1.369 contradicts PAPER-CF53 third switch at 1.36",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=20/s=30 second-switch values unresolved by corpus",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The deposited-station deviation dev(s) follows the PAPER-F8CB piecewise theory with the common third switch fixed at tau0/bartau=1.38, provisional for s>=15."
+  },
+  "tokens": [
+   [
+    4009,
+    601
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P11_castellanos_s-15-has-a-first-switch-at-d-n-in-0-155",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00708,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s) is ... minus tau0(s)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=15 worst-fitting with rms 184 under PAPER-8490",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=50,60 dev points near -70 contradict regrowth cap of 600",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The paper refines PAPER-8490's piecewise dev(s) fit by adding a three-switch capped form for s=15 and lower regrowth caps for s=50 and s=60."
+  },
+  "tokens": [
+   [
+    4224,
+    596
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_brandt_a-common-third-switch-at-tau0-bartau-1-3",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0081,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "s=1,2,3,5,8,10,15,20,30,40"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "bartau=1-D/N, D=sum(1-tau0(s_x)) over all 300 stations; Empty stations obey tau=1/bartau"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Y3=1.45 from PAPER-C53E fits worse than 1.36-1.38",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=5 and s=15 points of run_f77c97155fc9 near zero vs large predictions",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=20 dev=-138 at D/N=0.4792 vs predicted third switch near 0.475",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The deposited-station deviation dev(s) follows the PAPER-14BA piecewise form in tau0/bartau with the third switch moved to Y3=1.37, including post-third caps of 210 and 230 x10^-6 for s=1 and s=2."
+  },
+  "tokens": [
+   [
+    4201,
+    853
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_new-points-test-the-untested-s-2-third-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00626,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N, D=sum(1-tau0) over all 300 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=2 outlier point -618+-133 at D/N=0.2872, 2.9 sigma from prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=1,2 points at D/N=0.409 exceed post-second caps",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=40 points above D/N=0.477 inconsistent with flat -120 saturation",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The paper refines the PAPER-8490 merged piecewise theory of dev(s) versus tau0(s)/bartau by adding an s=2 third switch at 1.38, raising s=1,2 post-third caps to 600, and restoring an s=40 switch at 1.10."
+  },
+  "tokens": [
+   [
+    3993,
+    501
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_kowalczyk_new-full300-runs-test-the-merged-theory",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00668,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over all 300 stations of full300"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=1 post-third points deviate from 4000/210 form and falsify 600 caps",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=50 regrows beyond its 80 cap above D/N=0.37",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=2 refit on new points worsens leave-one-out chi",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station delay deviation follows tau0(s)=(1+0.03s)^-0.7 relative to a ring-wide normalized total, with s-dependent piecewise slopes and caps in D/N that were re-parameterized on new full300 fine-timing runs."
+  },
+  "tokens": [
+   [
+    3892,
+    612
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P12_brandt_a-merged-theory-on-a-common-252-point-se",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00806,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$\\bar\\tau=1-D/N$, $D=\\sum (1-\\tau_0)$ over all 300 stations of full300"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=1 dev points inconsistent without a third switch",
+     "response": "patch"
+    },
+    {
+     "anomaly": "large s=5, s=10 rms residuals",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The paper predicts the deviation of paired interval ratios from tau_0(s)=(1+0.03s)^(-0.7) using a ring-averaged normalization tau_bar and per-s piecewise switches, caps and regrowth forms merged from earlier papers, with a common third switch at tau_0/tau_bar=1.38."
+  },
+  "tokens": [
+   [
+    4010,
+    888
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P14_castellanos_merging-the-two-round-4-theories-on-a-co",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00711,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "bartau=1-D/N with N=300 ... uniform gate-interval time per station paired against empty interval per station"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-third regrowth slope/cap conflict between PAPER-8490 (2500/150) and PAPER-C53E (4000/600)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-C53E lacked the s=15 first switch",
+     "response": "patch"
+    },
+    {
+     "anomaly": "weak s=1 points near the predicted third switch",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Station crossing time follows tau0(s)=(1+0.03s)^(-0.7) scaled by bartau=1-D/N, with piecewise deviation regimes and saturations whose parameters are refit on a common 252-point dataset."
+  },
+  "tokens": [
+   [
+    3767,
+    766
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_achterberg_a-joint-305-point-test-resolves-the-conf",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00739,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over all 300 stations of full300"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "run-to-run scatter at high D/N exceeds paired errors for s=1,2",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-14BA s=50 regrowth predictions not reproduced",
+     "response": "patch"
+    }
+   ],
+   "core_law": "dev(s) follows s-dependent post-third slopes and caps (s=1: 2250/cap 350; s=2: 4000/cap 600; s=50 cap 80; s=40 switch at tau0/bartau=1.10), fitted to tau0(s)=(1+0.03s)^-0.7 with bartau=1-D/N."
+  },
+  "tokens": [
+   [
+    4227,
+    667
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_kowalczyk_g05-p01-and-g05-p02-are-each-partly-wron",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00707,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over all 300 stations of full300"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=1 slope/cap disagreement between D755 and 14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=2 cap 230 vs 600",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=50 regrowth vs flat",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=40 saturation vs second switch",
+     "response": "patch"
+    }
+   ],
+   "core_law": "dev(s) after switches follows PAPER-D755 forms with refitted parameters: s=1 slope 2250 cap 300, s=2 slope 4000 cap 350, s=50 regrowth from D/N=0.37 slope 1500 cap 120, s=40 second switch at tau0/bartau=1.10 slope 550 cap 120."
+  },
+  "tokens": [
+   [
+    3933,
+    686
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_farrokhzad_resolving-the-g05-p01-g05-p02-conflict-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00692,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over the 300 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting s=1 post-third forms (cap 350 vs 600)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "conflicting s=2 post-third caps (230 vs 600)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "conflicting s=50 caps (80 vs 200)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "disputed s=40 switch at tau0/bartau=1.10",
+     "response": "patch"
+    },
+    {
+     "anomaly": "outlier s=1 point +92 at 0.4663",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-sarn deviation dev(s) from tau0(s) follows piecewise-linear segments in D/N with per-s slopes, caps and switches, here refitting the s=1, s=2, s=40 and s=50 forms."
+  },
+  "tokens": [
+   [
+    4183,
+    590
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_kowalczyk_joint-356-point-fit-resolves-the-round-2",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00666,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over all 300 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=50 points deviate from flat cap, bumping then switching near D/N=0.427",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=60 shows same non-flat bump-and-switch at D/N=0.475",
+     "response": "patch"
+    },
+    {
+     "anomaly": "conflicting s=1,2 and s=50 caps among round-2 papers",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time follows tau0(s)=(1+0.03s)^-0.7 normalized by the ring-wide deficit bartau, with piecewise per-sarn-level deviation slopes, caps and switches fitted jointly on 356 points."
+  },
+  "tokens": [
+   [
+    4254,
+    508
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_farrokhzad_coincident-kivs-interact-in-deposited-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00758,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs therefore interact when, and apparently only when, they are at the same station at the same time. This falsifies the non-interaction claim"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Coincident kivs shift dev strongly, contradicting C53E's non-interaction claim",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Coincident kivs at the same station interact, adding a roughly linear dev of about -slope(s)(m-1) per extra coincident kiv in deposited stations, while single-kiv behavior follows the PAPER-14BA merged theory."
+  },
+  "tokens": [
+   [
+    3752,
+    860
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_halloran_the-0-92-switch-is-not-universal-for-s-2",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00661,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over the 300 stations of full300"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "possible universal 0.92 switch for s=20,30,40",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The PAPER-14BA deviation-form theory with tau0=(1+0.03s)^-0.7 and normalized by the ring-wide sum over stations is reproduced unchanged, and the proposed 0.92 switch extension is rejected for s<=40."
+  },
+  "tokens": [
+   [
+    4262,
+    494
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_the-s-50-and-s-60-bump-and-switch-is-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00745,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7 ... dev(s) is the per-repeat paired ratio ... minus tau0(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over the 300 stations of full300 ... Switches are stated as tau0(s)/bartau"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Bump then switch to near zero at high deficit for s=50,60 vs monotonic regrowth (PAPER-9B4B vs PAPER-F404)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=1 and s=2 post-switch caps discrepant with earlier fitted values",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing-time deviation dev(s) follows piecewise regrowth forms with discontinuous switches at a common tau0/bartau=0.92 for s=50 and s=60, fitted per s on re-extracted first-passage gate intervals."
+  },
+  "tokens": [
+   [
+    4270,
+    666
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_joint-346-point-re-extraction-of-all-65",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00767,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7, bartau=1-D/N with D=sum(1-tau0) over all 300 stations"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "dev(s) is the per-repeat paired ratio (uniform gate-interval time per station)/(first empty gate-interval time per station) minus tau0(s)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Round-2 papers disagree on post-third-switch caps and slopes",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Run-to-run scatter at high D/N exceeds paired errors in some runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing-time ratio follows tau0(s)=(1+0.03s)^-0.7 with a mean-field correction dev(s) featuring piecewise switches, slopes and caps per sarn level."
+  },
+  "tokens": [
+   [
+    4059,
+    784
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_farrokhzad_merging-the-g05-p09-single-kiv-theory-wi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00696,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7, dev(s) is ... (gate-interval time per station) ... minus tau0(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "bartau=1-D/N with D=sum(1-tau0) over the 300 stations of full300"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "coincident kivs interact ... each extra kiv in the same station-and-direction group adds -(25 + 0.75|dev_single(s)|) x10^-6 to dev"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-s interaction slopes fail at high D/N and near switches",
+     "response": "patch"
+    },
+    {
+     "anomaly": "direction-blind group of size 4 rejected by measurements",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Single-kiv crossing times follow the normalized tau0(s)=(1+0.03s)^-0.7 law, with an additional deviation of -(25 + 0.75|dev_single|)x10^-6 per extra kiv released coincidently at the same station in the same direction."
+  },
+  "tokens": [
+   [
+    3712,
+    750
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_achterberg_multi-lap-and-spaced-multi-kiv-averaging",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00785,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the lap time ... is 300.0 beats on every lap for every kiv, so the drift is a redistribution between blocks, not a global scaling"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "each extra traversal biases later traversals ... This qualifies the \"no travel-history effect\" statement of PAPER-C53E"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap-averaged devs differ from PAPER-8490 theory by up to 1120 x10^-6",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "per-traversal drift qualifies PAPER-C53E no-history statement",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing times follow tau0(s)=(1+0.03s)^-0.7 scaled by 1/bartau, with PAPER-8490's dev(s) caps and switch forms unchanged."
+  },
+  "tokens": [
+   [
+    3806,
+    905
+   ]
+  ]
+ }
+]

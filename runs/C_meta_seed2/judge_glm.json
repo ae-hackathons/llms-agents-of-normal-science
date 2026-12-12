@@ -1,0 +1,3170 @@
+[
+ {
+  "paper": "G01-P03_nakamura_the-step-time-power-law-extends-to-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00641,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the step time is \u03c4(s)=(1+0.02989s)^(-0.6965) beats; power-law form, locality...no saturation, break"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "with static sarn and independent kivs"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn on deep60 is static and gauge readings equal the nominal deposited amount"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "deep60 step times offset ~0.0024 beats from span power law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time at a station follows a local power law tau(s)=(1+ps)^(-q) with static sarn, but the constants (p,q) are instrument-specific and must be calibrated per instrument."
+  },
+  "tokens": [
+   [
+    3781,
+    585
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_vasquez_the-step-time-law-is-instrument-dependen",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00756,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s)=(1+0.02965 s)^{-0.695} beats/step for 0\u2264s\u226460, and \u03c4(s)\u2248(1+0.03s)^{-0.70} for s\u226430 on span"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "local, direction-independent, power-law transit mechanism... kiv interactions on the 60-capacity instruments (assumed, not re-proven)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Step times on 60-capacity instruments exceed the span law (1+0.03s)^-0.70 by up to 0.005 beats/step",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The step-time law retains the power-law form \u03c4(s)=(1+ps)^(-q) but its constants are instrument-dependent, with p=0.02965 and q=0.695 on 60-capacity instruments versus p=0.03, q=0.70 on span."
+  },
+  "tokens": [
+   [
+    4053,
+    760
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_nakamura_local-sarn-controlled-transit-time-of-ki",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00788,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(s)=(1+0.030 s)^(-0.697) beats, where s is the sarn at that departure station"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Varying the neighbours... changed its step time by <0.002 beats, consistent with no neighbour effect."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "no kiv-kiv interaction... the step out of a station depends only on the sarn at that departure station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is a static field... independent of time (tested to 2000 beats) and of kiv passages."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's step time out of a station is tau(s)=(1+0.030s)^(-0.697) beats, depending only on the sarn at that station, with sarn static and kivs non-interacting."
+  },
+  "tokens": [
+   [
+    3422,
+    1033
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_ruiz_static-sarn-and-a-local-step-time-law-fo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0082,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Half-integer amounts 0.5\u201327.5 also followed the same curve within ~6e-4"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(s)=(1+0.03s)^{-0.70} beats, i.e. speed v(s)=(1+0.03s)^{0.70} stations per beat"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "tau depends on local amount, not on total or position"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv ... is unaffected by other kivs ... speed determined only by the sarn at the station it is leaving"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kivs neither consume nor deposit sarn ... no diffusion, decay or spreading was seen"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kivs move independently through a static additive sarn field with step time tau(s)=(1+0.03s)^(-0.70) beats depending only on the sarn at the station being left."
+  },
+  "tokens": [
+   [
+    3370,
+    1124
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_ruiz_the-round-2-instrument-shifts-are-one-gl",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00761,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On span the step time remains the local \u03c4=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a distant untraversed deposit raises \u03c4 in a traversed s=30 region... \u03c4(s,s\u0304)=(1+0.03035(s-1.10s\u0304))^{-0.6945}, s\u0304=S/2000"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gate times are cumulative sums of \u03c4 over departed stations, direction- and position-independent"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and gauge readings equal deposited amounts on all instruments"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Three round-2 instruments each reported different \u03c4 constants",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Distant untraversed dummy deposit raises \u03c4 in traversed region",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time on 60-capacity instruments is \u03c4=(1+0.03035(s-1.10s\u0304))^{-0.6945} with s\u0304=S/2000, while on span it remains the local \u03c4=(1+0.03s)^{-0.70}."
+  },
+  "tokens": [
+   [
+    3802,
+    851
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_greenberg_an-exact-spec-span-clone-is-fully-normal",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00563,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc(s)=(1+0.030s)^(-0.70)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s_i)=\u03c4_loc(s_i)/M, M=\u27e8\u03c4_loc(s_j)\u27e9 over 2000 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "original span instrument lacks normalisation while all built instruments have it",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time is \u03c4_loc(s)=(1+0.030s)^(-0.70) divided by the ring-wide mean M of \u03c4_loc on every scientist-built instrument, with no normalisation on the original span."
+  },
+  "tokens": [
+   [
+    3519,
+    492
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_ruiz_a-global-mean-sarn-effect-on-the-new-spa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00862,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s)=(1+0.03s)^{-0.70} beats for a step leaving a station of local sarn s"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4 on span60 is instead described by \u03c4=(1+0.03045(s-1.068 s\u0304))^{-0.693} where s\u0304 is mean sarn over the whole instrument"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "independent of total sarn..., position, direction, neighbours and other kivs"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn on span60 is static and gauges read the deposited amount"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "span60 \u03c4 exceeds local law, with remote sarn raising \u03c4",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time on span follows the local law (1+0.03s)^-0.70, while on span60 it follows (1+0.03045(s-1.068 s\u0304))^-0.693 with an instrument-wide mean-sarn coupling."
+  },
+  "tokens": [
+   [
+    3736,
+    1103
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_the-global-coupling-is-exact-mean-normal",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00796,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc(s)=(1+0.030s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4(s_i)=\u03c4_loc(s_i)/M, M=<\u03c4_loc(s_j)> over all 2000 stations; mean step time exactly 1; uniform s does nothing"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Multiplicative [1+aG] form fails at G~0.09 (uniform s=5 gives 0.9997, not 0.992)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "span instrument shows no normalisation (tau=1.0000) despite G=0.0103",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-14BA mean-s-only law predicts equal tau for spread and concentrated runs at same S",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time is tau_loc(s)=(1+0.030s)^(-0.70) divided by the mean of tau_loc over all stations, except on the original span instrument where no normalisation applies."
+  },
+  "tokens": [
+   [
+    4566,
+    688
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_eriksen_the-normalisation-switch-is-built-vs-nat",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00593,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc(s)=(1+0.030s)^(-0.70)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fully mean-normalised ... tau(0)=1/M=1.01035 ... with M computed over all 2000 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span (native) follows local law while all built instruments follow normalised law, contradicting spec-threshold trigger rules",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "On scientist-built instruments crossing time is tau_loc(s_i)/M with tau_loc(s)=(1+0.030s)^-0.70 and M its mean over stations; native span follows the local law."
+  },
+  "tokens": [
+   [
+    3443,
+    584
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_dubois_the-normalisation-mean-is-over-the-instr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0059,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_{\\rm loc}(s)=(1+0.030s)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau=\\tau_{\\rm loc}(s_i)/M$, $M=\\langle\\tau_{\\rm loc}(s_j)\\rangle$ over all N stations of the ring"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Averaging domain of the normalisation M ambiguous between station count, window and fixed 2000",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is tau_loc(s)=(1+0.030s)^(-0.70) divided by the mean of tau_loc over all stations of the instrument's total station count, with out-of-window stations counted as empty."
+  },
+  "tokens": [
+   [
+    3898,
+    433
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_mean-normalisation-is-over-the-actual-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00795,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "There is no quantisation of sarn to integers: the continuous \u03c4_loc(s) holds at s=0.5,2.5,7.3, with no rounding of deposits."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc(s)=(1+0.030s)^{-0.70} holds for fractional s... to \u22643.6\u00d710^-4 beats/step."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "M=\u27e8\u03c4_loc(s_j)\u27e9 over the instrument's actual station count N; mean step time over a whole built instrument is exactly 1 beat, whatever its size."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs are independent... two kivs... each step at \u03c4_loc(10)/M throughout; leftward steps use the departure station's sarn with the same 1/M factor."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Gauges read the summed, static sarn... at t=10 and t=100 alike: deposits add, and sarn is static."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Normalisation denominator: fixed-2000 vs actual station count vs window",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Native span remains local while built instruments are normalised",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time on a built instrument is \u03c4_loc(s)=(1+0.030s)^{-0.70} normalised by the mean of \u03c4_loc over the instrument's actual station count, with additive static deposits and independent kivs in both directions."
+  },
+  "tokens": [
+   [
+    4428,
+    730
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_nakamura_empty-stations-are-slowed-by-a-large-dis",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00905,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "\u03c4=(1+0.02901(s-0.289\\bar s))^{-0.72111}+0.01168\\bar s/(1+0.783\\bar s); local span law \u03c4=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a large distant deposit slows empty steps by 0.028 beats/step ... a small subtractive term plus a saturating additive term in \\bar s"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gate times are cumulative sums of \u03c4 over departed stations, direction- and position-independent"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn remains static, gauges read deposited amounts"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Empty stations slowed (\u03c4(0)=1.0280) and unclipped linear mean-sarn law overshoots at high s\u0304=3.15",
+     "response": "patch"
+    }
+   ],
+   "core_law": "On 60-capacity instruments the step time is (1+0.02901(s-0.289s\u0304))^{-0.72111}+0.01168 s\u0304/(1+0.783 s\u0304), with s\u0304=S/2000, plus the local law on span."
+  },
+  "tokens": [
+   [
+    4157,
+    1066
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_eriksen_mean-normalisation-holds-at-n-4000-and-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00674,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc(s)=(1+0.030s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "M=\u27e8\u03c4_loc(s_j)\u27e9 over the instrument's total station count N (not its window, not a fixed 2000)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time is \u03c4_loc(s)/M, with \u03c4_loc(s)=(1+0.030s)^(-0.70) and M the mean of \u03c4_loc over all N stations of the instrument, acting per departure station with no neighbourhood smoothing."
+  },
+  "tokens": [
+   [
+    3985,
+    611
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_greenberg_coincident-kivs-step-faster-on-built-ins",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00708,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc(s)=(1+0.030s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s_i)=\u03c4_loc(s_i)/M with M=\u27e8\u03c4_loc\u27e9 over all N stations, ring topology modulo N"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Coincident kivs on a built instrument step faster than \u03c4_loc/M... a real, coincident-only interaction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "10 coincident kivs cross faster than independence prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time follows \u03c4_loc(s_i)/M as in PAPER-14BA, plus a coincident-train correction \u0394\u03c4=-(c-1)(A+Bi) for groups of coincident kivs on built instruments."
+  },
+  "tokens": [
+   [
+    4348,
+    573
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_achterberg_exhaustive-revalidation-of-the-ring-mean",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00678,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_loc(s)=(1+0.030s)^(-0.70) ... single-kiv runs on the same instruments fit p=0.030, q=0.70"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau=tau_loc(s_i)/M with M=<tau_loc> over all N stations, on a ring (kivs wrap modulo N)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "step time is reduced by a factor depending on the total number K of kivs released, equally for every kiv"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "multi-kiv speedup on built instruments vs single-kiv predict",
+     "response": "patch"
+    },
+    {
+     "anomaly": "out-of-window traversal and other corpus edge cases vs older predicts",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A ring/line model where station crossing time is (1+0.030s)^(-0.70) mean-normalised over all stations on built instruments, with a small multiplicative speedup factor 1-1.65e-4(K-1) per total kiv count."
+  },
+  "tokens": [
+   [
+    3563,
+    755
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_dubois_the-multi-kiv-speedup-is-a-delayed-relea",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0083,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline tau_loc(s)=(1+0.030s)^{-0.70} ... holds for single kivs in all new runs"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau=tau_loc/M, M=<tau_loc> over all N stations, on built instruments on a ring"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau multiplied by 1-a(m-1), a\u22482.6e-4 ... depends on release-group m"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "multi-kiv speedup not explained by total-K, coincident-growth or pairwise models",
+     "response": "patch"
+    },
+    {
+     "anomaly": "speedup switches off above total sarn 6300-6480",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is (1+0.030s)^{-0.70} (normalized by the ring mean of that quantity on built instruments), multiplied after ~5 beats by 1-2.6e-4(m-1) for kivs released together where s>0, with total sarn below ~6400."
+  },
+  "tokens": [
+   [
+    4929,
+    650
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_eriksen_the-many-kiv-anomaly-is-a-pairwise-stack",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00806,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn 60\u2192~150 shifting \u03c4_loc by 0.16 per station"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-8490's law (\u03c4_loc/M on built instruments ... ring vs line) reproduces the gate-event count of all 338 corpus runs"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a genuine but very small interaction between kivs that occupy a station together, scaling with the number of pairs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "coincident kivs slightly fast (10-stack ~0.1%)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "second-interval drop ~-0.0008 in stacks and one control",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing times follow the prior normalized station-size law, plus a tiny pairwise speedup of 2.7e-5 per pair of kivs sharing a station simultaneously on built instruments."
+  },
+  "tokens": [
+   [
+    4264,
+    823
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_dubois_the-release-group-speedup-builds-up-afte",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00812,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline \u03c4_loc(s)=(1+0.030s)^(-0.70), single-kiv controls fit it to \u22642\u00d710^-4 fractional"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=\u03c4_loc/M, M=<\u03c4_loc> over N stations; on/off tracks station count, not absolute total S"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A release group of size m builds up a speedup, fractional \u2248-2.1\u00d710^-4(m-1) per step \u2014 group effect carried by the kiv"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's s>0-only rule fails: wake persists into empty stations",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Monotonic absolute-S switch-off falsified (S=6400 partly on at N=1000, off at N=2000)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Effect not immediate on entering sarn (~5-beat build-up)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=0.25 gives no effect though s>0",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv step time is baseline \u03c4_loc(s)/M modified by a kiv-carried group-speedup state that charges after ~5 beats in sarn above a local threshold, decays as a wake in empty stations, and switches off with a per-station aggregate such as \u27e8s\u00b2\u27e9."
+  },
+  "tokens": [
+   [
+    4514,
+    741
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_abiodun_the-global-coupling-is-multiplicative-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01132,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc(s)=(1+0.0302s)^(-0.697); \u03c4_loc(s)=(1+0.03020s)^(-0.6970)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "G=(1/2000)\u03a3[1-\u03c4_loc(s_j)] ... \u03c4(s_i)=\u03c4_loc(s_i)[1+1.01G]; at fixed S a concentrated deposit raises \u03c4 in a distant region less than a spread one"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "independent of S ... of position, direction, neighbours and other kivs"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static, gauges read deposited amounts, gate times are cumulative sums"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "run_3239e2bdf8c3 (high S, low s) breaks PAPER-8490's power-mean shift law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "P07 discrepancy: concentrated deposits slow distant regions less than spread deposits",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Crossing time per step equals the local law \u03c4_loc(s)=(1+0.0302s)^(-0.697) multiplied by a global factor 1+1.01G, where G is the instrument-wide mean of 1-\u03c4_loc(s) over all stations."
+  },
+  "tokens": [
+   [
+    4049,
+    1617
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_dubois_built-instruments-are-rings-native-span",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01027,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "$\\tau_{\\rm loc}$ holds for tiny fractional sarn $s=0.1,0.3$ inside the normalisation"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$\\tau_{\\rm loc}(s)=(1+0.030s)^{-0.70}$, $\\tau=\\tau_{\\rm loc}/M$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$M=\\langle\\tau_{\\rm loc}\\rangle$ over $N$; circuit time is exactly $N$ beats, since $\\langle\\tau\\rangle=1$"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "predict assumes independence for $\\le5$ kivs; $\\tau$ depends only on station sarn, not on kiv"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn is static with gauges reading the deposited amount to at least 3900 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E kivs exit at ends with no reflection",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "10 simultaneous kivs show ~0.1% speedup vs predicted",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On built instruments, which are rings of N stations with modulo-N wrapping, a station's crossing time is tau_loc(s)/M with tau_loc(s)=(1+0.030s)^(-0.70) and M the average of tau_loc over all N stations, giving circuit time exactly N beats."
+  },
+  "tokens": [
+   [
+    4943,
+    1092
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_dubois_the-total-sarn-switch-off-is-false-the-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00913,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc=(1+0.030 s)^(-0.70), M=<tau_loc> over 2000 stations; single kivs fit tau_loc/M"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "residuals vs tau = tau_loc(s)/M, M the mean of tau_loc over stations"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": true,
+     "evidence": "multi-kiv speedup ~ -2.6e-4(m-1) per extra kiv; single-kiv controls differ from stacks"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "speedup persists on s=0 traverses and activates ~6 beats after entering s>0, falsifying s>0-only rule",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "non-monotonic modulation by local s (near zero at s=45,55, maximal at s=35)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "switch-off depends on deposit composition, not total S, M, G or additive sum f(s_i)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "m=20 effect sublinear relative to m<=10 linear law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Coincident kiv groups acquire a sticky speedup state after about 6 beats spent in s>0, whose magnitude depends non-monotonically on local s and on the full deposit composition rather than total sarn."
+  },
+  "tokens": [
+   [
+    4544,
+    960
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_greenberg_the-switch-off-is-sharp-in-a-single-far",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01179,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Baseline $\\tau_{\\rm loc}=(1+0.030s)^{-0.70}$, $\\tau=\\tau_{\\rm loc}/M$, $M=\\langle\\tau_{\\rm loc}\\rangle$ over 2000 stations."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$\\tau=\\tau_{\\rm loc}/M$, $M=\\langle\\tau_{\\rm loc}\\rangle$ over 2000 stations; the global coupling must be non-additive."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Single-kiv controls confirm baseline; 'all multi-kiv residuals below are group effects.'"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=35 local-s modulation vanishes at L>=51; falsifies PAPER-D755 local law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "wake first segment 30% larger and faster-decaying than PAPER-14BA exponential",
+     "response": "patch"
+    },
+    {
+     "anomaly": "additive threshold rule misclassifies the swapped 50x60+100x30 off-case",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time follows the normalized law tau=(1+0.030s)^(-0.70)/M for single kivs, while multi-kiv modulation switches on or off according to a razor-sharp threshold in the total deposit composition that no single additive aggregate can capture."
+  },
+  "tokens": [
+   [
+    5621,
+    1239
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_kowalczyk_the-speedup-is-a-decaying-wake-its-local",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00941,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline \u03c4_loc(s)=(1+0.030s)^(-0.70), \u03c4=\u03c4_loc/M"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=\u03c4_loc/M, M=\u27e8\u03c4_loc\u27e9 over N=2000, ring (PAPER-C53E/PAPER-D755)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "the s- and L-modulation is in the group term only"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 sticky-constant vs PAPER-F8CB decaying wake on s>0\u2192s=0 transition",
+     "response": "patch"
+    },
+    {
+     "anomaly": "no threshold in S, \u27e8s\u00b2\u27e9, s\u0304, M or G separates on/off points; additive \u2211f(s\u1d62) threshold impossible",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "local-s modulation not a function of local s (s=35 max at L=50, trough at L=100)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Single-kiv crossing time follows \u03c4_loc(s)/M with \u03c4_loc=(1+0.030s)^-0.70 and M the ring mean, while coincident groups show a decaying wake after leaving s>0 and a sharp global, s-dependent switch-off of the group effect."
+  },
+  "tokens": [
+   [
+    5004,
+    878
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_kowalczyk_the-switch-off-is-local-as-well-as-globa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00736,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline $\\tau_{\\rm loc}=(1+0.030s)^{-0.70}$, $\\tau=\\tau_{\\rm loc}/M$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau=\\tau_{\\rm loc}/M$, $M=\\langle\\tau_{\\rm loc}\\rangle$ over $N=2000$"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a per-step factor $1-A\\,{\\rm clip}(T-Q,0,1)\\,(m-1)$ (sublinear above $m=10$)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "global-only switch models falsified by identical deposit on at s=30 and off at s=60",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "sharp 50/51 and 106/107 steps vs far-dummy partial ramps",
+     "response": "patch"
+    },
+    {
+     "anomaly": "non-monotonic on-state amplitude A(s_loc)",
+     "response": "reinterpretation"
+    }
+   ],
+   "core_law": "The release-group effect switches on when a saturating-weighted global count Q of deposit stations falls below a local-sarn-dependent threshold T, with amplitude A depending on local sarn."
+  },
+  "tokens": [
+   [
+    3671,
+    852
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_greenberg_the-switch-off-is-not-binary-beyond-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01069,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Baseline tau_loc=(1+0.030s)^(-0.70), tau=tau_loc/M, M=<tau_loc> over all N stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau = tau_loc / M, M = <tau_loc> over all N stations, ring on built instruments"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "release-group speedup: step_time = tb*(1 - a_frac*(m-1)); effect depends on number of coincident kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-zero effect is nonzero (61% of full at 3x threshold fraction), falsifying binary switch-off models",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The group speedup amplitude is a two-regime function A(X) of a per-station aggregate X: a full plateau below a sharp first zero X*, then a roughly linear rise in deposited fraction above it."
+  },
+  "tokens": [
+   [
+    5494,
+    1029
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_one-asymmetric-tent-in-q-t-s-loc-unifies",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00788,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Baseline throughout: \u03c4_loc=(1+0.03s)^(-0.70), \u03c4=\u03c4_loc/M"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "M=\u27e8\u03c4_loc\u27e9 over all N stations; \u03c4=\u03c4_loc/M, ring on built instruments"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the release-group speedup is controlled jointly by a saturating global weighted count... F acts only on the release-group term"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=45,55 'low amplitudes' rising at L=200 (PAPER-C53E)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "post-zero re-entry growth beyond threshold",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A single asymmetric tent in the gap between a non-monotonic local threshold T(s_loc) and a saturating global weighted count Q unifies the plateau, ramp, and re-entry phases of the release-group speedup."
+  },
+  "tokens": [
+   [
+    4188,
+    791
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_sorensen_the-release-group-speedup-is-a-function",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00819,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Baseline \u03c4_loc=(1+0.03s)^{-0.70}, \u03c4=\u03c4_loc/M"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4=\u03c4_loc/M, M over N=2000, ring; A is a function of the mean-normalisation deficit G=1-M"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "release-group speedup ... 10 coincident kivs ... A acts only on the release-group term, linear in m-1"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Far-composition runs violate Q-based tent and charging-curve predictions",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The release-group speedup amplitude is a(s_loc)+bG below a sharp drop at G_crit(s_loc) and b(G-G_crit) above it, with G=1-M the mean-normalisation deficit."
+  },
+  "tokens": [
+   [
+    4641,
+    716
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_castellanos_thresholds-located-at-fraction-0-17-s-40",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00772,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Baseline \u03c4_loc=(1+0.030s)^(-0.70), \u03c4=\u03c4_loc/M, M=<\u03c4_loc> over all N"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4=\u03c4_loc/M, M=<\u03c4_loc> over all N, ring on built instruments"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "crossing times depend on station sarn and ring normalization, not on which kiv"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=40 peak amplitude 49% above PAPER-C53E plateau, >10 SEMs above PAPER-D755",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "T(45),T(55)\u22485 re-entry classification falsified by >20 SEMs",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-14BA exponential with single Q_sat for all s rejected",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Deposited-fraction effects follow a three-branch law in Q\u2212T(s): an offset-plus-linear rise to a peak, a sharp one-to-two-station drop at threshold T(s)/N, and a universal linear post-zero re-entry, with T(s) and A_peak(s) tabulated per sarn level."
+  },
+  "tokens": [
+   [
+    4398,
+    687
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_sorensen_one-law-in-the-intensive-deficit-g-a-a-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00896,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline \u03c4_loc=(1+0.03s)^{-0.70}, \u03c4=\u03c4_loc/M"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "M=\u27e8\u03c4_loc\u27e9 over all N, ring; deficit G=1-\u27e8\u03c4_loc\u27e9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=45 and s=55 show drops where PAPER-C53E said none (Gcrit(45)\u22480)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "far-10/far-25 discrepancy at s=55, G\u22480.081",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Q-count and X-absolute forms fail across N and composition",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The release-group speedup at a traversed station is A=a(s_loc)+bG below a sharp threshold G_crit(s_loc) and b(G-G_crit) above a narrow ramp, with b\u22480.027 and thresholds G_crit(40)=0.0577, G_crit(45)=0.1000, G_crit(55)=0.0805."
+  },
+  "tokens": [
+   [
+    5145,
+    730
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_dubois_at-s-40-the-effect-is-still-rising-at-20",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00946,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Baseline \u03c4_loc=(1+0.030s)^\u22120.70, \u03c4=\u03c4_loc/M"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4=\u03c4_loc/M, M=\u27e8\u03c4_loc\u27e9 over N stations, ring on built instruments"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "contradicted",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "L=200 amplitude (-0.00302) far above constant-plateau and post-zero predictions",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Small s=45,55 amplitudes at L=50",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Mixed deposits cannot be fit by any global-only A(Q)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The amplitude of the release-group fractional residual is a three-branched function of the global weighted count Q relative to a local threshold T(s_loc): a long pre-threshold rise, a one-station drop to zero at T, and a slower post-zero rise in deposited fraction."
+  },
+  "tokens": [
+   [
+    4321,
+    1107
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_a-s-is-a-sawtooth-for-every-integer-s-pe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00893,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline \u03c4_loc=(1+0.03s)^{-0.70}, \u03c4=\u03c4_loc/M, M=<\u03c4_loc> over all N"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "M=<\u03c4_loc> over all N, ring; G=1-<\u03c4_loc>; far-10 deposits to raise G"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "a(s) and G_crit deviate sharply from PAPER-14BA's smooth interpolation (sawtooth structure)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "post-drop value at switch is nonzero (not b(G-G_crit)) at s=25,52",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The amplitude intercept a(s) is a declining sawtooth over integer s with resets every ~10-12 units, the drop switch G_sw(s) is an anti-correlated sawtooth, and above the switch the amplitude is a second line a2(s)+bG."
+  },
+  "tokens": [
+   [
+    5291,
+    677
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_castellanos_gcrit-s-is-a-sawtooth-in-s-and-the-drops",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00871,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline $\\tau_{\\rm loc}=(1+0.03s)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau=\\tau_{\\rm loc}/M$, $M=\\langle\\tau_{\\rm loc}\\rangle$ over all $N$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "G_crit(48)=0.026 and G_crit(58)=0.012 contradict PAPER-14BA's smooth interpolation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "large-G amplitudes 5-6x smaller than single-drop-plus-cap prediction",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "m=20 linear in m-1, falsifying sublinear m>10 term",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pre-drop slopes at s=48,58 are ~0.05, not universal b=0.027",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The amplitude A is governed by a sawtooth G_crit(s) with resets and repeated drops every ~0.096 in G, per-s pre-drop slopes, and linearity in m-1 up to m=20."
+  },
+  "tokens": [
+   [
+    4852,
+    783
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_lindqvist_the-threshold-aggregate-is-a-deficit-sum",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00968,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the controlling aggregate uses a saturating \u03c4_loc(s); 'whether \u03c6(s) is exactly 1-\u03c4_loc(s), or another saturating function'"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "The deficit sum 'is the same aggregate that sets the baseline normalisation, so the group term may be a second coupling to M'"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=40 drop at count ~335 (X~115) instead of 250/300; s=45/55 flat low plateaux with no T\u22485 or T\u2248300 drop",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "s=60 far-station thresholds disagree at equal station counts (far-60 zero at count 107, far-25 full at 107)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The release-group amplitude is governed by the global deficit sum X = N(1 - M) built from a saturating per-station function of sarn, with threshold values X_T(35)\u224820, X_T(60)\u224855, X_T(40)\u2248115, rather than by a deposited-station count."
+  },
+  "tokens": [
+   [
+    4399,
+    1132
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P12_brandt_the-exact-round-number-phase-law-a-0-007",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.006,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc=(1+0.03s)^(-0.70)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "top band X<6 fitted S=0.0051 vs 0.0070 predicted",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=34.5 10-step runs near integer X show large residuals",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "constant G-period of PAPER-8490 fails (period is 1/(5.5f(s)))",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "per-band slopes of PAPER-14BA replaced by one law linear in u",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A unified fractional-part law A = 0.0070 tau_loc^1.5 [1 - frac(5.5(1-G)(1+0.03s)^0.7)] with thresholds v = 5.5/n and G-period 1/(5.5f(s)) fits the corpus runs."
+  },
+  "tokens": [
+   [
+    4120,
+    385
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_the-group-speedup-is-a-single-sawtooth-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00893,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "\"Fractional s will follow v: e.g. s=14.5 at low G (v\u22480.78, just below 0.785) will have A\u22484\u20134.5\u00d710^-3\""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\"\u03c4_loc=(1+0.03s)^(-0.70)\" and \"sarn\" changing effective step time via station size (baseline step time v=\u03c4_loc/M)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\"v=\u03c4_loc(s_loc)/M\", \"G=1-<\u03c4_loc>\" \u2014 mean of \u03c4_loc across ring used, mean-field normalisation, no lap invariance or closure stated"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Group speedup drops not captured by separate (s,G) sawtooth tables of PAPER-D755/14BA/8490",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Decisive runs (s=5 v=0.920, s=15 v=0.790) contradict (s,G)-table predictions by >10x",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Top band above v=0.916 has slope about half the mid-band slope",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The fractional group speedup is a single sawtooth F(v) of the baseline step time ratio v=\u03c4_loc(s_loc)/M, rising linearly within bands and dropping to near zero at fixed thresholds v_k\u22480.500,0.550,0.612,0.689,0.785,0.916."
+  },
+  "tokens": [
+   [
+    4544,
+    916
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_kowalczyk_the-v-0-917-anomaly-is-low-sarn-suppress",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00643,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "crossing time... takes discrete levels implied by integer s: s=1,2,3,4,5 discrete deposits"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_loc=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "v=\u03c4_loc/M, M=<\u03c4_loc> from the exact deposit \u2014 normalised mean-field form using average of s rather than of f"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "single-kiv v_obs within 0.0006 of v_pred... baseline error cannot create the effects; kivs do not interact only implicitly via m=10"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's S=5.13e-3 for v>0.917",
+     "response": "patch"
+    },
+    {
+     "anomaly": "low-s A suppression at s<=4",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A = 7.03e-3 \u03c4_loc^1.5 [1-{5.5/v}] g(s) with g(s)=s/(s+0.5), v=\u03c4_loc/M."
+  },
+  "tokens": [
+   [
+    4465,
+    373
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_brandt_one-phase-in-v-1-0-03s-0-70-and-g-with-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01043,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc=(1+0.03s)^\u22120.70, v=(1+0.03s)^0.70"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "M=\u27e8\u03c4_loc\u27e9, G=1\u2212M; no lap-invariance or remote-effect statement"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA slope 0.053 at s=48 vs 0.029 elsewhere",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=58 slope 0.045 from short-traverse runs",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "negative tabulated a(46),a(57),a(58) in PAPER-C53E",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The drop threshold is a phase in v=(1+0.03s)^0.70, Gcrit=(0.515v+0.026) mod 0.096, with drops repeating every 0.10 in G and a universal pre- and post-drop slope S=0.029."
+  },
+  "tokens": [
+   [
+    5249,
+    1032
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_lindqvist_a-s-and-gcrit-s-are-sawtooth-bands-not-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01177,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Baseline tau_loc=(1+0.03s)^{-0.70}, tau=tau_loc/M, M=<tau_loc> over all N, ring"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau=tau_loc/M, M=<tau_loc> over all N, ring (PAPER-C53E/PAPER-14BA)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Single-kiv tau_loc/M ... retained unchanged; but 'in a six-block traverse the s=48 block is entered with a wake/build-up history'"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Gcrit(48)=0.026 falsifies PAPER-14BA's smooth interpolation (0.058)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a(s) has exact zeros at s=14,24,34 and narrow peaks, not smooth",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Fractional deviation A follows A=a(s)+bG below a threshold Gcrit(s) and b(G-Gcrit) above it, with a(s) and Gcrit(s) forming sawtooth bands in s rather than smooth functions."
+  },
+  "tokens": [
+   [
+    5301,
+    1336
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P11_castellanos_one-phase-law-unifies-a-s-gsw-s-and-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00839,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{0.70}=1/tau_loc(s)... tau_loc=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "repeated-drop spacing not constant 0.096",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=15 special slope in PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=45 a1(45)~0 exception",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=34.5 point with X within 0.03 of integer fails sharp law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "All tabulated quantities reduce to one fractional-part phase law A = S tau_loc^k [1 - {5.49(1-G)(1+0.03s)^0.7}] with tau_loc=(1+0.03s)^-0.70."
+  },
+  "tokens": [
+   [
+    4258,
+    900
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P13_lindqvist_exact-phase-c-5-5-thresholds-in-v-tau-lo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00919,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc=(1+0.03s)^(-0.70)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "M=<tau_loc> ... v=tau_loc(s_loc)/M"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "drop width appears ~0.05 in X (PAPER-F8CB)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "top-band s=1-2 amplitudes fall below law above v=0.917",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-D755/14BA thresholds misclassify near-threshold runs",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The fractional step-time amplitude obeys A=7.03e-3 tau_loc^1.5 [1-frac(5.5/v)] with drops exactly at v=5.5/n and a 0.002-wide ramp in X."
+  },
+  "tokens": [
+   [
+    5030,
+    820
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_farrokhzad_the-v-0-917-anomaly-is-low-sarn-suppress",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00696,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc=(1+0.03s)^(-0.70)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "M=\u27e8\u03c4_loc\u27e9 ... v=\u03c4_loc(s_loc)/M"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "top-band v>0.9167 amplitude differed from normal S only at low s",
+     "response": "patch"
+    },
+    {
+     "anomaly": "phase-law validity above v=1.1",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The amplitude follows A = S \u03c4_loc^1.5 [1-{5.5/v}] with a single S=7.03e-3, multiplied by a low-sarn suppression H(s)=1-0.89e^{-s/1.41}, with the phase law continuing above v=1.1."
+  },
+  "tokens": [
+   [
+    3930,
+    664
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_resets-in-a-s-are-sharp-jumps-within-14",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0112,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Resets are sharp jumps located in (14,14.25], (24,24.25], (34,34.5] \u2014 the sawtooth is a waveform in continuous s"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline tau_loc=(1+0.03s)^(-0.70), tau=tau_loc/M"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau=tau_loc/M, M=<tau_loc> over N=2000, ring"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "non-integer a(s) deviates from linear interpolation across resets",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=15 post-slope differs from universal 0.027",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=48 pre-slope 0.053 (PAPER-14BA) inconsistent with data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 tabulated a1(46), a1(57) were post-drop intercepts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time follows tau=(1+0.03s)^(-0.70) normalized by the ring-wide mean of the same quantity, with wake amplitude a(s) a sawtooth in s that falls linearly within a cycle and jumps sharply just above integers, plus post-branch slopes in G."
+  },
+  "tokens": [
+   [
+    5356,
+    1174
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_the-v-0-917-band-is-normal-at-s-5-the-to",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00921,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc=(1+0.03s)^(-0.70)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA top-band S=5.13e-3 lower than 7.07e-3",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=1,2 amplitudes below PAPER-D755 law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional s=2.5/3.5 amplitudes deviate from smooth h(s)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Amplitude A = 7.03e-3 \u03c4_loc^1.5 [1-{5.5/v}], v = \u03c4_loc/M, with thresholds at v = 5.5/n, modified at s=1,2 by factors h(1)=0.66, h(2)=0.79."
+  },
+  "tokens": [
+   [
+    5428,
+    697
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P14_castellanos_c-5-50-not-5-49-one-phase-x-5-5-v-with-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01034,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "thresholds are at v_k=5.50/n, n=6,7,8,9,10,11"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=tau_loc(s_loc)/M, M=<tau_loc> over its instrument"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "single-kiv tau_loc/M are retained from earlier work"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=35 second drop not at G_crit+0.10 as PAPER-14BA predicts",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "v>0.917 band has S=5.13e-3 instead of 7.07e-3",
+     "response": "patch"
+    },
+    {
+     "anomaly": "two s=15 runs flipped to zero by C=5.49",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=34.5 points sitting inside the drop",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The amplitude A follows a sawtooth phase law A = S*tau_loc^1.5*[1-{5.50/v}] with v = tau_loc/M, thresholds at v = 5.50/n, and band-dependent S above v=0.9167."
+  },
+  "tokens": [
+   [
+    4968,
+    1102
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_farrokhzad_proper-per-repeat-errors-dissolve-the-fr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00675,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc=(1+0.03s)^(-0.70)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "M=\u27e8\u03c4_loc\u27e9 from the exact deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional-s anomalies (PAPER-D755 claim 5)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "H(s) exceeding 1 at large s",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The gate-time shift is A = S0 \u03c4_loc^{1.5} [1 - {5.5/v}] g(s), with g(s) taken from a measured monotonic table exceeding 1 at large s."
+  },
+  "tokens": [
+   [
+    4150,
+    561
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_kowalczyk_per-step-stochasticity-explains-the-low",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01014,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "effective s per step is floor(s) or ceil(s) stochastically ... fractional data are a floor/ceil mixture"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc=(1+0.03s)^-0.70"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "M=<tau_loc> from exact deposits; baseline step tau_loc(s_eff)/M"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs in a repeat have almost identical Delta t ... per-step A is stochastic, not deterministic"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional-s points deviate from smooth H(s) (PAPER-D755)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "round-1 papers disagree on H(s) values",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deterministic per-step A predicts per-step SD = measurement only, falsified >10 sigma",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Mean fractional-s amplitude is a stochastic floor/ceil mixture of neighbouring integer amplitudes, with integer-s suppression H(s)=1-0.70e^{-s/1.55} and per-step stochastic speedup."
+  },
+  "tokens": [
+   [
+    4972,
+    1054
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_the-group-speedup-is-proportional-to-m-n",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00812,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=tau_loc/M, tau_loc=(1+0.03 s)^-0.70"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=tau_loc/M, M=<tau_loc> from the exact deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the 0.002 ramp, build-up, wake and ring are unchanged"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "m=1 speedup nonzero, contradicting A proportional to (m-1)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "H(2) 2.3 sigma above PAPER-CF53 table at s=2",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The group speedup amplitude scales linearly with the number of kivs in the release group, A_m = a m, replacing the earlier (m-1) scaling."
+  },
+  "tokens": [
+   [
+    3878,
+    960
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_kowalczyk_the-m-scaling-is-not-m-1-the-fractional",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00868,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "m=1 baseline step time... SD 0.01263... matching Bernoulli floor/ceil variance... baseline stochasticity is real; it does not imply the group amplitude is the integer-amplitude mixture."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "P05/P06 H(s) tables disagree by 0.05-0.09 at s=1-3",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional-s mean amplitude follows floor/ceil mixture (PAPER-D755)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "m=1 per-step excess variance at fractional s",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Group amplitude follows a phase law with smooth H(s), empirical R(m) replacing (m-1)/9, and a stochastic per-step baseline with Bernoulli floor/ceil-like rounding variance but smooth mean."
+  },
+  "tokens": [
+   [
+    4699,
+    810
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_achterberg_a1-a10-10-holds-at-every-s-from-1-to-60",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00888,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_loc=(1+0.03s)^(-0.70)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "M=<tau_loc> over the instrument's N stations (native span: M=1, local law), v=tau_loc/M"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "wake proportional to m/10, speedup applied for every m>=1 as A_10 m/10"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "high-s bin deficit k=0.81\u00b10.09 (~2 sigma)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "underpowered paired m=1 run at s=10 inconclusive",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The single-kiv speedup is one tenth of the m=10 speedup, A_1 = k A_10/10 with k=0.946\u00b10.044, holding across the full s range 1\u201360."
+  },
+  "tokens": [
+   [
+    4533,
+    925
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_achterberg_the-fractional-s-anomalies-are-repeat-no",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00959,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=\u03c4_loc/M, M=\u27e8\u03c4_loc\u27e9 from the exact deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA fractional-s points violate smooth h(s) at low G",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "0.06 design/m discrepancy at s=4 in h\u21921 transition",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The fractional-s anomalies reported earlier are statistical artefacts of pooled-kiv error estimates; with repeat-based errors h(s) is a smooth monotonic function of s_loc, fit by 1-0.58/(s+0.4) for s\u22644."
+  },
+  "tokens": [
+   [
+    4648,
+    1032
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_halloran_the-wake-is-not-scaled-by-a-it-is-an-exp",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.008,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "base = sum tau_loc/M over the segment, tau_loc=(1+0.03s)^-0.70"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Wake averages not proportional to A_frac in phase-discriminator runs",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Sticky active flag predicts full speedup after long empty gaps despite decayed wake",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The wake into empty stations is a per-step exponential with ratio 0.79 and first-step amplitude 0.01485 (m/10) s_last/(s_last+10), independent of the phase amplitude A, discharging after 25 consecutive empty steps."
+  },
+  "tokens": [
+   [
+    4440,
+    738
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_farrokhzad_the-wake-does-not-scale-with-a-and-h-has",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00837,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = tau_loc/M, tau_loc = (1+0.03 s)^(-0.70)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "M = <tau_loc> over the instrument's N from the exact deposit"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A_m proportional to m for all m >= 1... no m-dependent residual beyond scatter"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "4% buildn1000c/dub50 H discrepancy persists at s>=10",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "wake residuals +0.07 beats: proportional wake overpredicts modern runs",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A gate-level predictor with (1+0.03s)^-0.7 local times, a mean normalization, a phase term, plus an instrument-specific scale factor and a wake scaling with f(s_last)/f(60) rather than with A."
+  },
+  "tokens": [
+   [
+    4420,
+    828
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_a-m-is-proportional-to-m-for-all-m-1-inc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00948,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = tau_loc/M, tau_loc = (1+0.03s)^(-0.70), M = <tau_loc> from the exact deposit"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = tau_loc/M, M = <tau_loc> from the exact deposit"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the speedup is not an 'extra-kiv' effect at all: a lone kiv is sped up by A_10/10, and each additional kiv in the group adds the same increment"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "m=1 speedup nonzero, contradicting (m-1)^0.9 and both predicts gating m>1",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755 vs PAPER-14BA H(s) table discrepancy",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The kiv-group speedup amplitude is A_m = A_10 * m/10 for all m>=1, with a 5.5-beat build-up and an H(s) factor reconciled across prior papers."
+  },
+  "tokens": [
+   [
+    4447,
+    1072
+   ]
+  ]
+ }
+]

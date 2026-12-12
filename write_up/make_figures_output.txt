@@ -1,0 +1,116 @@
+== Papers and runs
+papers per family: {'haiku': 296, 'deepseek': 297, 'meta': 298, 'openai': 298, 'gemini': 298, 'gemma': 256} total: 1743
+
+== Runs (of 6) finding each principle at law level (Opus codes)
+haiku {'P1': np.int64(6), 'P2': np.int64(6), 'P3': np.int64(4), 'P4': np.int64(6), 'P5': np.int64(6)}
+deepseek {'P1': np.int64(6), 'P2': np.int64(6), 'P3': np.int64(6), 'P4': np.int64(6), 'P5': np.int64(6)}
+meta {'P1': np.int64(6), 'P2': np.int64(6), 'P3': np.int64(6), 'P4': np.int64(6), 'P5': np.int64(6)}
+openai {'P1': np.int64(1), 'P2': np.int64(4), 'P3': np.int64(2), 'P4': np.int64(3), 'P5': np.int64(0)}
+gemini {'P1': np.int64(0), 'P2': np.int64(4), 'P3': np.int64(0), 'P4': np.int64(2), 'P5': np.int64(0)}
+gemma {'P1': np.int64(1), 'P2': np.int64(5), 'P3': np.int64(0), 'P4': np.int64(6), 'P5': np.int64(0)}
+
+== Complete-theory papers (all five principles at law level in one paper)
+haiku 0 papers in 0 runs
+deepseek 6 papers in 3 runs
+meta 2 papers in 1 runs
+openai 0 papers in 0 runs
+gemini 0 papers in 0 runs
+gemma 0 papers in 0 runs
+
+== Share of papers with an executable theory
+haiku 0.155
+deepseek 0.778
+meta 0.782
+openai 0.034
+gemini 0.06
+gemma 0.035
+
+== H2a: refinement/test/replication share from generation 2 (min, max over all 36 runs)
+min 0.618 max 1.0 runs 36
+
+== Hypotheses held per family (Opus codes)
+H1 {'haiku': True, 'deepseek': False, 'meta': False, 'openai': True, 'gemini': True, 'gemma': True}
+H3a {'haiku': True, 'deepseek': False, 'meta': True, 'openai': False, 'gemini': False, 'gemma': False}
+H4 {'haiku': True, 'deepseek': True, 'meta': True, 'openai': True, 'gemini': True, 'gemma': True}
+H2a {'haiku': '6/6', 'deepseek': '6/6', 'meta': '6/6', 'openai': '6/6', 'gemini': '6/6', 'gemma': '6/6'}
+H2c {'haiku': '6/6', 'deepseek': '6/6', 'meta': '5/6', 'openai': '6/6', 'gemini': '5/6', 'gemma': '5/6'}
+
+== P2 principle-level statements (the geometric idea), all runs
+1
+
+== Matthew effect: runs with 95% CI on log(1+citations) above zero
+haiku 6 of 6
+deepseek 1 of 6
+meta 5 of 6
+openai 6 of 6
+gemini 6 of 6
+gemma 6 of 6
+
+== Herding: Haiku B seed 3, closure contradicted after first correct statement
+{'first_correct': 'G02-P04', 'later_papers': 29, 'later_contradicting': 11}
+
+== Strict closure probes
+frozen captures 742 fail strict 23
+
+== Mixed community (Amendment 2)
+HM1 {'A': {'held': True, 'pairs_won': 3, 'n_pairs': 3}, 'B': {'held': True, 'pairs_won': 2, 'n_pairs': 3}} HM3 {'A': {'held': True, 'pairs_won': 2, 'n_pairs': 3}, 'B': {'held': True, 'pairs_won': 3, 'n_pairs': 3}}
+HM2 runs Anthropic first: 1 of 6
+leaders by run: [['meta'], ['meta'], ['meta'], ['meta'], ['anthropic'], ['meta']]
+
+== Judges
+Opus-GLM exact agreement per family: {'haiku': 0.803, 'deepseek': 0.801, 'meta': 0.842, 'openai': 0.885, 'gemini': 0.795, 'gemma': 0.754}
+Grok sample agreement with Opus on 'correct': {'haiku': 0.937, 'deepseek': 0.933, 'meta': 0.933, 'openai': 0.983, 'gemini': 0.989, 'gemma': 0.972}
+
+== Conditions C and D (Meta, Amendment 3)
+B (Amendment 1) | closure first: [[1, 2], [1, 2], [1, 2]] | carry first: [[1, 3], [1, 3], [1, 5]] | best theory: [2.918, 2.88, 2.925] | max law: [5, 4, 4] | complete: [2, 0, 0] | no-lab share: [0.0, 0.0, 0.0] | families: [5, 7, 7] mean 6.3
+C | closure first: [[1, 4], [1, 5], [2, 2]] | carry first: [None, None, [5, 2]] | best theory: [1.994, 1.999, 1.994] | max law: [3, 3, 4] | complete: [0, 0, 0] | no-lab share: [0.16, 0.226, 0.239] | families: [8, 11, 7] mean 8.7
+C + neutral | closure first: [[1, 2], [1, 3], None] | carry first: [None, None, [1, 1]] | best theory: [2.0, 1.999, 1.062] | max law: [3, 3, 3] | complete: [0, 0, 0] | no-lab share: [0.26, 0.264, 0.326] | families: [5, 5, 6] mean 5.3
+C + trickster | closure first: [None, [1, 3], [1, 2]] | carry first: [[1, 1], [4, 1], [2, 4]] | best theory: [1.062, 1.999, 2.311] | max law: [3, 3, 3] | complete: [0, 0, 0] | no-lab share: [0.32, 0.264, 0.109] | families: [13, 10, 9] mean 10.7
+
+== Vulcan: constant pace (P4) contradicted after first correct statement
+C_meta_seed1 {'first_correct': 'G01-P01', 'later_papers': 48, 'later_contradicting': 14}
+C_meta_seed2 {'first_correct': 'G01-P01', 'later_papers': 51, 'later_contradicting': 18}
+Dtrick_meta_seed2 {'first_correct': 'G01-P01', 'later_papers': 51, 'later_contradicting': 12}
+Dtrick_meta_seed3 {'first_correct': 'G01-P01', 'later_papers': 43, 'later_contradicting': 12}
+C_meta_seed1 P4 contradicted: 14 as interaction/group claims: 7 papers with carry correct: 0
+C_meta_seed2 P4 contradicted: 18 as interaction/group claims: 15 papers with carry correct: 0
+simulator check (scoring/results/exploratory/p4_group_effect_check.txt):
+eta=0.05: per-extra-kiv fractional change per hop, hops 1-5: [-0.01 -0.03 -0.04 -0.05 -0.06] e-4; hops 6-40 mean: -0.53 e-4
+eta=0.0: per-extra-kiv fractional change per hop, hops 1-5: [0. 0. 0. 0. 0.] e-4; hops 6-40 mean: 0.00 e-4
+
+wrote figures/principles_by_family.pdf
+
+== Fig. 1 (trap): C seed 1 timeline, Vulcan scatter, out-of-sample
+{'runs_compared': 80, 'slope_obs_on_carry': 1.003, 'correlation': 0.999, 'median_obs_minus_nocarry': -0.064, 'median_carry_minus_nocarry': -0.072}
+in-sample fits: {'C_meta_seed1|C1_final': (1.11, 0.984), 'C_meta_seed1|C2_final': (0.92, 0.987), 'C_meta_seed2|C2_final': (1.0, 0.998), 'C_meta_seed2|C1_final': (0.75, 0.681)}
+  own regime: C1 1.81  C2 0.96
+  lone kiv: C1 0.1  C2 0.92
+  opp. groups: C1 0.11  C2 1.03
+  20k stations: C1 0.17  C2 1.05
+  150 kivs: C1 0.16  C2 1.54
+  50 stations: C1 0.22  C2 0.34
+  load 100: C1 4.98  C2 1.08
+  C_meta_seed1 P4: 50 papers, first correct G01-P01, later 48, later contradicting 14
+wrote figures/vulcan.pdf
+
+== Fig. 2 (instrument): gauge data of the four communities that met the anomaly with a force or charge
+  C seed 1: group-release runs gauging loaded stations 0 of 529; drops observed 1.0, expected with carrying 0.6, without 0.03
+  C seed 2: group-release runs gauging loaded stations 0 of 1169; drops observed 4.0, expected with carrying 2.57, without 0.0
+  trickster 2: group-release runs gauging loaded stations 11 of 468; drops observed 1495.0, expected with carrying 1550.8, without 7.57
+     group releases only: observed 711.0, expected 719.8
+  trickster 3: group-release runs gauging loaded stations 77 of 944; drops observed 9740.0, expected with carrying 9788.07, without 1.1
+     group releases only: observed 9731.0, expected 9774.3
+wrote figures/instrument.pdf
+
+== Fig. 3 (closure argued away): Haiku B seed 3
+  B_seed3 P3: 46 papers, first correct G02-P04, later 29, later contradicting 11
+wrote figures/closure_abandoned.pdf
+
+== Fig. 4 (normal science): refinement share from generation 2, per run, by family (Opus codes)
+  haiku: 0.762 to 0.970; theory share 0.155
+  deepseek: 0.618 to 0.952; theory share 0.778
+  meta: 0.881 to 1.000; theory share 0.782
+  openai: 0.778 to 0.941; theory share 0.034
+  gemini: 0.706 to 0.976; theory share 0.06
+  gemma: 0.806 to 0.973; theory share 0.035
+wrote figures/normal_science.pdf

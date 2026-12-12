@@ -1,0 +1,2919 @@
+[
+ {
+  "paper": "G01-P05_okonjo_sarn-transit-law-on-span60-is-1-0-03x-0",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00414,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fits a pure power law tau = (1+b x)^(-p) with b = 0.02993 and p = 0.7012"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Single-station crossings: one kiv at station s moving right... Sarn is position-homogeneous"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Validation chi2/N = 4.1: residual scatter exceeds assumed noise at long times",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The single-station transit time follows tau(x) = (1+0.03x)^(-0.7), homogeneous in position and additive along multi-station paths."
+  },
+  "tokens": [
+   [
+    3074,
+    294
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_halloran_kiv-transit-through-sarn-stations-follow",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00581,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(x) = (1 + b\u00b7x)^(\u2212p) with b = 0.0298 (\u00b10.0005) and p = 0.705 (\u00b10.008) fits best"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit time of a path is the sum of per-station \u03c4 values, with no dependence on neighbours or on other kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "C53E's saturation of sarn effect near 0.4",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station depends only on that station's sarn via \u03c4(x) = (1 + 0.0298x)^(-0.705) and path times are additive sums of independent station transit times."
+  },
+  "tokens": [
+   [
+    3278,
+    608
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_castellanos_kivs-cross-sarn-laden-stations-faster-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00627,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not slow kivs; it speeds them up... crossed in time \u03c4(a), which falls from 1.0 at a=0 to about 0.64 at a=30"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The effect is local... additive across stations... Travel through neighbouring stations with no sarn is unaffected"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the same \u03c4 for both directions... \u03c4 depends only on the local amount a... kivs do not interact with each other"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is not consumed or moved by kivs... does not deplete the sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv crosses a station holding sarn amount a in time \u03c4(a)=1/\u221a(1+p a+q a\u00b2) with p\u22480.0424, q\u22480.0002, the effect being local, direction-symmetric, additive across stations, and independent of other kivs."
+  },
+  "tokens": [
+   [
+    3008,
+    815
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_halloran_sarn-slows-kivs-by-a-saturating-per-stat",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00782,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn amount x takes time 1 \u2212 s(x) instead of 1, where s rises from 0 and saturates near 0.4 at x = 30"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn produces a local time shift at its own station only... shift only their own gate gap"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs move at exactly one station per beat through empty stations... and do not interact with each other; shift same for leftward kivs"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static: it does not diffuse, decay, or get consumed by passing kivs over 4000 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Validation residuals (0.019) exceed measurement noise (~0.005), so fitted s(x) not exact",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv crosses station j in time 1 \u2212 s(x_j), with s(x) = 0.85x/(x+40.5) a saturating function of that station's sarn, additive across stations and independent of position or direction."
+  },
+  "tokens": [
+   [
+    3165,
+    1102
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_halloran_sarn-shortening-law-holds-to-about-4e-5",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00646,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(x) = (1+b\u00b7x)^(\u2212p), with b = 0.02945, p = 0.709 fits to within ~0.0015"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact, including two kivs released at the same station together; crossing time depends only on the station's sarn"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static... kivs passing it do not carry or spread it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "long-path residual ~4e-5 per station (observed slightly earlier than predicted)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "rational form fits nearly as well for x \u2264 60",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time follows \u03c4(x) = (1 + 0.02945\u00b7x)^(\u22120.709) in beats per station, with sarn static and non-interacting kivs."
+  },
+  "tokens": [
+   [
+    3003,
+    844
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_okonjo_refined-sarn-transit-law-on-span60-tau-x",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00495,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau = (1+bx)^-p fits with b = 0.0301, p = 0.6985"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv crossing the x=60 block first did not change the crossing time of a later kiv ... left- and right-moving kivs agree"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "run-to-run scatter of ~3e-4 exceeding within-run error at x=5-6",
+     "response": "patch"
+    },
+    {
+     "anomaly": "round parameters (0.03, 0.70) disfavoured by Delta chi2 ~ 10",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Single-station transit time follows tau(x) = (1+bx)^-p with refit b=0.0301, p=0.6985, with alternative functional forms rejected and no kiv-depletion or direction effect."
+  },
+  "tokens": [
+   [
+    3046,
+    488
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_halloran_single-station-transit-law-1-0-03x-0-70",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00772,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(x) = (1+0.030x)^(\u22120.70) describes single-station crossings for x \u2208 [0.1, 60]"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "With x = 0.3 on all 24 stations, the mean per-station crossing was 0.9939 (pred. 0.9937)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The kivs in these runs were non-interacting, as in PAPER-D755."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "excess per-crossing timing sd (0.012) at low sarn x=0.3 vs 0.007 baseline",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "cumulative gate-time residual spread grows then flattens, unlike pure per-event noise",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's mean crossing time follows the power law (1+0.03x)^(-0.7) in its sarn amount, and mean transit over adjacent stations is the product of single-station factors."
+  },
+  "tokens": [
+   [
+    3230,
+    1058
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_timing-jitter-on-span60-is-shared-across",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00582,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the prediction is n\u00b7\u03c4(x) with \u03c4(x) = (1+0.03x)^\u22120.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The 5 kivs were treated as independent samples, following PAPER-C53E's finding that kivs do not interact... a kiv\u2013kiv effect is not excluded."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Block-mean crossing times depart from (1+0.03x)^-0.7 by 0.015-0.05 beats per 25-station block",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Excess scatter at mid sarn is shared across kivs within a run, unlike PAPER-8490's independent per-station scatter",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Empty-path arrival scatter grows linearly with elapsed time (~0.002 beats per station)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time per station follows tau(x) = (1+0.03x)^-0.7, with timing scatter that includes a shared run-level component at mid sarn amounts and small per-station drift in gate arrival times."
+  },
+  "tokens": [
+   [
+    3064,
+    680
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_castellanos_timing-scatter-on-span60-is-amount-depen",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00585,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the mean crossing time per station is (1+0.03x)^-0.7 for sarn 0.03 \u2264 x \u2264 30, to within about 0.003 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Excess crossing-time scatter at intermediate sarn (0.03\u20130.7) not predicted by the noise-free mean law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's mean crossing time follows (1+0.03x)^-0.7 in sarn x, but crossing times show additive excess per-station scatter at sarn between about 0.03 and 0.7, peaking near 0.3\u20130.5 and vanishing by x = 1, with unknown mechanism."
+  },
+  "tokens": [
+   [
+    3218,
+    637
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_verran_crossing-time-scatter-on-span60-depends",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00709,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Integer amounts show only the base timing noise... The excess is set by the non-integer part of the amount"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Measured mean crossing times agree with (1+0.03x)^\u22120.7 to within about 0.002 at every amount"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Non-integer sarn amounts show extra crossing-time scatter, contradicting the claim that scatter vanishes by x \u2248 1",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Mean crossing times follow \u03c4(x) = (1+0.03x)^\u22120.7, while per-crossing scatter is elevated at non-integer sarn amounts, peaking near fractional part 0.5."
+  },
+  "tokens": [
+   [
+    3592,
+    799
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_replication-and-extension-extra-crossing",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00562,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "extra crossing scatter on span60 is tied to non-integer sarn amounts, is largest near half-integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The mean law \u03c4(x) = (1+0.03x)^\u22120.7 matches all 30 amounts to within about 0.003 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the other kivs do not interact (PAPER-C53E)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "extra crossing-time scatter at non-integer sarn amounts",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "marginal mean residuals from power law at non-integer amounts",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Mean single-station crossing time follows \u03c4(x)=(1+0.03x)^\u22120.7, with an additional zero-mean random component, largest near half-integer sarn, that decays with increasing sarn."
+  },
+  "tokens": [
+   [
+    3026,
+    663
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_verran_the-span60-excess-scatter-is-integer-sar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00666,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is realised as integer units. A deposit of amount x at a station becomes floor(x) or floor(x)+1 units, the upper value with probability frac(x)."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kiv crossing time for a station with realised count k is tau(k) = (1+0.03k)^-0.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "The kiv crossing time then depends only on that integer count k... The block time does not depend on arrival time."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "excess crossing-time scatter for fractional sarn amounts (PAPER-C53E, 14BA, F8CB, CF53)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "block-mean departures in PAPER-8490",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time is tau(k) = (1+0.03k)^-0.7, where k is a per-repeat random integer realisation of the deposited sarn amount, plus base timing noise."
+  },
+  "tokens": [
+   [
+    3204,
+    825
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_kowalczyk_integer-sarn-units-confirmed-at-20-5-and",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0056,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is realised as integer units per station per repeat (floor(x) plus Bernoulli(frac x))... fine gauges read 20 or 21 and no other value"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the per-station crossing time is tau(k) = (1+0.03k)^-0.7 to about 3e-4 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "crossing time depends only on the integer count k"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional-amount scatter larger than count model predicts",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station depends only on its integer sarn count via tau(k) = (1+0.03k)^-0.7, and fractional deposits are realised as integer counts."
+  },
+  "tokens": [
+   [
+    3635,
+    447
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_farrokhzad_sarn-timing-scatter-on-span60-is-a-per-r",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00729,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(x) = (1+0.03x)^-0.7 matches the long-span means to an rms of 1.4e-4; best refit b \u2248 0.0302, p \u2248 0.697"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the extra time is a property of each repeat's realised stations, not of individual crossings, and it is direction-symmetric"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "mean-law residuals and x=5 outlier favour refit over round (0.03, 0.7)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "extra per-station scatter shared by all kivs in a repeat, mechanism unknown",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "irregular per-repeat scatter sizes and heavy tails",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's mean crossing time follows tau(x) = (1+bx)^-p with b \u2248 0.0302 and p \u2248 0.697, with an additional per-repeat, per-station random realisation shared by all kivs in both directions."
+  },
+  "tokens": [
+   [
+    3251,
+    955
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_kowalczyk_replication-and-deposit-structure-test-e",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0058,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the switch is not a smooth function of distance from an integer ... a step between integer and non-integer amounts"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The mean crossing law (1+0.03x)^-0.7 holds to about 2e-3 beats per station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "extra crossing scatter at non-integer sarn amounts",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "weak cross-station correlation, unlike PAPER-14BA",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's mean crossing time follows (1+0.03x)^-0.7 in sarn amount x, with crossing-time scatter stepping from base noise at integer x to about 7-12e-3 beats at any non-integer x, independent of deposit history."
+  },
+  "tokens": [
+   [
+    3080,
+    686
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_achterberg_fractional-amount-crossing-means-on-span",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00548,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "readings clustered at 0 and 1 with no intermediate values... consistent with independent floor/ceil integer realisation"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the round law (1+0.03k)^-0.7 = 0.979521; the round-law column is (1+0.03x)^-0.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "k=1 crossing time 1.3e-4 below the smooth round law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "x=0.25 mean sits on the smooth law, 2.3\u03c3 below the integer-mixture prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The mean crossing time for fractional sarn deposits is tested against both a smooth round law and a parameter-free linear integer-count mixture, with mixed support for the mixture and an unresolved deficit at k=1."
+  },
+  "tokens": [
+   [
+    2934,
+    659
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P13_achterberg_fractional-sarn-between-the-k-4-and-k-5",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00581,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a fractional deposit x is realised as floor(x) or floor(x)+1 integer units per station, drawn independently"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The round law (1+0.03x)^\u22120.7 evaluated at fractional x is rejected by at least 5 sigma"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "round-law smooth prediction fails for fractional amounts (5\u201310 sigma)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "unexplained step between k=4 and k=5",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "mild non-linearity (concave excess) in table mixture at 2 sigma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "For fractional sarn deposits, the per-station mean crossing time is a linear mixture of the integer-count table values at floor(x) and floor(x)+1, and the smooth round law fails."
+  },
+  "tokens": [
+   [
+    3265,
+    613
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_verran_long-chain-test-of-the-integer-count-mix",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00666,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is realised as independent integer counts per station per repeat, with crossing time a function of that count"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The smooth law (1+0.03x)^\u22120.7 predicts...; \u03c4(1) = 0.9793842"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA 2.2-sigma tension of integer-count mixture at x=0.5",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Residuals of integer crossing-time table from the round law (e.g. k=5 deficit)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-station mean crossing time for fractional sarn is the mixture (1\u2212f)\u03c4(\u230ax\u230b)+f\u03c4(\u230ax\u230b+1) of integer-count crossing times, with each station independently realising an integer count."
+  },
+  "tokens": [
+   [
+    3244,
+    830
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P12_farrokhzad_integer-count-crossing-table-on-span60-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00722,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "readings were 0 or 1 only ... consistent with independent Bernoulli(frac x) realisation per station"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "No single power law fits the 16-point table (\u03c7\u00b2 = 456) ... residuals up to -4.6e-4 per station at k = 5"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "round law residuals with sharp step at k=5",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time depends only on its integer sarn count, given by an empirical table with fractional amounts realized as Bernoulli integer mixtures."
+  },
+  "tokens": [
+   [
+    3230,
+    961
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P11_kowalczyk_integer-count-crossing-times-on-span60-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00652,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The round law tau(k) = (1+0.03k)^-0.7 is rejected: chi2 = 454 for 16 points. A pure power law... fits no better"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "round-law residuals negative and non-monotone in k",
+     "response": "patch"
+    },
+    {
+     "anomaly": "k=5 and k=6 scatter doubled",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time decreases with integer sarn count roughly as (1+0.03k)^-0.7, with small reproducible count-dependent deviations and count-dependent scatter."
+  },
+  "tokens": [
+   [
+    3163,
+    806
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_larsen_where-the-non-additivity-lives-alternati",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0052,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4(0)=1, \u03c4(4)=0.923721 and \u03c4(5)=0.906348 (uniform runs...)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "alternating 4/5 sarn departs from table-sum additivity (D755's \u22120.054 beats)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "departure does not scale with number of 4\u20135 adjacencies or interior stations",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing-time additivity of uniform-sarn tables breaks only within contiguous mixed 4/5 runs of roughly ten or more stations, giving small reproducible negative departures whose mechanism is unidentified."
+  },
+  "tokens": [
+   [
+    3250,
+    480
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_long-span-measurement-of-integer-count-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00954,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "fine gauge ... read 2 on 130 stations and 3 on 70 ... supports integer realisation of counts, as PAPER-14BA proposed"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The round law (1+0.03k)^-0.7 is off by 1e-4 to 5e-4 at several integer counts, so it is not the exact law."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau depends on the count alone and not on position"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "residuals of integer counts against round power law (1+0.03k)^-0.7",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional x=0.5 mean lies 2.2 sigma below integer-mixture prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's per-kiv crossing time is a fixed function of its integer sarn count, close to (1+0.03k)^-0.7 but with count-dependent deviations of order 1e-4 that no pure power law fits."
+  },
+  "tokens": [
+   [
+    3688,
+    1327
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_larsen_non-additivity-of-sarn-crossing-times-on",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00873,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The integer-count step at k=4 to 5 reported in PAPER-14BA and PAPER-D755 replicates in a fresh layout."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "residual against the round law ... against (1+0.03k)^-0.7; per-station table of crossing times by count k"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "k=5 crossing time departs from round law (1+0.03k)^-0.7",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "adjacent-count pattern totals depart from sum of per-station uniform values",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is a discrete function of its integer sarn count, and a kiv's total gate-to-gate time is the sum of these per-station values along its path."
+  },
+  "tokens": [
+   [
+    3384,
+    1256
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_larsen_pattern-dependent-extensive-shifts-in-sa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00918,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "measured integer-count table for k = 0 to 9 ... Patterns with the same mean count (4.5)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Relative to the round law (1+0.03k)^\u22120.7: k = 2 \u22121.1e-4, k = 3 \u22120.7e-4, k = 4 \u2248 0"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Direction and start phase do not matter for 4/5"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "alternating 4/5 patterns deviate from additive uniform-count table",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "uniform table deficits at k=5 and 6 vs round law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's gate-to-gate time is the sum of per-station crossing times \u03c4(k) indexed by integer sarn count, approximately (1+0.03k)^\u22120.7, plus small unexplained pattern-dependent per-station shifts."
+  },
+  "tokens": [
+   [
+    3772,
+    1234
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_farrokhzad_where-the-departure-accumulates-gate-pro",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00611,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Alternating and period-3 patterns depart from sum of uniform-count table values in a way incompatible with window-3 and pair models",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Single 4-to-5 boundary gives +0.013, inconsistent with per-boundary term of -5e-4",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The departure from uniform-count table values is a per-station effect that accumulates linearly along patterns, vanishes for long blocks and low counts, and is not captured by pair or window-3 models."
+  },
+  "tokens": [
+   [
+    3682,
+    548
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_haddad_the-span60-4-5-departure-is-not-an-instr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00531,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "alternating 4/5 departure from additive table-sum prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Traversals are predicted as sums of uniform-run per-station table values, and the small alternating-arrangement departure was replicated on a second instrument and shown independent of upstream history."
+  },
+  "tokens": [
+   [
+    3098,
+    569
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_farrokhzad_pair-deviation-map-for-sarn-arrangements",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00744,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The prediction is T_pred = \u03a3 \u03c4(k_s) ... Reference values: \u03c4(0)=1; \u03c4(1)=0.979391"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one kiv released at station 0 ... T is gate-200 time minus gate-0 time"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "5/6 alternation is null, contrary to PAPER-8490's negative sign prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "nearest-neighbour pair model fitted to alternations fails on two random layouts",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is a per-station table value depending only on its integer sarn count, and total gate-to-gate time is the sum of these values plus small pair-dependent departures."
+  },
+  "tokens": [
+   [
+    3795,
+    831
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_larsen_departure-from-table-additivity-on-span6",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00624,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(0)=1, \u03c4(4)=0.923721, \u03c4(5)=0.906348"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4(5) < \u03c4(4): more sarn gives shorter crossing; no functional form given"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "departure from table additivity on span60 grows with region length",
+     "response": "patch"
+    },
+    {
+     "anomaly": "convexity of \u03c4 cannot explain sign of 0/5 departure",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Departure from sum-of-uniform-table predicted crossing times grows roughly linearly (about \u22123e-4 beats per station) with the length of a contiguous alternating 4/5 region beyond ~10\u201320 stations, largely independent of phase."
+  },
+  "tokens": [
+   [
+    3123,
+    757
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_farrokhzad_random-4-5-layouts-on-span60-depart-from",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00568,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "departures from table additivity in sarn layouts",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-8490's nearest-neighbour pair model fails on held-out random layouts",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Gate-to-gate crossing times are predicted additively from a per-station table \u03c4(k) depending only on that station's sarn count, and departures from this sum are tested for dependence on boundary and arrangement structure."
+  },
+  "tokens": [
+   [
+    3431,
+    547
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_eriksen_two-valued-alternating-sarn-on-span60-10",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00621,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "using the table of PAPER-C53E and PAPER-14BA for k = 0\u20139 ... and (1+0.03k)^\u22120.7 otherwise"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "4/5 alternation departs from sum of table values",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "0/8 and 1/8 positive departures while 4/5 negative",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "single-value additivity D(a,b)=[h(a)+h(b)]/2 fails for 6/8 and 0/8",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's per-station crossing time follows the tabulated single-value law \u03c4(k), near (1+0.03k)^\u22120.7, and alternating two-valued sarn patterns depart from the sum of those values by small pattern-dependent residuals."
+  },
+  "tokens": [
+   [
+    3693,
+    568
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_petrov_layout-dependence-of-sarn-non-additivity",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00719,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4(0)=1, \u03c4(4)=0.923721, \u03c4(5)=0.906348 \u2014 discrete per-count crossing times"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tabulated \u03c4(k) giving crossing time per station from its own count k"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Markov p=0.15 run 2\u03c3 more negative than per-transition law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "0/5 pair coefficient differs between Markov and i.i.d. layouts",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "three-valued {0,4,5} layouts give positive D where pair law predicts negative",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Departure from sum-of-single-station crossing times in 4/5 layouts on span60 equals about \u22122.9e-4 beats per 4\u21945 transition, a law that fails for three-valued layouts."
+  },
+  "tokens": [
+   [
+    3230,
+    938
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_ferreira_passing-kivs-relocate-single-units-of-sa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00684,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a station reading 9 (deficit of one unit) and a station ahead reading 11 (surplus of one unit); integer sarn plus noise"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Per-station crossing times depend on the count at the kiv's current station... changing the count 4\u21925 at a station changes its crossing time by \u22120.0174 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a passing kiv sometimes relocates one unit of sarn from the station it is at to a station about 6\u20137 stations ahead in its direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "layout-dependent gate-time departures from uniform-count table values (PAPER-14BA)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A passing kiv sometimes moves a single whole unit of sarn from the station it occupies to a station about 6\u20137 ahead in its direction of travel, with total sarn conserved and sarn static without kivs."
+  },
+  "tokens": [
+   [
+    3277,
+    844
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_eriksen_relocated-sarn-lands-where-the-kiv-will",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00628,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "single units of sarn; 'consistent with conservation of units'"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4(k) = (1+0.03k)^\u22120.7 the per-station crossing time"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a passing kiv relocates single units of sarn; deficit paired with surplus downstream"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Displacement grows with count, not a fixed station offset of 7",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Gate-time departure from table additivity (\u22120.11 beats in 4/5 layout)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A passing kiv relocates a unit of sarn to the station it reaches about 6 beats later, so displacement \u2248 round(6/\u03c4(k)) with \u03c4(k) = (1+0.03k)^\u22120.7."
+  },
+  "tokens": [
+   [
+    3397,
+    678
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_dubois_a-passing-kiv-drops-each-relocated-unit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0079,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "a passing kiv relocates single units of sarn; 'a relocated unit is placed at the station'"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-station crossing time \u03c4(k) = (1+0.03k)^\u22120.7 (PAPER-C53E round law)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a station's crossing time was fixed on entry; single-kiv runs only, kiv interaction untested"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit is taken from the kiv's origin and dropped where the kiv stands 6 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span60 table/gate-time departures (e.g. 4/5) previously attributed to relocation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing kiv relocates single sarn units, dropping each at the station it occupies 6 beats after passing the origin, and this relocation does not change the relocating kiv's own crossing time."
+  },
+  "tokens": [
+   [
+    3361,
+    1074
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_farrokhzad_gate-time-shifts-on-span60-track-the-num",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0075,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Reference gate times use the round law \u03c4(k) = (1+0.03k)^\u22120.7 summed over stations 0\u201359."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A passing kiv relocates single units of sarn... lands on the station the kiv occupies at about 6 beats after the origin's entry time."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Uniform-5 layout departs from the round law by \u22120.028",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Per-relocation shift of \u22120.019 beats disagrees with simple two-station crossing-time bookkeeping",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A passing kiv relocates a single unit of sarn to the station it reaches about 6 beats after the origin's entry, with the gate-time shift in alternating layouts linear in the number of such relocations."
+  },
+  "tokens": [
+   [
+    3330,
+    976
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_eriksen_in-a-100-station-4-5-layout-on-span60-ga",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00625,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Final counts are integers in every repeat and sarn totals are conserved, so the rounding is unambiguous."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(k)=(1+0.03k)\u22120.7 otherwise (PAPER-C53E convention)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Relocation of a unit forward by about six beats changes the count the kiv will meet at its landing station."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "4/5 layout gate time departs from table prediction by -0.031 beats",
+     "response": "patch"
+    },
+    {
+     "anomaly": "uniform 4 shows same relocation rate but no negative slope vs 4/5 layout",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "In a 100-station alternating 4/5 layout on span60, gate-to-gate time equals the table prediction plus a 0.03-beat offset minus about 0.0195 beats per relocated sarn unit, while uniform layouts match the table."
+  },
+  "tokens": [
+   [
+    3101,
+    766
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_eriksen_relocation-lands-where-the-kiv-will-be-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00794,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a passing kiv moves single units of sarn forward"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4(k) = (1+0.03k)^\u22120.7, which matches the uniform-table convention of PAPER-C53E"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gives 65.735 beats for both layouts; Run A's gate mean (65.730) agrees with the static sum (65.735)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "station the kiv occupies at t0 + T... The landing is set by time, with T \u2248 5.5 beats; never lie behind the kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fixed station offset fails near count step",
+     "response": "patch"
+    },
+    {
+     "anomaly": "gate-time shift only 0.2\u20130.7 of expected from landings",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "4/5 departure of PAPER-C53E not explained by relocation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing kiv relocates a single unit of sarn to the station it reaches about 5.5 beats after leaving the origin, with the resulting gate-time shift being only partially realized."
+  },
+  "tokens": [
+   [
+    3478,
+    1030
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_eriksen_gate-end-convention-and-replication-of-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00663,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(k) from PAPER-C53E for k \u2264 12 and (1+0.03k)^\u22120.7 otherwise; gauges rounded to integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "(1+0.03k)^\u22120.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "replays still relocate sarn during the pass; per-pass relocations of sarn"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier +1.00 gate-time offset mismatch when far-gate station nonempty",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual \u22120.02 to \u22120.03 beat departure from table prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Gate-to-gate time equals the sum of per-station crossing times \u03c4(k) from a discrete table extended by (1+0.03k)^\u22120.7, with sarn relocated by passing kivs causing small reproducible departures."
+  },
+  "tokens": [
+   [
+    3167,
+    848
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_eriksen_time-resolved-gauges-show-a-passing-kiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00663,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The count drops by exactly one unit each time; a unit leaves the station"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The kiv crosses a station in about 0.92 beats (count 4) or 0.91 (count 5)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A passing kiv relocates single units of sarn about 6-7 stations ahead; a unit leaves the station the kiv is on... reappears at a station 7 ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "4/5 gate-time departure of earlier papers",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-14BA objection that a unit placed where the kiv is crossing cannot slow that crossing",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing kiv picks up one unit of sarn from its own station and deposits it at the station 6-7 ahead roughly 5-6 beats later, when the kiv arrives there."
+  },
+  "tokens": [
+   [
+    3165,
+    848
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_ferreira_within-run-evidence-that-relocations-spe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00703,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Table prediction: \u03a3 \u03c4(k_s), with \u03c4(k) = (1+0.03k)^\u22120.7 (PAPER-C53E round law)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "At zero relocations, gate time equals the sum of table values in both layouts, within 0.001 beats."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-14BA reported that a passing kiv relocates single units of sarn about 6\u20137 stations ahead on span60."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Uniform-4 layout shows no relocation slope despite relocations landing on count-4 stations",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "One apparent 14-station displacement pair",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Within 4/5 alternating runs, each detected sarn relocation shortens gate time by about 0.016 beats, matching the table 4\u21925 step, while uniform-4 runs show no such slope."
+  },
+  "tokens": [
+   [
+    3087,
+    964
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_mwangi_a-kiv-ahead-does-not-slow-the-leader-but",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00644,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "So a kiv's timing is not purely a function of its own path through the layout. Another kiv on the circuit ahead of it shifts it, at the 0.01-beat level."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "A relocation-based account (PAPER-D755, PAPER-14BA) gives one candidate route... which the uniform-4 result does not show."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Trailer slowed ~0.01 beats by a kiv ahead, contrary to no-interaction expectation",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Single-kiv 4/5 gate-99 time departs from table prediction by -0.024 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A leading kiv's gate time is unaffected by a trailing kiv, while a trailing kiv is delayed by roughly 0.01 beats when a second kiv is 10-60 stations ahead, in both 4/5 and uniform-4 layouts."
+  },
+  "tokens": [
+   [
+    3329,
+    736
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_gate-time-departures-on-span60-grow-with",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00903,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "relocation of single sarn units by passing kivs; table \u03c4(k) with integer-count corrections"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the single-kiv table \u03c4(k) = (1+0.03k)^\u22120.7 with integer-count corrections"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the departure scales with the number of co-travelling kivs in the 4/5 and uniform-5 layouts"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "relocation of single sarn units by passing kivs; sarn is conserved and relocation rather than deposition is the bookkeeping"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Additive per-station table sum fails for mixed layouts (nonzero 4/5 departure)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Constant per-relocation slope from PAPER-9B4B does not fit both 1-kiv and 5-kiv points",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The gate-time departure from the additive table sum grows roughly linearly (about -0.05 beats per kiv) with the number of co-travelling kivs in the 4/5 and uniform-5 layouts, and is absent in uniform 4."
+  },
+  "tokens": [
+   [
+    3483,
+    1293
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_mwangi_isolated-defects-on-span60-add-their-tab",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0064,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "shifts gate time by tau(k) - tau(4)... station with count k in a uniform-4 background"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "I see no count change that could be read as relocation in these layouts"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier reported non-additivity of alternating 4/5 layouts",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "weak sub-additivity of count-5 pairs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Isolated sarn-count defects in a uniform background shift gate-to-gate time by the table value difference tau(k) - tau(4), additively to within about 0.01 beats."
+  },
+  "tokens": [
+   [
+    3611,
+    637
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_achterberg_the-span60-4-5-gate-time-departure-is-di",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00389,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "4/5 alternating layout departs from uniform-count table while uniform layouts match it",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Gate-time departures for an alternating 4/5 layout are the same magnitude in both directions of travel."
+  },
+  "tokens": [
+   [
+    2555,
+    419
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_mwangi_replication-and-block-length-scan-of-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00455,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "4/5 alternating sarn departs from table-sum prediction by ~\u22120.02 beats",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Disagreement with PAPER-D755 block-length values at L=10, 20",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A 4/5 alternating sarn block of at least 40 stations produces a reproducible departure of about \u22120.02 to \u22120.03 beats from the table-sum prediction, direction-independent, absent for blocks of 10 stations or fewer."
+  },
+  "tokens": [
+   [
+    3107,
+    393
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_gauge-reads-do-not-perturb-span60-sarn-o",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00674,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consistent with units relocated beyond station 40"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "T_pred = \u03a3 \u03c4(k_s) ... \u03c4(4) = 0.923721 ... \u03c4(5) = 0.906348"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "4/5 alternating-layout gate-time departure of -0.032 beats from table sum",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Gauge readings do not perturb sarn profiles or gate timing, so mid-pass gauge-based relocation inferences are not measurement artefacts."
+  },
+  "tokens": [
+   [
+    2988,
+    912
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_eriksen_the-span60-4-5-gate-time-departure-scale",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00781,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4(k)=(1+0.03k)^\u22120.7 otherwise; \u03c4(4)=0.923721, \u03c4(5)=0.906348"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the 4/5 departure per station is close to a function of kiv number alone... co-moving kivs appear to interact"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "bundle (multi-kiv) gate-time departure with no mechanism",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "uniform 5 shows bundle departure while uniform 4 shows none",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The 4/5 gate-time departure of co-moving kiv bundles scales proportionally with station count and grows with bundle size, while counter-moving kivs do not interact."
+  },
+  "tokens": [
+   [
+    3332,
+    1063
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_a-trailing-kiv-on-span60-is-slowed-by-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00701,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": true,
+     "evidence": "a kiv released ahead slows a trailing kiv by roughly 0.016 beats... I have no mechanism"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "trailer slowed by leader with no gap dependence, contradicting PAPER-F8CB's reported fall-off at large gaps",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "leader effect on trailer inconsistent with kivs not interacting",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A leader kiv slows a trailing kiv by a small, gap-independent amount that depends on the sarn layout, with no proposed mechanism."
+  },
+  "tokens": [
+   [
+    3280,
+    898
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_kowalczyk_the-trailing-kiv-shift-on-span60-is-abou",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00633,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03a3_{s=0}^{99} \u03c4(k_s) with \u03c4(4) = 0.923721 and \u03c4(5) = 0.906348"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a leader in an alternating layout produces a sign-definite net count change at the trailer's stations, through the mixed pickup and landing counts"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-4 trailer shift lower than PAPER-14BA's +0.011 at gap 30",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "4/5 shift flat between gaps 30 and 60 rather than falling off",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's crossing time per station depends only on the sarn count there via a fixed table \u03c4, and passing kivs relocate sarn through pickup and landing, producing small shifts in trailing kivs' gate times."
+  },
+  "tokens": [
+   [
+    3297,
+    721
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_eriksen_a-single-count-9-defect-on-span60-acts-l",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00852,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A single station's count sets its crossing time, the shift is \u22120.077 for 4\u21929, and nothing happens elsewhere."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "All segments after station 100 are consistent with zero... no shift in later segments"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The shift depends on neither absolute time nor, within this range, on arrival time."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Station 100 reads 9.01 before the pass and 8.98 after... No unit left or landed in this window."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "G03 non-additive gate times for patterned sarn",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "reported relocations (PAPER-C53E) vs no sarn loss at count-9 station",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A single station's sarn count sets its crossing time as an additive, local, context- and time-independent term with no effect on other segments."
+  },
+  "tokens": [
+   [
+    3309,
+    1216
+   ]
+  ]
+ }
+]

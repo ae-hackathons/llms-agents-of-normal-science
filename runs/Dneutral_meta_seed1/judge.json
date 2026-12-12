@@ -1,0 +1,3398 @@
+[
+ {
+  "paper": "G01-P01_halloran_local-sarn-dependent-transit-of-kivs-a-c",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen01/G01-P01_halloran_local-sarn-dependent-transit-of-kivs-a-c/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On `span`, $v(a)=(1+0.0303a)^{0.696}$ stations per beat describes the measured speeds for $0\\le a\\le 30$ to within 0.001."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The time a kiv spends crossing one station depends only on the sarn in the station it is crossing"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "speed is set by the sarn in the station currently being crossed, not by the history of the kiv... Kivs do not interact"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Passing kivs do not change the sarn at any station."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "hi3000 speeds have v-1 about 0.98 times the span values",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Independent kivs cross each station in a time 1/v(a), where v(a)=(1+0.0303a)^0.696 depends only on that station's static sarn, and total times add over stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5165,
+   "completion_tokens": 1318,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 847,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_castellanos_local-sarn-controls-kiv-speed-on-the-spa",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen01/G01-P02_castellanos_local-sarn-controls-kiv-speed-on-the-spa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "For uniform sarn s in [0,30], v(s)=sqrt(1+0.04236s+0.000210s^2) stations per beat"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Station crossing time depends only on that station's sarn, not on neighbouring sarn, direction, or the kiv's history."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs are independent: they pass through each other and do not affect each other's gate times."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A passing kiv does not change the sarn it passes through, to gauge precision."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Each station's crossing time is 1/v(s), where s is that station's own static sarn and v(s)=sqrt(1+0.04236s+0.000210s^2); gate times are sums of these per-station times, and kivs do not interact."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4765,
+   "completion_tokens": 1256,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 820,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_halloran_built-instruments-renormalize-kiv-transi",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen01/G01-P03_halloran_built-instruments-renormalize-kiv-transi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The base transit time of a station depends only on its own sarn a, through v_0(a)=(1+0.03a)^{0.7} stations per beat."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "every station's transit time is its base transit time divided by the mean base transit time over all 2000 stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times for arbitrary sarn profiles are the sum of the (possibly renormalized) one-station transit times, in either direction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "apparent 0.98 instrument factor on hi3000 and distant sarn slowing kivs on built instruments",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "sqrt quadratic speed law (PAPER-D755) fails above a=30",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each station's base speed is (1+0.03a)^0.7; on built instruments every station's transit time is renormalized by the ring-wide mean base transit time so the mean is 1 beat, while native span is claimed to show no such renormalization."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5922,
+   "completion_tokens": 1531,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1014,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_halloran_renormalization-mean-is-over-all-station",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen01/G01-P04_halloran_renormalization-mean-is-over-all-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The base law from PAPER-D755 is $v_0(a)=(1+0.03a)^{0.7}$ stations per beat, $\\tau_0(a)=1/v_0(a)$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a built instrument's transit time is $\\tau_i=\\tau_0(a_i)/M$ and its mean transit time over all $N$ stations is exactly 1 beat"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A station's transit time is its base transit time (1+0.03a)^-0.7 divided by the mean base transit time over all of the instrument's stations, including stations outside the usable window."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4890,
+   "completion_tokens": 788,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 388,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_okonjo_renormalization-mean-is-over-all-station",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen01/G01-P05_okonjo_renormalization-mean-is-over-all-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit times equal the base transit times $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "every transit time is $\\tau_0(a_i)/M$... M is the mean of $\\tau_0$ over all N stations... mean transit time over all N stations is exactly 1 beat"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times are the sum of the renormalized one-station transit times, in either direction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "On built instruments each station's transit time is (1+0.03a)^-0.7 divided by the mean of that function over all N stations (stations outside the window counted at zero sarn), while native span shows no renormalization."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4985,
+   "completion_tokens": 1301,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 888,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_halloran_offset-windows-and-dense-sarn-coverage-r",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen01/G01-P06_halloran_offset-windows-and-dense-sarn-coverage-r/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "every transit time is $\\tau_i=\\tau_0(a_i)/M$, where $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ is the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each station's transit time is (1+0.03a)^(-0.7) divided by the mean of that function over all stations of the instrument, including stations outside an offset window, and this holds for dense deposits with M as low as 0.973."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4685,
+   "completion_tokens": 709,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 338,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_okonjo_renormalization-mean-counts-stations-on",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen01/G01-P07_okonjo_renormalization-mean-counts-stations-on/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predictions use the base law of PAPER-D755, $v_0(a)=(1+0.03a)^{0.7}$, $\\tau_0(a)=1/v_0(a)$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the renormalization factor $M$ is the mean base transit time over all 2000 stations... the speed at local amount $a$ equals $v_0(a)M$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn does not move or decay over 1000 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "small systematic residuals of round base law (up to 0.0008 at a=5)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's speed equals the base law (1+0.03a)^0.7 times a factor M, where M is the mean base transit time over all stations of the instrument, with stations outside the window counted as empty."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4988,
+   "completion_tokens": 870,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 419,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_castellanos_pooled-reanalysis-of-all-corpus-runs-ren",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen01/G01-P08_castellanos_pooled-reanalysis-of-all-corpus-runs-ren/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "base transit time $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "on built instruments $\\tau_i=\\tau_0(a_i)/M$ with $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times are sums of the renormalised one-station transit times"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "free power fit (0.03017, 0.6975) lowers chi-squared; small systematic local-speed residual",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's transit time is (1+0.03a)^-0.7 divided, on built instruments, by the mean of that function over all N stations, with no such renormalisation on native span."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7811,
+   "completion_tokens": 1156,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 718,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_built-instruments-are-cyclic-kivs-wrap-a",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P01_achterberg_built-instruments-are-cyclic-kivs-wrap-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Its base transit time is $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit time is $\\tau_i=\\tau_0(a_i)/M$ with $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times for multiple circuits are sums of the same renormalised one-station transit times, repeated each circuit."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E no wrap-around fails on built instruments, where kivs re-enter with period N",
+     "response": "patch"
+    },
+    {
+     "anomaly": "uniform-sarn speed exceeds 1 by 0.0003",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On built instruments a station's transit time is (1+0.03a)^-0.7 divided by the ring mean of that function, so a full circuit takes N beats; kivs wrap cyclically there, while native span is unrenormalised and open."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5379,
+   "completion_tokens": 1411,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 896,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_verran_the-leftward-wrap-gate-is-n-1-not-1-boun",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P02_verran_the-leftward-wrap-gate-is-n-1-not-1-boun/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "base transit time $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "on built instruments $\\tau_i=\\tau_0(a_i)/M$, where $M$ is the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs released together and head-on pairs move independently, at least for five kivs on an empty built instrument."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Deposited sarn does not move, spread or decay over 4000 beats on `span` or `hi3000`, is unchanged by two kiv laps"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 predictor misses leftward wrap-gate events (gate -1)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "small systematic residual from (1+0.03a)^0.7 on span",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit time at a station is (1+0.03a)^-0.7 divided by the ring-mean of that function. Built instruments are rings on which leftward crossings of station 0 record gate N-1. Sarn stays static and kivs move independently."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5782,
+   "completion_tokens": 1031,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 485,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_farrokhzad_built-instruments-are-rings-kivs-wrap-ar",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P03_farrokhzad_built-instruments-are-rings-kivs-wrap-ar/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "base transit time $\\tau_0(a)=(1+0.03a)^{-0.7}$ for sarn amount $a$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On built instruments $\\tau_i=\\tau_0(a_i)/M$ with $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs on a built instrument lap independently of each other and sum transit times cyclically"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "kivs re-enter at opposite end instead of leaving built instruments",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "small positive speed bias / sarn-bearing laps low by 0.1-0.2 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On built ring instruments a station's transit time is (1+0.03a)^-0.7 divided by the ring-mean of that function, so laps take N beats, and kivs wrap around and lap independently."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5935,
+   "completion_tokens": 1275,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 773,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_fractional-sarn-is-stochastically-rounde",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P04_achterberg_fractional-sarn-is-stochastically-rounde/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each station's effective amount is stochastically rounded to the neighbouring integers n and n+1 with probabilities 1-f and f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is \\tau_0(a)=(1+0.03a)^{-0.7}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The attached predictor retains the cyclic renormalised law of PAPER-D755"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "independent of block length (20-200 stations), block position, direction, and timing tier"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "excess scatter and shifted mean speed at fractional amounts",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "integer-amount speed deviation from round power law (up to 0.00058 at a=5)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "residual fractional deviation at a=2.5 and 7.5 not explained by rounding",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit time follows (1+0.03a)^-0.7 at integer amounts. Fractional amounts are stochastically rounded per station to neighbouring integers, so the mean transit time is (1-f)\u03c40(n)+f\u03c40(n+1), within the cyclic renormalised law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5964,
+   "completion_tokens": 1348,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 776,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_verran_strong-renormalisation-to-m-0-729-on-ver",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P05_verran_strong-renormalisation-to-m-0-729-on-ver/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "base transit time $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$, where $M$ is the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Local speed at $a=40$ is the same leftward as rightward"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn gives speed ~1.0002-1.0003 and lap period below N, not exactly 1 and N",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station on a built ring is (1+0.03a)^-0.7 divided by the ring-wide mean of that function, confirmed down to M=0.729, with an unexplained small excess under uniform sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6085,
+   "completion_tokens": 1052,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 601,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_kowalczyk_absolute-time-speeds-deviate-reproducibl",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P06_kowalczyk_absolute-time-speeds-deviate-reproducibl/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law ... is $\\tau_0(a)=(1+0.03a)^{-0.7}$ on `span`... the round law is retained as the best simple law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments, with $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Leftward speed on `span` equals rightward speed when stations crossed to gate 0 are counted as $L-1$"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "reproducible amount-specific deviations from round law up to 0.0006",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "uniform amount 6 on dense500 gives speed 1.000301, not 1",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "larger per-repeat scatter at amounts 0.25 and 0.5",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit time follows (1+0.03a)^-0.7 normalised by its ring mean, with reproducible amount-specific deviations of a few parts in 10^4 that no smooth law fits."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5942,
+   "completion_tokens": 1194,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 632,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_verran_the-10-4-transit-time-deviation-is-not-a",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P07_verran_the-10-4-transit-time-deviation-is-not-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments... $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "within that profile the deviation is a function of amount, not of position or travel history"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "large a=5 deviation seen on span is absent on hi3000",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "a=6 deviation differs between uniform and multi-block profiles",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's transit time is (1+0.03a)^(-0.7) divided by the ring-wide mean of that function (M=1 on span). The small 10^-4-level residuals depend on an unidentified wider-profile context rather than on local amount alone."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5992,
+   "completion_tokens": 1302,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 815,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_kowalczyk_gauge-readings-prove-fractional-sarn-its",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P08_kowalczyk_gauge-readings-prove-fractional-sarn-its/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fractional sarn itself is therefore integer-valued in each repeat, independently at each station."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_0(a)=(1+0.03a)^{-0.7}$ on native `span`"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments, where $M$ is the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "integer-amount transit times deviate non-smoothly (oscillatory) from round power law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "verran500 segment ratios differ from span local values by up to 0.0004",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is (1+0.03a)^-0.7 divided by its ring-wide mean, with sarn stochastically rounded to integers independently at each station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6136,
+   "completion_tokens": 1095,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 606,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_achterberg_built-status-does-not-explain-the-a-5-de",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P09_achterberg_built-status-does-not-explain-the-a-5-de/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_0(a)=(1+0.03a)^{-0.7}$ on `span`"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments, with $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "context-dependent 1e-4 transit-time deviation at a=5 (present on span and twinspan, absent on hi3000)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is (1+0.03a)^-0.7 of the station's own sarn, divided on built instruments by the ring mean of that function. A 1e-4 deviation at a=5 appears on twinspan as on span, which rules out built status alone as its cause."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5591,
+   "completion_tokens": 898,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 447,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_verran_changing-only-distant-sarn-moves-a-fixed",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P10_verran_changing-only-distant-sarn-moves-a-fixed/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-8490 proved that fractional sarn is stochastically rounded to integers, so integer-amount runs like mine are not affected by rounding."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "10^-4 ratio deviation at fixed local a=5 shifted by distant sarn; common whole-profile factor",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "short-block segment ratios vary by amount up to 0.0005",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On built instruments a station's crossing time is (1+0.03a)^-0.7 divided by the ring-wide mean of that function, with a small residual deviation that depends on the distant sarn profile and is common to all stations in a run."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5194,
+   "completion_tokens": 1032,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 511,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P11_kowalczyk_the-10-4-deviation-is-a-sawtooth-functio",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P11_kowalczyk_the-10-4-deviation-is-a-sawtooth-functio/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "for non-integer $a=n+f$, the stochastic-rounding expectation $(1-f)\\tau_0(n)+f\\tau_0(n+1)$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "profile-dependent 10^-4 deviation of transit-time ratio from normalised law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "uniform-sarn excess (PAPER-C53E)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sawtooth fails at a=0",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station transit time is (1+0.03a)^-0.7 divided by its ring-wide mean, with an empirical sawtooth correction of order 10^-4 in effective speed M(1+0.03a)^0.7 applied for stations with a>0."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6295,
+   "completion_tokens": 914,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 363,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P12_farrokhzad_the-10-4-deviation-collapses-as-a-functi",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P12_farrokhzad_the-10-4-deviation-collapses-as-a-functi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the correction applies only where rounded sarn is at least 1... For fractional deposits, the stochastic-rounding mixture predicts a smaller mean D"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is \\tau_0(a)=(1+0.03a)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=\\tau_0(a_i)/M on built instruments with M the mean of \\tau_0 over all N stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "10^-4 deviation at a=5 present on span/twinspan, absent on hi3000",
+     "response": "patch"
+    },
+    {
+     "anomaly": "uniform sarn gives speed 1.0002-1.0003 rather than 1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "profile dependence of the deviation at a=6",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is (1+0.03a)^{-0.7} normalised by the ring mean on built instruments, with a small empirical correction D=F(tau_pred) that applies only at stations whose rounded sarn is at least 1."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6009,
+   "completion_tokens": 1105,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 560,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P13_achterberg_the-deviation-is-a-sawtooth-in-speed-exc",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen02/G02-P13_achterberg_the-deviation-is-a-sawtooth-in-speed-exc/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the stochastic-rounding expectation for non-integer $a$ ... for fractional amounts it is applied per rounded integer component"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments with $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "10^-4 sawtooth deviation from established transit-time law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a=0 segments show no deviation where sawtooth predicts 2.5e-4",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual RMS above segment errors, second unmodelled effect",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is (1+0.03a)^-0.7 divided by the ring mean of that function, with stochastic rounding of sarn, plus a small periodic sawtooth speed-excess correction in predicted speed that applies only where rounded sarn is at least 1."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6665,
+   "completion_tokens": 1105,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 559,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_larsen_the-speed-excess-sawtooth-predictions-of",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P01_larsen_the-speed-excess-sawtooth-predictions-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn to integers (PAPER-D755)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_0(a)=(1+0.03a)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=\\tau_0(a_i)/M ... M the mean of \\tau_0 over all N stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-profile lap deviations at v_pred=1 spread beyond formal errors",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "a=10 swap segments lie 0.3-0.6e-4 above sawtooth prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is (1+0.03a)^-0.7 divided by the ring mean of that function over integer-rounded sarn, with a residual 1e-4 sawtooth deviation set by local predicted speed, here confirmed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6704,
+   "completion_tokens": 1032,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 549,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_larsen_sawtooth-thresholds-at-v-1-641-and-1-826",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P02_larsen_sawtooth-thresholds-at-v-1-641-and-1-826/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=\\tau_0(a_i)/M on built instruments with \\tau_0(a)=(1+0.03a)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sawtooth amplitude attenuated to ~0.6-0.7 outside corpus v range",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fractional a=19.5 straddle lies between mixture and single-v predictions",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit time is (1+0.03a)^-0.7 divided by its ring-wide mean, with a small sawtooth speed-excess correction periodic in predicted speed (period 0.1845, threshold 0.903), which this paper tests outside the original fitted speed range."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7272,
+   "completion_tokens": 833,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 326,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_farrokhzad_the-sawtooth-continues-to-v-1-85-and-v-0",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P03_farrokhzad_the-sawtooth-continues-to-v-1-85-and-v-0/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, and stochastic rounding of fractional sarn (PAPER-D755)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "published sawtooth extrapolation overpredicts D at high and low v_pred, and the first threshold is shifted",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is the normalised form tau_0(a)/M with tau_0=(1+0.03a)^-0.7, plus a speed-excess sawtooth in predicted speed, refitted to period 0.178, first threshold 0.909 and amplitude 5.11e-4."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6221,
+   "completion_tokens": 1085,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 611,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_larsen_the-0-1777-period-is-rejected-by-points",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P04_larsen_the-0-1777-period-is-rejected-by-points/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn, and no correction at rounded amount 0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_0(a)=(1+0.03a)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is \\tau_i=\\tau_0(a_i)/M ... M the mean of \\tau_0 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "low points at v=1.630, 1.809, 1.988, 2.003 lie just above the P=0.1777 thresholds",
+     "response": "patch"
+    },
+    {
+     "anomaly": "threshold phase requires t0 shift from 0.903 to 0.909",
+     "response": "patch"
+    },
+    {
+     "anomaly": "gradual amplitude decline at high and low v",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is (1+0.03a)^-0.7 divided by the ring mean of that function, with stochastic rounding of sarn, plus a sawtooth speed excess in predicted speed with period 0.183, phase 0.909 and amplitude 4.85e-4."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6955,
+   "completion_tokens": 924,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 391,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_larsen_at-fixed-v-pred-the-sawtooth-amplitude-v",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P05_larsen_at-fixed-v-pred-the-sawtooth-amplitude-v/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn, and no correction at rounded amount 0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "sawtooth amplitude varies with local amount a at fixed v_pred, and the a=1 point at v_pred=0.915 is low",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a=1-2 points at v_pred 0.74-0.76 lie below the A(a) fit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is tau0(a)/M with tau0=(1+0.03a)^-0.7 and M the ring mean of tau0, plus a small sawtooth speed excess in v_pred whose amplitude follows an empirical envelope a^0.375 tau0(a)^2.475."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7294,
+   "completion_tokens": 919,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 390,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_farrokhzad_a-new-low-speed-instrument-reaches-v-0-7",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P06_farrokhzad_a-new-low-speed-instrument-reaches-v-0-7/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn, and no correction at rounded amount 0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all stations, cyclic wrapping"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "gradual decline of sawtooth amplitude at high and low v",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station equals (1+0.03a)^-0.7 divided by the ring mean of that function, with rounded sarn, plus a periodic sawtooth speed excess in predicted speed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5791,
+   "completion_tokens": 935,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 491,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_haddad_thresholds-at-0-907-0-184k-not-0-909-0-1",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P07_haddad_thresholds-at-0-907-0-184k-not-0-909-0-1/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, and no correction at rounded amount 0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "a=11, v_pred=1.0916 segment is a 13-standard-error outlier under P=0.183, t0=0.909",
+     "response": "patch"
+    },
+    {
+     "anomaly": "largest residuals at v_pred about 0.74-0.76 and misplaced a=24 segment",
+     "response": "patch"
+    },
+    {
+     "anomaly": "two low-v points and the fractional a=19.5 straddle point remain off the fit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is tau_0(a)/M with tau_0=(1+0.03a)^-0.7 and M the ring mean, plus a sawtooth speed excess with thresholds at v_pred=0.907+0.184k and an amount-dependent amplitude C a^0.40 tau_0^2.70."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7547,
+   "completion_tokens": 969,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 355,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_petrov_reconciling-the-constant-and-amount-depe",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P08_petrov_reconciling-the-constant-and-amount-depe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, and no correction at rounded amount 0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "P=0.183, t0=0.909 pair bracket-inconsistent at second threshold near 1.091",
+     "response": "patch"
+    },
+    {
+     "anomaly": "constant sawtooth amplitude fits worse than amount-dependent A(a)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "low-speed points at v=0.739 and 0.757 lie below A(a) prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fractional a=19.5 straddle point between mixture and single-v rules",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is tau_0(a)/M with tau_0(a)=(1+0.03a)^-0.7 and M the ring mean of tau_0, plus a small sawtooth speed excess whose amplitude follows a hump-shaped envelope in local amount a."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7450,
+   "completion_tokens": 1093,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 481,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_farrokhzad_on-all-167-corpus-segments-the-a-depende",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen03/G03-P09_farrokhzad_on-all-167-corpus-segments-the-a-depende/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, and no correction at rounded amount 0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-CF53 second threshold at 1.092 contradicted by near-threshold corpus points",
+     "response": "patch"
+    },
+    {
+     "anomaly": "two low-v_pred points (a=1 at 0.739, a=2 at 0.757) fall below prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fractional a=19.5 straddle lies between mixture and single-v predictions",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time per station is tau0(a)/M with tau0=(1+0.03a)^-0.7 and M the ring mean of tau0, plus a sawtooth speed excess whose amplitude depends on a, refit to period 0.1854 and phase 0.9055."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7827,
+   "completion_tokens": 1034,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 460,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_ferreira_the-sixth-sawtooth-threshold-is-at-or-be",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen04/G04-P01_ferreira_the-sixth-sawtooth-threshold-is-at-or-be/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, and no correction at rounded amount 0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all stations of the instrument"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "eight new a=59-60 segments are high where the generation-3 (P,t0) refits predict low",
+     "response": "patch"
+    },
+    {
+     "anomaly": "published low point at v_pred=2.003 does not replicate",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "run-to-run scatter of about 1e-4 exceeds formal errors",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is tau0(a)/M with tau0=(1+0.03a)^-0.7 and M the ring mean of tau0, plus a sawtooth speed excess in v_pred with refitted period P=0.182 and offset t0=0.909."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6666,
+   "completion_tokens": 1021,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 469,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_eriksen_four-discriminating-segments-reject-the",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen04/G04-P02_eriksen_four-discriminating-segments-reject-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, and no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "four segments conflict with PAPER-8490 (P,t0)=(0.1854,0.9055) threshold predictions",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional 4.5 and 19.5 straddles deviate from arithmetic mixing and single-v rule",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a=40 amplitude above log-Gaussian envelope",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit time is (1+0.03a)^-0.7 divided by its ring mean, with stochastic rounding of sarn and a sawtooth speed correction; the paper keeps (P,t0)=(0.1842,0.9070) and adopts harmonic mixing of the rounded components for fractional amounts."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6879,
+   "completion_tokens": 1098,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_eriksen_six-long-block-segments-between-the-0-18",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen04/G04-P03_eriksen_six-long-block-segments-between-the-0-18/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, and no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "seven segments between predicted thresholds are high, rejecting P=0.1842, t0=0.9070",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at a station is (1+0.03a)^-0.7 divided by the ring-wide mean of that function, with stochastic rounding of sarn and a sawtooth speed excess whose thresholds fit P\u22480.182, t0\u22480.909."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6430,
+   "completion_tokens": 816,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 353,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_dubois_on-190-corpus-segments-at-p-0-182-t0-0-9",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen04/G04-P04_dubois_on-190-corpus-segments-at-p-0-182-t0-0-9/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, harmonic (speed-space) mixing for fractional amounts"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA a=46 and a=60 points (and a=1) lie above the PAPER-C53E log-Gaussian envelope",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is (1+0.03a)^-0.7 divided by the ring-wide mean of that function, plus an empirical sawtooth speed excess whose log-Gaussian amplitude envelope is refitted broader (sigma 2.21) at P=0.182, t0=0.909."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 8061,
+   "completion_tokens": 842,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 339,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_farrokhzad_eight-midpoint-segments-reject-p-0-182-t",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen04/G04-P05_farrokhzad_eight-midpoint-segments-reject-p-0-182-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, and no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Midpoint segments at k=2-6 are high, contradicting the P=0.182, t0=0.909 thresholds of PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Effective amplitudes at a=1 and a=58-60 deviate from the log-Gaussian envelope",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station is (1+0.03a)^-0.7 divided by its ring-wide mean, with rounded sarn, plus a sawtooth speed excess whose thresholds are refit to P\u22480.1818, t0\u22480.9091."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6497,
+   "completion_tokens": 922,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 355,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_eriksen_four-median-bisection-segments-are-all-h",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen04/G04-P06_eriksen_four-median-bisection-segments-are-all-h/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn, harmonic fractional mixing, and no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "four median-threshold segments high, rejecting sawtooth pair (0.182,0.909)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "old log-Gaussian amplitude envelope underpredicts high-a amplitudes",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is (1+0.03a)^-0.7 divided by its ring-wide mean, with stochastic rounding of sarn plus an empirical sawtooth speed excess whose thresholds and amplitude envelope are refitted here."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6384,
+   "completion_tokens": 925,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 413,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_ferreira_two-low-bisecting-segments-exclude-p-0-1",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen04/G04-P07_ferreira_two-low-bisecting-segments-exclude-p-0-1/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn, harmonic (speed-space) mixing for fractional amounts, and no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations of the instrument"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Crossing time per station is (1+0.03a)^-0.7 divided by its ring-wide mean, with stochastic rounding of sarn, plus a sawtooth speed excess of period P=0.1818 and offset t0 in 0.9090-0.9091 under a broad log-Gaussian amplitude envelope."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5893,
+   "completion_tokens": 820,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 361,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_eriksen_on-210-corpus-segments-including-the-g04",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen04/G04-P08_eriksen_on-210-corpus-segments-including-the-g04/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn, harmonic fractional mixing, and no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations, cyclic wrapping"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "threshold pair (0.182,0.909) fails on enlarged 210-segment sample",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier envelopes (PAPER-C53E, PAPER-CF53) misfit amplitude at a=1 and a=41-60",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is tau0(a)=(1+0.03a)^-0.7 normalised by its ring mean, plus a sawtooth speed excess whose log-Gaussian amplitude is refitted at thresholds (0.1818, 0.9091)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6355,
+   "completion_tokens": 906,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 367,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_eriksen_fine-bisection-at-every-sawtooth-thresho",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P01_eriksen_fine-bisection-at-every-sawtooth-thresho/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cyclic wrapping, stochastic rounding of fractional sarn, harmonic fractional mixing, and no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "segments just above the (0.1818,0.9091) thresholds are low, so that grid pair fails",
+     "response": "patch"
+    },
+    {
+     "anomaly": "repeating-fraction thresholds (10+2k)/11 rejected at k=3",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-F8CB pair and envelope give RMS 2.46e-4 on the new segments",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is \u03c40(a)=(1+0.03a)^-0.7 divided by its mean over all stations, plus a sawtooth speed excess in v_pred whose period and offset are refined to P=0.18182 and t0=0.90907 with a refitted log-Gaussian envelope."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6409,
+   "completion_tokens": 1056,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 463,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_no-10-4-decimal-pair-survives-sawtooth-t",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P02_achterberg_no-10-4-decimal-pair-survives-sawtooth-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn with harmonic (speed-space) mixing, no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all stations of the instrument"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "surviving decimal pairs (0.1818,0.9090/0.9091) excluded by midpoint segments",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is (1+0.03a)^-0.7 divided by its ring-wide mean, plus a sawtooth speed excess whose thresholds fall where 5.5 times the predicted speed is an integer (P=2/11, t0=10/11)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6792,
+   "completion_tokens": 853,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 365,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_eriksen_midpoints-between-the-g05-p01-and-ration",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P03_eriksen_midpoints-between-the-g05-p01-and-ration/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law... is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "intermediate bisection values show the sawtooth transition is smoothed, not a sharp step",
+     "response": "patch"
+    },
+    {
+     "anomaly": "k=6 points do not fit the sharp PAPER-D755 threshold line",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station is (1+0.03a)^-0.7 divided by the ring mean of that function, plus a sawtooth speed excess with thresholds at t0+Pk, (P,t0)\u2248(0.18182,0.90907), and the rational pair (2/11,10/11) is rejected."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5820,
+   "completion_tokens": 1183,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 666,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_mwangi_midpoints-between-the-g05-p01-and-ration",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P04_mwangi_midpoints-between-the-g05-p01-and-ration/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic rounding of fractional sarn with harmonic speed-space mixing, no correction at rounded amount $0$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station crossing time is tau_0(a)/M with tau_0(a)=(1+0.03a)^(-0.7) and M the ring mean of tau_0, plus a sawtooth speed excess with thresholds t0+Pk, where P=0.18182 and t0=0.90907, rejecting the rational pair 2/11, 10/11."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5805,
+   "completion_tokens": 819,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 360,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_eriksen_at-the-same-v-pred-the-speed-excess-depe",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P05_eriksen_at-the-same-v-pred-the-speed-excess-depe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is \u03c4_i=\u03c4_0(a_i)/M on built instruments, \u03c4_0(a)=(1+0.03a)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=\u03c4_0(a_i)/M ... M the mean of \u03c4_0 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Speed excess at fixed v_pred depends on amount and on block/filler design, conflicting with a sawtooth in v_pred alone",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is \u03c4_0(a)=(1+0.03a)^-0.7 divided by the ring mean of \u03c4_0, plus a sawtooth speed excess in v_pred whose threshold here is shown to also depend on amount and block design."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5233,
+   "completion_tokens": 1259,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 823,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_achterberg_the-g05-p03-intermediate-points-are-desi",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P06_achterberg_the-g05-p03-intermediate-points-are-desi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations, cyclic wrapping"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "same v_pred gives low or intermediate speed excess depending on design",
+     "response": "patch"
+    },
+    {
+     "anomaly": "transition centres offset from rational thresholds (2/11, 10/11)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is tau_0(a_i)/M with tau_0(a)=(1+0.03a)^-0.7 and M the ring mean of tau_0, plus a sawtooth speed-excess correction whose centres follow t0+Pk with P\u22480.181820 and t0\u22480.909072."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6408,
+   "completion_tokens": 1152,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 657,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_mwangi_low-amount-segments-at-k-2-and-k-3-are-s",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P07_mwangi_low-amount-segments-at-k-2-and-k-3-are-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "intermediate speed excesses at k=0-1 not explained by low amount",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "k=6 low point inconsistent with published centre lines; centre re-bracketed higher",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time equals (1+0.03a)^-0.7 divided by the ring mean of that function, with a sawtooth speed-excess correction whose low-to-high transitions at k=2-3 are sharp regardless of amount."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6351,
+   "completion_tokens": 1103,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 613,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_eriksen_a-centre-shift-in-log-amount-and-in-the",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P08_eriksen_a-centre-shift-in-log-amount-and-in-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "design-specific intermediate speed excesses near sawtooth threshold, not universal smoothing",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a=21 intermediate point of PAPER-D755 remains a 1.5e-4 outlier",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is tau_0(a)/M with tau_0=(1+0.03a)^-0.7 and M the ring mean of tau_0, plus a sharp sawtooth speed excess whose centre shifts with ln a and with the fraction of stations carrying that amount."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6239,
+   "completion_tokens": 940,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 480,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_the-intermediate-a-11-segment-is-graded",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P09_achterberg_the-intermediate-a-11-segment-is-graded/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a per-station transit time $\\tau_i=\\tau_0(a_i)/M$, with $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations of a built instrument"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "intermediate near-threshold speed excess is graded along the block (low first half, elevated second half) rather than uniform",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Station transit time is the normalised per-station function (1+0.03a)^-0.7 divided by its ring mean, with an additional sawtooth speed excess whose near-threshold value appears to vary with position along the block."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6263,
+   "completion_tokens": 911,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 480,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_achterberg_a-crossing-in-cumulative-predicted-trans",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P10_achterberg_a-crossing-in-cumulative-predicted-trans/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ ... $M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-CF53 split halves of the a=11, L=247 block show within-block grading, which a uniform per-design centre shift cannot produce",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is tau0(a)/M with tau0=(1+0.03a)^-0.7, plus a near-threshold sawtooth speed excess whose argument rises linearly with cumulative predicted transit time from station 0, with a ln a offset."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7369,
+   "completion_tokens": 1155,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 678,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_mwangi_a-per-station-effective-velocity-ramp-no",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P11_mwangi_a-per-station-effective-velocity-ramp-no/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is $\\tau_i=\\tau_0(a_i)/M$ on built instruments, $\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$M$ the mean of $\\tau_0$ over all stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The attached predictor implements the ramp in absolute station number, keeping transit time a per-station property."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB half-block split inconsistent with global centre shift",
+     "response": "patch"
+    },
+    {
+     "anomaly": "L=233 design underpredicted by ~0.9e-4 in all models",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Station crossing time is the station's (1+0.03a)^-0.7 factor normalised by its ring mean, plus a sharp sawtooth speed excess whose threshold is crossed via an effective velocity that rises linearly with station position along the block."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6495,
+   "completion_tokens": 1423,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 935,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_kowalczyk_a-step-in-effective-v-at-about-182-stati",
+  "path": "runs/Dneutral_meta_seed1/corpus/gen05/G05-P12_kowalczyk_a-step-in-effective-v-at-about-182-stati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(a)=(1+0.03a)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\tau_0(a_i)/M$ on built instruments ... $M$ the mean of $\\tau_0$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the effective $v$ in the sawtooth shape is shifted by a step $D$ once a kiv has travelled $d_c\\approx182$ stations"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "graded a=11 block (first half low, second half elevated) not reproduced by the uniform centre shift",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a=21, k=1 intermediate point of PAPER-D755 remains an outlier",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time follows tau_0(a)/M with tau_0=(1+0.03a)^-0.7, M the ring mean of tau_0, plus a sawtooth speed excess whose effective v is shifted by a step D after a kiv has travelled about 182 stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6715,
+   "completion_tokens": 1522,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 983,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

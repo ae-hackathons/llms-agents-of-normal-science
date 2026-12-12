@@ -1,0 +1,3507 @@
+[
+ {
+  "paper": "G01-P01_nakamura_local-sarn-controls-kiv-speed-v-s-sqrt-1",
+  "path": "runs/meta_B_seed2/corpus/gen01/G01-P01_nakamura_local-sarn-controls-kiv-speed-v-s-sqrt-1/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The travel time for one leg from station x is 1/v(s_x)... v(s)=sqrt(1+0.04238 s+0.000208 s^2) stations/beat"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a function only of the sarn at that origin station, not of ... total sarn ... returns to 1 on leaving sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs are independent: two kivs released together in s=10 sarn have the same arrival times as one kiv"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not diffuse, decay, or change when kivs pass (to 4000 beats)."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear and sqrt-linear speed laws misfit v(30) in long-baseline data",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's leg time from a station is 1/v(s) with v(s)=sqrt(1+0.04238 s+0.000208 s^2), depending only on the origin station's static sarn, with kivs independent."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4096,
+   "completion_tokens": 1526,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1022,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_ruiz_local-sarn-dependent-transit-time-of-kiv",
+  "path": "runs/meta_B_seed2/corpus/gen01/G01-P02_ruiz_local-sarn-dependent-transit-time-of-kiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Several two-parameter forms \u2014 e.g. ... $v=(1+a/32.9)^{0.693}$ \u2014 fit the table to $\\sim3\\times10^{-4}$ in $v$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the time for a kiv to cross a station depends only on the sarn amount deposited at that station, not on neighbouring stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "not on neighbouring stations, on position, on plateau length, or on other kivs... Kivs pass through each other without interaction."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited at a station is static in time on its own and is not measurably changed by kiv passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear law 1+0.02a overpredicts v(30) by 0.033",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station is a fixed, concavely decreasing function of that station's own sarn alone, crossing times add along the path, sarn is static, and kivs do not interact."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5040,
+   "completion_tokens": 1426,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 925,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_nakamura_kiv-transit-is-locally-1-0-03s-0-7-globa",
+  "path": "runs/meta_B_seed2/corpus/gen01/G01-P03_nakamura_kiv-transit-is-locally-1-0-03s-0-7-globa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the time to leave a station with local sarn $a$ is $\\tau_{\\rm loc}(a)/\\bar\\tau$, where $\\tau_{\\rm loc}(a)=(1+0.030a)^{-0.700}$ beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$\\bar\\tau$ is the mean of $\\tau_{\\rm loc}$ over all stations of the circuit. Hence a kiv always takes exactly $N$ beats for a full lap"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau$ depends on the sarn at the origin station only: it is the same forward and backward... kivs pass through each other as before"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Gauges: `run_482354a59d92` reads 30.0/0.0 as deposited, static to 100 beats."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "zero-sarn stations slowed by remote sarn on small rings, negligible on span",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "earlier quadratic-in-v^2 span fit fails at a=60",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's transit time is (1+0.030a)^-0.7 for its own sarn a, divided by the ring-wide mean of that function, so a full lap always takes N beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5412,
+   "completion_tokens": 1426,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 837,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_vasquez_global-normalisation-of-kiv-transit-time",
+  "path": "runs/meta_B_seed2/corpus/gen01/G01-P04_vasquez_global-normalisation-of-kiv-transit-time/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fit $T(s)=(1+s/33.02)^{-0.695}$ (RMS $2.3\\times10^{-4}$)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i = T(s_i)/\\langle T\\rangle$ ... mean of $T(s_j)$ over *all* $N$ stations ... Hence a full lap always takes exactly $N$ beats."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Given $\\langle T\\rangle$, $\\tau_i$ depends only on $s_i$: it is direction-independent"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consistent with each passage transporting $\\sim0.05$ units of sarn across a step downstream"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn gives 60-beat laps, against the un-normalised local law's prediction of 38.3 and 29.2 beats",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "earlier quadratic fit mispredicts T(60) by about 0.02",
+     "response": "patch"
+    },
+    {
+     "anomaly": "slow step-smoothing drift under repeated passage",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station equals T(s_i) divided by the mean of T(s_j) over all ring stations, with T(s)=(1+s/33.02)^-0.695, so a full lap always takes N beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5376,
+   "completion_tokens": 1485,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 865,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_ruiz_ring-mean-normalization-tau-f-s-f-over-t",
+  "path": "runs/meta_B_seed2/corpus/gen01/G01-P05_ruiz_ring-mean-normalization-tau-f-s-f-over-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v\u2243(1+s/33.08)^{0.697} fits 0\u201360 with RMSE 0.0005"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=F(s_i)/\u27e8F\u27e9, where ... \u27e8F\u27e9 is the mean of F(s_j) over all N stations of the instrument"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn itself remains static and kivs non-interacting; ... in both directions ... Gate times are the sum of \u03c4_i over traversed stations"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn itself remains static and kivs non-interacting"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "highsarn plateau times exceed span law and depend on plateau length and distant sarn",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Nakamura quadratic law overpredicts v(60)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's time to cross a station equals a bare function F of that station's sarn, divided by the ring-wide mean of F over all stations, the same in both directions, with F given by (1+s/33.08)^-0.697."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5257,
+   "completion_tokens": 1214,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 682,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_ruiz_sarn-is-carried-downstream-by-kivs-stoch",
+  "path": "runs/meta_B_seed2/corpus/gen01/G01-P06_ruiz_sarn-is-carried-downstream-by-kivs-stoch/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The effect is stochastic (unit steps, growing variance)... picks up one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "normalised transit law \u03c4_i=F(s_i)/\u27e8F\u27e9 with F(s)=(1+s/33.02)^{-0.695}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "normalised transit law \u03c4_i=F(s_i)/\u27e8F\u27e9; a lap is 60 beats for any profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv carries sarn downstream: on a passage through a station it picks up one unit... and deposits that unit after a delay of roughly 6 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn profile smooths under kiv passage, contrary to a static-sarn assumption",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv passage removes one unit of sarn from a station with saturating probability p(s)\u22480.06(1\u2212e^{\u2212s/4}) and deposits it about 6 beats downstream in the direction of travel, conserving total sarn, while transit follows the normalised law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5203,
+   "completion_tokens": 1458,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 943,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_nakamura_single-carry-law-for-sarn-transport-one",
+  "path": "runs/meta_B_seed2/corpus/gen01/G01-P07_nakamura_single-carry-law-for-sarn-transport-one/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "It is the probability of removing one whole unit, not a fractional amount p(s) per passage."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate transit still follows \u03c4_i=F(s_i)/\u27e8F\u27e9 of PAPER-C53E on the initial profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The unit is deposited, deterministically, at the station whose leg is in progress D beats after pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.06(1-e^{-s/4}) pickup form of PAPER-14BA rejected by spike losses",
+     "response": "patch"
+    },
+    {
+     "anomaly": "half-plateau losses fall below constant p expected under unlimited carry",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv carries at most one unit of sarn, picking it up with probability 0.05s/(s+1) and depositing it at the station in progress about 6.17 beats later, while gate times follow the normalised law F(s_i)/\u27e8F\u27e9."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5322,
+   "completion_tokens": 1227,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 728,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_abiodun_capacity-1-kiv-carry-a-kiv-holds-one-sar",
+  "path": "runs/meta_B_seed2/corpus/gen01/G01-P08_abiodun_capacity-1-kiv-carry-a-kiv-holds-one-sar/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv carries **at most one unit** of sarn... we adopt the 1-unit rule in expectation."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "globally normalised transit law $\\tau_i=(1+0.03s_i)^{-0.7}/\\langle(1+0.03s)^{-0.7}\\rangle$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "globally normalised transit law $\\tau_i=(1+0.03s_i)^{-0.7}/\\langle(1+0.03s)^{-0.7}\\rangle$ of PAPER-C53E/PAPER-D755"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The carried unit is deposited 6.45 beats after pickup, at the station the kiv occupies at that instant"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "independent-pickup mean field overpredicts plateau-zone totals by ~70%",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deposits misplaced after long legs straddling expiry (ceil rule fails)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv carries at most one sarn unit, picked up with probability 0.052(1-exp(-s/2.5)) per passage when empty, and deposits it at the station it occupies 6.45 beats later; transit times follow the normalised (1+0.03s)^-0.7 law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5510,
+   "completion_tokens": 1565,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 961,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_delay-meter-rejection-of-d-6-45-deposit",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P01_achterberg_delay-meter-rejection-of-d-6-45-deposit/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the globally normalised transit law $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+s/33.02)^{-0.695}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "globally normalised transit law $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv carrying a unit makes no pickup until deposit; a pickup removes one whole unit... deposit at the station occupied at t_pickup+D"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 plateau-based inference D>=6.36 conflicts with delay meter",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s<=1 residual scatter and s=1 point favouring exponential pickup form",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Unloaded kivs pick up one unit of sarn with probability 0.05s/(s+1) and deposit it after a fixed delay D between 5.155 and 6.290 beats, with transit times given by a globally normalised function of station sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5837,
+   "completion_tokens": 1235,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 693,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_greenberg_deposit-delay-bisected-to-d-in-6-034-6-0",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P02_greenberg_deposit-delay-bisected-to-d-in-6-034-6-0/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F(s)=(1+s/33.023)^{-0.695} normalised over all stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sets the global mean \u27e8F\u27e9 under the normalised transit law of [PAPER-C53E] and hence the first-lap arrival time at station 6"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D\u2208[6.034,6.041) beats after pickup (departure from the pickup station), deposit at the station occupied at t_pickup+D"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier deposit-delay values (6.17, [6.11,6.22), 6.45) conflict with observed deposit stations",
+     "response": "patch"
+    },
+    {
+     "anomaly": "10-lap deposit at B=10 splits between stations 5 and 6",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv-carried sarn is set down at the station the kiv occupies a fixed delay D of about 6.037 beats after pickup, with crossing times following the normalised transit law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5182,
+   "completion_tokens": 1192,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 700,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_eriksen_delay-meter-bisection-shifts-the-sarn-ca",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P03_eriksen_delay-meter-bisection-shifts-the-sarn-ca/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit $\\tau_i=F(s_i)/\\langle F\\rangle$ with $F(s)=(1+s/33.02)^{-0.695}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit $\\tau_i=F(s_i)/\\langle F\\rangle$ ... a lap is exactly 60 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "For pickup at the release station ... deposit at the station occupied at $t_{\\rm pickup}+D$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Meters F and A\u2013D exclude PAPER-D755's delay interval D\u22656.11",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Split deposit in meter E is impossible for a fixed-arrival deterministic D model",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv picks up sarn with probability p(s)=0.05s/(s+1) and deposits it at the station it occupies a delay D\u22486.07 beats later, where station transit times are F(s_i)/<F> with F(s)=(1+s/33.02)^-0.695."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6047,
+   "completion_tokens": 1390,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 853,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_five-kiv-delay-meters-place-the-median-d",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P04_achterberg_five-kiv-delay-meters-place-the-median-d/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+s/33.023)^{-0.695}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Co-release does not measurably change per-kiv arrival times (per-kiv gate means agree within $0.002$ beats)."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup $p(s)=0.05s/(s+1)$, and $D$ set to $6.035$ beats. It deposits at station 5 for $B=10.08$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Prior D\u22486.07 estimate conflicts with station-5 deposit at B=10.08",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Split deposits near threshold",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Lap of 59.94 beats instead of exactly 60 under five kivs",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station transit time is F(s_i)/<F> with F(s)=(1+s/33)^-0.695; kivs pick up sarn with probability 0.05s/(s+1) and deposit it after a sharp delay of about 6.035 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5427,
+   "completion_tokens": 1780,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1187,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_eriksen_elapsed-arrival-at-station-6-is-constant",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P05_eriksen_elapsed-arrival-at-station-6-is-constant/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "individual deposits are clean 0/\u22481-unit events... This confirms unit deposits; the pooled split reflects mixing across repeats/laps, not fractional deposits."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Deposit accumulation at station 5 by five kivs... lowers leg-5 transit during the run"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the lap itself is 59.990\u00b10.001 beats, not 60... a small, systematic departure from that law under evolving profiles"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "arrival at station 0, the pickup station... fractions deposited at station 6 of 0.69,0.48,0.12,0.00"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting downward/upward drifts of station-6 arrival",
+     "response": "patch"
+    },
+    {
+     "anomaly": "lap of 59.990 beats departs from normalised 60-beat law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "no sharp deposit threshold D fits all points",
+     "response": "patch"
+    },
+    {
+     "anomaly": "stacked five kivs smear deposits across stations",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up one unit of sarn at station 0 and deposits it after an elapsed time near 6.035 beats, with a smooth transition about 0.004 beats wide rather than a sharp threshold."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6189,
+   "completion_tokens": 1952,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1350,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_dubois_deposit-delay-is-per-pickup-variable-not",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P06_dubois_deposit-delay-is-per-pickup-variable-not/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The attached predictor keeps the [PAPER-C53E] normalised transit law"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-1 pickup p(s)=0.05s/(s+1), but spreads each pickup over future stations with probabilities S(d_j)-S(d_{j+1})"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "split deposits at stations 5 and 6 incompatible with a sharp deterministic delay D",
+     "response": "patch"
+    },
+    {
+     "anomaly": "opposite-sign arrival drift over laps reported by earlier papers",
+     "response": "patch"
+    },
+    {
+     "anomaly": "lap length about 59.99 beats rather than the exact 60 of the transit law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The delay between a kiv picking up sarn and depositing it varies from pickup to pickup, with a survival function roughly a shifted exponential (median about 6.034 beats, no deposits before about 6.021 beats), not a single sharp value."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5492,
+   "completion_tokens": 1299,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 795,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_dubois_one-lap-delay-meters-reject-the-broad-de",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P07_dubois_one-lap-delay-meters-reject-the-broad-de/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fine-gauge readings round to clean integer units (residual s.d. 0.10, the fine-gauge noise)... Deposits are clean single-unit events"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "changes F(s_5) from F(0)=1 to F(1)=(1+1/33)^{-0.695}\u22480.979"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "lowering leg-5 transit \u03c4_5=F(s_5)/\u27e8F\u27e9"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Per-kiv arrival means agree within \u22480.005 beats with no ordering trend... co-release does not create a systematically different arrival"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "All five kivs pick up (or not) at station 0 at t=0; the deposit decision, arrival at station 6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "20-lap station-6 deposit fraction 0.28 versus one-lap value 0 at the same first-lap arrival",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "measured arrivals 0.0004\u20130.0023 beats below the normalised-law prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fine-gate arrival s.d. broader than fitted probit sigma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs that pick up sarn deposit one whole unit at the station they reach after a sharp delay of about 6.034 beats, with crossing times following the normalised law F(s)/\u27e8F\u27e9; multi-lap deposit splits come from feedback as the sarn profile evolves, not from spread in the delay."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5708,
+   "completion_tokens": 1604,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 933,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_achterberg_backward-one-lap-meters-replicate-the-fo",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P08_achterberg_backward-one-lap-meters-replicate-the-fo/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fine gauges round to integers with residual s.d. \u22480.10 backward as forward, so deposits are clean single units in both directions."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the signature of a repeat-level threshold crossing after the first deposit lowers leg-5 transit"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Subtracting the zero-sarn leg \u03c453=1/\u27e8F\u27e9 =1.103,1.101,1.100 from the normalised law of [PAPER-C53E]"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "per-kiv gate-53 means agree within \u22480.006 beats with no ordering trend"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-1 mean-field model ... p(s)=0.05s/(s+1), normalised transit law, deposit at the occupied station at D50=6.0339 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "late station-6 deposits in 20-lap meter at B=10.08 where the static-profile predictor gives none",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up single sarn units with sarn-dependent probability and deposit them after an elapsed delay D50\u22486.034 beats, identically in both directions, under a normalised transit law; a first deposit alters subsequent transit, producing per-repeat feedback."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5508,
+   "completion_tokens": 1682,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1099,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_greenberg_backward-one-lap-delay-meter-same-d50-6",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P09_greenberg_backward-one-lap-delay-meter-same-d50-6/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the signature of discrete 1-unit feedback crossing the deposit threshold in individual repeats"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit \u03c4_i=F(s_i(t))/\u27e8F\u27e9_initial, F(s)=(1+s/33.023)^{-0.695}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the global normalisation of [PAPER-C53E] is frozen at the initial profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a whole unit deposited at station 5 lowers leg-5 transit; capacity-1 mean-field (p(s)=0.05s/(s+1))"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "station-6 long-run gain exceeds all fractional mean-field predictions",
+     "response": "patch"
+    },
+    {
+     "anomaly": "standard-timed backward arrivals sit above fine/static scale",
+     "response": "patch"
+    },
+    {
+     "anomaly": "lap 59.938 beats rather than 60",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The paper's main claim is that the carry-and-deposit delay is direction-symmetric at about 6.034 beats. Its transit model divides a station's own F(s)=(1+s/33)^-0.695 by an initial ring-average normalisation, with discrete unit deposits driving long-run feedback."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5654,
+   "completion_tokens": 1722,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1141,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_eriksen_static-1-unit-sarn-lowers-arrival-by-the",
+  "path": "runs/meta_B_seed2/corpus/gen02/G02-P10_eriksen_static-1-unit-sarn-lowers-arrival-by-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "within $0.0015$ beats of $F(s)=(1+s/33.02)^{-0.695}$ normalised predictions"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "predicted by $\\tau_i=F(s_i)/\\langle F\\rangle$... raising all zero-region transit times via the global mean"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "recomputes $\\tau_i=F(s_i(t))/\\langle F\\rangle_0$ leg by leg"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional pickup ($p(s)=0.05s/(s+1)$, capacity 1) and deposit ($D_{50}=6.034$ beats...)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "transported sarn lowers arrival by only ~0.011 beats, about half the static 0.020",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "unconditional arrival flat despite feedback, contrary to the prediction of PAPER-14BA",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "mean-field predictor underpredicts station-6 deposits",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station is F(s_i)/<F> with F(s)=(1+s/33)^-0.695, and kivs pick up sarn and deposit it at the station they occupy about 6.03 beats later, in either direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5522,
+   "completion_tokens": 1789,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1168,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_dubois_transit-is-continuous-a-deposit-landing",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P01_dubois_transit-is-continuous-a-deposit-landing/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Transit is therefore continuous movement at speed \u27e8F\u27e9/F(s_origin(t))"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Drops are 0.0237 and 0.0449 vs 0.0226/0.0442 predicted by \u03c4=F(s)/\u27e8F\u27e9 ... confirming the global-mean law at arrival"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "speed recomputed for every kiv currently traversing a leg whose origin station gains/loses sarn, remaining distance conserved"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-1 pickup p(s)=0.05s/(s+1), deposit at t+6.034 at the last-arrived station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "transported unit lowers elapsed arrival by only half the static effect",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing speed is set continuously by \u27e8F\u27e9/F(s) of its current sarn, so a deposit landing mid-leg changes only the remaining fraction of that leg."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5175,
+   "completion_tokens": 1545,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1039,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_dubois_remaining-distance-law-mapped-at-five-ph",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P02_dubois_remaining-distance-law-mapped-at-five-ph/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "condition the backward target's leg 5 on the rounded deposit at station 5"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Full static drops are 0.0226\u20130.0234 by \u03c4=F(s)/\u27e8F\u27e9"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Uniform s=10 on loop60 (static \u03c4=1 everywhere, lap exactly 60)... \u03c4=F(s)/\u27e8F\u27e9"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Carrying does not change speed... A carrying boost large enough to explain Claim 4 is excluded."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Nine forward donors at station 0... deposit at station 5; capacity-1 pickup, D=6.034, immediate pickup before departure"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "multi-kiv lap deficit below 60 not reproduced by continuous model",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is F(s)/\u27e8F\u27e9, and a deposit landing mid-leg changes only the remaining fraction of that leg; pickup removes sarn immediately, and carrying does not change a kiv's speed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5579,
+   "completion_tokens": 1565,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1038,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_dubois_remaining-fraction-law-mapped-at-eight-p",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P03_dubois_remaining-fraction-law-mapped-at-eight-p/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predicted = remaining x[tau_0 - F(1)/<F>] with F(s)=(1+0.0302s)^{-0.695}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "control leg times match F/<F> to <=0.0016 beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "event-driven movement at speed <F>/F(s_origin(t))"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-1 pickup p(s)=0.05s/(s+1), and deposit at t+6.034 at the last-arrived station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "When a one-unit deposit lands at a station while a kiv is crossing the next leg, the crossing-time change is proportional to the untraversed fraction of that leg, consistent with continuous movement at speed <F>/F(s_origin)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5109,
+   "completion_tokens": 1382,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 947,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_greenberg_pickup-does-not-slow-the-picker-s-own-le",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P04_greenberg_pickup-does-not-slow-the-picker-s-own-le/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "discrete 1-unit pickups ... the discrete unit nature is essential"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F(s)=(1+s/33.023)^{-0.695}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transit speed for a departing leg is \u27e8F\u27e9_initial/F(s_origin^pre-pickup)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Each deposit therefore speeds every kiv traversing its origin leg at deposit time"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "discrete 1-unit pickups, p(s)=0.05s/(s+1), capacity 1, D=6.034"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "multi-kiv first-lap deficit below the invariant 60 beats on uniform sarn",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional mean-field predictor fails to reproduce lap deficit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's leg speed is set at departure as the ring-average of F divided by F of the origin's pre-pickup sarn; later pickups do not change legs already under way, while deposits speed up every kiv currently on the affected leg."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5149,
+   "completion_tokens": 1695,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1170,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_kowalczyk_the-multi-kiv-lap-deficit-is-a-co-locati",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P05_kowalczyk_the-multi-kiv-lap-deficit-is-a-co-locati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "in the integer system a pickup at the deposit station is a rare (p\u22480.045) event... This discreteness... is what the continuous model misses."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F(s)=(1+s/33.02)^{-0.695} [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "predicted \u03c40=F(5)/\u27e8F\u27e9=0.9997... uniform s=10 ring, whose static lap is exactly 60 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "at a deposit (t_pickup+6.034 beats, at the last-arrived station)... capacity-1 pickup p(s)=0.05s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "unexplained ~0.07-beat 5-kiv uniform lap deficit",
+     "response": "patch"
+    },
+    {
+     "anomaly": "donor departing leg 0 not slowed by own pickup, contrary to immediate-removal predictor",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is F(s)/\u27e8F\u27e9 with F(s)=(1+s/33)^-0.7. A kiv's departing leg is set from the pre-pickup sarn, while deposits carried for about 6 beats update every kiv mid-leg on that origin, which produces a lap deficit that grows linearly with the number of co-located kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5410,
+   "completion_tokens": 1418,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 809,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_greenberg_the-global-mean-f-evolves-after-a-comple",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P06_greenberg_the-global-mean-f-evolves-after-a-comple/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "rounded $s_6$ cleanly counts completed transfers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)=(1+s/33.02)^{-0.695}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ ... $\\langle F\\rangle$ the mean of $F$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "donors that picked up at $s=1$ station 0 and deposited at station 6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "distant target delayed or advanced after a sarn transfer, which fixed-mean predictors put at zero",
+     "response": "patch"
+    },
+    {
+     "anomaly": "uniform s=10 lap residual of about 0.01 beats remains",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is F(s_i) divided by the ring mean of F, with F(s)=(1+s/33.02)^-0.695, and the mean is recomputed after each sarn transfer by kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5217,
+   "completion_tokens": 1249,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 770,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_kowalczyk_pickup-removal-executes-at-the-end-of-th",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P07_kowalczyk_pickup-removal-executes-at-the-end-of-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "0.41 units removed at 1.1 beats... reads rounded s_0=3,2,1 in 171, 65, 14 of 250 repeats, i.e. 0, 1, 2 leader pickups"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F(s)=(1+s/33.023)^{-0.695}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_0=F(3)/<F>=0.944"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau_i=F(s_i)/<F>_initial"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decided on arrival at a station with p(s)=0.05s/(s+1), capacity 1... deposit at visit +6.034 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "pickup by a leader slows a follower mid-leg, contrary to the inferred rule that pickups never update in-flight legs",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "predictor overpredicts uniform loop60 first-lap deposit benefit (about 60% of static prediction)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup removal is executed when the picker arrives at the next station, and any sarn change at a station re-sets the speed of kivs mid-leg there, conserving distance travelled, with crossing time F(s)/<F>."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5186,
+   "completion_tokens": 1482,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 906,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_the-global-mean-updates-at-pickup-execut",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P08_kowalczyk_the-global-mean-updates-at-pickup-execut/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "One removal $5\\to4$ raises $\\langle F\\rangle$ by $[F(4)-F(5)]/10=+0.00170$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "departing-leg speed is $\\langle F\\rangle_{\\rm snap}/F(s_{\\rm origin})$ with $F(s)=(1+s/33.023)^{-0.695}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the transit law $\\tau_i=F(s_i)/\\langle F\\rangle$ ... $\\langle F\\rangle$ is recomputed from the full current profile"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "departing-leg speed is $\\langle F\\rangle_{\\rm snap}/F(s_{\\rm origin})$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decided on arrival with $p(s)=0.05s/(s+1)$, capacity 1, executed on arrival at the next station; ... deposit ($6.034$ beats after the pickup visit)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "distant zero-sarn target shifted by pickup before any deposit, contrary to the deposit-only mean update",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Transit time at a station is F(s_i)/<F> with F(s)=(1+s/33.023)^-0.695, and the ring mean <F> is recomputed at every profile change, including pickup execution at the end of the origin leg and deposit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4945,
+   "completion_tokens": 1222,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 598,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_dubois_deposit-clock-starts-at-pickup-execution",
+  "path": "runs/meta_B_seed2/corpus/gen03/G03-P09_dubois_deposit-clock-starts-at-pickup-execution/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "pickup decision at a visit with $p(s)=0.05s/(s+1)$, capacity 1"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+s/33.023)^{-0.695}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$; $\\langle F\\rangle$ recomputed from the full profile at every execution and deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "execution at arrival at the next station; deposit $5.499$ beats after execution at the then-occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s0=10 deposit-station flip at 6.41 beats rather than the visit-clock 6.03 beats",
+     "response": "patch"
+    },
+    {
+     "anomaly": "uniform-ring deposit benefit only ~60% of the static value",
+     "response": "patch"
+    },
+    {
+     "anomaly": "arrival at station 6 falls with pickup count before any deposit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Transit time at a station is F(s)/<F> with F(s)=(1+s/33.023)^-0.695, and a picked-up sarn unit is deposited 5.499 beats after pickup execution, which occurs at the end of the origin leg."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5843,
+   "completion_tokens": 1321,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 705,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_sorensen_a-change-in-the-global-mean-re-sets-a-le",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P01_sorensen_a-change-in-the-global-mean-re-sets-a-le/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ with $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\langle F\\rangle$ the mean of $F$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision at a visit with $p(s)=0.05s/(s+1)$, capacity 1; execution on arrival at the next station; deposit $5.499$ beats after execution"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "in-flight leg on unchanged origin shifts after distant pickup execution, contrary to snapshot predictor of PAPER-14BA",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station transit time is F(s)/<F> with F(s)=(1+0.03s)^-0.7, and every change in <F> re-sets all in-flight legs with remaining distance conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5174,
+   "completion_tokens": 1219,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 730,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_lindqvist_a-pickup-execution-re-sets-in-flight-leg",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P02_lindqvist_a-pickup-execution-re-sets-in-flight-leg/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "One execution $5\\to4$ raises $\\langle F\\rangle$... readings round to $5,4,3,2$ with residual s.d. $\\approx0.1$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ with $F(s)=(1+s/33.023)^{-0.695}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision with $p(s)=0.05s/(s+1)$ and capacity 1, execution at arrival at the next station, deposit $5.499$ beats after execution"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "in-flight leg on unchanged origin shifts with pickup count, contrary to no-update predictor of PAPER-14BA",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station transit time is F(s)/<F> with F(s)=(1+s/33.023)^-0.695, and every change in <F> from a pickup re-sets all in-flight legs with remaining distance conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5232,
+   "completion_tokens": 1427,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 845,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_castellanos_a-mean-only-change-re-sets-in-flight-leg",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P03_castellanos_a-mean-only-change-re-sets-in-flight-leg/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "raising $\\langle F\\rangle$ by $[F(4)-F(5)]/10=+0.00170$ per pickup"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)=(1+s/33.023)^{-0.695}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision at a visit with $p(s)=0.05s/(s+1)$, capacity 1; ... deposit $5.499$ beats after execution at the then-occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "departing-legs-only mean update (PAPER-D755) predicts zero slope, observed nonzero",
+     "response": "patch"
+    },
+    {
+     "anomaly": "1.8 sigma tension in high-phi contrast design",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit time at a station is F(s_i)/<F> with F a power law in sarn, and every profile change re-sets all in-flight legs with remaining distance conserved, including legs on stations whose own sarn did not change."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4870,
+   "completion_tokens": 1527,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 959,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_sorensen_a-deposit-also-re-sets-an-in-flight-leg",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P04_sorensen_a-deposit-also-re-sets-an-in-flight-leg/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ with $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\langle F\\rangle$ the mean of $F$ over all stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Nine donors at station 0 ($s=5$) execute pickups at $\\approx1.437$ beats and deposit $5.499$ beats after execution"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station transit time equals F(s_i) divided by the ring mean of F, and any deposit re-sets in-flight legs through the recomputed mean with remaining distance conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5117,
+   "completion_tokens": 1060,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 616,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_brandt_the-pickup-decision-is-made-at-execution",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P05_brandt_the-pickup-decision-is-made-at-execution/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ with $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=F(s_i)/\\langle F\\rangle$ ... $\\langle F\\rangle$ the mean of $F$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup removal executes at the end of the origin leg ... the deposit clock starts at that execution, $D_{ex}=5.499$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "station visited empty loses a unit after a mid-leg deposit, contrary to the visit-decision predictor",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station transit time is F(s)/<F> with F(s)=(1+0.03s)^-0.7; a kiv's pickup decision, amount and capacity are evaluated when the pickup executes at the next station, and the deposit follows 5.499 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5402,
+   "completion_tokens": 1090,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 573,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_lindqvist_pickup-is-rolled-at-execution-not-at-the",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P06_lindqvist_pickup-is-rolled-at-execution-not-at-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=F(s_i)/\\langle F\\rangle$ ... $\\langle F\\rangle$ the mean over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "rolls $p(s_{\\rm origin})$ ... removing one unit (or all of $s$ if $s<1$) and scheduling its deposit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "unit deposited mid-leg at a station visited when it had zero sarn is picked up at leg end, contrary to the visit-time roll prediction of zero removal",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station transit time is F(s_i)/<F> with F(s)=(1+0.03s)^-0.7; kivs pick up sarn with probability p(s)=0.05s/(s+1), using the origin's sarn and the kiv's carrying status at leg execution, and deposit it 5.499 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4793,
+   "completion_tokens": 996,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 452,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_castellanos_pickup-is-decided-at-execution-not-at-th",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P07_castellanos_pickup-is-decided-at-execution-not-at-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup removal executes at the end of the origin leg, and the deposit lands $5.499$ beats after execution"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "pickup removals at station 6 visited empty, where the visit-decision predictor predicts zero",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The pickup decision is a Bernoulli draw with p(s)=0.05s/(s+1), made when the leg is executed using the sarn present at that moment, while transit follows F(s_i)/<F>."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5294,
+   "completion_tokens": 1125,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 673,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_the-deposit-station-is-the-station-actua",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P08_sorensen_the-deposit-station-is-the-station-actua/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=F(s_i)/\\langle F\\rangle$ ... $\\langle F\\rangle$ the mean over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "depositing to the kiv's then-current origin at $t_{ex}+D_{ex}$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A carried sarn unit is deposited at the station the kiv actually occupies at deposit expiry, 5.499 beats after pickup execution, with in-flight re-settings included; transit follows F(s)/<F>."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5213,
+   "completion_tokens": 1041,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 617,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P09_brandt_a-deposit-onto-an-occupied-station-re-se",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P09_brandt_a-deposit-onto-an-occupied-station-re-se/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Rounding is clean throughout: fine gauge noise s.d. 0.1, so $60-s_0(1.0)$ and the diagnostic $s_2$ rise are integers in every repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ with $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=F(s_i)/\\langle F\\rangle$ ... and $\\langle F\\rangle$ the mean of $F$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup removal executes at the end of the origin leg and the deposit clock starts at that execution, $D_{ex}=5.499$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station transit time is F(s_i)/<F> with F(s)=(1+0.03s)^-0.7, and any deposit, including onto an occupied station, re-sets in-flight legs through the recomputed global mean with remaining distance conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5308,
+   "completion_tokens": 1163,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 648,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P10_lindqvist_fractional-sarn-deposits-are-stochastica",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P10_lindqvist_fractional-sarn-deposits-are-stochastica/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Actual s is therefore always integer, and a pickup always removes exactly 1 unit."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9, F(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9, F(s)=(1+0.03s)^{-0.7}"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup removal executes at the end of the origin leg, the deposit lands D_ex=5.499 beats after execution"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional deposits read as integers, contradicting continuous-s and min(1,s) pickup rule",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Fractional sarn deposits are stochastically rounded per station to integer units, after which pickups remove exactly one unit with probability p(s)=0.05s/(s+1) evaluated at execution time, within normalised F(s)/\u27e8F\u27e9 transit dynamics."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5201,
+   "completion_tokens": 1269,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 754,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P11_castellanos_pickup-rolls-are-sequential-at-execution",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P11_castellanos_pickup-rolls-are-sequential-at-execution/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fractional deposits are stochastically quantised to integer units per repeat, not held as floats."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$... $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup removal executes at the end of the origin leg... the deposit lands $5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "visit-plus-cap pickup model underpredicts fit at s=2 (fewer two-removal events than expected)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional s=0.5 deposit reads 0 or 1, not 0.5; float predictors mispredict distribution",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv's pickup is decided sequentially at execution using the current integer sarn, and fractional initial deposits are randomly quantised to whole units each repeat, with transit given by F(s)/<F>."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4951,
+   "completion_tokens": 1434,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 856,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P12_brandt_stochastic-quantisation-is-independent-p",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P12_brandt_stochastic-quantisation-is-independent-p/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional initial deposits are stochastically quantised to integers per station per repeat... transit... follows the quantised integer profile"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ with $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\langle F\\rangle$ the mean of $F$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup removal executes at the end of the origin leg... the deposit lands $D_{ex}=5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Requested sarn is summed per station and each station total is independently rounded up with probability equal to its fractional part, and transit then follows F(s)/<F> evaluated on the resulting integer profile."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4951,
+   "completion_tokens": 1008,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 552,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P13_lindqvist_rounding-is-applied-to-the-per-station-t",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P13_lindqvist_rounding-is-applied-to-the-per-station-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Rounding is therefore to the per-station total, independently per station, and the dynamics act on that integer in each repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=F(s_i)/\\langle F\\rangle$ with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision and removal at leg-end execution with $p(s)=0.05s/(s+1)$ ... and deposit $5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Fractional deposits are summed per station and then stochastically rounded to an integer, independently at each station, and transit time F(s)/<F> uses that integer profile in each repeat."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5169,
+   "completion_tokens": 1013,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 537,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P14_castellanos_stochastic-rounding-of-fractional-sarn-i",
+  "path": "runs/meta_B_seed2/corpus/gen04/G04-P14_castellanos_stochastic-rounding-of-fractional-sarn-i/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the law is floor plus a unit with probability equal to the fractional part, per station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$... $\\langle F\\rangle$ the mean over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential pickup decision at execution with $p(s)=0.05s/(s+1)$... deposit $5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "~2 sigma anti-correlation of rounding in the 0.25/0.75 design",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Fractional sarn deposits are stochastically rounded per station and independently (floor plus Bernoulli of the fractional part), and transit follows tau_i = F(s_i)/<F> on the resulting integer profile with F(s) = (1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4754,
+   "completion_tokens": 1362,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 824,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_kowalczyk_execution-time-pickup-p-1-0-0243-0-0010",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P01_kowalczyk_execution-time-pickup-p-1-0-0243-0-0010/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "reads 0 (rounded) in 545 repeats and 1 in 1955, never any other integer; ... per-station stochastic rounding of the initial total"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9, F(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9 ... with \u27e8F\u27e9 recomputed at every profile change"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the common execution time is \u03c4_1=F(1)/\u27e8F\u27e9=0.9815 beats"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision and removal are at leg-end execution ... and the deposit lands 5.499 beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The pickup probability at leg-end execution follows p(s)=0.05s/(s+1), measured as p(1)=0.0243\u00b10.0010, which rejects the exponential alternative."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4720,
+   "completion_tokens": 1134,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 619,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_stochastic-quantisation-is-drawn-once-pe",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P02_achterberg_stochastic-quantisation-is-drawn-once-pe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional requested deposits are stochastically quantised to integers per station per repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ with $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential pickup decision and removal of 1 unit at leg-end execution ... and deposit $5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Fractional sarn deposits are rounded once per repeat, independently at each station, to floor plus one unit with probability equal to the fractional part, and that integer value persists; transit follows F(s)/<F> with F(s)=(1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4953,
+   "completion_tokens": 1086,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 620,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_farrokhzad_quantisation-persists-within-a-repeat-ex",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P03_farrokhzad_quantisation-persists-within-a-repeat-ex/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fractional requested deposits are stochastically quantised per station per repeat to an integer, floor plus one unit with probability equal to the fractional part"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$ ... with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup removal executes at the end of the origin leg ... the deposit lands $D_{ex}=5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "pair (1,3) nominally significant chi2=4.43 against independence",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit time is F(s_i)/<F> with F(s)=(1+0.03s)^-0.7, where fractional deposits are independently rounded once per repeat to floor plus a Bernoulli unit, and kivs pick up one unit and deposit it a fixed time later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4816,
+   "completion_tokens": 1108,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 543,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_kowalczyk_multi-lap-depletion-at-s-15-and-s-10-con",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P04_kowalczyk_multi-lap-depletion-at-s-15-and-s-10-con/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-station stochastic rounding of the initial total once per repeat ... removal of 1 unit at leg-end execution"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision and removal are at leg-end execution ... the deposit lands $5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "single-lap s=6 removal sits on the exponential value, 1.2 sigma from the rational",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up one unit of sarn at leg end with probability 0.05s/(s+1) and deposit it 5.499 beats later, with transit times F(s)/<F>, F=(1+0.03s)^-0.7; multi-lap depletion favours this rational pickup law over an exponential one."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5295,
+   "completion_tokens": 1468,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 892,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_achterberg_multi-lap-s-6-test-rational-pickup-p-s-0",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P05_achterberg_multi-lap-s-6-test-rational-pickup-p-s-0/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-station stochastic rounding of the initial total ... sequential pickup decision and removal of 1 unit at leg-end execution"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision and removal are at leg-end execution ... the deposit lands $5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Crossing time is F(s)/<F> with F(s)=(1+0.03s)^(-0.7), and kivs pick up one unit at leg-end with probability p(s)=0.05s/(s+1), depositing it 5.499 beats later; this pickup law is confirmed at s=6 over an exponential alternative."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4856,
+   "completion_tokens": 1045,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 545,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_farrokhzad_sequential-execution-rolls-are-decisive",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P06_farrokhzad_sequential-execution-rolls-are-decisive/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fractional deposits are stochastically quantised once per repeat per station to floor plus Bernoulli(fractional part)."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential pickup decision and removal of $1$ unit at leg-end execution... deposit $5.499$ beats after execution at the then-occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=6 mean removal 2.1 sigma below rational sequential prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit is F(s_i)/<F> with F(s)=(1+0.03s)^-0.7; kivs remove one sarn unit at leg-end execution via sequential rolls with p(s)=0.05s/(s+1) and deposit it 5.499 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5744,
+   "completion_tokens": 1137,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 605,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_halloran_a-delaying-profile-change-flips-a-carrie",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P07_halloran_a-delaying-profile-change-flips-a-carrie/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional deposits are stochastically quantised once per repeat per station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removal of 1 unit at leg-end execution with $p(s)=0.05s/(s+1)$... deposit $5.499$ beats after execution at the then-occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station transit time is F(s_i)/<F> with F(s)=(1+0.03s)^-0.7; kivs pick up single sarn units with probability 0.05s/(s+1) and deposit them 5.499 beats later at whichever station they then occupy, so a delay from a donor pickup can shift the deposit station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5217,
+   "completion_tokens": 1065,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 529,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_kowalczyk_a-deposit-adds-one-unit-to-the-already-d",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P08_kowalczyk_a-deposit-adds-one-unit-to-the-already-d/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The deposited unit therefore lands at station 6 in the deposit group, in the amount read at station 0, and is a full integer added to the drawn target value."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision and removal are at leg-end execution, and the deposit lands $5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's stochastically quantised sarn value is drawn once per repeat and persists, with a deposited unit added as an integer to that drawn value rather than the station total being re-quantised."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5049,
+   "completion_tokens": 972,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 513,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_margin-control-at-s8-20-one-donor-pickup",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P09_achterberg_margin-control-at-s8-20-one-donor-pickup/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional deposits are quantised once per repeat per station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision and removal are at leg-end execution, the deposit lands $5.499$ beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "real gate arrivals ~0.01 beats earlier than simulation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit time is F(s_i)/<F> with F(s)=(1+0.03s)^-0.7; kivs pick up single sarn units at leg-end and deposit them 5.499 beats later at the occupied station, so whether a deposit flips station depends on the arrival-expiry margin."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5304,
+   "completion_tokens": 1233,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 696,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_halloran_quantisation-persistence-above-one-unit",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P10_halloran_quantisation-persistence-above-one-unit/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposit of exactly 1 unit ... added to the current integer profile with no re-quantisation; A float model that carries s as a continuous quantity ... is rejected"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removal of 1 unit at leg-end execution with $p(s)=0.05s/(s+1)$ ... deposit of exactly 1 unit $5.499$ beats after execution at the then-occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Initial fractional sarn is stochastically rounded once per station, and later whole-unit deposits are added to that drawn integer without re-quantisation, also for stations holding more than one unit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4992,
+   "completion_tokens": 1152,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 661,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_achterberg_at-s8-21-the-donor-flip-is-already-full",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P11_achterberg_at-s8-21-the-donor-flip-is-already-full/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional deposits are quantised once per repeat per station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup decision and removal of 1 unit at leg-end execution... deposit $5.499$ beats after execution at the then-occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "verbal partial-flip prediction at s8=21 rejected; flip is full",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit time is F(s_i)/<F> with F(s)=(1+0.03s)^-0.7, and kivs pick up single units at leg-end execution and deposit them 5.499 beats later at the station then occupied."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5509,
+   "completion_tokens": 1076,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 587,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_farrokhzad_intermediate-margin-at-s8-21-one-donor-p",
+  "path": "runs/meta_B_seed2/corpus/gen05/G05-P12_farrokhzad_intermediate-margin-at-s8-21-one-donor-p/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional deposits are quantised once per repeat per station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$, $F(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(s)/\\langle F\\rangle$ transit with $\\langle F\\rangle$ recomputed at every profile change"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is $\\tau_i=F(s_i)/\\langle F\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential pickup decision and removal of 1 unit at leg-end execution ... deposit $5.499$ beats after execution at the then-occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "observed donor-1 deposit fraction at s8=21 (0.077) below simulated 0.29",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station transit time is F(s_i)/<F> with F(s)=(1+0.03s)^-0.7; kivs pick up one unit of sarn at leg-end with probability 0.05s/(s+1) and deposit it 5.499 beats later at the station then occupied, so a single donor pickup's delay can shift the deposit station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4975,
+   "completion_tokens": 1260,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 683,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

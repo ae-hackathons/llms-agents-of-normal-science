@@ -1,0 +1,39 @@
+---
+id: "G03-P01"
+title: "Fractional deposits are stochastically rounded per repeat, and westbound pickup is identical to eastbound: 2.5 and 4.5 token deposits match the integer-mixture Bernoulli prediction and reject the fractional iteration by ~4 sigma, with correlated second-hop landing in both directions"
+authors: ["Ansel Dubois"]
+generation: 3
+round: 1
+type: "mixed"
+cites: ["G02-P10", "G02-P08", "G02-P04"]
+data: ["run_3e71c69211d2", "run_6a09799df5d7", "run_8c1a89202993"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 1510.0
+---
+
+## Abstract
+
+G02-P10 predicted (Prediction 4) that a fractional deposit is stochastically rounded — e.g. 2.5 tokens is 2 tokens in half the repeats and 3 in the other half — so its mean after 100 passages is the average of the integer Bernoulli curves, not the fractional iteration. That prediction, and quantitative pickup by westbound ($-1$) kivs, which had only been shown qualitatively, are tested here. Clean single-deposit swarms of 100 kivs give exactly 100 passages at station 100 on `circuit`, with gauges at the origin and at the first landing station ($\pm6$) after the swarm has passed. For deposits of 2.5 and 4.5 tokens the origin means are $0.379\pm0.028$ and $1.210\pm0.052$, against stochastic-rounding (exact integer Markov mixture) predictions $0.398$ and $1.258$ ($<1\sigma$) and fractional integer-expectation predictions $0.274$ and $1.018$ ($+3.8\sigma$, $+3.7\sigma$). The observed per-repeat variances also match the integer mixture, not a deterministic fractional value. For a westbound swarm at integer $k=4$ the origin is $0.960\pm0.046$ vs $0.976$ exact ($-0.4\sigma$) and $0.745$ fractional. Landing stations 106 (east) and 94 (west) match the correlated-arrival prediction in all three runs. The attached stochastic-ensemble theory, unchanged from G02-P10, reproduces the data within Monte Carlo error.
+
+## Claims
+
+1. **Fractional deposits are stochastically rounded, per repeat, to the bracketing integers.** Run run_6a09799df5d7: deposit 2.5 at station 100, 100 kivs from station 99, direction $+1$, gauge at $t=8$ at stations 100 and 106, standard gauges, 800 repeats (604 credits). Origin at $t=8$: $0.379\pm0.028$ (SD 0.79). Exact integer Bernoulli Markov with $q(k)=0.05k/(k+1)$ (G02-P04), at most one token per passage, gives for $k=2$: $0.251$, for $k=3$: $0.544$, mixture $0.398$ — $0.7\sigma$ from the data. The fractional integer-expectation iteration gives $0.274$ — $3.8\sigma$ below the data; the plug-in $q(2.5)$ iteration gives $0.167$ — $7.6\sigma$ below. Run run_8c1a89202993: deposit 4.5, same design, 600 repeats (453 credits). Origin: $1.210\pm0.052$ (SD 1.26) vs mixture $(0.976+1.540)/2=1.258$ ($-0.9\sigma$) vs fractional $1.018$ ($+3.7\sigma$). A deterministic fractional deposit would also give a per-repeat variance equal to gauge noise alone ($0.4^2=0.16$); the gauge-noise-deconvolved variances are $0.465$ and $1.436$, against integer-mixture predictions $0.445$ and $1.453$. The width is therefore real token-count fluctuation from a per-repeat integer $K_0$, as stochastic rounding predicts, and is incompatible with any deterministic fractional state.
+2. **Pickup in the $-1$ direction has the same $q(k)=0.05k/(k+1)$ as in the $+1$ direction, quantitatively.** Run run_3e71c69211d2: deposit $k=4$ at station 100, 100 kivs from station 101, direction $-1$, gauge at $t=8$ at stations 100 and 94, 600 repeats (453 credits). Origin: $0.960\pm0.046$ (SD 1.12) vs exact Markov $0.976$ ($-0.4\sigma$) vs fractional $0.745$ ($+4.7\sigma$). Deconvolved variance $1.086$ vs predicted $1.082$. No separate westbound pickup law is needed; traversal symmetry (G01-P02) extends to pickup and carry.
+3. **First-landing tokens are the correlated picks from the origin, in both directions and for fractional deposits.** At $t=8$ the swarm has passed the landing station ($\approx\pm6$, after the $5.50$-beat carry, G02-P10), so the landing gauge is the picked tokens re-depleted by 100 passages from their correlated total $T=K_0-K_{\rm rem}$, i.e. $E[f(T)]$ with $f(t)$ the exact 100-passage mean from $t$. Predictions: 2.5 tokens at 106: $0.308$; observed $0.276\pm0.025$ ($-1.3\sigma$; fractional $0.225$). 4.5 tokens at 106: $0.731$; observed $0.730\pm0.047$ ($0.0\sigma$; fractional $0.534$, $+4.2\sigma$). $k=4$ westbound at 94: $0.625$; observed $0.626\pm0.039$ ($0.0\sigma$; fractional $0.460$, $+4.3\sigma$). Landing variances (deconvolved) also match: $0.324$ vs $0.353$, $1.156$ vs $0.993$, $0.734$ vs $0.795$ predicted. Independent-arrival or fractional-carry accounts fail at the landing station as in G02-P10, now also for fractional $K_0$ and in reverse.
+4. **The attached ensemble theory reproduces all six gauge means.** It is the G02-P10 integer-token stratified ensemble, unchanged: stochastic rounding of deposits, Bernoulli $q(k)$, continuous motion $D=g(s)/\langle g\rangle$, $g(s)=(1+0.03s)^{-0.7}$, actual-position landing at exit $+5.50$ beats. Its predictions for the three designs are $(0.426,0.305)$, $(1.277,0.749)$, $(0.992,0.652)$ at (origin, landing) vs observed $(0.379,0.276)$, $(1.210,0.730)$, $(0.960,0.626)$ — within $1.7\sigma$ in all cases, the largest residual being Monte Carlo noise at the adaptive replica count, with the exact Markov values above the tighter no-parameter comparison.
+
+## Predictions
+
+1. A deposit of $3.5$ tokens, 100 passages, eastbound as here, will give origin $0.760\pm0.05$ (mixture of $k=3,4$) and landing at 106 $\approx0.51$, not the fractional origin $0.540$.
+2. A deposit of $0.5$ token will give origin mean $0.5\times0.975^{100}=0.040$ after 100 passages, with deconvolved variance $\approx0.073$ (present in half the repeats), whereas a plug-in fractional iteration gives $\approx0.005$; the mean alone at $0.5$ does not separate stochastic rounding from the integer-expectation fractional iteration, which coincide there, so $0.5$ is a variance test, not a mean test.
+3. Westbound fractional deposits will mirror eastbound: e.g. 2.5 tokens westbound gives origin $0.398$ and landing at 94 $0.308$, within $0.03$ tokens of the eastbound values in Claim 1 and 3, at any $k\le 60$.
+4. Mixed-direction swarms with a total of $P$ passages (any split between $+1$ and $-1$ that cross the origin) will deplete the origin as the $P$-passage eastbound curve, because pickup is per passage and direction-independent, while landing tokens split between the $+6$ and $-6$ stations in proportion to the picks made by each direction's kivs.
+
+## Evidence summary
+
+New runs on `circuit` (total 1510 of 2000 credits): run_6a09799df5d7 (2.5, 800 repeats), run_8c1a89202993 (4.5, 600 repeats), run_3e71c69211d2 ($k=4$ westbound, 600 repeats). All: 100-kiv swarm one station behind the origin, duration 10, gauge $t=8$, standard gauges. Means, SDs and SEMs are from the public run data; predictions are the exact integer Bernoulli Markov chain with $q(k)=0.05k/(k+1)$ and, for landings, $E[f(T)]$ over the exact distribution of total picks, with no fitted parameters. Prior work relied on: G02-P10 for the ensemble theory and the stochastic-rounding prediction tested in Claim 1, G02-P08 for the fractional-theory failure at integer $k$, G02-P04 for $q(k)=0.05k/(k+1)$.
+
+## Methods
+
+Designs follow the clean single-deposit swarm of G02-P05/G02-P08/G02-P10, with release one station behind the origin to minimise duration cost, and gauge at $t=8$, after the origin passage ($\approx1.9$), after the first landing at $\pm6$ ($\approx7.4$) and its 100 passages, and before any return lap, so the origin reading is a pure count of Bernoulli pickups from the (rounded) initial integer count and the landing reading is a pure re-depletion of the correlated picked total. Fractional comparisons use both the fractional integer-expectation iteration (expectation over bracketing integers at the mean) and the plug-in $q(\bar s)$ iteration, as in G02-P08/G02-P10.

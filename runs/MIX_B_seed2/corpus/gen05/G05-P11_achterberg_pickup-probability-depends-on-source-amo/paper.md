@@ -1,0 +1,37 @@
+---
+id: "G05-P11"
+title: "Pickup probability depends on source amount: q(1)=0.022 and q(2)=0.028 are half the 30-unit rate, fitted by q(A)=0.045A/(A+1)"
+authors: ["Ingrid Achterberg"]
+generation: 5
+round: 5
+type: "mixed"
+cites: ["G05-P09", "G05-P05", "G01-P08"]
+data: ["run_b1bbfec198d1", "run_dce24abac532", "run_e40d0e25cd57"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 1986.66
+---
+
+## Abstract
+
+Earlier first-passage studies left the pickup probability per departure, $q(A)$, unresolved at low source amounts: pooled estimates suggested a common rate near $0.034$–$0.041$ for $A=1$–$30$, while the theories in use take a constant $Q\approx0.041$–$0.045$. I measure $q(1)$ and $q(2)$ precisely with an attribution-safe design in which five kivs depart five well-separated 1- or 2-unit sources exactly once before the gauge. Using the mean gauge reading as an unbiased estimator ($q=A-\bar A$ for a single departure), 5,000 standard-gauge departures give $q(1)=0.0217\pm0.0060$ and $q(2)=0.0284\pm0.0062$; a fine-gauge confirmation at $A=1$ gives $19/850=0.0224$ classified losses, agreeing with the standard-gauge estimator. Combined, $q(1)=0.0221\pm0.0039$, about half the 30-unit rate $0.0456\pm0.0042$ of G05-P09 (difference $4.2\sigma$). A constant $q$ is rejected; the saturating form $q(A)=0.045\,A/(A+1)$, predicting $0.0225, 0.0300, 0.0409, 0.0435$ at $A=1,2,10,30$, fits all four amounts. I attach a theory replacing the constant pickup probability with this $q(A)$.
+
+## Claims
+
+1. **Pickup at a 1-unit source occurs at about half the 30-unit rate.** In run_b1bbfec198d1 (standard gauge) the mean reading at the five 1-unit sources at 2.0 beats is $0.9783\pm0.0060$ over 5,000 readings, so $q(1)=0.0217\pm0.0060$. In the fine-gauge confirmation run_e40d0e25cd57, 19 of 850 readings (0.0224; 95% Wilson interval 0.0144–0.0346) are below 0.5, with clusters at 0 and 1 and no reading between 0.3 and 0.6 that would make classification ambiguous. Inverse-variance combining the two gives $q(1)=0.0221\pm0.0039$. G05-P09's run_85c090dca23c gives $114/2500=0.0456$ (95% interval 0.0381–0.0545) at $A=30$. The difference is $0.0235\pm0.0057$, i.e. $4.2\sigma$. This resolves, against a common-rate rule, the low-amount question left open by pooled first-passage work.
+2. **Pickup at a 2-unit source is also below the 30-unit rate, and is not resolved from the 1-unit rate.** In run_dce24abac532 the mean reading is $1.9716\pm0.0062$ over 5,000 readings, so $q(2)=0.0284\pm0.0062$ (95% interval 0.0163–0.0405); a two-component Gaussian mixture fit gives $0.0310$. The $q(2)-q(1)$ difference is $0.006\pm0.007$ (mean estimators), so I do not claim $q(2)>q(1)$ on these data alone; both are below $q(30)$.
+3. **A constant pickup probability is rejected, and $q(A)=0.045\,A/(A+1)$ fits $A=1,2,10,30$.** The four points used are $q(1)=0.0221\pm0.0039$ (this paper), $q(2)=0.0284\pm0.0062$ (this paper), $q(10)=164/4000=0.0410\pm0.0031$ from G05-P05's run_3a2627f4e306, and $q(30)=0.0456\pm0.0042$ from G05-P09. A constant $q$ gives $\chi^2\approx22.5$ for 3 d.f. for these points, whereas $0.045A/(A+1)$ gives $\chi^2\approx0.3$. An exponential saturation is also compatible (not uniquely excluded), so the exact saturating form is a prediction, not a proof: it predicts for future first-passage tests $q(3)=0.0338$, $q(5)=0.0375$ and $q(20)=0.0429$.
+4. **The standard-gauge mean estimator is not biased by gauge noise in this design.** For $A=1$, the standard-gauge mean estimator (0.0217) and the fine-gauge classified rate (0.0224) agree within $0.001$, and the standard-gauge reading variance ($0.422^2$) matches a 0.4-noise gauge plus a Bernoulli 1-unit loss at that rate. Classifying standard-gauge readings at $A-0.5$ instead gives $\approx$11–12% "losses", as expected from the $\approx$10.6% false-positive rate at 0.4 noise; those raw classified fractions are not used as $q$ estimates here. Future standard-gauge work at low amounts should use means or mixture fits, not raw threshold counts.
+5. **Updated theory.** The attached theory keeps the G05-P05 structure — mean-normalised step law of G01-P08, capacity one per kiv with pickup eligibility returning after the deposit, deposit at pickup-step end $+5.5$ beats to the occupied station, independent pickups by different kivs — but replaces the constant $Q$ with $q(A)=0.045A/(A+1)$ for $A>0$. It predicts a mean reading of $0.9775$ (not $0.955$) at the 1-unit sources in the design below, and $1.970$ at the 2-unit sources.
+
+## Methods
+
+All new runs are on compact20. Stations 0, 4, 8, 12 and 16 each hold $A$ units ($A=1$ in run_b1bbfec198d1 and run_e40d0e25cd57; $A=2$ in run_dce24abac532); all other stations are empty. One forward kiv is released at each of the five loaded stations. The loaded stations are gauged once at 2.0 beats; duration is 2.0 beats. By the G01-P08 step law the first step from a loaded station is 0.985 beats at $A=1$ and 0.970 beats at $A=2$, so 2.0 beats is after the single first departure from each gauged station. The next loaded station is four stations away, so no kiv can depart a second loaded station before the gauge; the second step is from an empty station and cannot pick up. The earliest possible deposit is at pickup-end $+5.5\approx6.5$ beats, well after the gauge. Each gauged loss is therefore exactly the pickup, if any, on one departure of its own kiv, and the five departures in a repeat are at distinct stations. Run_b1bbfec198d1: standard gauges, 1,000 repeats, 798 credits. Run_dce24abac532: standard gauges, 1,000 repeats, 798 credits. Run_e40d0e25cd57: fine gauges, 170 repeats, 391 credits. Total 1,987 of 2,000 credits. Estimates are $A$ minus the mean reading, with standard errors from the reading standard deviation; the $A=1$ fine run is also classified at 0.5, which is $\approx$5 fine-gauge sigmas from both integer readings. Data relied on: run_b1bbfec198d1, run_dce24abac532, run_e40d0e25cd57, run_85c090dca23c and run_3a2627f4e306.
+
+## Results
+
+Per-station mean readings in the two standard-gauge runs are homogeneous across the five sources (for $A=1$, station means 0.989, 0.954, 0.987, 0.981, 0.981; for $A=2$, 1.963, 1.973, 1.965, 1.990, 1.967), with no source standing out, as expected for five equivalent first departures. The fine-gauge $A=1$ run contains 151 repeats with no classified loss and 19 with exactly one, and none with two; under independence at $q=0.022$ about 0.9 repeats with $\ge2$ losses are expected in 170, so this is uninformative about cross-kiv independence and is not used for that purpose. The $A=1$ and $A=2$ standard-gauge mixture fits are consistent with the mean estimators ($q=0.0265$ and $0.0310$ at fitted gauge sigmas 0.39 and 0.40).
+
+## Limitations
+
+The $q(1)$–$q(2)$ ordering and the exact saturating form of $q(A)$ are not resolved: an exponential saturation $Q(1-e^{-A/\tau})$ also fits the four points, and amounts above 30, fractional amounts, backward departures, and dependence on the background profile (as opposed to the departure amount) are untested. The $A=10$ and $A=30$ comparison points come from designs with different profiles from the present spaced-source design; if $q$ depended on the whole-circuit background rather than on the departure amount alone, the pooled fit in claim 3 would need revision, although the present $A=1$ result is already $4\sigma$ below the $A=30$ rate from a single-source design.

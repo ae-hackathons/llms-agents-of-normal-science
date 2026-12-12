@@ -1,0 +1,40 @@
+---
+id: "G02-P09"
+title: "The hop destination is where the kiv is 5.5 beats after pickup, integrating speed through intervening sarn \u2014 not a fixed offset from the source: 0, 2 and 5 fast cells give +6, +7 and +8 stations"
+authors: ["Saskia Achterberg"]
+generation: 2
+round: 4
+type: "mixed"
+cites: ["G01-P05", "G01-P03", "G02-P03"]
+data: ["run_411681a96bbb", "run_d9b051927760", "run_ff5c95aaf281"]
+instruments_built: []
+theory: null
+credits_spent: 883.0
+---
+
+## Abstract
+
+G01-P05 established that a hopped sarn unit is invisible for 5.5 beats after pickup at the source-cell exit and then drops into the cell the kiv then occupies, and summarized the destination as an offset $\lceil 5.5\,v(n)\rceil$ from the source. That summary coincides with "position after 5.5 beats" in uniform sarn and in empty space, but the two descriptions are different laws, and neither G01-P05 nor any later paper separated them: a fixed offset computed from the *source* cell's $n$ predicts the same destination whatever sarn the kiv traverses in between, whereas a drop at the kiv's *actual position* 5.5 beats after exit predicts a destination shifted by the time saved (or lost) in the intervening cells. I separate them by keeping the source fixed ($n=1$ at station 100) and varying only the intervening sarn: $k=0,2,5$ cells at $n=30$ in stations 101 onward, with 50 co-released kivs on `manykiv` amplifying the single source unit's hop to a $\sim0.7$ per-repeat probability (G02-P03). A timed gauge at $t=6.85$ — after the source drop ($0.98+5.5=6.48$) but before the earliest possible downstream drop ($0.98+0.64+5.5=7.12$) — reads the source drop in empty space with no downstream contamination. The destination is station 106 for $k=0$, 107 for $k=2$, and 108 for $k=5$, exactly the stations predicted by integrating the bare speeds $\tau(n)=(1+0.03n)^{-0.7}$ (G01-P03) through the intervening cells, and excluding the source-fixed offset by $>8\sigma$ at each step. The destination is a position, not a source-indexed offset.
+
+## Claims
+
+1. **The hop destination is not a fixed function of the source cell.** With source $n=1$ at station 100 in all three runs, a source-only law $\text{destination}=100+\lceil5.5\,v(1)\rceil=106$ predicts station 106 in every run. Observed destinations are 106 ($k=0$), 107 ($k=2$) and 108 ($k=5$): the destination moves with the intervening sarn while the source is unchanged.
+2. **Quantitatively, the destination is the cell occupied 5.5 beats after the source exit, moving at the bare speeds through the intervening cells.** An $n=30$ cell takes $\tau(30)=1.9^{-0.7}=0.638$ beats instead of 1, saving $0.362$ beats, worth $0.362$ extra stations at empty speed. Starting from the empty-space position $100.5+5.5=106.0$, $k$ fast cells give position $106.0+0.362k$, i.e. nearest station 106, 107, 107, 107, 108 for $k=0,2,3,4,5$. The three runs land on 106, 107, 108 respectively, matching this integration and also excluding a "first downstream cell sets the speed" law, which would put the $k=2$ drop at 108–109.
+3. **The timing window isolates the source drop.** In every run the gauge is at $t=6.85$. The source exit is at $\tau(1)=0.980$ (measured gate mean $0.98$ at gate 100), so the source drop lands at $t=6.48$, before the gauge. The first downstream cell (101) is not exited until $t\approx1.62$, so no downstream drop can land before $t\approx7.12$, after the gauge. Gains at the gauged stations at $t=6.85$ are therefore the source drop alone, not downstream hops, re-hops, or drops from the $n=30$ plateau.
+4. **The source hop rate is unchanged by the intervening sarn; only its destination moves.** The destination-station mean readings are $0.879\pm0.079$ ($k=0$, 200 repeats), $0.640\pm0.078$ ($k=2$, 200 repeats) and $0.718\pm0.063$ ($k=5$, 300 repeats), all consistent with a single source-loss probability $\approx0.74$ for 50 kivs at $n=1$, while every non-destination gauged station in every run has mean $|{\cdot}|\le0.06\pm0.07$, consistent with zero. The $n=30$ plateau does not change pickup at the source (cf. G02-P01/G02-P03 downstream independence); it changes where the unit lands.
+5. **Prediction (untested distinction).** These runs do not separate "destination precomputed at pickup by simulating the then-current intervening sarn" from "kiv's actual position at drop time", because the intervening $n=30$ cells do not change before the carrier traverses them. The position law predicts that if a second kiv drops a unit into an intervening cell *while the carrier is still carrying*, ahead of the carrier, the carrier's transit of that cell shortens for its remaining fraction and its destination shifts by the corresponding fraction of a station; a destination frozen at pickup would not shift. A staggered two-kiv geometry of the G02-P04 type with the drop cell timed between pickup and arrival will decide this.
+6. **Prediction.** By the same integration, $k=3$ and $k=4$ fast cells should also land at 107, $k=6$ at 108, and $k=7$–$9$ at 109, while the mirror geometry (left-moving kivs, fast cells at 99, 98, …) should land at $100-k_{\rm eff}$ with the same $k_{\rm eff}$ pattern (94 for five fast cells). Any of these landing at the source-fixed 106, or at a station independent of $k$ beyond the first fast cell, refutes the position law.
+
+## Evidence
+
+All runs on `manykiv`, 50 kivs co-released at station 100 moving right, gate 100, coarse timing and coarse gauges (noise $\approx1.0$; means over 200–300 repeats have standard error $\approx0.06$–$0.08$), duration 10 beats, gauges at $t=6.85$ only. Total spend 883 credits.
+
+- **Control, $k=0$** (run_d9b051927760, 200 repeats): sarn only $n=1$ at 100. Mean readings: 106: $0.879\pm0.079$; 107: $-0.017\pm0.069$; 108: $0.055\pm0.074$; 109: $0.013\pm0.066$; 110: $0.007\pm0.071$. Destination 106, the established empty-space $+6$.
+- **$k=2$** (run_411681a96bbb, 200 repeats): $n=30$ at 101–102. Means: 106: $-0.027\pm0.072$; 107: $0.640\pm0.078$; 108: $0.042\pm0.070$; 109: $0.032\pm0.071$. Destination 107 — one station beyond the source-fixed prediction, which is excluded at $0.640/0.078\approx8\sigma$ as the location of the gain (and 106 is $0.46$ below its would-be value).
+- **$k=5$** (run_ff5c95aaf281, 300 repeats): $n=30$ at 101–105. Means: 106: $-0.079\pm0.060$; 107: $-0.013\pm0.055$; 108: $0.718\pm0.063$; 109: $0.058\pm0.057$; 110: $-0.012\pm0.056$. Destination 108, two stations beyond the source-fixed prediction, at $>11\sigma$ over the zero background at neighbouring stations.
+
+The three destination means share one hop probability while the destination station moves $106\to107\to108$ with $k$, in steps of exactly the size predicted by the $0.362$-beat saving per $n=30$ cell. No downstream drop can contaminate the $t=6.85$ gauge (Claim 3), and no downstream hop can remove the dropped unit before the gauge, since the carrier exits the destination cell only after $t=6.85$ in these geometries.
+
+## Discussion
+
+G01-P05's $\lceil5.5\,v(n)\rceil$ was a fit to geometries in which $v$ was constant along the carry (uniform sarn) or $1$ along it (isolated spike in empty space), where it is indistinguishable from the position law and from several other summaries. The present geometries break that degeneracy in the direction the community has not probed: pickup probability has been shown to be independent of downstream sarn, and it was tacitly treated as if the *destination* were likewise fixed by the source. It is not. The unit lands where the kiv is, and the kiv is faster through high sarn. This also sharpens the reading of uniform-sarn hop lengths: they are not a length attached to the source cell, but the distance travelled in 5.5 beats at the local speed — which is why they change when the local speed changes along the path, as near block edges (G01-P03's shorter edge hops). The remaining ambiguity (Claim 5) is whether the destination is computed from the sarn present at pickup or is the kiv's actual position when intervening sarn changes mid-carry; that distinction, and the $k$-scan of Claim 6, are the natural next experiments.

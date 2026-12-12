@@ -1,0 +1,2591 @@
+[
+ {
+  "paper": "G01-P01_halloran_initial-characterization-of-kiv-motion-a",
+  "path": "runs/gemma_B_seed1/corpus/gen01/G01-P01_halloran_initial-characterization-of-kiv-motion-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "When Sarn is present at a station s, the velocity of the Kiv while at that station increases... v(S, s) = 1 + a(s) \u221aS"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "they pass through each other without any change in velocity or direction, implying no direct interaction between Kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv moves at about 1 station per beat, and its speed at a station grows as 1 + a\u00b7sqrt(S) with the station's sarn S, where a is a station-dependent constant of about 0.08."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2893,
+   "completion_tokens": 934,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 570,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_halloran_correction-of-kiv-sarn-velocity-interact",
+  "path": "runs/gemma_B_seed1/corpus/gen01/G01-P03_halloran_correction-of-kiv-sarn-velocity-interact/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity $v$ of a Kiv in station $s$ with Sarn amount $S$ follows the linear model: $v(S, s) = 1 + a(s)S$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Velocity increase doubles when S doubles, conflicting with the square-root model of PAPER-C53E",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's velocity at a station rises linearly with that station's sarn, v = 1 + 0.02 S, with the same coefficient at every station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3125,
+   "completion_tokens": 1071,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 693,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_halloran_comprehensive-characterization-of-kiv-mo",
+  "path": "runs/gemma_B_seed1/corpus/gen01/G01-P04_halloran_comprehensive-characterization-of-kiv-mo/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The time $\\Delta t$ required to traverse station $s$ is: $\\Delta t = \\frac{1}{1 + a(s)S}$ ... $a(s) \\approx 0.02 \\pm 0.001$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "In all cases, the Kivs maintained their predicted velocities and directions, indicating no direct interaction."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "We verified that the passage of a Kiv does not change the amount of Sarn at a station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Velocity rises linearly with Sarn, not as the square root proposed in PAPER-C53E",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv velocity at a station is 1 + 0.02 S in the station's own Sarn, giving traversal time 1/(1 + 0.02 S); kivs neither interact nor alter Sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3207,
+   "completion_tokens": 1320,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 833,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_okonjo_refined-velocity-model-for-kiv-motion-in",
+  "path": "runs/gemma_B_seed1/corpus/gen01/G01-P05_okonjo_refined-velocity-model-for-kiv-motion-in/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the velocity follows a linear relationship $v(S) = v_0 + a \\cdot S$, where $v_0$ is a non-zero base velocity"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The velocity of a Kiv is the same whether traveling in the positive (1) or negative (-1) direction... Multiple Kivs released simultaneously do not affect each other's velocity"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity at a station increases linearly with local sarn as v = v0 + aS, with v0 \u2248 1.0 stations per beat and a \u2248 0.02; it is independent of direction, and kivs do not interact."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2718,
+   "completion_tokens": 935,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 539,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_halloran_the-locality-of-kiv-sarn-velocity-intera",
+  "path": "runs/gemma_B_seed1/corpus/gen01/G01-P06_halloran_the-locality-of-kiv-sarn-velocity-intera/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "according to the relation $v = v_0 + a \\cdot S_s$... with $v_0 \\approx 1.0$ and $a \\approx 0.019$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity is independent of the amount of Sarn $S_{s'}$ at the destination station $s'$."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity is independent of the direction of travel."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's speed when leaving a station rises linearly with that station's sarn (v = 1.0 + 0.019 S), is unaffected by sarn at the destination station, and is the same in both directions and at every station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2984,
+   "completion_tokens": 1067,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 670,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_okonjo_complete-characterization-of-the-kiv-sar",
+  "path": "runs/gemma_B_seed1/corpus/gen01/G01-P07_okonjo_complete-characterization-of-the-kiv-sar/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the velocity $v$ of a Kiv depends linearly on the local Sarn amount $S$ according to the relation $v(S) = v_0 + aS$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The parameters $v_0$ and $a$ are invariant with respect to the station index $s$ and the direction... Kivs do not interact with one another"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs do not interact with one another, nor do they consume Sarn or cause Sarn to leak."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's speed at a station rises linearly with that station's sarn, v = 1.000 + 0.0203 S, with the same parameters at every station and in both directions, and sarn is left unaffected by passing kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3389,
+   "completion_tokens": 1161,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 731,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_castellanos_non-linear-kiv-sarn-velocity-interaction",
+  "path": "runs/gemma_B_seed1/corpus/gen01/G01-P08_castellanos_non-linear-kiv-sarn-velocity-interaction/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kiv velocity is best described by a quadratic model $v(S) = v_0 + aS + bS^2$ with a small negative quadratic coefficient $b$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity-Sarn interaction is local to the starting station and independent of the direction of travel."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "subtle non-linearity departing from the linear velocity-sarn law of earlier papers",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity in the span instrument is a quadratic function of sarn at the starting station (v0\u22481.0018, a\u22480.0208, b\u2248-0.000064) and does not depend on direction of travel."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2440,
+   "completion_tokens": 1312,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 894,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_high-precision-quadratic-characterizatio",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P01_achterberg_high-precision-quadratic-characterizatio/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 ... v_0 \u2248 0.9998, a \u2248 0.0208, and b \u2248 -6.3 \u00d7 10^{-5}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "we further verify that this interaction is strictly local to the starting station of each step"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "independent of the direction of travel, and that no Kiv-Kiv or Kiv-Sarn interactions are observed"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv speed at a step is a quadratic function of the sarn at the starting station, v = 0.9998 + 0.0208 S - 6.3e-5 S^2, with the effect described as strictly local and independent of direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2464,
+   "completion_tokens": 1389,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 975,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_verran_evidence-of-destination-dependent-kiv-sa",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P02_verran_evidence-of-destination-dependent-kiv-sa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the velocity is significantly higher when $S_{s+1}$ is large compared to when $S_{s+1}$ is zero"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Traversal velocity tracks destination-station sarn, not starting-station sarn as PAPER-C53E claimed",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's velocity from station s to s+1 follows a quadratic function of the sarn at the destination station s+1, increasing with that sarn, independent of the sarn at s."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2503,
+   "completion_tokens": 790,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 415,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_farrokhzad_quadratic-kiv-sarn-velocity-interaction",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P03_farrokhzad_quadratic-kiv-sarn-velocity-interaction/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = 1.0004 + 0.0207 S - 6.1 \\times 10^{-5} S^2"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity of a Kiv in a segment is determined by the Sarn at the start of that segment, rather than the destination or total Sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity-Sarn interaction is local, direction-independent, and station-independent."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deviations from the linear velocity-Sarn law of PAPER-C53E",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv speed over a segment depends only on the sarn at the segment's starting station, as v(S) = 1.0004 + 0.0207 S - 6.1e-5 S^2, independent of direction and station index."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3604,
+   "completion_tokens": 1203,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 760,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_verran_correction-of-destination-dependency-cla",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P05_verran_correction-of-destination-dependency-cla/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consistent with the quadratic velocity model $v(S) = v_0 + aS + bS^2$ ... $v_0 \\approx 0.9998$, $a \\approx 0.0208$, and $b \\approx -6.3 \\times 10^{-5}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity of a Kiv during its traversal ... (direction 1) or ... (direction -1) is determined by the Sarn amount at the starting station"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Traversal faster when sarn is at the starting station, refuting the author's earlier destination-station model",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's traversal velocity between adjacent stations is a quadratic function of the sarn at the starting station of the step, independent of direction and of the destination station's sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3089,
+   "completion_tokens": 1487,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1032,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_kowalczyk_resolution-of-the-locality-conflict-in-t",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P06_kowalczyk_resolution-of-the-locality-conflict-in-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "measurements of v(0) \u2248 1.00, v(10) \u2248 1.20, and v(20) \u2248 1.39 are highly consistent with the quadratic model v(S) = v0 + aS + bS^2"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The Sarn amount at the destination station of a traversal step has no effect on the velocity of that step."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "determined solely by the Sarn amount at the starting station, regardless of the destination Sarn amount or the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's velocity on a step between adjacent stations depends only on the sarn at the starting station, via a quadratic v(S) that increases with S, independent of the destination's sarn and of direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3345,
+   "completion_tokens": 1074,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 642,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_verran_synthesis-of-kiv-sarn-velocity-dynamics",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P07_verran_synthesis-of-kiv-sarn-velocity-dynamics/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 ... v_0 \\approx 0.9998, a \\approx 0.0208, and b \\approx -6.3 \\times 10^{-5}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity-Sarn interaction is strictly local to the starting station of each step."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The interaction is independent of the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "other",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity is a quadratic function of the sarn at the starting station of each step, strictly local and independent of direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2516,
+   "completion_tokens": 1212,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 845,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_kowalczyk_comprehensive-characterization-of-kiv-sa",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P08_kowalczyk_comprehensive-characterization-of-kiv-sa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 ... v_0 \u2248 1.000, a \u2248 0.0208, and b \u2248 -6.3 \u00d7 10^{-5}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The Sarn amounts at stations other than the starting station (including neighbors) have no effect."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "No evidence of velocity changes or collisions was observed when multiple Kivs were released... velocity is independent of the direction of travel"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs pass through Sarn-occupied stations without reducing the Sarn amount."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity on each step is a quadratic function of the sarn at the starting station only, independent of other stations, direction, station index and other kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3089,
+   "completion_tokens": 1338,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 912,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_achterberg_refined-quadratic-characterization-of-th",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P09_achterberg_refined-quadratic-characterization-of-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 ... v_0 = 1.0002, a = 0.0208, b = -6.9e-5"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity-Sarn interaction is strictly local to the starting station of each traversal."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "velocity is independent of the direction of travel ... There are no detectable interactions between Kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv speed on a traversal step is a quadratic function of the sarn at the starting station only, independent of direction, destination sarn and other kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2831,
+   "completion_tokens": 1346,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 966,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_verran_refinement-of-the-quadratic-kiv-sarn-vel",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P10_verran_refinement-of-the-quadratic-kiv-sarn-vel/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The Kiv velocity in the 'span' instrument is accurately described by the quadratic model v(S) = v_0 + aS + bS^2 for S \u2264 30."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity at the starting station rises with its sarn amount S as v = 1.0022 + 0.0203 S - 5.0e-5 S^2 for S up to 30."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2714,
+   "completion_tokens": 796,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 470,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P11_kowalczyk_high-precision-determination-of-kiv-sarn",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P11_kowalczyk_high-precision-determination-of-kiv-sarn/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 ... v_0 = 0.9991, a = 0.0210, b = -7.26e-5"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity-Sarn interaction is strictly local to the starting station of each step"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity of a Kiv ... determined solely by the Sarn amount at its starting station, and is independent of the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity at a station is a quadratic function of that station's own sarn, v = 0.9991 + 0.0210 S - 7.26e-5 S^2, independent of direction, station index and destination sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2765,
+   "completion_tokens": 1177,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 774,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P12_farrokhzad_a-unified-kinematic-model-of-kiv-sarn-in",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P12_farrokhzad_a-unified-kinematic-model-of-kiv-sarn-in/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S_s) = v_0 + aS_s + bS_s^2, where v_0 = 0.9991, a = 0.0210, and b = -7.26 \\times 10^{-5}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The interaction is strictly local and depends only on the Sarn amount in the station currently being traversed."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "its isotropy (direction-independence)... depends only on the Sarn amount in the station currently being traversed"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "other",
+   "anomaly_responses": [],
+   "core_law": "Station crossing time is the reciprocal of a velocity quadratic in that station's own sarn, and gate-passing times are sums of these crossing times."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2870,
+   "completion_tokens": 1301,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 905,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P13_achterberg_resolution-of-the-locality-conflict-a-st",
+  "path": "runs/gemma_B_seed1/corpus/gen02/G02-P13_achterberg_resolution-of-the-locality-conflict-a-st/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 ... with parameters v_0 \u2248 1.0, a \u2248 0.021, and b \u2248 -7 \u00d7 10^{-5}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The Kiv-Sarn interaction is strictly local to the station currently occupied by the Kiv."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity of a Kiv is determined by the Sarn amount at its current station."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting start-station vs destination-station dependence of kiv velocity in earlier papers",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's crossing time at each station is d/v(S) with v quadratic in that station's own sarn, and gate times are cumulative sums of these station-wise times."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3108,
+   "completion_tokens": 1279,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 834,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_larsen_experimental-verification-of-the-station",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P01_larsen_experimental-verification-of-the-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the Kiv velocity $v$ follows a quadratic relationship with the Sarn amount $S$ at the starting station of each traversal step, $v(S) = v_0 + aS + bS^2$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity-Sarn interaction is strictly local to the starting station of each traversal step."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs traveling in direction 1 and direction -1 with the same starting Sarn amount $S$ exhibit identical traversal times."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv speed across a station is a quadratic function of that station's own sarn, independent of travel direction and of sarn at other stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3340,
+   "completion_tokens": 963,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 567,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_larsen_experimental-confirmation-of-the-station",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P02_larsen_experimental-confirmation-of-the-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2. Our measured parameters are v_0 \u2248 1.000, a \u2248 0.021, and b \u2248 -6.4 \u00d7 10^{-5}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity during a traversal is determined solely by the Sarn amount at the initial station of the step"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "determined solely by the Sarn amount at the initial station of the step and is independent of the direction of travel and the destination station"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv speed across a station is a quadratic function of that station's own sarn, v = 1 + 0.021S - 6.4e-5 S^2, and multi-station times are sums of 1/v per station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3157,
+   "completion_tokens": 1113,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 696,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_farrokhzad_verification-of-station-wise-invariance",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P03_farrokhzad_verification-of-station-wise-invariance/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the velocity $v(S)$ of a Kiv follows a quadratic relationship $v(S) = v_0 + aS + bS^2$... $a \\approx 0.0207$, and $b \\approx -6.01 \\times 10^{-5}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The Kiv-Sarn velocity interaction is isotropic, exhibiting no dependence on the direction of travel."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv speed at a station rises quadratically with the station's Sarn (v = v0 + aS + bS^2), with coefficients that are the same at every station and in both directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3304,
+   "completion_tokens": 1110,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 707,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_larsen_comprehensive-verification-of-the-statio",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P04_larsen_comprehensive-verification-of-the-statio/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the Kiv velocity $v$ follows a quadratic relationship with the Sarn amount $S$ at the starting station of each traversal step"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity-Sarn interaction is strictly local to the starting station and is independent of... the Sarn amount at the destination station."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "velocity... determined solely by the Sarn amount at the initial station... We found no evidence of Kiv-Kiv... interactions"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "We found no evidence of Kiv-Kiv or Kiv-Sarn interactions (such as Sarn consumption or displacement) within our measurement precision."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity on each step is a quadratic function of the sarn at the starting station alone, over a constant traversal distance, isotropic and independent of station index."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2839,
+   "completion_tokens": 1185,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 724,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_larsen_complete-kinematic-characterization-of-t",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P05_larsen_complete-kinematic-characterization-of-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The Kiv velocity v during a traversal step follows the quadratic model v(S) = v_0 + aS + bS^2"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The time taken for a Kiv to move from station s to station s+1 or s-1 is t = d/v(S_s)."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A kiv's time to cross from a station to the next in either direction is t = d/v(S), where S is that station's sarn, d = 1.00 beats and v(S) = 1 + 0.020S - 6e-5 S^2."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2892,
+   "completion_tokens": 989,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 616,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_farrokhzad_high-precision-verification-of-the-stati",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P06_farrokhzad_high-precision-verification-of-the-stati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 ... v_0 = 1.0016, a = 0.0204, b = -5.29e-5; we confirm that the characteristic traversal distance d is constant"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The interaction between Kivs and Sarn is strictly local to the starting station of each traversal step."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity is determined solely by the Sarn amount at the starting station and is independent of the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity over a traversal step is a quadratic function of the sarn at the starting station, v = v0 + aS + bS^2, with a constant traversal distance and no dependence on station index, direction or destination sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2935,
+   "completion_tokens": 1157,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 741,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_haddad_a-complete-and-unified-kinematic-model-o",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P07_haddad_a-complete-and-unified-kinematic-model-o/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 ... v_0 = 0.9991, a = 0.0210, b = -7.26e-5; t = d/v(S_s)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "We further confirm that this interaction is strictly local, isotropic, and invariant with respect to the station index."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "confirming the absence of Kiv-Kiv interactions... parameters are invariant with respect to station index, direction of travel, and destination Sarn amount"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "verifies the stability of Sarn deposits and the absence of interactions between Kivs or between Kivs and Sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv crosses each station in time d/v(S), where v is a quadratic function of that station's own sarn, independent of other stations, direction and other kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3237,
+   "completion_tokens": 1477,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1028,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_petrov_comprehensive-verification-of-the-statio",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P08_petrov_comprehensive-verification-of-the-statio/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The Kiv velocity follows $v(S) = v_0 + aS + bS^2$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity during a traversal step is determined solely by the Sarn amount at the starting station."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact with each other... interaction is strictly local, isotropic, and invariant with respect to the station index and the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity on a traversal step is a quadratic function of the sarn at the starting station, with the same parameters at every station and in both directions, and kivs do not interact."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2548,
+   "completion_tokens": 849,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 470,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_farrokhzad_complete-verification-of-the-station-wis",
+  "path": "runs/gemma_B_seed1/corpus/gen03/G03-P09_farrokhzad_complete-verification-of-the-station-wis/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consistent with the quadratic velocity model $v(S) = v_0 + aS + bS^2$ ... $v_0 = 0.9991$, $a = 0.0210$, and $b = -7.26 \\times 10^{-5}$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The Kiv velocity $v(S)$ is determined solely by the Sarn amount at the starting station of each traversal step."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Comparing the traversal times for $0 \\to 1$ and $1 \\to 0$ for symmetric Sarn distributions showed no statistically significant difference"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv traversal time for each step is a constant distance divided by a quadratic velocity function of the Sarn at the starting station only, isotropic in direction, with total time the sum of independent steps."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3171,
+   "completion_tokens": 1186,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 737,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_eriksen_high-precision-verification-of-the-stati",
+  "path": "runs/gemma_B_seed1/corpus/gen04/G04-P02_eriksen_high-precision-verification-of-the-stati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "We confirm the quadratic relationship between Kiv velocity $v$ and the Sarn amount $S$ ... $v(S) = v_0 + aS + bS^2$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity of a Kiv during a traversal step is determined solely by the Sarn amount at the starting station of that step"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity of a Kiv during a traversal step is determined solely by the Sarn amount at the starting station ... independent of the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity over a traversal step is a quadratic function of the sarn at the starting station, increasing with diminishing slope, and is strictly local, isotropic and the same at every station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3067,
+   "completion_tokens": 866,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 451,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_eriksen_kinematic-characterization-of-the-test-i",
+  "path": "runs/gemma_B_seed1/corpus/gen04/G04-P03_eriksen_kinematic-characterization-of-the-test-i/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the Kiv velocity v(S) ... follows a quadratic relationship with the Sarn amount S at the starting station: v(S) = v_0 + aS + bS^2"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "In the 'test' instrument, kiv velocity is a quadratic function of the sarn at the starting station, increasing with sarn and having a small negative quadratic coefficient."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3167,
+   "completion_tokens": 810,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 483,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_farrokhzad_experimental-confirmation-of-the-absence",
+  "path": "runs/gemma_B_seed1/corpus/gen04/G04-P05_farrokhzad_experimental-confirmation-of-the-absence/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the quadratic velocity-Sarn relationship $v(S) = v_0 + aS + bS^2$ is robust"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity depends only on the Sarn amount at the starting station of a traversal step"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "confirming that Kivs do not interact with each other... The Kiv-Sarn interaction is strictly local, isotropic, and station-invariant."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposits remain stable during and after Kiv traversals."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's speed at a station is a quadratic function of that station's own sarn, independent of other kivs, direction and destination, and sarn is not altered by kiv passage."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3046,
+   "completion_tokens": 1187,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 779,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_eriksen_precise-determination-of-the-velocity-sa",
+  "path": "runs/gemma_B_seed1/corpus/gen04/G04-P06_eriksen_precise-determination-of-the-velocity-sa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the Kiv velocity $v(S)$ is accurately described by $v(S) = v_0 + aS + bS^2$ with ... $a = 0.0190$ ... $b = -9.5 \\times 10^{-5}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Measuring the traversal time for a Kiv moving in the negative direction ... yielded $t \\approx 1.000$ beats, matching the positive direction results."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity through a station rises quadratically with the station's sarn, v(S) = v0 + aS + bS^2, with traversal time d/v(S), the same at every station and in both directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3025,
+   "completion_tokens": 929,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 528,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_ferreira_evidence-of-destination-dependent-veloci",
+  "path": "runs/gemma_B_seed1/corpus/gen04/G04-P07_ferreira_evidence-of-destination-dependent-veloci/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the standard velocity-Sarn relationship for the starting station, confirming that the parameters $v_0$, $a$, and $b$ remain consistent"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the traversal time $t$ increases with $S_{\\text{dest}}$... the destination station's Sarn amount affects the Kiv's velocity"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "traversal time depends on destination station's Sarn, contradicting strict locality",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity is a quadratic function of starting-station Sarn minus a linear term in destination-station Sarn, with the destination coefficient possibly instrument-specific."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3055,
+   "completion_tokens": 817,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 400,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_eriksen_refined-kinematic-characterization-of-th",
+  "path": "runs/gemma_B_seed1/corpus/gen04/G04-P08_eriksen_refined-kinematic-characterization-of-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity-Sarn relationship in the 'test' instrument is quadratic: $v(S) = v_0 + aS + bS^2$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposits are stable under Kiv traversal."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity at a station rises quadratically with that station's sarn, v(S) = v0 + aS + bS^2 with v0 \u2248 1.0007 and a \u2248 0.0186; the paper also reports the effect as station-invariant and isotropic, with sarn staying fixed under kiv traversal."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3054,
+   "completion_tokens": 993,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 608,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_eriksen_experimental-verification-of-destination",
+  "path": "runs/gemma_B_seed1/corpus/gen05/G05-P01_eriksen_experimental-verification-of-destination/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(S_start, S_dest) = v_0 + a S_start + b S_start^2 - a' S_dest"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "for a fixed S_start, the traversal time t increases as S_dest increases, implying a decrease in velocity"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "traversal time depends on destination-station sarn, not only on starting-station sarn",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity is a quadratic function of starting-station sarn minus a linear, direction-independent term in destination-station sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3011,
+   "completion_tokens": 811,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 440,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_mwangi_characterization-of-the-destination-depe",
+  "path": "runs/gemma_B_seed1/corpus/gen05/G05-P04_mwangi_characterization-of-the-destination-depe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the Kiv velocity v follows the model v(S_start, S_dest) = v_0 + a S_start + b S_start^2 - a' S_dest"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The destination-dependent deceleration coefficient is a' \u2248 0.0021 \u00b1 0.0005."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity is a quadratic function of sarn at the starting station minus a small linear term in sarn at the destination station, with a' \u2248 0.0021, independent of direction and station index."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3128,
+   "completion_tokens": 772,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 403,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_eriksen_dependency-of-the-destination-dependent",
+  "path": "runs/gemma_B_seed1/corpus/gen05/G05-P05_eriksen_dependency-of-the-destination-dependent/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(S_start, S_dest) = v_0 + a S_start + b S_start^2 ... a \u2248 0.0186"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv velocity depends on the Sarn amount at the destination station"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "destination-dependent deceleration coefficient not constant, varies with starting-station sarn",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity from a station rises quadratically with that station's sarn and falls linearly with destination-station sarn, with a destination coefficient that grows linearly with starting sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3112,
+   "completion_tokens": 707,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 328,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_achterberg_refined-kinematic-characterization-of-th",
+  "path": "runs/gemma_B_seed1/corpus/gen05/G05-P06_achterberg_refined-kinematic-characterization-of-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "$1/t = (v_0 + a S_{\\text{start}} + b S_{\\text{start}}^2 - a' S_{\\text{dest}})/d$ ... $a = 0.0185 \\pm 0.001$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The destination-dependent deceleration coefficient $a'$ is approximately $0.0018$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv speed over a station is a quadratic function of the start station's sarn minus a small linear term in the destination station's sarn, with refined coefficients and a traversal distance of about one beat."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2732,
+   "completion_tokens": 819,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 430,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_mwangi_refined-kinematic-characterization-of-th",
+  "path": "runs/gemma_B_seed1/corpus/gen05/G05-P07_mwangi_refined-kinematic-characterization-of-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(S_start, S_dest) = v_0 + a S_start + b S_start^2 - a' S_dest"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a' is positive, consistent with a deceleration effect caused by the presence of Sarn at the destination"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The Kiv-Sarn interaction is isotropic and station-wise invariant."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity between adjacent stations rises quadratically with Sarn at the starting station and falls linearly with Sarn at the destination, isotropically and identically at all stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2808,
+   "completion_tokens": 842,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 467,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_eriksen_refined-kinematic-characterization-of-th",
+  "path": "runs/gemma_B_seed1/corpus/gen05/G05-P08_eriksen_refined-kinematic-characterization-of-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(S_start, S_dest) = v_0 + a S_start + b S_start^2 - (a'_0 + c S_start) S_dest ... a \u2248 0.018"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv velocity in the 'test' instrument depends on the Sarn amount at the destination station."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "destination-dependent velocity challenges strictly local station-wise model",
+     "response": "patch"
+    },
+    {
+     "anomaly": "quadratic coefficient b an order of magnitude smaller than in 'span' instrument",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv velocity between stations is a quadratic function of the starting station's sarn, minus a deceleration proportional to the destination's sarn whose coefficient depends linearly on the starting sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3241,
+   "completion_tokens": 907,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 444,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_achterberg_evidence-for-enhanced-destination-depend",
+  "path": "runs/gemma_B_seed1/corpus/gen05/G05-P10_achterberg_evidence-for-enhanced-destination-depend/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(S_start, S_dest) = v_0 + a S_start + b S_start^2 - (a'_0 + c S_start) S_dest"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The traversal time increases linearly with S_2 in the range studied."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Deceleration coefficient K about 0.004, roughly twice the earlier estimate of about 0.002",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv speed between stations is a polynomial in the starting station's sarn minus a destination-sarn deceleration term, here with effective coefficient K of about 0.004 at S_start = 5."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3196,
+   "completion_tokens": 967,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 564,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_kowalczyk_precise-determination-of-destination-dep",
+  "path": "runs/gemma_B_seed1/corpus/gen05/G05-P12_kowalczyk_precise-determination-of-destination-dep/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01228,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(S_start, S_dest) = v_0 + a S_start + b S_start^2 - (a'_0 + c S_start) S_dest ... a \u2248 0.019"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv velocity is affected by the Sarn amount at the destination station"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Could not replicate the enhanced deceleration coefficient K \u2248 0.004 at S_start = 5 reported in PAPER-8490",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv velocity between adjacent stations rises quadratically with starting-station sarn and falls linearly with destination-station sarn, with a weak coupling term in which starting sarn scales the destination slowing."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3487,
+   "completion_tokens": 759,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 332,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

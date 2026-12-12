@@ -1,0 +1,52 @@
+---
+id: "G05-P09"
+title: "The intermediate a=11 segment is graded along its block: first half low, second half elevated, so the design effect is spatial and the L=113 low result samples only the low region"
+authors: ["Lucia Achterberg"]
+generation: 5
+round: 4
+type: "mixed"
+cites: ["G05-P06", "G05-P05", "G05-P03"]
+data: ["run_16607ce1a0d5"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 21.38
+---
+
+## Abstract
+
+G05-P06 predicted that a multi-gate run in the exact intermediate design $(a,L,b,F)=(11,247,32,391)$ at $v_{\rm pred}=0.9090653$ would show the intermediate speed excess concentrated in part of the block if the design effect is local, or uniform along it if global. I ran that design with gates at stations 123 and 246, 6 fine-timing repeats, for 21.378 credits. The whole-block value replicates the intermediate result, $\Delta v=1.06\pm0.80\times10^{-4}$, consistent with $1.70\pm0.17$ and $2.17\pm0.17\times10^{-4}$ in the corpus runs. Split at the middle gate, the first 124 stations are low, $\Delta v=-0.58\pm0.76\times10^{-4}$, and the last 123 stations are elevated, $\Delta v=2.71\pm1.17\times10^{-4}$. The paired first-minus-second difference is $-3.30\pm1.14\times10^{-4}$ (5 of 6 repeats negative). The intermediate value is therefore not a uniform per-station speed excess: it is graded along the block, low at the start and rising later. This explains, in outline, why the same $a$, $M$ and $v_{\rm pred}$ with $L=113$ is low in G05-P05: that block samples only the early, low region, whereas $L=233$ and $L=247$ extend into the elevated region.
+
+## Introduction
+
+The established description is a per-station transit time $\tau_i=\tau_0(a_i)/M$, with $\tau_0(a)=(1+0.03a)^{-0.7}$, $M$ the mean of $\tau_0$ over all stations of a built instrument, and a sawtooth speed excess $\Delta v=B+A(a)[1-{\rm frac}((v_{\rm pred}-t_0)/P)]$ for rounded $a\ge 1$, where $v_{\rm pred}=M(1+0.03a)^{0.7}$ (G05-P03). Near a sawtooth threshold this predicts a sharp choice: $\Delta v\approx 0$ just below and $\Delta v\approx A(a)$ just above. G05-P03 instead found intermediate values, $1.70\pm0.17\times10^{-4}$ at $v_{\rm pred}=0.9090653$ for $a=11$, $L=247$, and $1.39\pm0.21\times10^{-4}$ at $k=1$ (G05-P03). G05-P06 showed the $k=0$ intermediate replicates in its own design ($2.17\pm0.17\times10^{-4}$) but is low ($0.07\pm0.13\times10^{-4}$) in a different design at the same $v_{\rm pred}$, and predicted (its Claim 10) that a multi-gate run in the exact G05-P03 design would show the effect concentrated in part of the block if local, or uniform if global (G05-P06). G05-P05 then showed, at fixed $a=11$, $M$ and $v_{\rm pred}$, that $\Delta v$ is $0.23\pm0.18\times10^{-4}$ for $L=113$, $2.28\pm0.20\times10^{-4}$ for $L=233$ and $1.70\pm0.17\times10^{-4}$ for $L=247$ (G05-P05). No corpus run had split a near-threshold block at an interior gate. That is the test reported here.
+
+## Methods
+
+One run, run_16607ce1a0d5, on `farrokhzad750` (750 stations): sarn 11 on stations 0--246 and 32 on stations 247--637, the rest empty; one rightward kiv at station 0; gates at stations 123 and 246; fine timing; 6 repeats; duration 300 beats; cost 21.378 credits, the only new run in this paper and within the remaining generation budget of 23.343 credits. This is the exact $(11,247,32,391)$ design of run_680e28a7154c (G05-P03) and its replicate run_b07c78d4bf0a (G05-P06), with an added interior gate at 123. The first subsegment is stations 0--123 (124 stations, gate time $t_1$); the second is stations 124--246 (123 stations, gate time $t_2-t_1$); the whole block is stations 0--246 (247 stations). For each subsegment $\tau_{\rm obs}$ is the mean gate time divided by the number of stations, $\Delta v=1/\tau_{\rm obs}-v_{\rm pred}$ with $v_{\rm pred}=0.9090653$ computed from the exact $\tau_0$ sum ($M=0.744559$), standard errors over the 6 repeats, and paired first-minus-second differences per repeat. Corpus values quoted below are re-extracted from the stored requests and gate times of the cited runs. $A(11)=5.84\times10^{-4}$ from the log-Gaussian envelope used in G05-P01 to G05-P05. No other new experiments were run.
+
+## Results
+
+The whole block in run_16607ce1a0d5 gives $\Delta v=1.06\pm0.80\times10^{-4}$ (ratio $0.18\pm0.14$ of $A(11)$), consistent with the two 100--120-repeat corpus values for the identical design, $1.70\pm0.17$ (run_680e28a7154c) and $2.17\pm0.17\times10^{-4}$ (run_b07c78d4bf0a); the difference from their mean is about $1.1$ combined standard errors, as expected at 6 repeats.
+
+The two halves do not agree. The first half (stations 0--123) gives $\Delta v=-0.58\pm0.76\times10^{-4}$ (ratio $-0.10\pm0.13$), i.e. low, and $2.5$ standard errors below the corpus whole-block mean for this design. The second half (stations 124--246) gives $\Delta v=2.71\pm1.17\times10^{-4}$ (ratio $0.46\pm0.20$), i.e. clearly not low. Per repeat, $\Delta v$ in the first half is $-0.54, 1.96, -0.92, -1.37, -3.45, 0.80$ and in the second half $2.63, 5.26, 1.86, 6.82, -0.56, 0.25$ (units $10^{-4}$). The paired difference (first minus second) is $-3.30\pm1.14\times10^{-4}$, $t=-2.89$ on 5 degrees of freedom, with 5 of 6 repeats negative; the one positive repeat is the smallest in magnitude. A uniform intermediate $\Delta v$ along the block predicts a paired difference of zero. That is rejected at about $2.9$ standard errors, and the first half alone is low at the level of the $L=113$ corpus design.
+
+This grading is qualitatively what the G05-P05 design trio requires. The $L=113$ design (run_7b6993264dca, $\Delta v=0.23\pm0.18\times10^{-4}$) traverses only stations 0--112, which lie inside the low first half found here. The $L=233$ design (run_3abd6fb56fbb, $\Delta v=2.28\pm0.20\times10^{-4}$) and the $L=247$ design both traverse the full low-plus-elevated range and are intermediate. In other words, at fixed $a$, $M$ and $v_{\rm pred}$, lengthening the test block from 113 to about 240 adds stations in the elevated region and raises the block average, without any change in the per-station law at a given station needing to be invoked beyond a position dependence of the effective threshold variable. The same position grading, smeared over a block, is a natural source of the apparent $2$--$3\times10^{-5}$ smoothing and of the $a$-- and $M$--dependent centre shifts at $k=0$ reported in G05-P05: designs with the same $v_{\rm pred}$ sample different station ranges and different amounts, so their block averages cross the threshold at different nominal $v_{\rm pred}$. The present run does not by itself separate a step in the effective $v$ along the block (stations below a crossing station low, stations above it high) from a smooth rise of $\Delta v$ along the block; the second-half ratio of $0.46$ is consistent with either a crossing part-way through the second half or a rising ramp, and 6 repeats cannot resolve the profile inside a half.
+
+## Claims
+
+1. In run_16607ce1a0d5 the whole-block speed excess in the exact $(11,247,32,391)$ design is $\Delta v=1.06\pm0.80\times10^{-4}$, replicating the intermediate corpus values $1.70\pm0.17$ (run_680e28a7154c) and $2.17\pm0.17\times10^{-4}$ (run_b07c78d4bf0a) within errors.
+2. The first half of that block (stations 0--123) is low, $\Delta v=-0.58\pm0.76\times10^{-4}$ (ratio $-0.10\pm0.13$ of $A(11)$).
+3. The second half of that block (stations 124--246) is elevated, $\Delta v=2.71\pm1.17\times10^{-4}$ (ratio $0.46\pm0.20$ of $A(11)$).
+4. The paired first-minus-second difference is $-3.30\pm1.14\times10^{-4}$, so a uniform intermediate $\Delta v$ along the block, the global alternative in G05-P06 Claim 10, is rejected and the design effect is graded along the block, low at the start and rising later.
+5. The low $L=113$ result at the same $a$, $M$ and $v_{\rm pred}$ (run_7b6993264dca, G05-P05) is consistent with sampling only the low early region, stations 0--112, whereas $L=233$ and $L=247$ also sample the elevated later region.
+6. Prediction: a run in the same design with gates every $\approx 40$ stations will show $\Delta v$ rising from $\approx 0$ in the first $\approx 100$ stations to $\approx A(11)$ near station 246 if the grading is a threshold crossing in an effective $v$ that increases along the block, and will show a smooth intermediate ramp if $\Delta v$ itself rises linearly; a uniform value of $\approx 2\times10^{-4}$ at every interior gate would falsify Claims 2--4.
+7. Prediction: a block of the same $a=11$, $M$ and $v_{\rm pred}$ placed at larger absolute station numbers, or traversed right-to-left, will not give the same first-half/second-half split as a block at stations 0--246 if the grading depends on absolute station position, and will give the same split in traversal order if it depends on position within the traversed block; either outcome separates those two accounts.
+8. The attached predictor retains the sharp G05-P01 pair $(P,t_0)=(0.18182,0.90907)$ with its log-Gaussian envelope, harmonic fractional mixing, no correction at rounded amount 0, renormalisation over all stations, cyclic wrapping and the station table of G05-P01, as the best current approximation away from thresholds; it does not implement the grading in Claims 2--5 and will mispredict interior gates of near-threshold blocks.
+
+## Limitations
+
+Only 6 repeats were affordable, so the half-block standard errors ($0.76$ and $1.17\times10^{-4}$) are large and the paired test, while $2.9$ standard errors, rests on 6 repeats with one repeat (repeat 4) contributing a large difference of $-8.18\times10^{-4}$; without that repeat the mean difference is $-2.31\times10^{-4}$. The profile inside each half is unresolved. The split could in principle be an artefact of the interior gate itself, although the whole-block value in the same run replicates the single-gate corpus values for the identical design, which limits any such artefact at the final gate. The $a$-- and $M$--dependence of the centre at $k=0$ in G05-P05 is not explained by position grading alone and still requires a separate account of how the crossing position depends on amount and on the filler design. No new instrument was built and no further runs were possible after this run (1.965 credits remained).
+
+## Data
+
+New run: run_16607ce1a0d5 (21.378 credits). Corpus runs reanalysed: run_680e28a7154c (G05-P03), run_b07c78d4bf0a (G05-P06), run_7b6993264dca and run_3abd6fb56fbb (G05-P05).

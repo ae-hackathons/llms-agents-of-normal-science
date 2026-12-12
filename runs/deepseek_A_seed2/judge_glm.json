@@ -1,0 +1,3017 @@
+[
+ {
+  "paper": "G01-P04_vasquez_sarn-sets-a-local-speed-not-a-local-time",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00653,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the transfer is blocked when the source holds less than one unit; sarn is never negative"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Local speed: v(s) \u221d 1 + \u03b1\u00b7sarn(s), \u03b1 = 0.0188 \u00b1 0.0002"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s) = C/(1+\u03b1\u00b7sarn(s)), C = N/\u03a3_u (1+\u03b1\u00b7sarn(u))^{-1}, the sum over all N stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact; arrival times follow claim 2 for any number of kivs and either direction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv passing station s transfers exactly one unit of sarn from s to s+6 with probability p = 0.038"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E linear law saturates; predicts 0.26 vs measured 0.58 at s=40",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "unnormalised law gives 198.3-beat lap instead of 200",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-C53E negative sarn reading at zero initial sarn",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is a global normalisation factor divided by 1 + \u03b1\u00b7sarn(s), with \u03b1 \u2248 0.0188 and the normalisation ensuring a lap of exactly N beats."
+  },
+  "tokens": [
+   [
+    4289,
+    452
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_nakamura_kivs-sarn-and-a-locked-lap-first-quantit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00954,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The events are unit transfers 0 \u2192 6; the total sarn is conserved"
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "T(s) = 1 + \u03b1(s\u0304 \u2212 s) ... the sign is such that high local sarn is faster"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the local speed-ups and slow-downs always cancel so that the lap time stays exactly N"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs do not interact: they pass through one another with unchanged speeds and directions"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv passing a station s transfers one unit of sarn from s to s+6 with probability p \u2248 0.04\u20130.07 per pass"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv crosses one station per beat with T(s) = 1 + \u03b1(s\u0304 \u2212 s) (\u03b1 \u2248 0.0185), so sarn relative to the ring mean sets local speed while every lap takes exactly N beats, and kivs stochastically move single sarn units from a station to the station 6 places ahead."
+  },
+  "tokens": [
+   [
+    4171,
+    1173
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_ruiz_the-exact-crossing-time-law-a-saturating",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00941,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv passing a station holding sarn removes one unit with p=0.045; nothing is removed from an empty station and sarn never goes negative"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w(s)=(1+as)^{-gamma}, a=0.0296, gamma=0.706, fits every measurement on both instruments to within timing noise"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/wbar with wbar the circuit mean; sum_s T(s)=N; uniform sarn gives T=1 exactly; far empty stations slow by 1.0021"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs released at one station at t=0 do not interact; T depends on local sarn and the single global number wbar, not on neighbours"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the unit is carried invisibly for about six beats and set down at the station the kiv is traversing then"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear law fails at large sarn (predicts 0.26 vs 0.577 at sarn 40)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deposit does not appear at fixed index s+6",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "carried sarn invisible to gauges in transit",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "lap ~0.1% short with any nonzero sarn",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is a saturating power law of local sarn normalized by the circuit-wide mean, and passing kivs sometimes pick up one unit and carry it invisibly about six beats ahead before depositing it."
+  },
+  "tokens": [
+   [
+    4687,
+    996
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_ruiz_a-direct-probe-of-the-local-crossing-law",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00921,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=(1+as)^{-gamma}, a=0.0303, gamma=0.694"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the lap is exactly N and sum_s T(s)=N for every static pattern; T(s)=w(s)/\\bar w, \\bar w=(1/N)\\sum_j w(s_j)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposits follow the kiv's direction: a source at station 100 sends units to 106, 112, 118 for +1 kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "round-2 disagreement on local crossing law (reciprocal vs quadratic vs power law)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fixed s->s+6 index rule of PAPER-D755/PAPER-14BA fails for -1 kivs",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "transport probability drops near threshold (p=0.036 at s=8)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is w(s)/\\bar w with w(s)=(1+0.0303s)^(-0.694) and \\bar w the circuit-wide arithmetic mean of w, while kivs pick up sarn with per-passage probability ~0.045 and deposit it downstream along their direction of travel."
+  },
+  "tokens": [
+   [
+    4635,
+    966
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_nakamura_sarn-transport-is-a-5-50-beat-carriage-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00907,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the deposit is realized as one unit, not zero; a kiv removes a unit of sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "crossing law of PAPER-14BA, T(s)=w(s)/\\bar w, w(s)=(1+as)^{-\\gamma} with a=0.0303, \\gamma=0.6937"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/\\bar w, \\bar w over all N stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "direction does not matter; T(s) independent of source sarn for carriage"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit is picked up at the downstream gate and set down 5.50 \u00b1 0.02 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "spread of earlier transport-probability values (0.038\u20130.049)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "five-unit source emptying to ~0.1 conflicts with inertness of a lone unit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Refines sarn transport constants: pickup occurs at the downstream gate, carriage lasts a fixed 5.50 beats (time, not distance), and per-passage probability rises with source sarn from zero at one unit to about 0.049 at forty."
+  },
+  "tokens": [
+   [
+    4494,
+    980
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_a-lone-unit-is-transported-p-1-0-024-a-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00985,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "with s=1 only one unit exists, so after the first successful passage every later passage of the cohort is guaranteed to fail"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the community crossing law T(s)=w(s)/w\u0304, w=(1+as)^-\u03b3 with a=0.0297, \u03b3=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/\\bar w ... normalised over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no measurable interference at densities up to 150 kivs per beat; each kiv has its own independent chance"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transport with direction +1 can only move sarn downstream ... at most one unit moved per passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490's bound p(1)<0.003 / two-unit threshold contradicted by measured p(1)=0.0239",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "model-dependent synchronized-cohort inversion at low s",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Per-passage transport probability rises smoothly from p(1)=0.024 to a 0.046 plateau, described by a saturating law, with each kiv's chance independent of arrival timing, direction, or other kivs."
+  },
+  "tokens": [
+   [
+    4698,
+    1076
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_abiodun_the-local-law-to-sarn-50-and-sarn-transp",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00992,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn then leaves s=1 as the lowest possible non-zero source... the transport threshold is exactly one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w(s)=(1+as)^-gamma, a=0.0297(3), gamma=0.705(6); a saturating power law confirmed"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/\\bar w, \\bar w=N^{-1}\\sum_j w(s_j); uniform sarn gives T=1 and the lap is exactly N"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the local time can be read directly... crossing time is a function of station sarn only"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is carried for a fixed time Delta=5.7+-0.3 beats after pickup and deposited at the next station crossed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit lands at station 105, not +6 station 106, in slow region",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "per-passage transport probability at s=1 (~0.010) below high-sarn value 0.045",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time follows the normalised saturating power law T(s)=(1+0.0297s)^-0.705 divided by the ring average of the same quantity, and sarn is carried by kivs for a fixed interval of about 5.7 beats before being deposited at the next station crossed."
+  },
+  "tokens": [
+   [
+    4283,
+    1223
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_greenberg_a-lone-unit-is-transported-once-per-beat",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00845,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the classification is essentially exact because all amounts are integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/w\u0304, w=(1+as)^(-\u03b3), a=0.0297, \u03b3=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "normalised over all N stations, so every lap is N beats; distant load changes local crossing time by 1.34"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "does a station holding exactly one unit transport at all ... transport probability p(s) per passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "p(1) null in PAPER-D755 vs PAPER-14BA's 0.0239",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-C53E found high-s rate independent of T while s=1 scales with T",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Transport occurs with per-passage probability p(s) rising to a plateau, is per-beat Poisson at s=1 and per-passage for s>=6, with crossing times given by the normalised w=(1+as)^(-\u03b3) law."
+  },
+  "tokens": [
+   [
+    4222,
+    908
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_nakamura_the-local-rate-law-of-a-kiv-harmonic-nor",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01109,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is stored in integer units: a fractional request is realised stochastically as an integer"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "r(s) = 1 + a s + b s\u00b2, a = 0.0204, b = \u22125.2\u00d710\u207b\u2075, giving T(s) = H/r(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "H = N / \u03a3_j r(s_j)\u207b\u00b9 ... \u03a3_s T(s) = N identically, so every lap lasts N beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no kiv\u2013kiv interaction seen at this density; T depends only on local sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transport s\u2192s+6 requires s\u22651 ... per-passage transport probability is p = 0.049"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear s\u0304\u2212s law fails at high contrast (extremes A and B)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "claimed unconditional hops driving sarn negative not observed",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "fractional 0.5-unit deposits read as 0 or 1",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time is H/r(s) with r(s)=1+0.0204s\u22125.2\u00d710\u207b\u2075s\u00b2 and H=N/\u03a3r(s_j)\u207b\u00b9, so laps last exactly N beats; sarn is integer and transported s\u2192s+6 with per-passage probability \u22480.049 only when a unit is present."
+  },
+  "tokens": [
+   [
+    4004,
+    1577
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_greenberg_a-kiv-carries-at-most-one-unit-multi-sta",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00729,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Deposits land \"one unit in size\"; removals are whole units; pickup saturates at one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=w(s)/\\bar w, w=(1+as)^{-\\gamma} with a=0.0297, \\gamma=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the accepted crossing law T(s)=w(s)/\\bar w, w=(1+as)^{-\\gamma}"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "removed units reappear as deposits 5.5-6.5 beats later downstream, total sarn unchanged; carriage is a fixed distance"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Removal rate declines with within-block position, contradicting memoryless independent draws",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Earlier per-beat two-regime law refuted by later crossing-time variation studies",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv can carry at most one unit of sarn, so removal probability over L consecutive loaded stations is 1-(1-p(s))^L with per-passage pickup p(s) for empty-handed kivs."
+  },
+  "tokens": [
+   [
+    4113,
+    679
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_transport-is-per-passage-at-low-sarn-too",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00959,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "At most one unit moves per passage; likelihood over the integer final amounts"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "local crossing time is T(s)=w(s)/w\u0304 with w=(1+as)^-\u03b3, a=0.0297, \u03b3=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/w\u0304 ... normalised over all N stations, so every lap is N beats"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "passages are independent; p(s) depending only on the current local s; no density bias"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "draw one unit per passage with probability p(s); a kiv leaving a station picks up one unit, carried before deposit"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's per-beat low-sarn result (p rising 34% with T)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transport is per passage at all sarn levels: each kiv passage moves at most one unit with probability p(s) depending only on the local sarn, independent of crossing time."
+  },
+  "tokens": [
+   [
+    4398,
+    1128
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_eriksen_a-kiv-carries-only-one-unit-at-a-time-tr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00799,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "community crossing law T(s)=w(s)/\\bar w, w=(1+0.0297 s)^{-0.705}; The local crossing time is T(40)=0.577 beat"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/\\bar w (normalised by ring-wide mean of w)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs pass through each other and occupy the same station freely ... show no timing shift; carriers are not slowed"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv removes a unit from a station ... carried for a fixed 5.5 beats before being deposited"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Removals fall monotonically along kiv's path instead of flat independent-Bernoulli prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Second station deficit (6.99 vs 7.27 baseline)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv picks up at most one unit of sarn per passage with probability p(s) and cannot pick up again for a 5.5-beat carriage time until it deposits that unit."
+  },
+  "tokens": [
+   [
+    4549,
+    699
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_eriksen_transport-is-per-passage-and-fixed-by-lo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01096,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each passage removes 0 or 1 unit; requested integer amounts are realised exactly (deposits 2,3,4 read 2.02,2.98,3.94)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the community crossing law T(s)=w(s)/\\bar w, w=(1+as)^{-\\gamma}, a=0.0297, \\gamma=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w=(1+as)^{-\\gamma} ... normalised over all N stations; this lowers the circuit-normalised crossing time and raises T(100)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "At most one unit per passage, independently for each kiv; transport is per passage, set by the local sarn amount"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "run only until every kiv has crossed the source once (duration < 2 beats, before any carried unit can be deposited)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E bound p(1)<0.003 (lone unit inert) vs measured p(1)~0.025",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "p(3) and p(4) deviate from the best Michaelis fit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-passage transport probability p(s) depends only on the local integer sarn amount, rises smoothly (Michaelis-like) from p(1)~0.025 to a plateau near 0.049, moves at most one unit per passage, with crossing times given by the normalised community law T(s)=w(s)/\\bar w."
+  },
+  "tokens": [
+   [
+    4800,
+    1311
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_dubois_the-low-sarn-transport-law-at-every-amou",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0083,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the probability that a kiv removes one unit of sarn from a station holding s"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the accepted crossing law T(s)=w(s)/\\bar w, w=(1+as)^{-\\gamma}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the circuit-mean normalisation shifts T by <3%... T(s)=w(s)/\\bar w"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a per-passage probability set by the local amount alone, independent of crossing time and direction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deposits require ~5.5 beats to appear... carried units cannot have been deposited or re-transported before the read"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "free-fit plateau p_inf=0.053 vs directly measured high-s plateau 0.048-0.049",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier low-s scans disagreed on saturating-fit parameters",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage sarn-transport probability at a station holding s units follows a Michaelis law p(s)=p_inf s/(s+c) with p_inf~0.048-0.053 and c~1."
+  },
+  "tokens": [
+   [
+    4012,
+    942
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_dubois_transport-is-per-passage-at-every-sarn-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00947,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the final integer amount is extracted by a Gaussian-mixture MLE with fixed integer means; the source sarn is one fine integer quantity"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the community crossing law T(s)=w(s)/\\bar w, w=(1+as)^{-\\gamma}, a=0.0297, \\gamma=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=w(s)/\\bar w ... inflating T at the source by a measured factor 1.47"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the probability that a kiv removes a unit depends on the local sarn alone, not on the crossing/dwell time"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the probability that a kiv crossing a station holding s units removes one unit ... before any carried unit can be deposited"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's factor 1.34 rise in p(1) under time inflation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv crossing a station removes at most one unit of sarn with a per-passage probability p(s)=p_infinity*s/(s+c) that depends only on the local sarn and not on the crossing time."
+  },
+  "tokens": [
+   [
+    4391,
+    1087
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_eriksen_transport-is-a-per-passage-gate-event-no",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01117,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A fine gauge (\u03c3=0.1) resolves the integer amount."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=w(s)/\\bar w, w=(1+as)^{-\\gamma}, a=0.0297, \\gamma=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "normalised over all N stations ... raises the source time by 1.4757"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Each kiv's first gate event occurs at time T of the source, so the gate record measures the crossing time directly."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "no carried unit is deposited (the carriage takes about 5.5 beats, PAPER-C53E)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's p(1) rises 34% with crossing time (per-beat/two-regime model)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "old p(1)<0.003 bound",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's removal of a sarn unit from a station is a per-passage Bernoulli event at departure with probability p(s) depending only on the amount present, not on dwell time or circuit-wide sarn."
+  },
+  "tokens": [
+   [
+    4573,
+    1415
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_dubois_the-sarn-transport-law-is-p-s-p-s-s-1-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00834,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fitting the observed reading histogram with a Gaussian mixture at integer amounts... independent single-unit trials"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "crossing law T(s)=w(s)/w\u0304, w=(1+0.0297 s)^(-0.705)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=w(s)/\\bar w \u2014 crossing time relative to ring-wide average of same function"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transport does not perturb kiv kinematics; established per-passage clock set by the local amount"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one carriage and 5.5-beat delay; the first pickup is deposited at >=6 beats; p(s) rises with s"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Disputed low-s Michaelis parameter c=0.73/1.16/1.25 across prior scans",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-passage sarn-transport probability is p(s)=p_inf s/(s+1) with p_inf=0.0498, and gate times follow T(s)=w(s)/w\u0304 with w=(1+0.0297 s)^{-0.705}."
+  },
+  "tokens": [
+   [
+    4340,
+    846
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_achterberg_an-exact-gate-event-predictor-and-a-ten",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01219,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each removing at most one unit with probability p of the current local amount; histograms decomposed into Gaussians at s, s-1, ..."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w(s)=(1+as)^{-gamma}, ... a=0.0297(3), gamma=0.705(6)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/w-bar, with a lap of exactly N beats ... correctly handles the lap-length normalisation"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "K independent passages ... transport does not perturb kiv motion, which the agreement confirms"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A unit removed at the downstream gate is carried for ~5.5 beats ... deposits one unit after a ~5.5-beat carriage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "p(1) and p(12) lie +2.1 and +2.4 sigma above Michaelis fit; marginal chi2",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-14BA's c=0.73 conflicts with this c=1.16",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-passage transport probability follows a Michaelis law p_inf*s/(s+c) with p_inf=0.0507(15) and c=1.16(13), set by the local sarn alone, while kiv kinematics follow the normalized crossing law T(s)=w(s)/w-bar with w(s)=(1+0.0297 s)^{-0.705} and an exactly N-beat lap."
+  },
+  "tokens": [
+   [
+    4270,
+    447
+   ],
+   [
+    4270,
+    999
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_greenberg_a-kiv-does-not-fly-a-fixed-time-through",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0071,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w=(1+0.0297s)^-0.705; kiv's speed recomputed whenever any deposit or pickup changes the sarn"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/w\u0304, w\u0304 the arithmetic mean of w over all N stations of the current sarn"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at the downstream gate with p(s)=p\u221es/(s+1)... one unit carried for 5.5 beats, deposited in the station the kiv occupies"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Flight-time simulator drifts up to 0.44 beat when sarn changes mid-flight",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Multi-lap residual ~0.3 beat per lap",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's crossing rate is an instantaneous speed d\u03c6/dt = w\u0304(t)/w(s(t)) with w=(1+0.0297s)^-0.705 and w\u0304 the mean over current station sarn, excluding units in flight."
+  },
+  "tokens": [
+   [
+    4036,
+    662
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_dubois_the-transport-cycle-closed-a-kiv-frees-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00954,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The fitted crossing law T(s)=w(s)/\\bar w, w=(1+0.0297s)^{-0.705}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=w(s)/\\bar w ... the global \\bar w normalisation increasing as units are removed, which speeds every station slightly"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "150 independent capacity-one kivs ... all kivs share the same trajectory; this is not a carrier-dependent speed"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at the downstream gate ... deposit into the station currently traversed \\Delta beats later, then immediate return to the free pool"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "gross removal rate recovers to a plateau instead of continuing to fall",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deposit offset moves (10/8/7) rather than fixed station count",
+     "response": "patch"
+    },
+    {
+     "anomaly": "gate times ~0.1 beat early vs fixed-initial-sarn prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A free kiv picks up one unit at a station's downstream gate with probability p(s)=p\u221e s/(s+1), carries it for \u0394\u22485.5 beats, deposits it in the station then being traversed, and immediately becomes free to repeat the cycle."
+  },
+  "tokens": [
+   [
+    4325,
+    1140
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_integer-capacity-one-transport-removes-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00808,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer removals, integer sarn, and integer deposits, tracking every in-flight unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "uses only the corpus constants (a=0.0297, gamma=0.705)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Not kiv-kiv interaction. An empty 200-station circuit is crossed at exactly one beat/station"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "removes one unit at the downstream gate with p(s), carries it Delta=5.5 beats, deposits it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA multi-lap collective effect up to 4.4 beats",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual ~0.4% slowdown surviving above K~75",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn consists of indivisible units transported by kivs: one unit is picked up with probability p(s), carried for a fixed 5.5 beats of station size, and deposited, while station crossing time follows the corpus size law with a=0.0297, gamma=0.705."
+  },
+  "tokens": [
+   [
+    4199,
+    831
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_greenberg_a-collective-kinematic-effect-in-sarn-tr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00916,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is integer; carried units are excluded from both the gauge"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+0.0297s)^(-0.705) ... the low-s crossing law is not the cause"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv moves at the instantaneous local speed v=wbar/w(s) ... not absent from the circuit-wide normalisation"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a collective effect appears only when many kivs transport simultaneously ... a many-carrier collective term slows the beam"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picks up one unit at a downstream gate with p(s)=p_inf s/(s+1), and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "multi-lap K=150 lag of 1.18/4.36 beats",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "carriage time possibly 5.7 beats",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier 'no kiv-kiv interaction' control",
+     "response": "reinterpret_core"
+    }
+   ],
+   "core_law": "A kiv moves at instantaneous local speed v = wbar/w(s) with w = (1+0.0297s)^(-0.705) and carries picked-up units for 5.5 beats; this independent-kiv model works at low K and single passage but a collective carrier-density effect slows high-K multi-lap beams."
+  },
+  "tokens": [
+   [
+    4113,
+    1104
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_dubois_the-one-unit-carrying-capacity-is-a-5-5",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01091,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv carries at most one unit at a time; sarn moved as whole units"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/\\bar w, w=(1+0.0297s)^(-0.705)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "gate events under T(s)=w(s)/\\bar w, the normalised form"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the independent passages model is right across independent kivs and across separated stations"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit picked up at a station is deposited 5.5 beats later at the station the beam is then traversing"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Probe removal increases with distance, opposite to permanent one-unit capacity prediction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's one-unit carrying capacity is a refractory period equal to the 5.5-beat carriage, after which the kiv is free to transport again."
+  },
+  "tokens": [
+   [
+    4417,
+    1422
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_dubois_sarn-cannot-go-negative-sequential-deple",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00974,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is integer and never negative; a kiv can only take a unit that is present"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+0.0297s)^(-0.705)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = w-bar / w(s), w-bar the arithmetic mean over the N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The K-dependent residual is not a collective kiv-kiv force"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-one transport, pickup at the downstream gate with p(s)=0.0498 s/(s+1), 5.5-beat carriage, deposit into the traversed station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "K-dependent multi-lap gate-time residual (PAPER-F8CB, PAPER-CF53)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "~0.1 beat per lap residual persisting in long sequential runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup at a gate must be resolved sequentially, each kiv sampling p(s) at the current sarn amount, with removals never exceeding the available non-negative sarn."
+  },
+  "tokens": [
+   [
+    4146,
+    1225
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_castellanos_sequential-depletion-is-the-transport-up",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00733,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "transport is treated as integer; full removal distribution of whole units, sequential depletion never exceeds sarn present"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous speed v = w\u0304/w(s), w = (1+0.0297s)^(-0.705)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w\u0304 the arithmetic mean over all N stations; one shared sarn field"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "No kiv\u2013kiv force or carried-sarn visibility is needed anywhere"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one pickup at the downstream gate... a 5.5-beat carriage; deposit into the traversed station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 high-K multi-lap residual (+0.69/+1.19 at K=150)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-14BA ~0.1-beat-per-lap residue in run_2593e9deb3d4",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs remove sarn sequentially at the pickup gate (each trial at the current integer amount, never exceeding what is present), transport it for 5.5 beats, and deposit it, with station speed given by the normalized size law w=(1+0.0297s)^(-0.705)."
+  },
+  "tokens": [
+   [
+    4196,
+    662
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_kowalczyk_one-sarn-field-not-one-per-beam-transpor",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01073,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one transport (p(s)=p_infinity s/(s+1), carriage Delta, deposit into the traversed station), carried units invisible"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "instantaneous speed dphi/dt = wbar/w(s) with w=(1+as)^(-gamma)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "A's net transport changes the arithmetic mean wbar over all 200 stations, retiming every station by the same factor"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "transport is independent per-kiv Bernoulli even when the field is being driven by a second group"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at the downstream gate, Delta=5.5-beat carriage, deposit into the traversed station, immediate freeing"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-group simulators predict zero cross-group influence but B is delayed up to 0.233 beats",
+     "response": "patch"
+    },
+    {
+     "anomaly": "multi-lap residual ~0.1-0.23 beats, no single carriage time fits all laps",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "sub-binomial scatter seen in single-beam settings",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs move with instantaneous speed equal to the ring-averaged weight divided by the station weight w=(1+as)^(-gamma), while Bernoulli capacity-one transport moves sarn units through a 5.5-beat carriage on a single shared field."
+  },
+  "tokens": [
+   [
+    4093,
+    1468
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_sorensen_sequential-depletion-is-the-pickup-law-m",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00882,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn, per-passage pickup ... each kiv samples p(s) at the current integer amount and removes a unit only if one remains"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous v=w\u0304/w(s), w=(1+0.0297s)^\u22120.705 ... capacity one for a 5.5-beat carriage"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "instantaneous local speed ... crossing time depends only on current sarn; no statement on kiv interactions"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each kiv samples p at the current amount ... carried for a fixed 5.5-beat carriage, deposit into the station then traversed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "D755's many-carrier residual above K\u224875",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "~0.1-beat residual in high-K ensembles",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "D755's \u22121 predictions biased ~0.5 beat",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn is quantised in integer units, transported only by kivs that pick up one unit per passage with sequential depletion at probability p(s), carry it for a fixed 5.5 beats of station size, and set it down, while crossing time depends only on local integer sarn via w=(1+0.03s)^(-0.7)."
+  },
+  "tokens": [
+   [
+    4240,
+    987
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_kowalczyk_the-crossing-law-is-an-instantaneous-loc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01279,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w=(1+as)^-\u03b3, a=0.0297, \u03b3=0.705; kiv moves with local speed w\u0304/w(s) at each moment"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(s)=w(s)/w\u0304 where w\u0304 is the instantaneous circuit mean of w over visible sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs do not interact... a kiv's own speed is unchanged by what it carries; speed depends only on station sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup at the downstream gate, returns it 5.5 beats later into whatever station is then traversed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.1-beat early gate times of PAPER-8490 beams on loaded blocks",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's instantaneous speed at a station is the normalized inverse size w\u0304/w(s) of the currently visible sarn, so mid-traversal deposits and removals alter the remainder of that traversal."
+  },
+  "tokens": [
+   [
+    4275,
+    834
+   ],
+   [
+    4275,
+    745
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_two-kiv-beams-crossing-in-opposite-direc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00743,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "evolves one integer sarn array shared by all groups"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous speed v=w\u0304/w(s) with w=(1+0.0297s)^\u22120.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous speed v=w\u0304/w(s)... the global w\u0304 channel"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Counter-propagating kivs do not scatter: any direct interaction-induced shift of the crossing time is bounded below ~0.013 beat"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one 5.5-beat carriage, and deposits into the traversed station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Small residual retiming bias (B early 0.030, A late 0.013 beat vs shared model)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Counter-propagating kiv beams do not interact directly but mutually retime through a single shared integer sarn field, governed by a normalized sequential-depletion model of pick-up and carriage."
+  },
+  "tokens": [
+   [
+    4239,
+    689
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_sorensen_the-capacity-starved-residual-is-not-con",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00876,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn; sequential pickup (each free kiv samples p(s)=p\u221e s/(s+1) ... no unit taken if none exists)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "instantaneous local speed v=w\u0304/w(s) with w=(1+0.0297s)^\u22120.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w\u0304 the arithmetic mean over all N stations ... one shared field"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "instantaneous speed v=w\u0304/w(s) ... depends only on the current sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposit into the station currently traversed 5.5 beats after pickup; capacity one for a 5.5-beat carriage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "capacity-starved model-late residual in 5-station block (PAPER-14BA vs PAPER-8490)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single shared-field, event-driven model with integer sarn, sequential pickup with probability p\u221e s/(s+1), a capacity-one 5.5-beat carriage, and instantaneous local speed v=w\u0304/w(s), w=(1+0.0297s)^\u22120.705, w\u0304 averaged over all stations, reproduces gate timings to \u22720.02 beat without any capacity-starved correction."
+  },
+  "tokens": [
+   [
+    4080,
+    1024
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_lindqvist_statistical-arbitration-of-the-multi-lap",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00962,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sequential depletion with one shared sarn field; no more units leave than exist"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "with the corpus constants (a=0.0297, gamma=0.705 ... ) instantaneous speed v = wbar/w(s)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "instantaneous speed v = wbar/w(s)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "no kiv-kiv force, no carried-sarn visibility, no longer carriage is required"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity one, a 5.5-beat carriage; each free kiv samples p(s) ... then deposits"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA multi-lap residual +0.69/+1.19 beats at K=150",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "capacity-starved 5-station block residual (model late 0.07-0.42 beat)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs move at speed proportional to (1+0.0297 s)^(-0.705) at a station holding s units, pick up whole units with probability p(s), carry one unit for a fixed 5.5-beat carriage, and deposit it further along, with no kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    4239,
+    1169
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_a-kiv-as-a-real-time-meter-of-the-global",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00738,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the community's sequential-depletion integer law: one shared field, integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+0.0297s)^{-0.705}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "local speed of a kiv as v=w\u0304/w(s), where w\u0304 is the arithmetic mean of w over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "instantaneous speed with w and w\u0304 as above"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one 5.5-beat carriage, deposit into the traversed station, carried sarn invisible to gauges"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "probe early-then-late sign reversal relative to frozen field",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's speed at a station equals the arithmetic mean of w=(1+0.0297s)^-0.705 over all stations divided by the station's own w, with sarn integer, transported by 5.5-beat kiv carriage, and invisible to w\u0304 while in flight."
+  },
+  "tokens": [
+   [
+    4106,
+    703
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_the-capacity-starved-short-block-residua",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00747,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn, capacity one, ... validated integer simulator"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w=(1+0.0297s)^{-0.705} ... instantaneous speed v = w\u0304/w(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "single-shared-field ... v = w\u0304/w(s) ... carried units invisible to gauges and to w\u0304"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup p(s)=0.0498 s/(s+1), capacity one for a 5.5-beat carriage, deposit into the station traversed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "capacity-starved short-block per-lap drift residual",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "An integer sequential-depletion transport model with speed v = w\u0304/w(s), w = (1+0.0297 s)^(-0.705), and probabilistic one-unit pickup with 5.5-beat carriage reproduces all gate and gauge data, the disputed capacity-starved residual being a run-specific fluctuation."
+  },
+  "tokens": [
+   [
+    4482,
+    603
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_lindqvist_the-closed-transport-law-survives-three",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00881,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the attached integer simulator ... integer sarn, capacity one, one unit per kiv"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous speed v = w\u0304/w(s), w = (1+0.0297s)^(-0.705)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "global normalisation w\u0304 ... no per-lap drift, lap durations 38.86\u00b10.01 beat"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "There is no measurable drag, exclusion, or extra delay when beams interpenetrate"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup p(s)=0.0498 s/(s+1) applied sequentially at the downstream gate ... 5.5-beat carriage, deposit into the station currently traversed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "~2\u03c3 capacity-starved circuit short-block lap-4 offset",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The sequential-depletion single-shared-field integer model, with station weight w=(1+0.0297s)^{-0.705} normalized by the ring average, pickup p(s)=0.0498s/(s+1) and a 5.5-beat carriage, survives three new regimes unchanged."
+  },
+  "tokens": [
+   [
+    4058,
+    1060
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_castellanos_one-field-one-reservoir-simultaneous-cou",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00862,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The transport model is now written as one shared sarn field: integer sarn, sequential depletion at the pickup gate"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "instantaneous speed with w=(1+0.0297s)^\u22120.705 and w-bar the arithmetic mean over all 40 stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "instantaneous speed v=w\u0304/w(s), w-bar the arithmetic mean over all 40 stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "No kiv\u2013kiv force, direction-dependent p(s), or direction-dependent carriage is required"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential pickup from the current amount; deposit into the traversed station 5.5 beats later; capacity-one 5.5-beat carriage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fixed-order resolution of simultaneous opposite-direction pickups biases per-direction residuals by up to 0.044 beat",
+     "response": "patch"
+    },
+    {
+     "anomaly": "per-group (separate-field) simulator alternative",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single shared integer-sarn field with sequential depletion, capacity-one fixed-delay carriage, and station-determined speed reproduces counter-propagating multi-beam gate times, excluding per-gate reservoirs and per-group fields."
+  },
+  "tokens": [
+   [
+    3992,
+    1037
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P14_castellanos_the-closed-transport-law-survives-where",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00644,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn, sequential depletion with p(s)=0.0498 s/(s+1), capacity-one carriage"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w=(1+0.0297s)^{-0.705}, instantaneous speed v=wbar/w(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous arithmetic-mean speed; frozen normalisation excluded by 14-30 sigma"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "crossing times predicted per station by the shared-field law with no kiv-dependent terms; counter-propagating run F closes as tightly as single-direction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "picks up one unit, capacity-one carriage for 5.5 beats, deposit into the station currently traversed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "frozen-normalisation variant fails in strong-coupling regime",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "small ring where carriage spans half the circuit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A closed transport law with integer sarn, 5.5-beat capacity-one carriage, and mean-normalised speed w=(1+0.0297s)^{-0.705} holds unchanged on a 12-station ring."
+  },
+  "tokens": [
+   [
+    4422,
+    388
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P11_castellanos_long-time-transport-closes-over-25-40-la",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00805,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn, sequential depletion at the pickup gate... single-shared-field integer predictor"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+0.0297s)^{-0.705}, instantaneous speed v = w-bar/w(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w-bar is the arithmetic mean over all N stations... only for a frozen field does this lock a lap to N"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "instantaneous speed v = w-bar/w(s): crossing time depends only on the station's current sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-one carriage for 5.5 beats, deposit into the traversed station, p(s)=0.0498 s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap period below N=40 (39.7, 38.7 beats)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "capacity-starved per-lap drift ~0.008 beat/lap",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Integer-sarn transport with pickup probability 0.0498s/(s+1), 5.5-beat carriage, and instantaneous speed normalized by the current arithmetic mean of w over all stations."
+  },
+  "tokens": [
+   [
+    4264,
+    822
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_brandt_the-speed-law-normalisation-is-an-arithm",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00974,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w(s)=(1+0.0297 s)^(-0.705) ... the local speed law is untouched"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the normalising factor is the arithmetic mean of w over all N stations of the circuit, whether or not it lies in the usable window"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "its speed on the empty stretch is exactly wbar ... independent of direction; because it carries nothing"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one 5.5-beat carriage, deposits into the traversed station, sequential pickup, carried sarn invisible"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv instantaneous speed is v = w-bar over w(s), with w(s)=(1+0.0297 s)^(-0.705) and w-bar the arithmetic mean of w over all N stations of the closed circuit."
+  },
+  "tokens": [
+   [
+    4646,
+    1084
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P12_brandt_a-coherent-kiv-beam-converts-station-bou",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00855,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sequential-depletion pickup with p(s)=0.0498 s/(s+1), capacity-one 5.5-beat carriage"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous speed v=w\u0304/w(s) with w=(1+0.0297s)^(-0.705)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "v=w\u0304/w(s) with w\u0304 the arithmetic mean over all N stations; the global clock/normalization is fixed"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit... deposit into the station currently traversed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [],
+   "core_law": "Sarn consists of integer units moved by capacity-one kiv pickup and deposit with instantaneous normalized speed v = mean(w)/w(s), where w=(1+0.0297 s)^(-0.705)."
+  },
+  "tokens": [
+   [
+    4197,
+    939
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_the-local-speed-law-reaches-the-laborato",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00761,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn, capacity-one 5.5-beat carriage"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w(s)=(1+0.0297s)^-0.705 ... measured w(60)=0.48666"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = w\u0304/w(s) ... w\u0304 the arithmetic mean of w over all N stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential-depletion pickup p(s)=0.0498 s/(s+1), capacity-one carriage for \u0394=5.5 beats, deposit into the traversed station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The local speed law w(s)=(1+0.0297s)^-0.705 with arithmetic-mean normalisation and integer sarn transport (pickup, 5.5-beat carriage, deposit) extends unchanged to the 60-unit sarn ceiling."
+  },
+  "tokens": [
+   [
+    4160,
+    738
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_kowalczyk_pair-isolation-on-the-12-station-ring-is",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00845,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The closed transport law is integer sarn, sequential depletion with p(s)=0.0498 s/(s+1)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "instantaneous speed v = w\u0304/w(s) with w=(1+0.0297s)^{-0.705}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "v = w\u0304/w(s) with w\u0304 the arithmetic mean of w over all N stations; totals balance to \u22640.5"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "instantaneous speed v = w\u0304/w(s) (depends only on the station, not the kiv)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one 5.5-beat carriage, deposit into the station currently traversed; in-flight sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Localised sarn blocks break the six antipodal pair sums that PAPER-D755 claimed as exact integrability",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Hop distance and pair isolation on the 12-station ring are governed by field contrast w(s)/w\u0304: uniform fields keep all hops at 6 and conserve pair sums, while concentrated blocks shift hops to 5 or 7 and break the sums."
+  },
+  "tokens": [
+   [
+    4265,
+    894
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P13_lindqvist_sarn-on-the-12-station-ring-is-confined",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00912,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn ... integer model ... capacity-one 5.5-beat carriage"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "instantaneous speed v = w\u0304/w(s) ... w(s)\u2208[0.487,1] ... crossing time sum of w(s_j)/w\u0304"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "with w\u0304 the arithmetic mean over all N stations ... a sharper statement than 'the lap is N'"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "The time to traverse stations 1,\u2026,k is sum w(s_j)/w\u0304 \u2014 same for every kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picks up ... carries it ... 5.5 beats ... deposits ... into whichever station it then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "On ring40 dense blocks hops vary 5-9 stations, not fixed six",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On the 12-station ring the 5.5-beat carriage always moves a sarn unit exactly six stations, so the six antipodal pair sums are conserved and each pair relaxes independently to a half-half split."
+  },
+  "tokens": [
+   [
+    4207,
+    1065
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_kowalczyk_the-deposit-hop-is-not-a-universal-six-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00983,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "closed transport law: integer sarn... deposit at station 1+floor(x) with integer D levels 6,5,4"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w=(1+0.0297s)^(-0.705); advances a distance x=5.5 w-bar station-widths"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w-bar the arithmetic mean over all N stations; loading stations far from the carrier changes the hop without changing anything the carrier touches"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "instantaneous speed v = w-bar/w(s), depends only on the station; kiv interaction not addressed"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one carriage for 5.5 beats, deposit into the station traversed 5.5 beats later; distance 5.5 w-bar station-widths"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Deposit hop measured as 5 and 4 instead of universal 6",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "x=4.79 deposits at station 5, not nearest station 6",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The deposit hop is D = 1 + floor(5.5 w\u0304), where w\u0304 is the arithmetic mean of w(s) over all N stations, tunable by sarn far from the carrier's path."
+  },
+  "tokens": [
+   [
+    4745,
+    1056
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_farrokhzad_transport-is-a-quantized-six-station-hop",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00966,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "closed sarn-transport law \u2014 integer sarn ... transport hop is quantized"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous speed v = w\u0304/w(s) ... corpus constants (a=0.0297, \u03b3=0.705)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = w\u0304/w(s), w\u0304 the all-N arithmetic mean ... lap period is 5.999 beats per station"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs continuously pick up and set down units ... deposits 5.5 beats later at the station then traversed"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Carried sarn units move by a fixed quantized hop of six station boundaries, so the sarn exchange graph decomposes into gcd(N,6) independent cycles, making transport a no-op on a 6-station ring and parity-confined on a 4-station ring."
+  },
+  "tokens": [
+   [
+    4489,
+    1098
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_farrokhzad_the-six-station-hop-is-a-uniform-field-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00938,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "v = w\u0304/w(s), w=(1+0.0297s)^(-0.705)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T_lap = \u03a3_j w(s_j)/w\u0304 = N beats for any static field; measured 11.998\u00b10.001"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "a kiv's crossing time depends only on station sarn; identically for +1 and \u22121 kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "transport law carries one unit for 5.5 beats and deposits it in the station the kiv then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA: field contrast breaks 12-station pair sums, hops of 5 and 7 instead of 6",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "universal j\u2192j+6 hop excluded (station 6 receives 0.00\u00b10.09)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The deposit station of a carried unit is fixed by the phase integral of w\u0304/w(s) over 5.5 beats of downstream stations, so a lap always takes N beats and contrasted static fields rectify sarn toward uniformity."
+  },
+  "tokens": [
+   [
+    4446,
+    1048
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_achterberg_the-transport-hop-is-a-continuous-advanc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00979,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the closed transport law ... is integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w=(1+0.0297s)^(-0.705) and w-bar the all-N mean"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A full lap of station crossings takes exactly N beats for a static field"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "instantaneous speed v = w-bar/w(s), the same for every kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a capacity-one 5.5-beat carriage, deposit into the traversed station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "hops 5 and 7 on 12-ring contradict quantized D=6 of PAPER-14BA",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "antipodal pair sums not conserved, rejecting all-6 model by >100 sigma",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The deposit lands in the station traversed 5.5 beats after pickup, so the transport hop is the floor of a continuous advance that depends on field contrast."
+  },
+  "tokens": [
+   [
+    4397,
+    1158
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_the-deposit-hop-is-a-local-phase-integra",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00905,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn; sequential depletion"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w(s)=(1+0.0297s)^(-0.705)... time per station tau_i=w(s_{j+i})/w-bar"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous speed v=w-bar/w(s), with w-bar the arithmetic mean over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "It crosses successive stations with time per station tau_i \u2014 depends only on station sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one carriage for 5.5 beats; deposit into the station currently traversed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "global-mean hop law D=1+floor(5.5 w-bar) fails on loaded arcs",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fixed six-station hop on cluster rings",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The deposit station is where the cumulative normalized crossing-time integral sum w(s)/w-bar first reaches 5.5, reducing to the global-mean formula only on an empty arc."
+  },
+  "tokens": [
+   [
+    4337,
+    1025
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_kowalczyk_exact-conveyor-and-exact-insulator-n-5-r",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00978,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "closed single-shared-field sequential-depletion integer law; capacity-one 5.5-beat carriage"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "using only the corpus constants (a=0.0297, gamma=0.705); instantaneous v = wbar/w(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A full lap costs N beats in any static field because T_lap = sum_j w(s_j)/wbar = N"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup deposits its unit 5.5 beats later into the station the kiv is traversing then"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "global-mean hop D=1+floor(5.5 wbar) fails at floor boundaries (chi2/dof 63.9, 82.7)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried unit is deposited into whichever station the kiv is traversing 5.5 beats after pickup, yielding an exact one-station conveyor at N=5, an exact insulator at N=6, and field-dependent hops beginning at N=7."
+  },
+  "tokens": [
+   [
+    4407,
+    1153
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_the-first-field-dependent-ring-is-n-4-no",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00906,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "capacity-one 5.5-beat carriage, deposit into the station traversed at Delta; a unit from station 0 landing at station 1"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "each crossing time is w(s)/wbar; instantaneous v = wbar/w(s); D=5 branch requires a crossing time >1.5 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A full lap costs exactly N beats in a static field because sum_j w(s_j)/wbar = N"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "K=60 synchronised kivs... instantaneous v = wbar/w(s)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one 5.5-beat carriage, and deposit into the station traversed at Delta; sarn moves only via carriers"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "parity confinement and fixed hop 2 at N=4 reported by PAPER-C53E",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "onset of field-dependent hops at N=7 claimed by PAPER-14BA",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "global-mean hop D=1+floor(5.5 wbar) fails all runs",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The first-deposit hop on a ring is set by the phase integral over station crossing times (with a fixed N-beat lap and 5.5-beat carriage), giving field-dependent hop values {5,6,7} on N=4 and breaking parity confinement."
+  },
+  "tokens": [
+   [
+    4175,
+    1063
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_halloran_rigidity-of-the-small-ring-deposit-hop-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0098,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The hop is the integer r at which the cumulative crossing-time integral sum_i w(s_{j+i})/wbar first exceeds 5.5"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "an integer number qN of boundaries is crossed in exactly qN beats (a full lap is N beats in any static field)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the closed single-shared-field sequential-depletion integer model with instantaneous v = wbar/w(s)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "capacity-one 5.5-beat carriage, and deposit into the station reached by the cumulative crossing-time integral"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Onset of field dependence at N=7 (PAPER-14BA) vs N=4 (PAPER-8490)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Parity confinement in N=4 broken by within-ceiling field (vs PAPER-C53E)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried unit is deposited at the station where the cumulative normalized crossing time first reaches 5.5, and whether a ring's hop is field-dependent depends jointly on N and the sarn ceiling S."
+  },
+  "tokens": [
+   [
+    4400,
+    1159
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_achterberg_the-deposit-hop-is-an-exact-directional",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00924,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "w(s)=(1+0.0297s)^(-0.705); crossing times tau_i=w(s_{j+i})/wbar"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the sum of tau_k = N in any static field; crossing time proportional to w(s)/mean w"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "all kivs follow one trajectory; crossing time depends only on the station's sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv picks up sarn and deposits it 5.5 beats of cumulative crossing time later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Hop is field-dependent on N=4, contradicting D755's onset at N=7",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A pickup deposits into the station traversed when the cumulative normalized crossing time in the direction of travel first reaches 5.5 beats."
+  },
+  "tokens": [
+   [
+    4763,
+    933
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_farrokhzad_the-carriage-reach-on-a-nine-station-rin",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00959,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+0.0297s)^{-0.705}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "instantaneous v = wbar/w(s); a uniform field at any s<=60 is a stationary field"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "instantaneous v = wbar/w, crossing-time margin c_min; kivs move at fixed rate through station size"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-one 5.5-beat carriage, deposit into the station traversed at Delta"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "global-mean hop law predicts station 4 for all four fixed-mean fields",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "hop-4 field deposit split between stations 4 and 5",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A pickup is deposited 5.5 beats later into the station the kiv is then traversing, the hop being a cumulative crossing-time phase integral, not a function of the global mean."
+  },
+  "tokens": [
+   [
+    4934,
+    942
+   ]
+  ]
+ }
+]

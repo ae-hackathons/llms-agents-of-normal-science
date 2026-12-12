@@ -1,0 +1,225 @@
+[
+ {
+  "paper": "G01-P01_halloran_local-sarn-dependent-transit-of-kivs-a-c",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02934,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=(1+0.0303a)^{0.696} has root-mean-square error 0.0004"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "only the crossing of that station fast, with neighbouring crossings at 1 beat"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "speed is set by the sarn in the station currently being crossed, not by the history of the kiv"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Passing kivs do not change the sarn at any station."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "hi3000 speeds give v-1 about 0.98 times span",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Station transit time depends only on local sarn as tau=(1+0.0303a)^(-0.696), sarn is static, and kivs do not interact."
+  },
+  "tokens": [
+   [
+    4982,
+    3870
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_halloran_offset-windows-and-dense-sarn-coverage-r",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03243,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_0(a)=(1+0.03a)^{-0.7}; local speed is v_0(a)M"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "every transit time is \u03c4_i=\u03c4_0(a_i)/M, M the mean of \u03c4_0 over all stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times remain the sum of the renormalised one-station transit times"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station transit time is \u03c4_0(a_i)/M, with \u03c4_0(a)=(1+0.03a)^{-0.7} and M the mean of \u03c4_0 over every station of the instrument."
+  },
+  "tokens": [
+   [
+    4582,
+    4165
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P13_achterberg_the-deviation-is-a-sawtooth-in-speed-exc",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03872,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional amounts it is applied per rounded integer component"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The established law is \u03c4_0(a)=(1+0.03a)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=\u03c4_0(a_i)/M ... M the mean of \u03c4_0 over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4_i=\u03c4_0(a_i)/M on built instruments with M the mean of \u03c4_0"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "D-sawtooth and binned transit table fit worse than speed excess",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a=0 segments lack the predicted sawtooth",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual RMS above segment error, second effect unmodelled",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit time is (1+0.03a)^{-0.7} divided by the ring mean of that function, plus a small periodic speed excess when rounded sarn is at least 1."
+  },
+  "tokens": [
+   [
+    5752,
+    5176
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_the-g05-p03-intermediate-points-are-desi",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04765,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_0(a)=(1+0.03a)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=\u03c4_0(a_i)/M, M the mean of \u03c4_0 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "intermediate excess not universal in v_pred",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is \u03c4_0(a_i) over the ring mean of \u03c4_0=(1+0.03a)^{-0.7}, plus a sawtooth speed excess on centres t_0+Pk with small smoothing."
+  },
+  "tokens": [
+   [
+    5706,
+    6680
+   ]
+  ]
+ }
+]

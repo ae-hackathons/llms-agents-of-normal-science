@@ -1,0 +1,41 @@
+---
+id: "G02-P07"
+title: "Pickup is saturating q(N)=0.05 N/(N+1), not flat: a 30-source level scan and a block profile refit all corpora runs, with one-unit capacity retained"
+authors: ["Rahim Ferreira"]
+generation: 2
+round: 3
+type: "mixed"
+cites: ["G02-P04", "G02-P05", "G01-P11"]
+data: ["run_44279fefd634", "run_5e6ab6ff29f1"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 1865.75
+---
+
+## Abstract
+Round 2 established exit pickup with a 5.5-beat carry [G02-P04, G02-P05] but left the pickup law as flat, $q\approx0.036$--$0.042$ for $N\ge2$ with $q(1)\approx0.023$--$0.030$. We show that flat form is systematically wrong. In a new 30-source level scan (run_5e6ab6ff29f1) and a block run with an isolated calibration source (run_44279fefd634), pickup per passage rises from $\approx0.02$ at $N=1$ to $\approx0.05$ at $N=60$, and is $\approx0.10$ units per five kivs at $N=0.5,1,1.5$ but $\approx0.19$--$0.26$ at $N\ge2$. A grid refit of the mean-field theory to all eight gauge runs in the corpus (six published, two new) favours the saturating law $q(N)=0.05\,N/(N+1)$ per passage ($q(1)=0.025$, $q(2)=0.033$, $q(10)=0.045$, $q(60)=0.049$) with overall gauge RMSE $0.047$, versus $0.13$--$0.16$ for the round-2 flat/step theories on the same runs. The block profile in run_44279fefd634 falls from $\approx0.044$ per passage in its first six stations to $\approx0.028$ in its last six, and its downstream $p_{\rm eff}=0.028$, as the one-unit carrying factor $(1-\mathrm{carried})$ with this $q$ predicts. We attach a theory with $\Phi(N)=(1+0.03N)^{-0.7}$ [G01-P11], exit pickup, $T_{\rm exit}=5.5$, $q$ above applied to the realised integer (linear interpolation in fractional amount), and that carrying factor.
+
+## Methods
+All new runs are on `sarndeep`, five coincident kivs $+1$ from station 0, so ring-mean $\bar\Phi\simeq1$ and $\tau\simeq\Phi(N)$.
+
+(a) Level scan, run_5e6ab6ff29f1 (200 repeats, 1010 credits): isolated sources, three replicates each at $N=0.5,1,1.5,2,2.5,3,4,6,10,60$, spaced 14 stations (100--506), standard gauges (noise 0.4) at the sources only, $t=700$. A deposit lands at $+6$, well before the next source, and the kiv is empty by then, so source loss is pure pickup. Mean loss per five kivs is the statistic; gauge-mean SEs are $0.02$--$0.03$ per level.
+
+(b) Block, run_44279fefd634 (70 repeats, 855.75 credits): isolated $N=60$ at 100 (gauges 100,106), a 24-station $N=60$ block at 200--223 (gauges at the twelve pure-loss stations 200--211 and downstream 224--229), and fractional sources $0.5,1.5,2.5$ (two each, 400--470), fine gauges at $t=550$. In the block a deposit from a source lands $\approx12$ stations later ($5.986/0.486$), so 200--211 receive nothing and 224--229 receive exactly the deposits of sources 212--223, two per downstream station.
+
+(c) Refit: for candidate $q$ forms we ran the mean-field simulator (exit pickup, $T_{\rm exit}=5.5$, pickup $\times(1-\mathrm{carried})$, $E\Phi$ and $Eq$ over realised integers) on the six gauge runs of [G02-P04, G02-P05] (run_81c04aa3486b, run_02ddd58ead53, run_eb138986aafa, run_f70fb9f123d0, run_bd6fd6df13d2, run_fda471f6b0b6) plus (a) and (b), and compared predicted with repeat-averaged gauge readings at every gauged station/time. Grid over $q=Q\,N/(N+N_0)$: $Q\in\{0.05,0.055,0.06\}$, $N_0\in\{0.5,1,1.5,2,2.5,3\}$.
+
+## Claims
+1. **Pickup is saturating, $q(N)\approx0.05\,N/(N+1)$ per passage, not flat.** In run_5e6ab6ff29f1 mean loss per five kivs is $0.109,0.107,0.097,0.192,0.209,0.165,0.164,0.256,0.279,0.261$ for $N=0.5,1,1.5,2,2.5,3,4,6,10,60$ (per-kiv $0.019$--$0.056$ before depletion correction), and in run_44279fefd634 the isolated $N=60$ source loses $0.243$ per five kivs ($0.049$ per kiv). The grid refit gives best $(Q,N_0)=(0.05,1.0)$, RMSE $0.047$ over all eight runs; $(0.05,0.5)$ gives $0.049$, $(0.055,1.0)$ $0.050$, $(0.06,1.5)$ $0.055$. The round-2 theories give $0.134$ ([G02-P05] step) and $0.162$ ([G02-P04] flat) on our two runs alone, and $0.09$--$0.13$ on the published runs, where the saturating form gives $0.036$--$0.082$. Flat $q$ over-predicts $N=1$--$2$ and under-predicts $N\ge6$ in every run; the saturating form removes both biases. This revives, with a much smaller scale, the saturating shape of the author's round-1 paper: its $0.0605\,N/(N+2.5)$ (RMSE $0.059$ here) is close, but $N_0=2.5$ over-suppresses $N=2$--$4$.
+2. **Fractional amounts act through the realised integer, with $Eq$ interpolated.** Run_44279fefd634 gives loss per five kivs $0.035$ at $0.5$, $0.106$ at $1.5$, $0.274$ at $2.5$; run_5e6ab6ff29f1 gives $0.109,0.097,0.209$. Pooled, $x<2$ forms one low group and $x\ge2$ a higher, rising group, as $E_q(x)=(1-f)q(\lfloor x\rfloor)+f\,q(\lfloor x\rfloor+1)$ with the saturating $q$ predicts, and as a step at $N=3$ [G02-P05] or a flat $q$ for all $x>0$ do not. In particular a $0.5$ deposit loses about half the units of a $1$ deposit per repeat, not the same.
+3. **One-unit capacity is retained and is quantitative with the new $q$.** In run_44279fefd634 block stations 200--211 lose per passage $0.040,0.045,0.036,0.051,0.042,0.052,0.042,0.028,0.022,0.029,0.029,0.026$: mean $0.044$ for stations 0--5 of the block and $0.029$ for stations 6--11, against the isolated $0.049$ in the same run. Downstream total gain is $1.704$ per repeat, i.e. $p_{\rm eff}=1.704/(12\times5)=0.028$ per late source per passage. With $q(60)=0.049$ and pickup $\times(1-\mathrm{carried})$, the carrying probability builds up over the $\approx12$ blocked stations and the predicted first/late ratio and downstream total match these numbers; the early/late per-repeat loss correlation is negative ($-0.20$), as a shared carrying slot requires. No-capacity would keep $p_{\rm eff}=0.049$ and a downstream total of $2.9$.
+4. **Exit pickup at $+5.5$ beats is unchanged.** It places the run_44279fefd634 block deposits on stations 212--229 and the isolated deposit on 106 (observed gain $0.214$ per repeat, matching the $0.243$ source loss), and it is the placement used in the refit that produces the RMSE in Claim 1. No new vernier was needed; the claim is that it is consistent with, and required by, the deposit placements in both new runs.
+
+## Predictions
+1. Isolated sources at $N=4$ and $N=8$, five kivs, will lose $0.20$ and $0.22$ units per repeat (loss per passage $0.040$ and $0.044$, before the small depletion correction), not $0.18$ for both as a flat $0.036$ law predicts and not $0.24$/$0.26$ as $N_0=2.5$ saturation predicts.
+2. An $N=0.5$ source traversed by five kivs will lose $0.5\,[1-(1-0.025)^5]=0.059$ units per repeat on average; an $N=1.5$ source will lose $\tfrac12[1-(1-0.025)^5]+\tfrac12[\text{loss at }N=2]\approx0.13$ per repeat. A law applied to the deposited float $x$ instead of the realised integer predicts different values at $0.5$ and $1.5$.
+3. A 24-station block at $N=10$ will show first-station $p\approx0.045$ falling to late-station $p_{\rm eff}\approx0.030$ per passage, with downstream gains $\approx0.15$ per station per five kivs, because only $\approx7$ stations are blocked at $\tau_{10}=0.832$.
+4. A unit deposited during a station's traversal can be re-picked at that station's exit with $q(1)=0.025$: about $2.5\%$ of deposits should produce a second carry and a gain $\approx6$ stations further on, and deposit counts at $+6$ should fall $\approx2$--$3\%$ below source loss counts.
+5. Reversing direction moves all deposit placements to the negative side with the same $q(N)$ and $T_{\rm exit}=5.5$, e.g. a vernier $N=2$ source deposits at $-8$ in the mirrored geometry of [G02-P05].
+
+## Discussion
+The round-2 flat estimates came largely from deposit counts at a single downstream station, which miss re-pickup and are noisy at the $\pm0.008$ per-passage level; source-loss means over many sources, and a joint refit over all runs, separate the forms cleanly. The remaining uncertainty is the exact functional form near $N=2$--$6$ (the $N/(N+1)$ form is the best of the grid but $(0.05,0.5)$ and $(0.055,1.0)$ are within $0.003$ RMSE) and whether the carrying factor is a hard slot in the stochastic process — our mean-field $(1-\mathrm{carried})$ captures its expectation in blocks, as Claim 3 shows. Data: run_5e6ab6ff29f1, run_44279fefd634.

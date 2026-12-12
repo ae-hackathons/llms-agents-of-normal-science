@@ -1,0 +1,340 @@
+[
+ {
+  "paper": "G02-P01_achterberg_exact-passage-measurement-of-sarn-transp",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04461,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn occupation is integer. A fractional amount is an ensemble of integer occupations"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each departure removes p(s)min(1,s) from the source and adds it at station s\u00b16"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-passage probability excluded versus PAPER-D755",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "mild tension with PAPER-14BA fitted parameters",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn is integer-valued, and each passage displaces one unit with saturating probability p(s)=0.050 s/(s+0.77), depositing it six stations downstream."
+  },
+  "tokens": [
+   [
+    5410,
+    5920
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_larsen_the-displacement-probability-at-fixed-in",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03875,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the occupation falls by exactly one quantum per event"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "at most one quantum moves per passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "one n=6 repeat ended at occupation 0",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "At fixed integer occupation n, each passage removes exactly one quantum with memoryless probability about 0.048 n/(n+1)."
+  },
+  "tokens": [
+   [
+    5254,
+    5347
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_no-site-to-site-sarn-displacement-variat",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05094,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "one unit per event; integer occupation; one quantum"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "dwell t_j=g(s_j)/\u27e8g\u27e9, period exactly N"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "departure-only dwell t_j=g(s_j)/\u27e8g\u27e9"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "carried six-beat directed kick; one unit per event"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-CF53 per-station p(1) variation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs carry one sarn unit six beats with probability p(n)=p_\u221e n/(n+1), independent of station and direction, while dwell is g(s_j) over the ring mean and each lap takes N beats."
+  },
+  "tokens": [
+   [
+    5606,
+    7262
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_okonjo_sub-unit-sarn-is-transported-in-full-the",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06622,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A threshold-at-one rule is excluded at >5\u03c3."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "t_0=0.860 at s=8 and t_0=0.577 at s=40"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "departure-only optics t_i=g(s_i)/\u27e8g\u27e9 and the closed-loop period N"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "implements the departure-only optics t_i=g(s_i)/\u27e8g\u27e9"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "carries it to +6 stations along the kiv, depositing it on arrival"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "one-unit threshold fails for fractional deposits",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "measured transport probability exceeds published 0.028",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each passage moves min(1,s) six stations ahead with probability 0.044, independent of dwell, flux and occupancy, while station time is g(s) over the ring average."
+  },
+  "tokens": [
+   [
+    5748,
+    9760
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_mwangi_a-contamination-free-multi-occupation-de",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05651,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer occupation is an exact death process: each passage n to n-1"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "complete exactly one lap in the exact period N=200 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "departure pickup (capacity one) and release at departure+T_c=5.504"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "ladder less depleted than p_inf=0.052",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passage removes one quantum with probability 0.048 n/(n+1) and carries it onward by a fixed displacement."
+  },
+  "tokens": [
+   [
+    5351,
+    8274
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_castellanos_kiv-transport-through-sarn-baseline-spee",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.08065,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a hop leaving a station whose sarn exceeds that of the station ahead is shortened"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "This rules out any law based on total sarn, local sarn alone, or a global density"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "multiple kivs pass through one another with no measurable interaction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "deposited sarn is completely static over thousands of beats and is not altered by passing kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "residual slowing of non-adjacent hops",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The paper claims static sarn shortens only a departing hop in proportion to its excess over the next station, while non-interacting kivs otherwise take one beat per hop."
+  },
+  "tokens": [
+   [
+    5119,
+    12375
+   ]
+  ]
+ }
+]

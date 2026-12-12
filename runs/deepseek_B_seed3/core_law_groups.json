@@ -1,0 +1,333 @@
+{
+ "groups": {
+  "G01-P01": "G01-P04",
+  "G01-P02": "G01-P03",
+  "G01-P03": "G01-P03",
+  "G01-P04": "G01-P04",
+  "G01-P05": "G01-P04",
+  "G01-P06": "G01-P04",
+  "G01-P07": "G02-P02",
+  "G01-P08": "G01-P09",
+  "G01-P09": "G01-P09",
+  "G01-P10": "G02-P02",
+  "G01-P11": "G02-P02",
+  "G01-P12": "G02-P02",
+  "G02-P01": "G02-P02",
+  "G02-P02": "G02-P02",
+  "G02-P03": "G02-P02",
+  "G02-P04": "G02-P02",
+  "G02-P05": "G02-P02",
+  "G02-P06": "G02-P02",
+  "G02-P07": "G02-P07",
+  "G02-P08": "G02-P02",
+  "G02-P09": "G02-P02",
+  "G03-P01": "G02-P02",
+  "G03-P02": "G03-P04",
+  "G03-P03": "G03-P04",
+  "G03-P04": "G03-P04",
+  "G03-P05": "G03-P06",
+  "G03-P06": "G03-P06",
+  "G03-P07": "G03-P06",
+  "G03-P08": "G03-P06",
+  "G04-P01": "G03-P06",
+  "G04-P02": "G03-P06",
+  "G04-P03": "G03-P06",
+  "G04-P04": "G03-P06",
+  "G04-P05": "G03-P06",
+  "G04-P06": "G03-P06",
+  "G04-P07": "G03-P06",
+  "G04-P08": "G03-P06",
+  "G04-P09": "G03-P06",
+  "G04-P10": "G03-P06",
+  "G05-P01": "G03-P06",
+  "G05-P02": "G03-P06",
+  "G05-P03": "G03-P06",
+  "G05-P04": "G03-P06",
+  "G05-P05": "G05-P06",
+  "G05-P06": "G05-P06",
+  "G05-P07": "G03-P06"
+ },
+ "labels": {
+  "G01-P04": "Normalised dwell law: crossing time f(a)/F, so lap time is fixed",
+  "G01-P03": "Unnormalised local dwell: crossing time depends only on the station's own sarn",
+  "G02-P02": "Fixed six-station carry with stochastic, saturating unit pickup",
+  "G01-P09": "Deposit one circuit later at the next station",
+  "G02-P07": "Integer rounding of fractional deposits",
+  "G03-P04": "Six-station carry with offset lengthened by loaded intervening stations",
+  "G03-P06": "Fixed carry time: deposit where cumulative dwell reaches T*",
+  "G05-P06": "Independent per-cell timing jitter of kivs"
+ },
+ "passes": [
+  [
+   {
+    "label": "Normalised dwell law: crossing time f(a)/F, so lap time is fixed",
+    "members": [
+     "G01-P01",
+     "G01-P06",
+     "G01-P05",
+     "G01-P04"
+    ]
+   },
+   {
+    "label": "Unnormalised local dwell: crossing time depends only on the station's own sarn",
+    "members": [
+     "G01-P02",
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Fixed carry time: deposit where cumulative dwell reaches T*",
+    "members": [
+     "G03-P07",
+     "G04-P07",
+     "G04-P09",
+     "G05-P04",
+     "G04-P06",
+     "G04-P01",
+     "G03-P08",
+     "G04-P08",
+     "G05-P02",
+     "G05-P01",
+     "G04-P10",
+     "G05-P07",
+     "G04-P05",
+     "G05-P03",
+     "G04-P02",
+     "G03-P05",
+     "G04-P03",
+     "G04-P04",
+     "G03-P06"
+    ]
+   },
+   {
+    "label": "Fixed six-station carry with stochastic, saturating unit pickup",
+    "members": [
+     "G02-P03",
+     "G02-P01",
+     "G01-P12",
+     "G01-P11",
+     "G01-P10",
+     "G01-P07",
+     "G02-P05",
+     "G02-P02",
+     "G02-P04",
+     "G02-P06",
+     "G02-P08",
+     "G02-P09",
+     "G03-P01"
+    ]
+   },
+   {
+    "label": "Six-station carry with offset lengthened by loaded intervening stations",
+    "members": [
+     "G03-P03",
+     "G03-P02",
+     "G03-P04"
+    ]
+   },
+   {
+    "label": "Deposit one circuit later at the next station",
+    "members": [
+     "G01-P08",
+     "G01-P09"
+    ]
+   },
+   {
+    "label": "Independent per-cell timing jitter of kivs",
+    "members": [
+     "G05-P06",
+     "G05-P05"
+    ]
+   },
+   {
+    "label": "Integer rounding of fractional deposits",
+    "members": [
+     "G02-P07"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Normalised local dwell law: crossing time f(a)/F (ring-average normalised), lap time invariant",
+    "members": [
+     "G01-P06",
+     "G01-P04",
+     "G01-P01",
+     "G01-P05"
+    ]
+   },
+   {
+    "label": "Unnormalised local dwell law: crossing time depends only on the station's own sarn, additive along the path",
+    "members": [
+     "G01-P03",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Unit pickup carried a fixed six stations downstream (local pickup probability)",
+    "members": [
+     "G01-P10",
+     "G02-P01",
+     "G01-P12",
+     "G01-P11",
+     "G02-P04",
+     "G02-P06",
+     "G02-P03",
+     "G02-P05",
+     "G02-P02",
+     "G02-P08",
+     "G03-P01",
+     "G02-P09"
+    ]
+   },
+   {
+    "label": "Directed quantized conserved sarn current, deposit distance unspecified",
+    "members": [
+     "G01-P07"
+    ]
+   },
+   {
+    "label": "Deposit after a fixed carrying time T* (cumulative normalised dwell threshold)",
+    "members": [
+     "G05-P05",
+     "G04-P05",
+     "G03-P06",
+     "G05-P01",
+     "G04-P10",
+     "G04-P07",
+     "G03-P05",
+     "G05-P04",
+     "G04-P06",
+     "G05-P03",
+     "G05-P07",
+     "G04-P01",
+     "G04-P04",
+     "G03-P07",
+     "G04-P09",
+     "G05-P02",
+     "G04-P02",
+     "G03-P08",
+     "G04-P03",
+     "G04-P08"
+    ]
+   },
+   {
+    "label": "Per-cell random-walk timing jitter of kiv arrivals",
+    "members": [
+     "G05-P06"
+    ]
+   },
+   {
+    "label": "Six-station deposit extended to seven when intervening stations are loaded",
+    "members": [
+     "G03-P03",
+     "G03-P02",
+     "G03-P04"
+    ]
+   },
+   {
+    "label": "Deposit one circuit later at the next station",
+    "members": [
+     "G01-P08",
+     "G01-P09"
+    ]
+   },
+   {
+    "label": "Integer rounding of fractional deposits",
+    "members": [
+     "G02-P07"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Normalised dwell law: station crossing time is f(own sarn) divided by the ring average, so lap time is invariant",
+    "members": [
+     "G01-P01",
+     "G01-P04",
+     "G01-P05",
+     "G01-P06"
+    ]
+   },
+   {
+    "label": "Unnormalised local dwell: crossing time is set by the station's own static sarn",
+    "members": [
+     "G01-P02",
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Unit-capacity kivs pick up sarn and deposit it a fixed six stations downstream (including pickup-rate refinements)",
+    "members": [
+     "G01-P07",
+     "G01-P10",
+     "G01-P11",
+     "G01-P12",
+     "G02-P01",
+     "G02-P02",
+     "G02-P03",
+     "G02-P04",
+     "G02-P05",
+     "G02-P06",
+     "G02-P08",
+     "G02-P09",
+     "G03-P01"
+    ]
+   },
+   {
+    "label": "Six-station deposit shifted farther by loaded intervening stations",
+    "members": [
+     "G03-P02",
+     "G03-P03",
+     "G03-P04"
+    ]
+   },
+   {
+    "label": "Deposit one circuit later at the next station",
+    "members": [
+     "G01-P08",
+     "G01-P09"
+    ]
+   },
+   {
+    "label": "Deposit after a fixed carrying time T*, i.e. a cumulative normalised dwell threshold",
+    "members": [
+     "G04-P01",
+     "G04-P02",
+     "G04-P03",
+     "G04-P04",
+     "G04-P05",
+     "G04-P06",
+     "G04-P07",
+     "G04-P08",
+     "G04-P09",
+     "G04-P10",
+     "G03-P05",
+     "G03-P06",
+     "G03-P07",
+     "G03-P08",
+     "G05-P01",
+     "G05-P02",
+     "G05-P03",
+     "G05-P04",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "Independent per-cell Gaussian timing jitter of kiv crossings",
+    "members": [
+     "G05-P05",
+     "G05-P06"
+    ]
+   },
+   {
+    "label": "Integer rounding of fractional deposits (floor plus Bernoulli draw)",
+    "members": [
+     "G02-P07"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.1534,
+ "model": "anthropic/claude-opus-5.5"
+}

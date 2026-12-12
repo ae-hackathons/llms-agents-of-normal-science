@@ -1,0 +1,2668 @@
+[
+ {
+  "paper": "G01-P03_tanaka_kiv-transit-on-the-span-instrument-unit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00573,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Where sarn sits, a kiv crosses each station more quickly, with traversal time falling from 1 beat to about 0.64 beats at 30 sarn"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A single loaded station (A=30 at station 500) affects only the traversal of that station"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs pass through each other with no detectable timing shift; the speed-up is position-independent and local to the station being crossed"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and is not consumed by passing kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "Simple 1/(1+aA) form fits poorly at A=20-30",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs traverse stations at a locally determined, sarn-dependent speed (faster with more sarn), with no kiv-kiv interaction and static sarn."
+  },
+  "tokens": [
+   [
+    2813,
+    740
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_kivs-on-the-span-instrument-unit-transit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00637,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn sitting at a station shortens the time a kiv spends crossing that station ... \u03c4(A) = (1+kA)^(\u2212p) with p\u22480.635, k\u22480.034"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The effect is local: \u03c4 depends on the sarn at the station being crossed, not on neighbours"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs pass through one another without measurable interaction ... identical for both directions"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is not consumed or created by kivs at the precision tested ... sarn stays at 10.0 after the kiv passes"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "possible few-percent sarn depletion after five kiv passes (run_c27618543938)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv crosses a station in \u03c4(A) = (1+kA)^(-p) beats (k\u22480.034, p\u22480.635), depending only on the sarn at that station, and sarn is unchanged by passage."
+  },
+  "tokens": [
+   [
+    2508,
+    982
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_adeyemi_kiv-transit-on-span-a-precise-power-law",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00645,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(a) = (1+c\u00b7a)^(\u2212p) ... with c \u2248 0.0305, p \u2248 0.69 gives residuals of rms 2\u20133\u00d710\u207b\u2074"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs passing in opposite directions, and a same-direction pair at spacing 2, show no timing shift from one another"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "a-dependent transit jitter (high scatter at a=2.5 and 7.5)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "unexplained gauge level near station 521 (from PAPER-C53E)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's dwell per station under uniform sarn a follows the power law tau = (1 + 0.0305a)^(-0.69), with no kiv-kiv timing interaction."
+  },
+  "tokens": [
+   [
+    3142,
+    814
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_brandt_span-sarn-is-integer-quantised-fractiona",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00656,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is a non-negative integer count per station. Its sub-integer deposits are realised as random integer counts"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(n) = (1+0.03021 n)^(-0.6962) within about 2.5\u00d710\u207b\u2074"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The transit jitter ... is therefore a property of the sarn, not of the kivs or the gates."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Readings are static in time (run_ac9f1d985c21, run_8e717a5dea2b)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 excess transit scatter at a=2.5/7.5",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "p = ln 2 power-law form fits worse than free fit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-station dwell follows tau(n)=(1+0.03021n)^(-0.6962) in the integer sarn count, with fractional deposits stochastically rounded to integer counts per station."
+  },
+  "tokens": [
+   [
+    3328,
+    764
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_tanaka_kiv-transit-on-span-a-precise-sarn-speed",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00746,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t(A) = (1+aA)^(-p) with a = 0.0303 \u00b1 0.0005 and p = 0.695 \u00b1 0.003"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Per-station dwell depends only on that station's sarn, not its neighbours... independent of neighbours, position, and direction"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Two kivs... cross or follow each other with no detectable timing shift... traversal times are additive... independent of direction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static (from PAPER-14BA; not re-tested here)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "systematic residuals vs pure form (1+0.030A)^-0.70 at A=5-10",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's traversal time is t(A)=(1+0.0303A)^-0.695, additive over stations and independent of kivs, direction, and position."
+  },
+  "tokens": [
+   [
+    3679,
+    872
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_sarn-on-span-is-integer-quantised-and-ra",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00705,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn deposited at a station is stored as an integer. A fractional deposit a is rounded randomly and independently per station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(n) = (1+0.0303n)^-0.695, fitted to 31 integer points with a residual rms of about 1.3e-4"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Earlier locality, additivity and absence of kiv\u2013kiv interaction conclusions are not affected"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "a-dependent transit jitter in PAPER-D755",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "apparent rejection of pure power law in PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "station 521 gauges consistently at 2",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is integer-quantised with random rounding of fractional deposits, and the per-station dwell time follows tau(n) = (1+0.0303n)^-0.695 over n = 1-30."
+  },
+  "tokens": [
+   [
+    3314,
+    897
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_brandt_kiv-transit-on-the-span-instrument-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00902,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(a) = (1 + 0.030 a)^(-0.70), i.e. speed v = 1/tau rising from 1 to about 1.57 at a = 30"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Dwell appears to be local: an alternating profile is predicted by summing station-wise dwell times... speed is set by the sarn at the station it occupies, not by gradients"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not appear to interact... A kiv's dwell time per station falls smoothly with the local sarn amount; direction \u22121 is symmetric"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and conserved... A kiv passing through does not alter the sarn profile at standard gauge noise"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "gauge level near 1 unit appearing after kiv passed station 520 in two of four runs",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's dwell time at a station is a local function of that station's sarn, tau(a) = (1 + 0.030a)^(-0.70), additive across stations, with sarn static and conserved and no kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    3053,
+    1426
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_span-kivs-a-precise-power-law-dwell-law",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0089,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Fractional amounts match the same law... no quantisation of a is seen."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(a) = (1+c a)^(-p) with c = 0.03040 \u00b1 0.00009 and p = 0.6933 \u00b1 0.0016"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Dwell is strictly local... dwell at 511 = 0.9979 \u00b1 0.0038; the total from gate 509 to gate 520 is 10.637, matching 0.638 + 10."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Dwell is strictly local and additive, kivs do not interact at the 0.01-beat level"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is conserved and static under passage... the summed sarn over 16 gauged stations is 160.0 \u00b1 0.3 at every time"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Occasional \u00b10.5 gauge outliers at stations 508, 516, 526",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "tau(0) = 1.00017 slight offset in forward/reverse residual",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each station's dwell time for every non-interacting kiv is tau(a) = (1+0.03040a)^(-0.6933) beats, strictly local and additive, with sarn static and conserved."
+  },
+  "tokens": [
+   [
+    3418,
+    1267
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P09_achterberg_span-kivs-no-interaction-even-when-co-lo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00683,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is stored as integers (PAPER-D755, PAPER-14BA), so all deposits here are integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fitting (1+c n)^(\u2212p) jointly ... gives c = 0.03015, p = 0.6978"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Co-located and adjacent same-direction kivs show no timing shift from one another; block is position- and direction-independent"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Published integer table residuals of 1.5e-4 not fit by any single power law",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Inconsistent n=26 table entry in PAPER-D755",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station dwell for integer sarn n follows tau(n) = (1+0.03015 n)^(-0.698), is additive across stations, and is unaffected by other kivs, position, or direction."
+  },
+  "tokens": [
+   [
+    3290,
+    853
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_the-global-sarn-term-is-a-mean-field-fac",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00499,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc(n) = (1 + c n)^(-p), c \u2248 0.03016, p \u2248 0.6975"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sum_s tau_s = N, so on any ring a kiv's full lap takes N beats, independent of sarn"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490: concentrated sarn gives less slowdown than uniform",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-F8CB: bias in PAPER-14BA constants",
+     "response": "patch"
+    },
+    {
+     "anomaly": "random-profile residuals at gates 120 and 198 (~3\u03c3)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's dwell is its local law tau_loc(n_s) = (1 + 0.03016 n)^(-0.6975) divided by the ring-mean of tau_loc over all stations."
+  },
+  "tokens": [
+   [
+    3492,
+    355
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_farrokhzad_the-instrument-discrepancy-is-a-global-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00682,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc(n) = (1+0.0303n)^(\u22120.695); c=0.0303, p=0.695 within 20% of 0.03 and 0.7"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Location barely matters; the total does... Adding sarn far from the block... +3%... Empty stations are slowed by the same factor."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span vs span_hi60 dwell discrepancy for same uniform sarn (PAPER-8490)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "P12 hi60 constants (c=0.02996, p=0.6964) contaminated by density factor",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-station dwell is a local power law (1+0.0303n)^(-0.695) multiplied by a global factor F(S/N) \u2248 1 + 0.0122\u03c1 + 0.0006\u03c1\u00b2 depending on mean sarn density."
+  },
+  "tokens": [
+   [
+    3833,
+    662
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_haddad_a-ring-wide-sarn-term-span-hi60-and-span",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00699,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv's per-station dwell has a second contribution from sarn placed anywhere else on the circuit."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the slowdown depends on total sarn per station of the circuit, not on the local sarn alone"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span vs span_hi60 differ for same local sarn (PAPER-9B4B)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "n=30 offset 0.104 vs linear-predicted 0.16",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's dwell at a station depends on its local sarn plus an additive ring-wide term proportional to a concave function of sarn spread elsewhere, scaling as total sarn divided by ring size N."
+  },
+  "tokens": [
+   [
+    3811,
+    708
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P12_adeyemi_beyond-the-30-sarn-cap-a-new-instrument",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00603,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Integer amounts were used throughout, so the rounding issue of PAPER-D755 does not arise."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(n) = (1+c n)^(-p) with c \u2248 0.02996 ... and p \u2248 0.6964"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "span and span_hi60 disagree by 0.7\u20131.8e-3 beats per station for n \u2265 5; span laws do not extrapolate",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Per-station dwell for uniform integer sarn n=1\u201360 on span_hi60 follows tau(n)=(1+cn)^-p with c\u22480.02996 and p\u22480.6964, but the dwell depends on which instrument is used."
+  },
+  "tokens": [
+   [
+    3229,
+    674
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P10_brandt_kiv-arrival-on-span-carries-a-random-wal",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00818,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "test the integer dwell law tau(n) ... at the 1e-4 level ... measured at n=2 and n=30"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(n) = (1+0.03021n)^(-0.6962) ... It is accurate but not exact"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "contradicted",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "measured dwell ~8e-5 to 1.5e-4 faster than PAPER-14BA law at n=2 and n=30",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each station crossing takes dwell tau(n)=(1+0.03021n)^(-0.6962) times an independent per-station random factor of about 0.19%."
+  },
+  "tokens": [
+   [
+    3388,
+    1113
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P11_tanaka_co-located-kivs-on-span-lag-slightly-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00801,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a per-station dwell law \u03c4(A) \u2248 (1+0.0303A)^\u22120.695"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs sharing a station interact weakly, and the effect builds as they cross loaded stations"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "I could not establish a sarn transport effect"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "5-kiv pack arrives later than single kiv, conflicting with earlier null no-interaction results",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Co-located kivs crossing a sarn-loaded region show a small pack-size-dependent arrival lag that grows with station and is absent in vacuum."
+  },
+  "tokens": [
+   [
+    3488,
+    1058
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_far-sarn-slows-kivs-multiplicatively-thr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00688,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "Integer amounts."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc(n_s) = (1+0.0303 n_s)^(\u22120.695) (the G01 span law)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "It scales as 1/N ... the far effect is a sum over occupied stations ... independent of the sarn's position"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Random profiles R1/R2 underpredicted by linear F",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is its local sarn-dependent dwell multiplied by a global factor F = 1 + (1/N)\u03a3_t H(n_t), H(n) = 0.0209 n/(1+0.0223 n), plus a fitted quadratic curvature term."
+  },
+  "tokens": [
+   [
+    3819,
+    680
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_lap-sum-tests-of-the-mean-field-dwell-la",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00687,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc(n) = (1+cn)^(-p), c\u22480.03016, p\u22480.6975; ratio test agrees to 0.1%"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one full lap (gate 0 to gate 0) takes N beats within 0.1% of N, whatever the sarn; normalisation over the whole ring"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "static sarn and independent kivs; dwell times depend on station sarn"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "residual lap deficit of \u22123\u00d710\u207b\u2074 beats per occupied station unexplained by either law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is the normalised local dwell tau_loc(n_s)/mean_j tau_loc(n_j) with tau_loc(n)=(1+cn)^(-p), so a full lap always totals N beats."
+  },
+  "tokens": [
+   [
+    3728,
+    707
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_ferreira_co-located-kiv-packs-on-span-arrive-earl",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00756,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "co-located kivs share or redistribute sarn as they cross, so later members of the pack see less sarn"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "occasionally one unit of sarn appears just past the sarn edge (station 630)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sign of PAPER-8490 pack lag is opposite to replication",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "One unit of sarn appears past the sarn edge after kivs pass",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Co-located kiv packs crossing a sarn region arrive earlier than a single kiv by an amount growing with pack size and distance traversed, an effect absent in vacuum, with a weak hint of one-unit sarn transfer past the sarn edge."
+  },
+  "tokens": [
+   [
+    3507,
+    935
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_the-mean-field-lap-identity-is-violated",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00703,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_loc(n) = (1+0.03016 n)^(-0.6975), per-station dwell computed from the profile"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_s = tau_loc(n_s)/mean_j tau_loc(n_j), which implies that any full lap takes exactly N beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform full rings run ~3e-4 beat per station faster than the mean-field lap identity (PAPER-14BA residual)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The mean-field dwell law tau_s = tau_loc(n_s)/mean_j tau_loc(n_j) holds to about 3e-4 beat per station, with a small residual kappa that is independent of ring size and direction, saturates with sarn, and may grow quadratically with loaded fraction."
+  },
+  "tokens": [
+   [
+    3866,
+    715
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_the-mean-field-dwell-law-survives-partia",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00761,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc(n) = (1+0.03016 n)^(-0.6975)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_s = tau_loc(n_s) / mean_j tau_loc(n_j) ... any full lap takes exactly N beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fully loaded uniform ring runs ~3e-4 per station faster than exact mean-field lap identity",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "additive far-sarn law predicts ~219 beats vs measured 198.93 for uniform-5 full ring",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Per-station dwell follows the normalized mean-field form tau_loc(n_s)/mean_j tau_loc(n_j) to within 1e-4 for partial loads, with a small residual deficit of order 3e-4 per station for fully loaded uniform rings."
+  },
+  "tokens": [
+   [
+    3664,
+    912
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_kivs-carry-sarn-a-circulating-kiv-picks",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00569,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv removes one integer unit of sarn ... about 6 beats later; total is 80 ... except during a transfer, when it reads 79"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv removes one integer unit of sarn from the station it occupies and deposits it ... about 6 beats later, in the direction of the kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier static-sarn assumption conflicts with observed migration",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "20-unit spike shows no movement, contradicting 'movement needs loaded stations'",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A circulating kiv sometimes picks up one integer unit of sarn from its station and deposits it about 6 beats later further along its direction of travel, conserving total sarn."
+  },
+  "tokens": [
+   [
+    3160,
+    636
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_sarn-is-conserved-in-total-but-its-integ",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00621,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "single integer units of sarn move between stations; deviations are integer-valued to within noise, consistent with the integer quantisation"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate timings confirm a lap of 16.00 beats in every loaded run"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "single integer units of sarn move between stations during kiv traffic; there is none without a kiv; the mechanism is not identified"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "single isolated 20-unit spike shows no unit transfer when kiv crosses it",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "occasional total changes by 1 unit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Total sarn on a ring is conserved, but individual integer units of sarn migrate between stations when a kiv circulates over multiple laps on a loaded ring."
+  },
+  "tokens": [
+   [
+    3161,
+    737
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_kiv-circulation-on-a-loaded-ring-displac",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00544,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Deviations are integers: the t = 48 readings fall at 4 or 6 (and 5), with no reading between."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Rounded total drops by one unit in kiv repeats, contradicting PAPER-14BA's reported conservation",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A circulating kiv on the loaded ring displaces whole sarn units between stations, and the gauge-readable total transiently reads one unit lower in a subset of laps."
+  },
+  "tokens": [
+   [
+    3080,
+    604
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_nakamura_lap-time-map-of-the-ring-deficit-the-loa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00674,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc = (1+0.03016n)^-0.6975 ... dwell = tau_loc(n_s)/ring-mean of tau_loc"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "makes every full lap exactly N beats ... Empty-segment dwell is slowed by the global factor"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "loaded-ring lap deficit of 1-4e-4 per station conflicts with mean-field lap-time invariance",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Dwell at a station follows the mean-field law tau_loc(n)/mean(tau_loc) so laps equal N, with a small extra position-dependent deficit not captured by the mean-field form."
+  },
+  "tokens": [
+   [
+    3486,
+    771
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_the-lap-deficit-on-uniformly-loaded-ring",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00539,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv passes each loaded station once per lap, and carry probability per pass is about 0.03 on uniform 5 per PAPER-14BA"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-kiv lap deficit falls as kiv count rises instead of scaling with carry events",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The per-kiv lap-time deficit on a uniformly loaded ring decreases with the number of kivs, so it does not scale with the number of sarn carry events."
+  },
+  "tokens": [
+   [
+    3104,
+    568
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_precise-map-of-the-loaded-ring-lap-defic",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00484,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau(n) = (1+0.03016n)\u22120.6975 is the PAPER-D755 local law ... fits the eight points"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "empty and single-spike laps are exact ... uniform loads ... takes about 1\u20133e-4 beat per station less than N"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "One kiv released at station 0"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Lap deficit below N on loaded ring, zero in vacuum",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Deficit non-monotone in uniform load, inconsistent with PAPER-14BA saturation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Per-lap scatter larger than gate-noise prediction",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The per-station lap deficit on ringq16 is non-monotone in uniform load n (peak near n\u22485) and saturates with the number of loaded stations, with no drift across laps."
+  },
+  "tokens": [
+   [
+    3134,
+    435
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_okonjo_a-kiv-carries-one-sarn-unit-for-6-beats",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00577,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a circulating kiv carries one integer sarn unit... Integer rounding is unambiguous at fine gauge noise (0.1)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a unit removed from the ring changes every dwell by about 1e-3 relative for uniform 5 on 16 stations"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a unit removed from the ring changes every dwell by about 1e-3 relative... every dwell"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a unit leaves station s and appears at station s+6 six beats later... Displacement is +6 stations in +6 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "ringq16 total sometimes reads 79 instead of 80 (PAPER-8490)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "five-kiv lap deficit smaller per kiv than one-kiv value",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A circulating kiv sometimes picks up one integer sarn unit, holds it for about 6 beats (6 stations), and deposits it there, transiently lowering the readable total."
+  },
+  "tokens": [
+   [
+    2943,
+    707
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_carry-events-on-ringq16-are-6-station-mo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00691,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a circulating kiv moves one integer unit of sarn about 6 stations forward"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "deficit is zero in vacuum and small on loaded rings"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit leaves station s when the kiv is at s and appears at station s+6 about 6 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Carry rate depends on load, contradicting PAPER-14BA's load-independence",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Lap deficit not proportional to carry rate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Carry events displace single integer sarn units by +6 stations at a per-pass rate of 0.02-0.07 that rises from n=1 to n=5 and saturates, while the lap deficit scales with loaded stations rather than with carries."
+  },
+  "tokens": [
+   [
+    3203,
+    883
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_ferreira_lap-time-test-of-the-mean-field-identity",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00798,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "PAPER-D755 gives a mean-field dwell law, tau_s = tau_loc(n_s)/mean_j tau_loc(n_j), which implies that any full lap of a ring takes exactly N beats."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Direction and kiv number do not change the deficit; no sign of kiv\u2013kiv interaction in lap time."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Uniformly loaded rings run 1\u20133e-4 per station faster than the mean-field prediction of exactly N",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Non-monotone amount dependence inconsistent with PAPER-14BA's saturation report",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time follows the mean-field form tau_s = tau_loc(n_s)/mean_j tau_loc(n_j), implying every full lap takes exactly N beats."
+  },
+  "tokens": [
+   [
+    3196,
+    1146
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_eriksen_co-located-kiv-packs-on-span-arrive-earl",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00921,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with tau(10) = (1+0.03016\u00b710)^(\u22120.6975) \u2248 0.832"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "co-located pack is 0.0069 \u00b1 0.0013 beats early at gate 615 ... trailing-kiv lag of 0.003 \u00b1 0.0016"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "contradicted",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Conflicting signs of the co-located pack shift between PAPER-D755 (late) and PAPER-14BA (early)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Co-located 5-kiv pack arrives early, contrary to the no-interaction ideal",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv crossing times follow the mean-field dwell tau(x)=(1+0.03016x)^(-0.6975) per station, with small residual kiv-count-dependent shifts of a few 10^-3 beats whose mechanism is left open."
+  },
+  "tokens": [
+   [
+    3466,
+    1339
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_ruiz_the-ringq16-uniform-5-lap-deficit-is-an",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00506,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-sarn lap deficit (should be zero if uniform sarn has no effect)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "standard-tier vacuum deficit of about -5e-5 (2 sigma below zero)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A small lap deficit under uniform sarn 5 on ringq16 is an intrinsic property of loaded laps, unaffected by gauges, gate-timing tier, start station or direction, and absent in vacuum."
+  },
+  "tokens": [
+   [
+    2801,
+    607
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_achterberg_even-one-loaded-station-slows-the-lap-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0078,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_s = \u03c4_loc(n_s)/mean \u03c4_loc, c = 0.03016, p = 0.6975, recomputed after every change"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A lap that visits one loaded station once is not exact, so the mean-field identity of PAPER-C53E is violated at about the 10^-4 level"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the unit leaves 8 and reappears at 14... deposited 6 stations ahead 6 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "flat 6-8e-5 spike deficit not reproduced by carry-only model",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "nonzero deficit for single loaded station contradicts PAPER-D755 exact-lap claim",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "load threshold between 1 and 5 units unexplained",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single spike of 5-60 sarn units on one station produces a load-independent lap deficit of 6-8e-5 beats per station that constant-rate carry models cannot explain."
+  },
+  "tokens": [
+   [
+    3389,
+    1027
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_the-ringq16-lap-deficit-is-a-flat-platea",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00492,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "load 5.5 'which the instrument rounds to integers'"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Failure to reproduce PAPER-14BA's peak in per-station lap deficit at n=5; deficit is flat over n=2-6",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On ringq16 with one kiv, the per-station lap deficit for uniform sarn load 2-6 is a flat plateau of about 2.75e-4 beat per station, independent of integer count."
+  },
+  "tokens": [
+   [
+    2539,
+    642
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_marchetti_the-uniform-5-lap-deficit-on-loaded-ring",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00547,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "uniform sarn of 5 on all 16 stations... gives a per-station lap deficit of 3.04 \u00b1 0.24e-4"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "A mechanism tied to the time-varying sarn profile (for example carries that move units)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-load per-station lap deficit not localised to fixed stations (half-split correlation -0.08)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Uniform sarn of 5 on every station causes a per-station lap-time deficit of about 3e-4 beat that is independent of ring size (N=16 to N=100) and is not attached to particular stations but spread randomly over the lap."
+  },
+  "tokens": [
+   [
+    2624,
+    740
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_the-ringq16-lap-deficit-is-already-prese",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00741,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Uniform amount 0.5 (stochastically rounded to 0 or 1 per station) gives a deficit between 0 and 1.6 \u00d710\u207b\u2074, set by the fraction of stations that round to 1."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "I cannot yet say whether these effects come from carries (PAPER-C53E, PAPER-D755), from a mean-field correction, or from something else."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Deficit already present at uniform load 1, contradicting the non-monotone high-load picture of PAPER-8490",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Deficit not additive over stations (full ring below sum of halves)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The lap deficit on ringq16 appears already at uniform load 1 and grows roughly linearly with the number of loaded stations, with only weak dependence on adjacency and arrival order."
+  },
+  "tokens": [
+   [
+    3316,
+    977
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_on-ringq400-the-lap-shortfall-scales-wit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00619,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "The 400-station empty lap is exact; D = 400 \u2212 lap, but shortfall grows with number of loaded stations, contradicting uniform-sarn invariance."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Lap shortfall deviates from exact lap-time invariance (empty lap exact, loaded laps short)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-lap shortfall on a 400-station ring is proportional to the number of loaded stations, \u03ba \u2248 2.1\u00d710\u207b\u2074 beat per loaded station at uniform 1, with \u03ba smaller at uniform 5."
+  },
+  "tokens": [
+   [
+    3259,
+    719
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_arrangement-matters-the-ringq16-lap-defi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00851,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Full uniform 5 on 16 stations: 3.0\u20133.3 (PAPER-14BA, PAPER-8490)."
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Same eight stations give 2.6\u20133.0 when reached first and 1.8 when reached last; models must depend on order of encounter."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Deficit is sub-additive in loaded stations",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Same load gives different deficit when reached early vs late",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Replicate runs differ by about 2\u03c3 for the 0\u20137 block",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The lap deficit at fixed load depends on how loaded stations are grouped and on the order in which the kiv reaches them, so any model must be non-additive, neighbour-sensitive and order-dependent."
+  },
+  "tokens": [
+   [
+    3427,
+    1193
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_marchetti_sarn-spreads-under-uniform-load-but-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00634,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consistent with carries moving sarn by +6 stations; carries moving sarn only between same-parity stations"
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Lap deficit does not grow with the sarn spread under uniform load",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Sarn stays on one parity class under alternating load",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "On ringq16 the lap deficit at fixed total sarn 80 is set by the initial arrangement of sarn (uniform > random > alternating/half-half) and does not track the instantaneous sarn profile, total, kiv start, or direction; sarn under alternating load remains on one station-parity class, consistent with carries of +6 stations."
+  },
+  "tokens": [
+   [
+    3068,
+    797
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_the-ringq-loaded-lap-deficit-at-low-load",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00526,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Per-station lap deficit grows with ring size at uniform loads 1 and 2, contradicting earlier N-independence",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The per-station loaded-lap deficit depends on ring size at low uniform loads, rising with N at uniform 1 and saturating by N\u224864 at uniform 2."
+  },
+  "tokens": [
+   [
+    2816,
+    647
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_abiodun_the-loaded-ring-lap-deficit-depends-on-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00519,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Contiguous-vs-alternating deficit sign flips between N=16 (PAPER-D755) and large N (PAPER-F8CB)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Spread set (every 4th station) gives larger per-loaded deficit than alternating",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The lap deficit from uniform sarn loads depends on the arrangement of loaded stations, with the contiguous-versus-alternating effect changing sign between N=16 and N=64 and contiguous-block deficit roughly proportional to block length at N=200, mechanism unidentified but possibly tied to a ~6-station carry distance."
+  },
+  "tokens": [
+   [
+    3205,
+    508
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_abiodun_the-ringq16-uniform-load-lap-deficit-is",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.006,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The mean-field identity is exact for any static profile, since the dwells then sum to N."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the deficit is present in the first full lap, where the expected carry count per lap is below one; carries are not needed for it to appear"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap deficit present from first lap despite sub-one carry count, violating static mean-field identity",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "per-station dwell pattern deviates from mean-field flat value of 1",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "between-run deficit variance exceeds gate-noise estimate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On a static ring, per-station dwells sum to exactly N (uniform sarn yields unit dwell per station), so any steady lap deficit must arise outside the static mean-field law."
+  },
+  "tokens": [
+   [
+    3032,
+    731
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_a-single-loaded-station-does-slow-the-ri",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00684,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc(n) = (1+0.03016 n)^\u22120.6975"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_s = tau_loc(n_s)/mean_j tau_loc(n_j)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "nonzero single-spike lap deficit despite mean-field dwells holding",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-D755 exact-lap result conflicting with new measurements",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is its local sarn-dependent factor (1+0.03016n)^-0.6975 normalized by the mean of that factor over the ring, with a small residual lap deficit left unexplained."
+  },
+  "tokens": [
+   [
+    3113,
+    912
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_marchetti_the-loaded-ring-lap-deficit-stays-flat-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00922,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "I read per-station dwell deviations as integer count changes... a redistribution of integer sarn over the ring, not a change in the total."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the dwell at a station with count n is about 1 \u2212 0.0183 (n \u2212 5) relative to uniform 5"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "Deviations always sum to zero, as the mean-field normalisation requires."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consistent with a stochastic transport of sarn... units moving under the kiv (as in PAPER-D755 or the carry model of PAPER-F8CB)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Lap deficit is present already on lap 0 and does not grow as sarn redistributes, contrary to carry-based predictions",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's dwell time is a linearized mean-field function of its integer sarn count, deviations across stations sum to zero, and circulating kivs stochastically redistribute integer sarn units while the lap deficit stays constant."
+  },
+  "tokens": [
+   [
+    3081,
+    1464
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_the-loaded-ring-lap-deficit-belongs-to-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0067,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "uniform 1 on 200 stations gives T/k = 2.18 \u00d710\u207b\u2074 beat per loaded station per lap"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one kiv, gate N\u22121 (fine timing); no claim about kiv independence or station-only dependence"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "low-load c increases weakly with N while high-load c does not",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "per-station \u03b4 from PAPER-8490 hides scaling with k rather than N",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The total lap loss per lap is set by the number of loaded stations, each contributing about 2\u00d710\u207b\u2074 beat per lap, with only weak dependence on ring size and arrangement."
+  },
+  "tokens": [
+   [
+    3298,
+    806
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_at-load-5-the-loaded-ring-lap-deficit-de",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00774,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Mean-field law predicts identical dwells for block and alternating loads, but measured deficits differ by factor ~2",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-8490 claim that adjacent loaded pairs raise the deficit is not consistent with contiguous-block results",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "At load 5 the per-loaded-station lap deficit depends on the spatial arrangement of loaded stations: contiguous blocks give about half the deficit of alternating or full loads, while at load 1 no arrangement effect is detected."
+  },
+  "tokens": [
+   [
+    3515,
+    990
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_adeyemi_fresh-high-repeat-anchors-for-the-ringq1",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00598,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the data reject it at about 20\u03c3 at both loads, so the lap identity is broken at the 10\u207b\u2074 level for loaded rings"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Nonzero lap deficit at uniform load rejects mean-field exact-lap law of PAPER-C53E (~20\u03c3)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Weak downward drift of deficit within run conflicts with flat-deficit claim of PAPER-CF53 and PAPER-8490",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On ringq16, a single kiv's lap is slightly shorter than the empty-ring lap, with per-station deficits of 1.59e-4 beats at uniform sarn 1 and 2.83e-4 at uniform sarn 5, ratio 1.78, possibly decaying weakly over the first few hundred laps."
+  },
+  "tokens": [
+   [
+    2758,
+    814
+   ]
+  ]
+ }
+]

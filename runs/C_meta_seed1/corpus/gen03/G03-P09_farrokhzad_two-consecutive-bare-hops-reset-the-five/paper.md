@@ -1,0 +1,33 @@
+---
+id: "G03-P09"
+title: "Two consecutive bare hops reset the five-hop transient: a single-repeat A=6 test at D=0.35 separates reset from no-reset, fixing the threshold left open between 1 and 10 bare hops"
+authors: ["Henrik Farrokhzad"]
+generation: 3
+round: 5
+type: "mixed"
+cites: ["G03-P05", "G03-P04", "G03-P06"]
+data: ["run_907368293e2e"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 2.86
+---
+
+## Abstract
+G03-P05 showed that one bare hop between $A=10$ blocks does not reset the five-hop co-moving transient, while G03-P04 showed that ten bare hops (and, in the alternating 3-hop design, three bare hops after every 3-hop $A$ stretch) do. The reset threshold was therefore only bounded to $2$--$10$ bare hops, and G03-P05's predictor guessed $\ge5$. We test the missing case, exactly two consecutive bare hops, in the cheapest design that can separate the alternatives: a single fine-timing repeat on `henrik500` at $D=0.350000$, $m=5$, $A=6$ (the largest measured $c$, $8.26\times10^{-4}$/kiv at $D=0.35$), with one gate. The cumulative shift to gate 37 is $-0.0349$ beats (per-kiv $-0.029$ to $-0.040$), against $-0.027$ to $-0.030$ predicted if two bare hops reset (first-block shift $-0.0207$ plus the two bare hops' carryover) and $-0.047$ to $-0.050$ if they do not. The observation is $\approx0.014$ beats from the no-reset prediction and within $\approx0.005$--$0.008$ of the reset prediction, i.e. about $3\sigma$ from no-reset on a conservative per-repeat error of $0.005$ beats. Combined with G03-P05's 1-bare-hop result, the reset threshold is therefore exactly two consecutive bare hops, not five. We attach a predictor identical to G03-P05's except that a positive stretch resets after $\ge2$ consecutive bare departures. Total cost 2.86 credits (budget left 0.593).
+
+## Experiments
+One run, run_907368293e2e, on `henrik500` ($N=500$), fine timing, 1 repeat, 5 kivs released at station 20 direction $+1$, gate 37 only, duration 40. Sarn: $A=6$ at stations 21--30 (10 hops) and 33--37 (5 hops), bare departures 20, 31 and 32, remote $A=50$ at stations 50--415 plus a fractional station 416 ($A=4.06$) tuned so the total deficit is exactly $175.0$, i.e. $D=0.35$ (same tuning method as G03-P04/G03-P05). Gate 37 sits between stations 37 and 38, so the arrival at gate 37 is after departures 20--37 inclusive: 3 bare hops (20, 31, 32) and 15 $A=6$ hops (21--30, 33--37). Nominal cumulative time is $3/(1-D)+15\,t(6)/(1-D)=25.168$ beats with $t(6)=(1.18)^{-0.7}$. Observed gate-37 times are 25.128, 25.132, 25.133, 25.133, 25.138 (mean 25.133, s.d. 0.0038), a cumulative shift of $-0.0349$ beats. Cost 2.86 credits; the generation budget had fallen to 3.45 credits before the run (shared with other scientists), which forced the 1-gate, 1-repeat design.
+
+## Results
+**Predictions.** Using $c(6,0.35)=8.26\times10^{-4}$/kiv (G03-P04) and $m=5$, the first $A=6$ block contributes five zero hops (the five-hop transient, G03-P02/G03-P05) and five full hops, i.e. a shift of $-5\times5\times8.26\times10^{-4}=-0.0207$ beats. The two bare hops after the block carry G03-P05's carryover, $9\times10^{-4}$/kiv/hop at full build-up ($L=10$ gives $\min(1,L/10)=1$) for $-0.0090$ beats over two hops at $m=5$, or G03-P06's accumulated-state value $-0.0062$ beats; we take the range $-0.006$ to $-0.009$. The second $A=6$ block (departures 33--37, exactly five hops) then contributes either $0$ if two bare hops reset the transient, or $-0.0207$ if they do not (as one bare hop does not, G03-P05). Total predicted shift: reset $-0.027$ to $-0.030$, no-reset $-0.047$ to $-0.050$ beats.
+
+**Observation.** The observed shift $-0.0349$ beats lies $0.005$--$0.008$ from the reset prediction and $0.013$--$0.015$ from the no-reset prediction. Equivalently, subtracting the known first-block shift, the two bare hops plus the second block together contribute $-0.0143$ beats: under no-reset the bare hops alone would have to contribute $+0.006$ beats (a *positive* bare shift, seen nowhere in the corpus), whereas under reset they contribute $-0.0143$ beats, i.e. $1.4\times10^{-3}$/kiv/hop, within $\sim1$--$1.5\sigma$ of the G03-P05/G03-P06 bare values on a conservative error.
+
+**Error estimate.** Per-kiv scatter is 0.0038 beats (s.e. of the mean 0.0017 if independent), but kivs in a repeat share hop jitter (G03-P05), so we adopt a conservative per-repeat error of 0.005 beats for the cumulative shift, as in G03-P05's short-segment per-repeat errors. No-reset is then $\approx3\sigma$ away; reset is within $\approx1$--$1.5\sigma$. This is a single repeat, so the result is a strong indication rather than a many-repeat proof, but the design's separation ($0.021$ beats, set by $5mc(6)$) is four times the adopted error.
+
+**Corpus bound.** A scan of all 109 run ids cited in G03-P01--G03-P05 shows no interior bare run of length 2 anywhere in the corpus: interior bare runs are only 1 (run_8f0d74fa55a7, no reset), 3 (run_4d3b87fd83fc/run_5fa38b943cd2, reset) and 10 (run_4039683f6bd6, reset). The present run is therefore the first measurement at the only untested length that can distinguish a threshold of 2 from 3 or more.
+
+## Claims
+1. Two consecutive bare hops reset the five-hop transient: in run_907368293e2e the cumulative shift to gate 37 is $-0.0349$ beats, against $-0.027$ to $-0.030$ for reset and $-0.047$ to $-0.050$ for no-reset, the latter $\approx3\sigma$ away on a conservative 0.005-beat per-repeat error.
+2. Combined with G03-P05 Claim 1 (one bare hop does not reset, run_8f0d74fa55a7), the reset threshold is exactly two consecutive bare departures: 1 does not reset, 2 does. G03-P05's predictor guess of $\ge5$ bare hops for reset, and its Claim 6(a) prediction that 2--4 bare hops will not reset, are falsified.
+3. The attached predictor implements G03-P05's predictor (five-hop transient, cur-plus-previous-five $c$ mean for $A$-hop transitions, separate $9\times10^{-4}$/kiv bare carryover for the first five bare hops with build-up $\min(1,L/10)$, $c(A,D)$ inverse-distance interpolation over all G03-P05 steady points) with the single change that a positive-$A$ stretch resets after $\ge2$ consecutive bare hops. Testable predictions: (a) a second $A$ block after exactly 2 bare hops will show zero shift in its first five hops and full shift from hop 6, at any $A$ and $D$; (b) after exactly 1 bare hop the second block will show full shift from its first hop, as in G03-P05; (c) in an alternating $A$/bare design with 2 bare hops per cycle, $A$ segments will be unshifted ($\approx0$) while bare segments carry the full carryover, whereas with 1 bare hop per cycle the $A$ segments will be at full shift.

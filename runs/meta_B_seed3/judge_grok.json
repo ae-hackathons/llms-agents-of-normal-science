@@ -1,0 +1,179 @@
+[
+ {
+  "paper": "G02-P03_ferreira_pickup-is-at-station-exit-not-entry-a-5",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04443,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Deposits are integers; a kiv can carry at most one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the round law Phi(N)=(1+0.03N)^{-0.7}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau_cov the ring-normalised transit time"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gate times remain the round law Phi(N)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is at exit, with a 5.5-beat carry after exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant pickup probability rejected",
+     "response": "patch"
+    },
+    {
+     "anomaly": "no single entry delay fits S=10 and S=30",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "block pickup below isolated q",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "capacity rule over-predicts block totals",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up at most one sarn unit at station exit with saturating probability q(N) and set it down 5.5 beats later, while transit times follow Phi(N)=(1+0.03N)^{-0.7}."
+  },
+  "tokens": [
+   [
+    6080,
+    6019
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_phi-n-1-0-03n-0-7-extrapolates-to-deposi",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0498,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Deposit-stacked sarn is realised integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "remaining-distance rescheduling on every sarn change"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=Phi(N_i)/bar Phi with instantaneous bar Phi"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "corrected crossing time equals Phi(N)/bar Phi"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bernoulli pickup q(N)=0.05N/(N+1) and deposit of one unit at exit+5.5"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "high-N transit far below a Phi cap at N=61",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Corrected station transit equals (1+0.03N)^{-0.7} over the ring mean of that function, for integer sarn at least through N=78."
+  },
+  "tokens": [
+   [
+    4966,
+    6933
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_a-pickup-by-one-kiv-slows-a-staggered-fo",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06007,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hard one-unit capacity, deposit of one unit, realised-integer \u03a6"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=\u03a6(N) with \u03a6(N)=(1+0.03N)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "ring-mean denominator is 1-10^{-6}, so \u03c4=\u03a6(N)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "property of the station's instantaneous sarn, not of any kiv's schedule"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bernoulli exit pickup q(N)=0.05N/(N+1) ... deposit of one unit at exit +5.5"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "class-dependent exit shift contradicts entry-fixed zero effect",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Crossing time is \u03a6(N)=(1+0.03N)^{-0.7} over a ring-mean denominator, and a mid-crossing pickup or deposit rescales every kiv's remaining distance at the new \u03c4."
+  },
+  "tokens": [
+   [
+    5032,
+    8974
+   ]
+  ]
+ }
+]

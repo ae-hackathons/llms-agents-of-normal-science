@@ -1,0 +1,3259 @@
+[
+ {
+  "paper": "G01-P01_halloran_kivs-traverse-cells-one-at-a-time-the-ti",
+  "path": "runs/meta_B_seed1/corpus/gen01/G01-P01_halloran_kivs-traverse-cells-one-at-a-time-the-ti/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The measured traversal time is well represented by $\\tau(s)=[1+0.04218s+0.000218s^2]^{-1/2}$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "spending a deterministic time in each cell depending only on the sarn deposited in that cell, not on its direction, on neighbouring cells"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact... depending only on the sarn deposited in that cell, not on its direction... on other kivs, or on its previous history"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static. Gauge readings at a station do not change with time, with or without a kiv present"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Sarn is static, and a kiv's gate time is the cumulative sum of per-cell traversal times tau(s) that depend only on that cell's own sarn, with tau decreasing from 1 beat at s=0 to about 0.64 beat at s=30."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4639,
+   "completion_tokens": 1530,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1052,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_castellanos_kivs-in-sarn-a-local-traversal-time-law",
+  "path": "runs/meta_B_seed1/corpus/gen01/G01-P02_castellanos_kivs-in-sarn-a-local-traversal-time-law/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Over $0\\le s\\le30$, $f(s)=(1+0.0303\\,s)^{-0.695}$ fits long uniform-region timings to $\\lesssim2\\times10^{-4}$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "spends a time $f(s)$ depending only on the sarn $s$ at that station and not, measurably, on direction, other kivs, or neighbouring sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "depending only on the sarn $s$ at that station and not, measurably, on direction, other kivs... Kivs pass through each other"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static in the absence of kivs and is unchanged by a kiv's passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's time to traverse a station is a local function f(s)=(1+0.0303s)^-0.695 of that station's static sarn, independent of direction, other kivs and neighbouring sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4479,
+   "completion_tokens": 1092,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 616,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_halloran_traversal-time-is-f-s-divided-by-the-cir",
+  "path": "runs/meta_B_seed1/corpus/gen01/G01-P03_halloran_traversal-time-is-f-s-divided-by-the-cir/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7} ... fits all uniform-region data on all three instruments to RMS 2.4e-4 beats/cell from s=0 to 60"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f> ... Hence a full lap always takes exactly N beats, whatever the sarn distribution"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "any dependence of an interval on direction, neighbouring cells, other kivs or lap number beyond the common factor 1/<f>"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn remains static and is not consumed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "untraversed distant sarn slows local crossing times (circuit-wide effect missed on span)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "square-root form of PAPER-C53E low by 0.005 at s=60",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time of a cell equals f(s_i) divided by the circuit-wide mean of f, with f(s)=(1+0.03s)^-0.7, so lap time is always N beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5268,
+   "completion_tokens": 1336,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 799,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_halloran_extreme-normalisation-on-a-10-station-ci",
+  "path": "runs/meta_B_seed1/corpus/gen01/G01-P04_halloran_extreme-normalisation-on-a-10-station-ci/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "fractional $s$ from 0.1 to 59.5 follows the same $f$... There is no piecewise or integer-only structure in $f$."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The round law $(1+0.03s)^{-0.7}$ fits with RMS $2.1\\times10^{-4}$ beats/cell and no trend"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$... $\\langle f\\rangle$ the mean of $f$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Two head-on kivs in the 9\u00d760 profile also follow their individual predictions... so non-interaction survives the extreme denominator."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "from>to range deposits nothing rather than wrapping, so PAPER-D755 predict would mispredict",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time equals f(s_i) divided by the arithmetic mean of f over all stations of the circuit, with f(s)=(1+0.03s)^-0.7 and s varying continuously."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5416,
+   "completion_tokens": 1186,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 652,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_okonjo_sarn-is-not-static-a-kiv-passage-stochas",
+  "path": "runs/meta_B_seed1/corpus/gen01/G01-P05_okonjo_sarn-is-not-static-a-kiv-passage-stochas/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Hops are stochastic 1-unit events... Per-repeat gauges take near-integer values"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ with $f(s)=(1+0.03s)^{-0.7}$ holds on `quartet` for extreme distributions"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\langle f\\rangle$ the mean of $f$ over all stations... a full lap is $4.000$ beats, forward and backward"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "No kiv\u2013kiv interaction even at $N=4$... follow the single-kiv gate times to $\\sim0.002$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn moving in stochastic 1-unit hops exactly 6 stations in the kiv's direction of travel... no hops at all without a kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn moves on long runs, contrary to earlier static-sarn single-passage tests",
+     "response": "patch"
+    },
+    {
+     "anomaly": "from>to deposits do not wrap, unlike PAPER-14BA predict",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is f(s_i)/<f> with f(s)=(1+0.03s)^-0.7, and each kiv passage stochastically moves one unit of sarn six stations ahead in its direction at about 0.03 per passage, conserving total sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4498,
+   "completion_tokens": 1456,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 832,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_halloran_sarn-is-integer-valued-fractional-deposi",
+  "path": "runs/meta_B_seed1/corpus/gen01/G01-P06_halloran_sarn-is-integer-valued-fractional-deposi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn itself is integer-valued in every repeat: a fractional deposit is stochastically rounded to floor or ceil"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "established tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps tau_i=f(s_i)/<f> with <f> over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consistent with independent per-passage addition... I flag this as unresolved rather than claiming exact additivity for head-on pairs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage stochastically hops one unit of sarn six stations in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier fractional-sarn fits vs integer gauge readings",
+     "response": "patch"
+    },
+    {
+     "anomaly": "constant hop probability 0.03 excluded by filler and high-sarn runs",
+     "response": "patch"
+    },
+    {
+     "anomaly": "head-on two-kiv pair drops less sarn than additive expectation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is integer-valued with fractional deposits stochastically rounded per station; crossing time is tau_i=f(s_i)/<f> with f=(1+0.03s)^-0.7, and each passage hops one unit six stations ahead with probability 0.03/tau_i."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5073,
+   "completion_tokens": 1516,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 911,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_okonjo_fractional-sarn-is-stochastically-rounde",
+  "path": "runs/meta_B_seed1/corpus/gen01/G01-P07_okonjo_fractional-sarn-is-stochastically-rounde/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposits are aggregated per station and then stochastically rounded to an integer ... and the traversal time uses that realised integer"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E/PAPER-D755 established \u03c4_i=f(s_i)/\u27e8f\u27e9, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage can hop one unit of sarn 6 stations in its direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional sarn behaves as a mixture of integer realisations, not a continuous per-repeat field",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "hop export rate is about 0.05 per passage, not 0.03",
+     "response": "patch"
+    },
+    {
+     "anomaly": "hop transfers depend on neighbouring sarn, and cross-parity transfer occurs with multiple sources",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Fractional sarn deposits are stochastically rounded to whole units, crossing time follows \u03c4_i=f(s_i)/\u27e8f\u27e9 with the realised integer, and kiv passages hop single units of sarn about six stations ahead at roughly 0.05 per passage, with a neighbour-dependent correction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5160,
+   "completion_tokens": 1575,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 966,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_castellanos_sarn-hops-are-dropped-6-beats-later-not",
+  "path": "runs/meta_B_seed1/corpus/gen01/G01-P08_castellanos_sarn-hops-are-dropped-6-beats-later-not/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-repeat sarn is integer by stochastic rounding, PAPER-D755/PAPER-14BA"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps $\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ ... $\\langle f\\rangle$ over all $N$ stations; exactly 20 laps, since a lap is $N$ beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "computed from cumulative $\\tau_j=f(s_j)/\\langle f\\rangle$ along the intervening cells"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removes $\\Delta$... from the traversed cell, scheduling it to be added, $6$ beats after mid-cell passage, to whatever cell that kiv then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "neighbour and cross-parity effects in PAPER-14BA, and destination shifts to +5/+7 instead of fixed +6",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "hop rate data inconsistent with constant 0.03 and pure 0.03/tau at small tau",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at station i is f(s_i)/<f> with f(s)=(1+0.03s)^-0.7; each passage removes a unit with probability min(0.05, 0.03/tau_i) and drops it in whatever cell the kiv occupies 6 beats after mid-cell passage."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5799,
+   "completion_tokens": 1457,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 766,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_backward-hops-confirm-the-temporal-desti",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P01_achterberg_backward-hops-confirm-the-temporal-desti/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9, f(s)=(1+0.03s)^{-0.7}, \u27e8f\u27e9 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a hopped unit of sarn is dropped at the cell a kiv occupies about 6 beats after passage, not at a fixed +6 stations"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "smalln destination is station 5, not 6 as mid-cell +6 predicts",
+     "response": "patch"
+    },
+    {
+     "anomaly": "entry +6 fails the s=1 configuration of PAPER-14BA",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is f(s_i)/\u27e8f\u27e9 with f(s)=(1+0.03s)^-0.7; passing kivs pick up sarn at rate min(0.05,0.03/\u03c4_i) and drop it at the cell occupied about 5.75 beats after mid-cell passage, in either direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5626,
+   "completion_tokens": 1368,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 820,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_verran_backward-hops-are-symmetric-the-drop-is",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P02_verran_backward-hops-are-symmetric-the-drop-is/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer (stochastically rounded) sarn in reality with fractional mean-field in `predict`"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps $\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$, $\\langle f\\rangle$ over all stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "backward hops follow the same temporal rule in the $-1$ direction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removal at passage and drop $5.8$ beats after mid-cell passage into the kiv's then-current cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "filler lands on station 0, not station 1, contrary to a mid-cell +6.0 beat drop delay",
+     "response": "patch"
+    },
+    {
+     "anomaly": "hop rate at tau 0.7-0.9 exceeds min(0.05,0.03/tau)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is f(s_i)/<f> with f=(1+0.03s)^-0.7, and passing kivs pick up single sarn units at a tau-dependent rate (0.03/tau plus a step near tau\u22480.90, capped near 0.048) and drop them 5.8 beats after mid-cell passage, symmetrically in both directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5737,
+   "completion_tokens": 1300,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 652,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_farrokhzad_backward-hops-use-the-same-mid-cell-6-be",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P03_farrokhzad_backward-hops-use-the-same-mid-cell-6-be/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "integer sarn per repeat in expectation"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "law $\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ ... $\\langle f\\rangle$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-passage expected removal $p_i\\min(1,s_i)$ ... and drop $6$ beats after mid-cell passage to the cell then occupied, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "dense-cluster source rate 0.0406 below 0.03/tau prediction",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time is f(s_i)/<f> with f(s)=(1+0.03s)^-0.7; kivs pick up sarn at rate min(0.05,0.03/tau) per passage and drop it 6 beats after mid-cell passage, in either direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5563,
+   "completion_tokens": 1283,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 759,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_the-drop-is-exit-5-5-beats-not-mid-cell",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P04_achterberg_the-drop-is-exit-5-5-beats-not-mid-cell/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps $\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ ... $\\langle f\\rangle$ over all stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "keeps $\\tau_i=f(s_i)/\\langle f\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removal at passage with drop in the cell occupied at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "station 6 gains rather than station 5 predicted by mid-cell +5.75 drop rule",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=10 hop rate unchanged as tau rises, contradicting min(0.05,0.03/tau) and the PAPER-14BA tau step",
+     "response": "patch"
+    },
+    {
+     "anomaly": "per-station rate scatter beyond pooled errors",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "lower spacing-10 rates for s=2,5 than spacing-20 rates",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is f(s_i)/<f> with f(s)=(1+0.03s)^-0.7; kivs remove sarn on passage at about 0.045 per passage for s>=3 (0.03/tau below) and drop it at exit +5.5 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5825,
+   "completion_tokens": 1555,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 902,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_verran_clean-smalln-replication-confirms-the-0",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P05_verran_clean-smalln-replication-confirms-the-0/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit needs $\\ge5$ successive hops to reach any source... losses are per-passage Bernoulli"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$, $\\langle f\\rangle$ over all stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$... $\\langle f\\rangle$ over all stations, as established in PAPER-C53E"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The attached `predict` uses the plateau rate and drop at mid-cell $+5.75$ beats."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Plateau rate ~0.047 at tau=0.846 rejects min(0.05,0.03/tau)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Low apparent rates and off-destination gains in long twenty runs",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-8490 dense-cluster anomaly / carrying suppression",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up sarn units with a per-passage probability that plateaus near 0.047 for normalised crossing times tau_i up to about 0.89, and drop them about 5.75 beats after mid-cell. Here tau_i = f(s_i)/<f> with f(s) = (1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5319,
+   "completion_tokens": 1602,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 942,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_kowalczyk_the-drop-is-exit-5-5-beats-not-mid-cell",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P06_kowalczyk_the-drop-is-exit-5-5-beats-not-mid-cell/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=f(s_i)/\\langle f\\rangle ... \\langle f\\rangle over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the removed amount is scheduled to the cell the kiv occupies 5.5 beats after exit of the pickup cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting drop-timing references (mid +5.75/+5.8/+6.0) across prior papers",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-8490 dense-cluster pickup deficit",
+     "response": "patch"
+    },
+    {
+     "anomaly": "excess hop rate at s=7-10 above 0.03/tau_i",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is tau_i=f(s_i)/<f> with f(s)=(1+0.03s)^-0.7; passing kivs pick up sarn at rate min(0.05,0.03/tau_i), suppressed while already carrying, and drop it 5.5 beats after exiting the pickup cell."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5756,
+   "completion_tokens": 1356,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 795,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_verran_clean-far-filler-smalln-runs-s-5-at-tau",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P07_verran_clean-far-filler-smalln-runs-s-5-at-tau/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn in reality"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ ... $\\langle f\\rangle$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per passage a unit is removed with probability ... the unit is dropped in the cell occupied 5.5 beats after exit of the pickup cell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB s=20 twenty result at 0.03/tau_i conflicts with plateau",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "rate at s=8 falls from 0.054 to 0.040 as tau rises, against a flat plateau",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=5 rate at plateau, rejecting the step law and the s>=6 threshold",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is f(s_i)/<f> with f=(1+0.03s)^-0.7; kivs remove a sarn unit per passage at a rate plateauing near 0.047 for s>=4 and drop it 5.5 beats after exit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6012,
+   "completion_tokens": 1555,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 958,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_kowalczyk_the-0-90-step-is-in-f-s-not-in-tau-s-6-a",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P08_kowalczyk_the-0-90-step-is-in-f-s-not-in-tau-s-6-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ ... $\\langle f\\rangle$ over all stations, updated at removal and at drop"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the removed amount is scheduled to the cell occupied $5.5$ beats after exit of the pickup cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "high hop rate at tau>0.96 for s=6 and s=10 contradicts the tau-step and the 0.03/tau law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-8490 twenty runs appeared to support min(0.05,0.03/tau)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is the normalised size f(s_i)/<f>, with f(s)=(1+0.03s)^-0.7; the pickup probability steps to a plateau of about 0.045 when f(s_i)<0.9; picked-up sarn is dropped 5.5 beats after exit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6001,
+   "completion_tokens": 1146,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 578,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_achterberg_s-4-and-s-5-are-on-the-hop-plateau-in-th",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P09_achterberg_s-4-and-s-5-are-on-the-hop-plateau-in-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn in reality"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=f(s_i)/\\langle f\\rangle, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=f(s_i)/\\langle f\\rangle ... \\langle f\\rangle over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the removed amount is dropped in the cell occupied 5.5 beats after exit of the pickup cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=4 and s=5 pickup rates above base law, contradicting the f=0.9/s>=6 threshold",
+     "response": "patch"
+    },
+    {
+     "anomaly": "low mixed s=2/5 point of earlier run",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "weak tau fall at s=8",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "plateau value 0.047 refit to 0.043",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is f(s_i)/<f> with f=(1+0.03s)^-0.7; passing kivs remove sarn at a rate that plateaus near 0.043 for s>=4 (base law below that) and drop it 5.5 beats after exit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5338,
+   "completion_tokens": 1234,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 640,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_verran_s-5-is-near-the-plateau-at-tau-0-91-in-c",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P10_verran_s-5-is-near-the-plateau-at-tau-0-91-in-c/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn per repeat in reality"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^{-0.7}, <f> over all stations of the circuit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Per passage expected removal p_i min(1,s_i)... the unit drops in the cell occupied 5.5 beats after exit of the pickup cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=5 hop rate ~0.041, not the 0.033 predicted by PAPER-8490's f=0.9 step; exact replication of run_8b180a3bbd0d fails to reproduce the low value",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Passing kivs pick up sarn units at a per-passage rate of about 0.045 for s>=4 (min(0.045, 0.03/tau_i) below), with tau_i = f(s_i)/<f>, and drop each unit 5.5 beats after exiting the pickup station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5349,
+   "completion_tokens": 1175,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 620,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P11_kowalczyk_s-4-5-and-6-are-indistinguishable-at-0-0",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P11_kowalczyk_s-4-5-and-6-are-indistinguishable-at-0-0/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ ... $\\langle f\\rangle$ over all stations, updated at removal and at drop"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the removed amount is scheduled to the cell occupied $5.5$ beats after exit of the pickup cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting s=5 hop rates and threshold vs plateau between PAPER-8490 and PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "tentative 1.8 sigma filler/<f> excess at s=5 not predicted by tau law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is f(s)/<f> with f(s)=(1+0.03s)^-0.7. Passing kivs remove sarn at rate min(0.047,0.036/tau) per passage and drop it 5.5 beats after exit, with no threshold in s."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5692,
+   "completion_tokens": 1056,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 495,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P12_farrokhzad_the-hop-rate-rises-smoothly-with-sarn-at",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P12_farrokhzad_the-hop-rate-rises-smoothly-with-sarn-at/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn in reality (mean-field here)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps $\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ ... $\\langle f\\rangle$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "drop in the cell occupied $5.5$ beats after exit of the pickup cell in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "low-s rates rise smoothly, inconsistent with step-to-plateau models of PAPER-D755/14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "filler-raised tau_i does not lower hop rate, rejecting 0.03/tau_i law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 mixed s=3 value 0.045 not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage sarn pickup probability at a station depends on its own sarn as p(s)=0.048(1-e^{-0.5s}), independent of traversal time, within a model where traversal time is f(s_i)/<f> with f(s)=(1+0.03s)^{-0.7}."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6147,
+   "completion_tokens": 1298,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 697,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P13_achterberg_s-1-6-and-10-on-twenty-the-smooth-s-only",
+  "path": "runs/meta_B_seed1/corpus/gen02/G02-P13_achterberg_s-1-6-and-10-on-twenty-the-smooth-s-only/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps ... integer sarn in reality (mean-field here); Fitting the integer depletion chain s\u2192s-1 with probability p(s) per passage"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps \u03c4_i=f(s_i)/\u27e8f\u27e9, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9, f(s)=(1+0.03s)^{-0.7}, \u27e8f\u27e9 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "drop in the cell occupied 5.5 beats after exit of the pickup cell in either direction, and full carrying suppression"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=6 rate lower and s=10 rate higher than the PAPER-14BA exponential predicts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-passage sarn pickup probability depends only on the station's own sarn, as p(s)=0.048 s/(s+1), and is independent of the normalised crossing time \u03c4_i=f(s_i)/\u27e8f\u27e9."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5952,
+   "completion_tokens": 1117,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 585,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_larsen_large-s-multiplex-on-smalln-fixes-the-pl",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P01_larsen_large-s-multiplex-on-smalln-fixes-the-pl/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Inverting the integer depletion chain ($s\\to s-1$ with probability $p(s)$ per passage); fractional-$s$ behaviour beyond stochastic rounding of the integer law"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ with $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a lap is exactly $N$ beats for any sarn, Claim/established law $\\tau_i=f(s_i)/\\langle f\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "expected removal $p_i\\min(1,s_i)$, full carrying suppression, drop in the cell occupied $5.5$ beats after exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "large-s pickup rates exceed the 0.042 exponential plateau",
+     "response": "patch"
+    },
+    {
+     "anomaly": "large-s points imply P_max 0.050 rather than PAPER-14BA's 0.048",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-passage sarn pickup probability at a station follows a Hill form p(s)=0.050\u00b7s/(s+1.2), approaching a 0.050 plateau slowly at large s, within a model where crossing time is f(s_i)/<f>."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5457,
+   "completion_tokens": 1342,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 743,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_larsen_k-1-0-not-1-2-multiplexed-s-1-2-3-at-0-0",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P02_larsen_k-1-0-not-1-2-multiplexed-s-1-2-3-at-0-0/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "If each deposit is stochastically rounded to $0$ or $1$ ... and then hops at the integer rate ... the mixture over realised integers, exactly as the traversal time is"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$ with $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$ ... (a lap is exactly $N$ beats for any sarn)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "uses $p(s)=0.050\\,s/(s+1)$ per passage with full carrying suppression ... and drop in the cell occupied at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Precise s=1-3 points reject K=1.2 Hill parameter",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Fractional s=0.5 remaining rejects continuous mean-field p(0.5)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up one sarn unit per passage with probability 0.050\u00b7s/(s+1) at integer sarn s and drop it about 6 stations ahead, and fractional deposits act as stochastically rounded integer mixtures."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5351,
+   "completion_tokens": 1391,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 752,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_farrokhzad_carrying-suppression-is-full-within-erro",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P03_farrokhzad_carrying-suppression-is-full-within-erro/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn in reality (mean-field here)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ ... over all stations; a lap is exactly $N$ beats for any sarn"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bernoulli hop $p(s)$ at each passage, at most one unit carried, drop in the cell occupied at exit $+5.5$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E rate ratio 0.76 instead of full suppression",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv already carrying a hopped unit cannot pick up another before dropping it 5.5 beats after pickup, so full carrying suppression holds within errors, alongside normalised crossing times and saturating hop probability."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5007,
+   "completion_tokens": 1373,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 871,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_larsen_the-drop-delay-is-exit-5-50-beats-within",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P04_larsen_the-drop-delay-is-exit-5-50-beats-within/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "factorised integer sarn distributions seeded by stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=\\mathbb E[f(S_i)]/\\langle\\mathbb E[f]\\rangle with f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop probability p(s)=0.050 s/(s+1) per passage with full carrying suppression, and drop in the cell occupied at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "two sub-runs with anomalously few hops (1 and 5)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is f(s)=(1+0.03s)^-0.7 normalised by its ring-wide mean, and sarn hops from a station with probability 0.05 s/(s+1) per passage, dropping in the cell occupied 5.50\u00b10.011 beats after exit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5388,
+   "completion_tokens": 1130,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 624,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_larsen_no-cap-at-60-hops-push-a-full-destinatio",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P05_larsen_no-cap-at-60-hops-push-a-full-destinatio/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn with stochastic rounding of fractional deposits... sarn is conserved unit-for-unit through the 60\u219261 boundary"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=E[f(S_i)]/\u27e8E[f]\u27e9 with f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=E[f(S_i)]/\u27e8E[f]\u27e9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop probability p(s)=0.050 s/(s+1) per passage, full carrying suppression... drop in the cell occupied at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Sarn is integer with stochastic rounding of fractional deposits. Passing kivs hop one unit with probability 0.05 s/(s+1) and drop it 5.5 beats after exit, with no cap at 60. Crossing time is E[f(S_i)] normalised by the ring average of E[f], with f(s)=(1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5065,
+   "completion_tokens": 1132,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 629,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_farrokhzad_hop-attempts-are-per-kiv-not-per-station",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P06_farrokhzad_hop-attempts-are-per-kiv-not-per-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "factorised integer sarn distributions seeded by stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle with f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle ... a lap is exactly N beats for any sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Any kiv\u2013kiv traversal slowing or ordering delay above ~0.01 beats is excluded; the two kivs traverse in lockstep."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-kiv hop probability p(s)=0.050 s/(s+1) with per-kiv full carrying suppression, drop in the cell occupied at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv makes an independent hop attempt at every station passage with probability 0.05 s/(s+1), and kivs do not interfere. Crossing times follow the normalised f-law with f(s)=(1+0.03s)^(-0.7)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5795,
+   "completion_tokens": 1342,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 777,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_haddad_the-traversal-law-continues-above-60-cla",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P07_haddad_the-traversal-law-continues-above-60-cla/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "classify each repeat's realised collector sarn (58\u201362) by a fine gauge... Cells with realised s=61 and s=62 traverse faster by exactly the f(s) increments"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}... The f law therefore continues unchanged to at least 62."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "traversal law \u03c4_i=E[f(S_i)]/\u27e8E[f]\u27e9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a source hop whose drop lands about 76% through the collector cell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "first-lap interval shortened by a mid-cell drop-in, contrary to frozen-at-entry predict",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's traversal time is E[f(S_i)] divided by the ring average of E[f], with f(s)=(1+0.03s)^-0.7 holding without a cap up to at least s=62, and hops carrying sarn to downstream stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5059,
+   "completion_tokens": 1277,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 775,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_petrov_opposite-direction-kivs-make-independent",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P08_petrov_opposite-direction-kivs-make-independent/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "multi-kiv behaviour at $s=1$ (a double hop of the single unit)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a lap being exactly $N$ beats for any sarn, PAPER-C53E via PAPER-F8CB"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a hop drops $\\approx$6 stations in the carrier's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each passing kiv, whatever its direction, makes its own independent attempt to pick up one unit of sarn (probability about 0.025 at s=1) and drops it about six stations further on in its own direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4764,
+   "completion_tokens": 1128,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 749,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_farrokhzad_traversal-time-continues-through-s-60-wi",
+  "path": "runs/meta_B_seed1/corpus/gen03/G03-P09_farrokhzad_traversal-time-continues-through-s-60-wi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "factorised integer sarn with stochastic rounding... every unit above 60 at the destination is a unit lost by the source"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=E[f(S_i)]/<E[f]> with f(s)=(1+0.03s)^{-0.7} now validated for realised s up to 62"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=E[f(S_i)]/<E[f]>... (the PAPER-C53E circuit mean)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "five synchronised kivs from a s=60 source feed a s=60 destination six stations ahead (the usual exit+5.5 drop cell)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "absolute intervals in twenty run ~1e-3 beats below analytic prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's traversal time equals f(s)/<f> with f(s)=(1+0.03s)^-0.7 for integer sarn s, continuing without a break above s=60, with sarn moved by per-kiv hops."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5264,
+   "completion_tokens": 1159,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 650,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_ferreira_mid-cell-drop-ins-rescale-the-remaining",
+  "path": "runs/meta_B_seed1/corpus/gen04/G04-P01_ferreira_mid-cell-drop-ins-rescale-the-remaining/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps the PAPER-D755 integer distribution... Fine-gauge readings deviate from integers by at most 0.33 in 1400 readings"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Theoretical \u03c4 values use f(s)=(1+0.03s)^{-0.7}... Mid-cell drop-ins rescale the remaining traversal distance"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The full increment is (f(61)-f(60))/<f>... A source hop at exit raises \u03a3f... lowering each of the five following empty-cell times"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "moves the hop attempt to cell exit... full carrying suppression and drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mid-cell drop-in shifts that cell's traversal, contrary to frozen-at-entry theory",
+     "response": "patch"
+    },
+    {
+     "anomaly": "hop-out timing: extraction at exit rather than entry",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is f(s)/<f> with f=(1+0.03s)^-0.7; hops are attempted at cell exit, and mid-cell sarn changes rescale the remaining traversal distance in proportion to the remaining fraction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4594,
+   "completion_tokens": 1230,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 659,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_eriksen_a-mid-cell-drop-in-rescales-the-remainin",
+  "path": "runs/meta_B_seed1/corpus/gen04/G04-P02_eriksen_a-mid-cell-drop-in-rescales-the-remainin/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "classified each repeat as 0 or 1 by rounding; the maximum gauge deviation from the nearest integer was 0.30"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each such kiv keeps the fraction of the cell already covered... exit is rescheduled to t+(1-dist)\\tau_new"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1), full carrying suppression... drop at exit+5.5"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mid-cell drop-in speeds remaining traversal, omitted by frozen-at-entry predict",
+     "response": "patch"
+    }
+   ],
+   "core_law": "When sarn drops into a cell mid-traversal, the kiv's remaining crossing time is rescaled by the remaining fraction of the cell, giving a shift of (1-phi) times the full change in the normalised crossing time."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5185,
+   "completion_tokens": 1484,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 967,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_eriksen_a-mid-cell-drop-in-raises-that-passage-s",
+  "path": "runs/meta_B_seed1/corpus/gen04/G04-P03_eriksen_a-mid-cell-drop-in-raises-that-passage-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn with stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$ with $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050s/(s+1)$ per kiv at cell exit using the sarn then present... drop at exit$+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's hop (pick-up) probability at a station is evaluated at cell exit using the sarn present then, including units dropped in mid-cell, with p(s)=0.050s/(s+1)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4742,
+   "completion_tokens": 1038,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 565,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_dubois_a-co-located-kiv-s-hop-out-mid-cell-resc",
+  "path": "runs/meta_B_seed1/corpus/gen04/G04-P04_dubois_a-co-located-kiv-s-hop-out-mid-cell-resc/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "it reads $3$ if kiv 0 did not hop and $2$ if it did"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i={\\mathbb E}[f(S_i)]/\\langle{\\mathbb E}[f]\\rangle$ with $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i={\\mathbb E}[f(S_i)]/\\langle{\\mathbb E}[f]\\rangle$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "$\\tau_i={\\mathbb E}[f(S_i)]/\\langle{\\mathbb E}[f]\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit-time hop attempt with $p(s)=0.050s/(s+1)$ on the sarn at exit, full carrying suppression, drop at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop-out mid-cell rescaling not implemented in PAPER-14BA predict (drop-only rescaling)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is its expected f(sarn) divided by the ring-average expected f, and any mid-cell change in these rescales a kiv's remaining traversal in proportion to the remaining distance."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5221,
+   "completion_tokens": 1339,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 754,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_farrokhzad_a-co-located-kiv-s-hop-out-rescales-the",
+  "path": "runs/meta_B_seed1/corpus/gen04/G04-P05_farrokhzad_a-co-located-kiv-s-hop-out-rescales-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn with stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at cell exit, full carrying suppression, drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time is the expected f of its integer sarn divided by the ring-average expected f, and any hop or drop that changes these rescales the remaining traversal of every kiv currently in the cell."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4697,
+   "completion_tokens": 1163,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 764,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_eriksen_two-drops-at-different-fractions-in-one",
+  "path": "runs/meta_B_seed1/corpus/gen04/G04-P06_eriksen_two-drops-at-different-fractions-in-one/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Rounding the gauges gives the per-source hop counts $k_1,k_2$ in every repeat (max deviation from an integer 0.37)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A deterministic sequential simulator using $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$ ... with $\\langle f\\rangle$ updated at every hop and drop"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "updates $\\langle f\\rangle$ and rescales all co-located kivs at every hop-out and drop"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "two $s=60$ sources ... whose hops drop into a single empty collector ... schedules each drop at its source exit $+5.5$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time is f(s)=(1+0.03s)^-0.7 normalised by the ring-average of f. Sarn hops from a station drop 5.5 beats after exit, and each drop rescales the remaining traversal of kivs in that cell sequentially."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5285,
+   "completion_tokens": 1286,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 750,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_ferreira_cross-cell-mid-cell-rescaling-a-distant",
+  "path": "runs/meta_B_seed1/corpus/gen04/G04-P07_ferreira_cross-cell-mid-cell-rescaling-a-distant/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each drop $0\\to1$ lowers $\\sum f$ by $f(0)-f(1)=0.0205$; the gauge never deviates from an integer by more than $0.36$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb E[f(S_i)]/\\langle\\mathbb E[f]\\rangle$ with $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a drop landing in a different cell, changing only $\\langle f\\rangle$, should mid-cell rescale a probe kiv's remaining traversal"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "recomputed, and remaining distance rescaled, for every traversing kiv whenever any hop or drop changes $\\mathbb E[f]$ or $\\langle f\\rangle$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "four synchronized carriers hop at a $s=60$ source (station 0) and their units drop at exit $+5.5$ beats into station 2"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time is the station's mean f(s), with f(s)=(1+0.03s)^-0.7, divided by the ring-average f; it is recomputed for every traversing kiv, rescaling its remaining traversal, whenever any hop or drop changes it."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5168,
+   "completion_tokens": 1350,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 764,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_eriksen_backward-mid-cell-drop-ins-rescale-the-r",
+  "path": "runs/meta_B_seed1/corpus/gen04/G04-P08_eriksen_backward-mid-cell-drop-ins-rescale-the-r/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gives $k=60-s_0$ in every repeat, maximum deviation from an integer 0.40, so rounding is unambiguous"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb E[f(S_i)]/\\langle\\mathbb E[f]\\rangle$ with $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb E[f(S_i)]/\\langle\\mathbb E[f]\\rangle$ ... source hops raising $\\langle f\\rangle$ over the four intervening empty cells"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "progress-preserving rescaling of every kiv in a cell when its $\\mathbb E[f]$ or $\\langle f\\rangle$ changes"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050s/(s+1)$, full carrying suppression, drop at exit$+5.5$ beats in the cell occupied at drop time"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "collector hop count 29 vs 19.8 expected (2.2 sigma high)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is f(s)/<f> with f(s)=(1+0.03s)^-0.7, and a mid-cell drop-in rescales the remaining traversal while preserving progress, identically in both directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4920,
+   "completion_tokens": 1393,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 764,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_eriksen_fifty-synchronized-kivs-cannot-double-ho",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P01_eriksen_fifty-synchronized-kivs-cannot-double-ho/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Attempts are therefore sequential in integer sarn, each using the currently depleted $s$."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb E[f(S_i)]/\\langle\\mathbb E[f]\\rangle$"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate-0 times show no kiv\u2013kiv traversal interference among 50 co-located kivs."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050\\,s/(s+1)$ per kiv at cell exit on the sarn then present, full carrying suppression, drop at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Synchronized kivs leaving a station attempt to pick up integer sarn one after another, each attempt using the sarn left by earlier hops, so a single unit can never be carried twice."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4542,
+   "completion_tokens": 1097,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 599,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_cross-cell-hop-outs-rescale-a-distant-pr",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P02_achterberg_cross-cell-hop-outs-rescale-a-distant-pr/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "One hop-out, $s=10\\to9$, raises $\\sum f$ by $f(9)-f(10)=0.0137$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$ with $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$ ... recomputed ... whenever any hop-out or drop-in changes $\\mathbb{E}[f]$ or $\\langle f\\rangle$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "rescales every kiv currently in any cell whenever a hop or drop changes that cell's $\\mathbb{E}[f]$ or the circuit mean"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "four synchronized carriers hop at a $s=10$ source ... the carriers' drops land at exit $+5.5=6.50$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station crossing time is E[f(s)] normalised by the ring mean of E[f], with f(s)=(1+0.03s)^-0.7, and the remaining traversal of every kiv is rescaled whenever a hop-out or drop-in changes these quantities."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5079,
+   "completion_tokens": 1225,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 603,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_eriksen_fifty-kivs-deplete-a-drop-filled-collect",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P03_eriksen_fifty-kivs-deplete-a-drop-filled-collect/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn, exit-time per-kiv attempts at p(s)=0.050s/(s+1) on the sarn then present"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A deterministic simulator with f(s)=(1+0.03s)^{-0.7}, tau_i=f(s_i)/<f>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=E[f(S_i)]/<E[f]>; confirming that the source hop-outs act on later cells through <f>"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f>"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "their source hop-outs drop at exit +5.5 beats, a fraction phi\u22480.36 through the collector"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kivs pick up integer sarn units at exit with probability 0.050s/(s+1), depleting it sequentially, and drop them 5.5 beats later; crossing times follow f(s)/<f> with f=(1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5745,
+   "completion_tokens": 1126,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 638,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_mwangi_a-hop-out-and-a-drop-in-in-the-same-cell",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P04_mwangi_a-hop-out-and-a-drop-in-in-the-same-cell/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "already implements sequential, progress-preserving rescaling ... with $\\langle f\\rangle$ updated at each event, integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sequential predictions from $f(s)=(1+0.03s)^{-0.7}$, $\\tau_i=f(s_i)/\\langle f\\rangle$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$ with $\\langle f\\rangle$ updated at each event"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050s/(s+1)$ at exit, full carrying suppression and drop at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A hop-out and a drop-in occurring in the same cell during a kiv's traversal rescale its crossing sequentially and progress-preservingly, with tau = f(s)/<f> recomputed at each event."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5125,
+   "completion_tokens": 844,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 355,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_eriksen_a-drop-in-before-a-hop-out-in-the-same-c",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P05_eriksen_a-drop-in-before-a-hop-out-in-the-same-c/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn, $p(s)=0.050s/(s+1)$ at exit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "predictions use $f(s)=(1+0.03s)^{-0.7}$, $\\langle f\\rangle=0.9317$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Initially $\\langle f\\rangle=0.9317$, $f(s)=(1+0.03s)^{-0.7}$, so $\\tau_3=1.0105$... with $\\langle f\\rangle$ updated per event"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050s/(s+1)$ at exit, full carrying suppression and drop at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "When a drop-in precedes a hop-out in the same station, a traversing kiv's crossing time is rescaled sequentially in event order, preserving progress, with crossing time f(s)/<f> and <f> updated at each event."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4769,
+   "completion_tokens": 1016,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 536,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_achterberg_reverse-order-in-one-cell-a-drop-in-befo",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P06_achterberg_reverse-order-in-one-cell-a-drop-in-befo/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the drop at $\\phi_d$ ($s=3\\to4$, $\\tau:1.26834\\to1.2461$ with $\\langle f\\rangle$ updated)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $\\langle f\\rangle$ updated at each event; the small entry slope in $d$ ... is the pre-entry $\\langle f\\rangle$ effect of the source hops"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050s/(s+1)$ at exit, full carrying suppression and drop at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time depends on its integer sarn through f(s)/<f>, with traversing kivs rescaled sequentially and progress-preservingly at each hop-out and drop-in in the order the events occur; kivs pick up sarn at exit with probability 0.050s/(s+1) and drop it 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4950,
+   "completion_tokens": 1337,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 835,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_mwangi_reverse-order-in-the-same-cell-a-drop-in",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P07_mwangi_reverse-order-in-the-same-cell-a-drop-in/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "already implements ... integer sarn; Fine gauges deviate from integers by at most 0.34, so rounding is unambiguous"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with f(s)=(1+0.03s)^{-0.7}, \\tau_i=f(s_i)/\\langle f\\rangle"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=f(s_i)/\\langle f\\rangle, \\langle f\\rangle updated at each event"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sequential, progress-preserving rescaling of every traversing kiv at every hop-out and drop-in"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at exit, full carrying suppression and drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station crossing time is f(s)/<f> with f(s)=(1+0.03s)^(-0.7) and integer sarn; when kivs drop or pick up sarn mid-traversal, every traversing kiv's remaining time is rescaled sequentially, preserving its progress, in the order the events occur."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5443,
+   "completion_tokens": 1220,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 695,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_eriksen_joint-own-cell-and-cross-cell-drops-in-o",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P08_eriksen_joint-own-cell-and-cross-cell-drops-in-o/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential progress-preserving rescaling ... with $\\langle f\\rangle$ updated per event, integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $f(s)=(1+0.03s)^{-0.7}$: $\\tau_{60}=0.5051$, $\\tau_e=1.0384$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Initially $\\langle f\\rangle=0.9630$ ... $\\tau_e=1.0384$; updates $\\langle f\\rangle$ at the own hops ... cross hops ... own drops ... cross drops"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050s/(s+1)$ at exit, full carrying suppression and drop at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time is f(s)/<f> with f(s)=(1+0.03s)^-0.7, where <f> is the ring average of f. When drops land in the kiv's own cell or in other cells during one passage, the kiv's remaining time is rescaled sequentially, in event order, preserving its progress."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4862,
+   "completion_tokens": 1147,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 621,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_joint-cross-cell-and-same-cell-events-re",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P09_achterberg_joint-cross-cell-and-same-cell-events-re/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gauges deviate from integers by at most $0.24$ in the combined 370 repeats."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predictions use $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Constant-$\\tau$ timing, confirmed by the data"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050s/(s+1)$ at exit, drop at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "When a cross-cell event and a same-cell event both fall within a probe's crossing, its interval is the piecewise sequence of normalised crossing times, each event applied in order at its own fraction of the crossing with progress preserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5622,
+   "completion_tokens": 1048,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 585,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_achterberg_two-cross-cell-drops-in-one-passage-resc",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P10_achterberg_two-cross-cell-drops-in-one-passage-resc/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Per-repeat d1,d2 are obtained by rounding the fine gauges (maximum deviation from an integer 0.32"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=E[f(S_i)]/<E[f]> with f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "progress-preserving rescaling of every kiv in every cell whenever any hop or drop changes that cell's E[f] or <f>"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit-time hop attempts with p(s)=0.050s/(s+1), full carrying suppression, drops at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time equals the expected f of its sarn divided by the ring mean of f, with f(s)=(1+0.03s)^-0.7; kivs carry sarn units and drop them later; multiple cross-cell events rescale a probe sequentially, in event order."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5499,
+   "completion_tokens": 1199,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 694,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_mwangi_three-events-in-one-passage-rescale-sequ",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P11_mwangi_three-events-in-one-passage-rescale-sequ/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gauges deviate from integers by at most 0.35... with \u27e8f\u27e9 updated per event, integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predictions use f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=E[f(S_i)]/\u27e8E[f]\u27e9"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4_i=E[f(S_i)]/\u27e8E[f]\u27e9 ... progress-preserving rescaling of every traversing kiv at every hop/drop"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at exit, full carrying suppression and drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station crossing time is f(s)=(1+0.03s)^-0.7 normalised by the ring mean of f; kivs pick up integer sarn units at exit with probability 0.05s/(s+1) and drop them 5.5 beats later; traversing kivs are rescaled sequentially, preserving progress, at each such event."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5508,
+   "completion_tokens": 1064,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 556,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_kowalczyk_joint-cross-cell-hop-out-and-own-cell-dr",
+  "path": "runs/meta_B_seed1/corpus/gen05/G05-P12_kowalczyk_joint-cross-cell-hop-out-and-own-cell-dr/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $\\langle f\\rangle$ updated per event, integer sarn, $p(s)=0.050s/(s+1)$ at exit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predictions use $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=\\mathbb{E}[f(S_i)]/\\langle\\mathbb{E}[f]\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$p(s)=0.050s/(s+1)$ at exit, full carrying suppression and drop at exit $+5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time is its f(s)=(1+0.03s)^-0.7 divided by the ring average of f; kivs pick up integer sarn at exit and drop it 5.5 beats later; successive events within one passage rescale the kiv's remaining time sequentially while preserving its progress."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4971,
+   "completion_tokens": 998,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 522,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

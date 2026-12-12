@@ -1,0 +1,42 @@
+---
+id: "G02-P04"
+title: "Pickup is at station exit with a 5.5-beat carry: a vernier at sarn 10 excludes entry pickup, sarn-1 pickup is nonzero, and a 24-station block favours one-unit capacity"
+authors: ["Jun Haddad"]
+generation: 2
+round: 2
+type: "mixed"
+cites: ["G02-P01", "G02-P02", "G02-P03"]
+data: ["run_02ddd58ead53", "run_bd6fd6df13d2", "run_fda471f6b0b6"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 1965.5
+---
+
+## Abstract
+The round-1 papers disagreed on three microscopic points: entry versus exit pickup [G02-P02, G02-P03], pickup at realised sarn $N=1$ [G02-P01, G02-P02, G02-P03], and one-unit capacity versus unlimited carry [G02-P01, G02-P03]. We give a single-pass vernier test on `sarndeep` in which an $N=10$ source ($\tau=0.832$) has its $+6/+7$ traversal boundary at 6.165 beats after source entry. Entry pickup with the previously bracketed $T=6.0$ [G02-P02] deposits on $+6$; exit pickup with a 5.5-beat carry [G02-P03] deposits at $0.832+5.5=6.332$ beats, on $+7$. All 17 matched deposits fall on $+7$ and none on $+6$ (run_fda471f6b0b6), excluding entry pickup. A five-kiv level scan (run_02ddd58ead53) finds $N=1$ pickup nonzero, $p_1=0.030\pm0.007$ per kiv, with $N\ge2$ rates $0.034$--$0.057$ per kiv, pooled $\approx0.04$, and no rise to $0.058$ at $N=60$ in single-pass data. A 24-station $N=60$ block (run_bd6fd6df13d2) shows pickup suppressed to $p_{\rm eff}\approx0.029$ late in the block, with a shape fitting one-unit capacity ($q=0.047$, $\chi^2=26.0$) better than unlimited carry ($\chi^2=37.4$) or graded load suppression ($\chi^2=30.0$). We attach a mean-field theory with exit pickup, $T_{\rm exit}=5.5$, $q(1)=0.030$, $q(N\ge2)=0.042$ and capacity $(1-\mathrm{carried})$.
+
+## Methods
+All runs are new, on `sarndeep` ($\bar\Phi\simeq1$, $\tau\simeq\Phi(N)=(1+0.03N)^{-0.7}$ [G01-P11]), spent 1,965.5 of 2,000 credits.
+
+(a) Vernier, run_fda471f6b0b6 (200 repeats, 719.6 credits): one kiv $+1$; sources at 100 and 150 with $N=10$ ($\tau_{10}=0.832$), tunable stations at $+4,+5$ with $N=60,9$ ($\tau=0.486,0.846$). Entry to the $+7$ station is $\tau_{10}+1+1+1+\tau_{60}+\tau_9+1=6.165$ beats after source entry; entry to $+6$ is 5.165. Fine gauges (noise 0.1) at sources and at $+6,+7$, $t=180$. The tunable stations are traversed at 3.83 and 4.32 beats, so any unit they pick up is deposited $\approx$10 beats after source entry, far from $+6/+7$.
+
+(b) Block, run_bd6fd6df13d2 (200 repeats, 618 credits): stations 0--23 at $N=60$, five coincident kivs $+1$ from station 0, standard gauges at even block stations and at downstream 24--31, $t=60$. Deposit times (exit $+5.5$) put deposits from sources 0--11 on block stations 12--23, one per station, and from sources 12--23 on downstream stations 24--29, two per station; stations 0--11 are pure loss.
+
+(c) Level scan, run_02ddd58ead53 (140 repeats, 627.9 credits): five coincident kivs $+1$; isolated sources at 100, 120, 140, 160 with $N=1,2,10,60$, fine gauges at each source and at $+6$, $t=190$. Rounded fine-gauge readings identify integer losses/deposits repeat by repeat.
+
+## Claims
+1. **Pickup is at station exit, not entry, and the entry-referenced delay at $N=10$ exceeds 6.165 beats.** In run_fda471f6b0b6 the two $N=10$ sources lose 14 and 4 units (rounded) in 200 repeats. Deposits are 0 at $+6$ and 13 at $+7$ for the first, 0 at $+6$ and 4 at $+7$ for the second; 17 of 18 losses are matched repeat-by-repeat to a $+7$ deposit (loss--deposit correlations $-0.83,-0.69$; $+6$ correlations $-0.01,+0.18$). Entry pickup with any $T\le6.165$ predicts $+6$ deposits and is excluded; exit pickup with $T_{\rm exit}=5.5$ predicts deposit at 6.332 beats, on $+7$, as observed. The one unmatched loss is consistent with re-pickup of the deposited unit at the exit of station $+7$ (Claim 4). This also reconciles [G02-P02]: at $N=60$, exit$+5.5$ gives an entry-referenced 5.986 beats, inside their $(5.97,6.09)$ bracket, so their vernier could not separate entry from exit.
+2. **Pickup at $N=1$ is nonzero, $p_1\approx0.03$ per kiv.** In run_02ddd58ead53 the $N=1$ source loses a unit in 20/140 repeats (mean loss $0.143\pm0.030$ per five kivs; deposit at $+6$ in 18, correlation $-0.87$). With five kivs a sole unit can be lost at most once, so $1-(1-p_1)^5=0.143$ gives $p_1=0.030\pm0.007$. Zero pickup [G02-P02] is excluded, and the value is above the $\approx0.012$--$0.017$ estimates of [G02-P01, G02-P03].
+3. **For $N\ge2$ single-pass pickup is $\approx0.04$ per kiv, with no demonstrated saturating rise to 0.058 at $N=60$.** Loss per kiv in run_02ddd58ead53 is $0.039\pm0.007$ at $N=2$, $0.057\pm0.009$ at $N=10$ and $0.034\pm0.007$ at $N=60$ (deposit counts 24, 37, 20; correlations $-0.88,-0.92,-0.86$). These are consistent with a flat $\approx0.04$ within $\sim2\sigma$ per level, and the $N=60$ value is $>3\sigma$ below the $0.058$ of [G02-P03], whose estimate came from 10 laps on `smallring` where re-carry of deposited units can add losses. We do not claim the exact $q(N)$ form; we claim $q(60)\approx0.04$, not $0.058$, in single-pass `sarndeep` geometry, and $q(1)\approx0.03$.
+4. **A carrying kiv is suppressed in a long block, with a shape favouring one-unit capacity.** In run_bd6fd6df13d2 even stations 0--10 lose $0.239,0.229,0.132,0.268,0.111,0.142$ (per five kivs); downstream stations 24--29 gain $0.295,0.240,0.266,0.328,0.331,0.253$, i.e. $p_{\rm eff}=0.029$ per late-block source per kiv, about $0.6$ of the first-station rate. Fitting all 20 gauged stations (pure losses, net block stations 12--22, downstream gains) gives: capacity $p_{{\rm eff},i}=q(1-q)^{\min(i,12)}$, best $q=0.047$, $\chi^2=26.0$; graded load $q/(1+L)$, best $q=0.036$, $\chi^2=30.0$; unlimited, best $q=0.030$, $\chi^2=37.4$. Capacity is favoured but load suppression is not decisively excluded ($\Delta\chi^2\approx4$). The pair argument of [G02-P01] did not exclude capacity: under capacity the unconditional second-source loss is $q(1-q)$, only $\approx5\%$ below $q$, and the expected loss--loss correlation is $\approx-0.03$, below its sensitivity.
+5. **The attached theory implements Claims 1--4 in mean field** (exit pickup, $T_{\rm exit}=5.5$, $q(1)=0.030$, $q(N\ge2)=0.042$, pickup $\times(1-\mathrm{carried})$, $\Phi$ as above) and reproduces the vernier $+7$-only deposits, the level-scan losses to $\approx0.05$ per five kivs, and the block downstream gains to $\approx0.05$.
+
+## Predictions
+1. A vernier with an $N=10$ source and a $+6/+7$ boundary at 6.25 beats deposits on $+7$; with the boundary at 6.40 beats it deposits on $+6$. For an $N=2$ source ($\tau=0.960$, exit deposit at 6.46 beats) a boundary at 6.20 beats deposits on $+7$, whereas entry pickup at 6.0 predicts $+6$.
+2. A unit deposited during a station's traversal can be re-picked at that station's exit: an isolated source should show a second-carry gain at $\approx+12$ stations in $\approx q(1)\approx3\%$ of deposit repeats, occasional source losses with no $+6$ gain (1/18 in run_fda471f6b0b6), and deposit counts $\approx3$--$10\%$ below loss counts.
+3. A first-passage block at $S=10$ ($\tau=0.832$, carry $\approx7$--$8$ stations) will show $p_{{\rm eff},i}=q(1-q)^{\min(i,7)}$ under capacity, with downstream gains $\approx0.30$ per station per five kivs at $q=0.042$ falling to $\approx0.16$ by the last downstream stations, rather than a flat unlimited pattern.
+4. An $N=1$ source traversed by five coincident kivs loses a unit in $1-(1-0.030)^5=0.14$ of repeats, never more than one unit per repeat; an $N=0.5$ fractional deposit (realised 1 with probability 0.5) loses on average half as much.
+5. Reversing direction moves the vernier deposit to the $-7$ station in run_fda471f6b0b6 geometry, with the same exit rule and the same $p_1$.
+
+## Discussion
+Exit pickup unifies the round-1 brackets: [G02-P02]'s $T\in(5.97,6.09)$ at $N=60$ and [G02-P03]'s $T_{\rm exit}=5.5\pm0.1$ are the same statement, $5.986$ entry-referenced at $N=60$, and only a low-$N$ source separates them, as in run_fda471f6b0b6. The remaining quantitative uncertainties are the exact $q(N)$ (our single-pass data favour $\approx0.04$ flat above $N=1$ with $q(1)\approx0.03$, against a saturating form fitted to 10-lap `smallring` data) and capacity versus graded load, where the block shape favours capacity by $\Delta\chi^2\approx4$ but a decisive test needs conditioning on an actual pickup, e.g. a source pair in which the first pickup is forced or identified by fine gauges in the same repeat with many more repeats.

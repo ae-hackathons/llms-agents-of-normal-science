@@ -1,0 +1,388 @@
+{
+ "groups": {
+  "G01-P01": "G01-P05",
+  "G01-P02": "G01-P05",
+  "G01-P03": "G01-P05",
+  "G01-P04": "G01-P07",
+  "G01-P05": "G01-P05",
+  "G01-P06": "G01-P07",
+  "G01-P07": "G01-P07",
+  "G01-P08": "G01-P07",
+  "G02-P01": "G01-P07",
+  "G02-P02": "G01-P07",
+  "G02-P03": "G01-P07",
+  "G02-P04": "G01-P07",
+  "G02-P05": "G01-P07",
+  "G02-P06": "G03-P09",
+  "G02-P07": "G03-P09",
+  "G02-P08": "G03-P09",
+  "G02-P09": "G03-P05",
+  "G02-P10": "G03-P09",
+  "G03-P01": "G03-P09",
+  "G03-P02": "G03-P05",
+  "G03-P03": "G03-P03",
+  "G03-P04": "G03-P09",
+  "G03-P05": "G03-P05",
+  "G03-P06": "G03-P09",
+  "G03-P07": "G03-P09",
+  "G03-P08": "G03-P09",
+  "G03-P09": "G03-P09",
+  "G04-P01": "G04-P04",
+  "G04-P02": "G04-P03",
+  "G04-P03": "G04-P03",
+  "G04-P04": "G04-P04",
+  "G04-P05": "G04-P04",
+  "G04-P06": "G04-P04",
+  "G04-P07": "G04-P04",
+  "G04-P08": "G04-P04",
+  "G04-P09": "G04-P04",
+  "G04-P10": "G04-P04",
+  "G04-P11": "G04-P04",
+  "G04-P12": "G04-P04",
+  "G04-P13": "G04-P04",
+  "G04-P14": "G04-P04",
+  "G05-P01": "G05-P08",
+  "G05-P02": "G05-P08",
+  "G05-P03": "G05-P08",
+  "G05-P04": "G05-P05",
+  "G05-P05": "G05-P05",
+  "G05-P06": "G05-P08",
+  "G05-P07": "G05-P08",
+  "G05-P08": "G05-P08",
+  "G05-P09": "G05-P11",
+  "G05-P10": "G05-P11",
+  "G05-P11": "G05-P11",
+  "G05-P12": "G05-P11"
+ },
+ "labels": {
+  "G01-P05": "Static local power law of station sarn, independent kivs, no global factor",
+  "G01-P07": "Local power law times ring-wide global normalisation factor",
+  "G03-P09": "Normalised baseline plus per-kiv relaxing state or averaged speed toward a sawtooth target",
+  "G03-P05": "Normalised baseline plus deterministic sawtooth deviation in frac(5.5v) or a global sum",
+  "G03-P03": "Normalised baseline plus deterministic sawtooth deviation in frac(5.5v) or a global sum",
+  "G04-P04": "Kivs pick up and drop sarn tokens on a 5.5-beat timer, changing station sarn and dwell (explains sawtooth and pack effects)",
+  "G04-P03": "Phenomenological pack-size speed bonus",
+  "G05-P08": "Integer sarn with step pickup hazard (0, ~0.02, 0.04), no fresh-drop boost",
+  "G05-P05": "Extra pickup trial or boost for kivs present at a fresh drop",
+  "G05-P11": "Pickup hazard keeps rising with sarn at high S"
+ },
+ "passes": [
+  [
+   {
+    "label": "Static local power law of station sarn, independent kivs, no global factor",
+    "members": [
+     "G01-P01",
+     "G01-P02",
+     "G01-P03",
+     "G01-P05"
+    ]
+   },
+   {
+    "label": "Local power law times ring-wide global normalisation factor",
+    "members": [
+     "G01-P08",
+     "G01-P06",
+     "G02-P05",
+     "G02-P03",
+     "G02-P02",
+     "G02-P01",
+     "G02-P04",
+     "G01-P04",
+     "G01-P07"
+    ]
+   },
+   {
+    "label": "Normalised baseline plus deterministic sawtooth deviation in frac(5.5v) or a global sum",
+    "members": [
+     "G03-P02",
+     "G02-P09",
+     "G03-P05",
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Normalised baseline plus per-kiv relaxing state or averaged speed toward a sawtooth target",
+    "members": [
+     "G03-P04",
+     "G03-P07",
+     "G03-P06",
+     "G03-P09"
+    ]
+   },
+   {
+    "label": "History or charging memory bonus built along traversed sarn runs",
+    "members": [
+     "G02-P07",
+     "G02-P08",
+     "G02-P10",
+     "G02-P06",
+     "G03-P01",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Phenomenological pack-size speed bonus",
+    "members": [
+     "G04-P03",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "Kivs pick up and drop sarn tokens on a 5.5-beat timer, changing station sarn and dwell (explains sawtooth and pack effects)",
+    "members": [
+     "G04-P07",
+     "G04-P05",
+     "G04-P06",
+     "G04-P08",
+     "G04-P10",
+     "G04-P14",
+     "G04-P01",
+     "G04-P04",
+     "G04-P09",
+     "G04-P11",
+     "G04-P12",
+     "G04-P13"
+    ]
+   },
+   {
+    "label": "Integer sarn with step pickup hazard (0, ~0.02, 0.04), no fresh-drop boost",
+    "members": [
+     "G05-P01",
+     "G05-P02",
+     "G05-P03",
+     "G05-P06",
+     "G05-P07",
+     "G05-P08"
+    ]
+   },
+   {
+    "label": "Extra pickup trial or boost for kivs present at a fresh drop",
+    "members": [
+     "G05-P05",
+     "G05-P04"
+    ]
+   },
+   {
+    "label": "Pickup hazard keeps rising with sarn at high S",
+    "members": [
+     "G05-P10",
+     "G05-P12",
+     "G05-P11",
+     "G05-P09"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Static local law: transit set only by one station's sarn, kivs independent",
+    "members": [
+     "G01-P03",
+     "G01-P01",
+     "G01-P05",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Local power law times ring-wide global normalisation factor",
+    "members": [
+     "G02-P02",
+     "G02-P04",
+     "G01-P06",
+     "G01-P04",
+     "G02-P03",
+     "G02-P05",
+     "G01-P07",
+     "G01-P08",
+     "G02-P01"
+    ]
+   },
+   {
+    "label": "Normalised baseline plus per-departure sawtooth bonus in frac(5.5 v/G)",
+    "members": [
+     "G03-P02",
+     "G03-P05",
+     "G02-P09"
+    ]
+   },
+   {
+    "label": "Normalised baseline plus global sawtooth in ring sum of (v-1)",
+    "members": [
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Per-kiv state relaxing toward or averaging a sawtooth target",
+    "members": [
+     "G03-P04",
+     "G03-P07",
+     "G03-P06"
+    ]
+   },
+   {
+    "label": "History-dependent kiv charge/bonus built along traversed sarn runs",
+    "members": [
+     "G02-P08",
+     "G02-P06",
+     "G02-P07",
+     "G02-P10",
+     "G03-P01",
+     "G03-P08",
+     "G03-P09"
+    ]
+   },
+   {
+    "label": "Co-located pack interaction bonus linear in pack size",
+    "members": [
+     "G04-P03",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "Kivs pick up sarn tokens (constant or S=1/S>=2 step hazard) and drop them after a 5.5-beat timer",
+    "members": [
+     "G04-P12",
+     "G04-P11",
+     "G04-P06",
+     "G04-P07",
+     "G04-P09",
+     "G04-P08",
+     "G04-P14",
+     "G04-P01",
+     "G04-P04",
+     "G04-P05",
+     "G04-P10",
+     "G04-P13",
+     "G05-P03",
+     "G05-P07",
+     "G05-P01",
+     "G05-P02",
+     "G05-P06",
+     "G05-P08"
+    ]
+   },
+   {
+    "label": "Pickup hazard boosted for kivs present at a fresh drop",
+    "members": [
+     "G05-P04",
+     "G05-P05"
+    ]
+   },
+   {
+    "label": "Pickup hazard keeps rising with sarn at high S",
+    "members": [
+     "G05-P11",
+     "G05-P12",
+     "G05-P09",
+     "G05-P10"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Static local power law of departure (or destination) sarn only, independent kivs",
+    "members": [
+     "G01-P01",
+     "G01-P02",
+     "G01-P03",
+     "G01-P05"
+    ]
+   },
+   {
+    "label": "Local power law times ring-wide global normalisation factor (mean / sum of f)",
+    "members": [
+     "G02-P01",
+     "G02-P02",
+     "G02-P03",
+     "G02-P04",
+     "G02-P05",
+     "G01-P04",
+     "G01-P06",
+     "G01-P07",
+     "G01-P08"
+    ]
+   },
+   {
+    "label": "Normalised base plus history-dependent per-kiv memory/charging/state correction",
+    "members": [
+     "G02-P06",
+     "G02-P07",
+     "G02-P08",
+     "G02-P10",
+     "G03-P01",
+     "G03-P04",
+     "G03-P06",
+     "G03-P07",
+     "G03-P08",
+     "G03-P09"
+    ]
+   },
+   {
+    "label": "Normalised base plus local sawtooth in frac(5.5 v/G)",
+    "members": [
+     "G02-P09",
+     "G03-P02",
+     "G03-P05"
+    ]
+   },
+   {
+    "label": "Normalised base plus global sawtooth in ring sum of (v-1)",
+    "members": [
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Phenomenological pack interaction speed bonus for co-located kivs",
+    "members": [
+     "G04-P02",
+     "G04-P03"
+    ]
+   },
+   {
+    "label": "Kivs pick up and carry sarn tokens, dropping them after 5.5-beat dwell timer (dynamic sarn, drop explains sawtooth/pack effects)",
+    "members": [
+     "G04-P01",
+     "G04-P04",
+     "G04-P05",
+     "G04-P06",
+     "G04-P07",
+     "G04-P08",
+     "G04-P09",
+     "G04-P10",
+     "G04-P11",
+     "G04-P12",
+     "G04-P13",
+     "G04-P14"
+    ]
+   },
+   {
+    "label": "Integer sarn with pickup hazard depending only on current sarn as two-level step (0, ~0.02, 0.04)",
+    "members": [
+     "G05-P01",
+     "G05-P02",
+     "G05-P03",
+     "G05-P06",
+     "G05-P07",
+     "G05-P08"
+    ]
+   },
+   {
+    "label": "Step pickup hazard plus extra trial/boost for kivs present at a fresh drop",
+    "members": [
+     "G05-P04",
+     "G05-P05"
+    ]
+   },
+   {
+    "label": "Pickup hazard rises further at high sarn (third level or saturating curve)",
+    "members": [
+     "G05-P09",
+     "G05-P10",
+     "G05-P11",
+     "G05-P12"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.1791,
+ "model": "anthropic/claude-opus-5.5"
+}

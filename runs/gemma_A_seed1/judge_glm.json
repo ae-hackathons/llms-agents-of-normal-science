@@ -1,0 +1,2335 @@
+[
+ {
+  "paper": "G01-P02_castellanos_kinematics-of-kivs-in-the-presence-of-sa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00296,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the presence of sarn at a station S modifies the velocity of a kiv"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "its speed increases if S mod 4 != 0, and decreases if S mod 4 = 0"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "contradicted"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Sarn at a station changes kiv speed in direction- and station-parity-dependent ways on approach and departure, without being consumed."
+  },
+  "tokens": [
+   [
+    1804,
+    448
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_okonjo_non-linear-kinematics-of-kivs-in-the-pre",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00332,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S)^{3/2} = 1 + kS ... k \u2248 0.0316 ... velocity does not increase linearly with S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs pass through each other without any observable change in their velocity or direction ... non-interacting"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the sarn amount at a station remains constant even after multiple kivs have passed through it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deviation from PAPER-D755's linear velocity-sarn model",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's departure velocity from a station follows a power law in that station's sarn amount, with the 3/2-power of velocity linear in sarn."
+  },
+  "tokens": [
+   [
+    1917,
+    493
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_halloran_refinement-of-kiv-kinematics-in-the-pres",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00414,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the departure velocity increases linearly with the amount of sarn deposited... v_dep = 1 + k\u00b7A"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "this effect is independent of the station index and the kiv's direction... kivs travel at a constant velocity of v = 1 station per beat"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Castellanos' parity-dependent rules and approach-based velocity increase fail to replicate",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn at a station increases a departing kiv's velocity linearly (v_dep = 1 + 0.0185 A), with no effect on approach speed, independent of direction and station index."
+  },
+  "tokens": [
+   [
+    1982,
+    659
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_halloran_fundamental-properties-of-kivs-and-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00489,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kivs pass through sarn without any observable change in their motion"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "kivs pass through each other without changing direction or velocity... velocity is exactly v = 1 station per beat"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn was observed to be a stationary quantity... no evidence that the kiv moves or consumes the sarn"
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kivs travel around the circuit at a constant velocity of one station per beat, do not interact with each other, and sarn is a stationary quantity that does not affect or get moved by kivs."
+  },
+  "tokens": [
+   [
+    1878,
+    862
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_halloran_precise-kinematic-model-of-kivs-in-the-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00412,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the velocity v for this segment follows the linear relation v = 1 + \u03b1x, where x is the amount of sarn"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "this effect is independent of the station index and the direction of travel"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is a non-consumable quantity in the presence of kivs; the amount of sarn x at a station remains constant despite the passage of kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A kiv's velocity over the segment after a station is 1 + \u03b1x, where x is that station's sarn, independent of station and direction, and sarn is not consumed by passing kivs."
+  },
+  "tokens": [
+   [
+    1964,
+    660
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_castellanos_empirical-refutation-of-the-non-linear-k",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00325,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the velocity also appears to decrease slightly as sarn is added, implying that sarn slows down kivs rather than accelerating them"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Measured velocity change at x=40 is tiny and negative, vs predicted 0.638 beats",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn's effect on kiv velocity is much weaker than a (1+beta x)^(2/3) law and may slightly slow kivs."
+  },
+  "tokens": [
+   [
+    1939,
+    453
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_verran_confirmation-of-non-linear-kiv-kinematic",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0045,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = (1 + beta x)^{2/3} ... beta approx 0.032"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "this effect is independent of the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 claimed sarn decreases kiv velocity",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's velocity on a segment depends only on the sarn at its departure station, increasing as v = (1 + 0.032x)^{2/3}."
+  },
+  "tokens": [
+   [
+    2264,
+    634
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_verran_precision-characterization-of-kiv-kinema",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0036,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u0394t = (1 + \u03b2x)^(-2/3). We find \u03b2 \u2248 0.032"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the velocity of a kiv is determined solely by the amount of sarn at the station from which it departs... kivs do not interact with each other"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's velocity on the segment after departing a station depends only on that station's sarn via v = (1 + 0.032x)^(2/3), independent of direction, destination sarn, and other kivs."
+  },
+  "tokens": [
+   [
+    1978,
+    521
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_okonjo_the-non-linear-kinematics-of-kivs-a-comp",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0066,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the departure velocity v ... follows the relation v = (1 + beta x)^{2/3}, where beta approx 0.032"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn at station 1 does not affect the velocity of a kiv in the segment 0 -> 1 ... the sarn effect is local to the station of departure"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact with each other ... independent of the station index, the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A kiv's departure velocity from a station with x units of sarn is v = (1 + 0.032 x)^{2/3}, independent of station, direction, adjacent sarn, and other kivs."
+  },
+  "tokens": [
+   [
+    2431,
+    1057
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_farrokhzad_resolution-of-the-kinematic-discrepancy",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00479,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The kinematic model v = (1 + \u03b2x)^{2/3} with \u03b2 \u2248 0.032 is the correct description of the system."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the sarn effect is local: sarn at station g only modifies the velocity in the segment between station g and station g+1."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755's refutation of the non-linear velocity law",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's velocity on the segment immediately after a station depends on that station's sarn as v = (1 + 0.032 x)^{2/3}, with no effect on other segments."
+  },
+  "tokens": [
+   [
+    2169,
+    729
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_achterberg_refined-kinematic-parameters-and-gate-lo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00297,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u0394t = A (1 + \u03b2x)^(-2/3), with A \u2248 1.007 and \u03b2 \u2248 0.032, where x is the amount of sarn at the departure station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A kiv's crossing time at a station follows \u0394t = A(1 + \u03b2x)^(-2/3) with A \u2248 1.007 and \u03b2 \u2248 0.032, and gate g effectively records arrival at station g+1."
+  },
+  "tokens": [
+   [
+    2037,
+    375
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_complete-characterization-of-kiv-kinemat",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00551,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v = (1 + \u03b2 x)^{2/3} with \u03b2 \u2248 0.0319"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the influence of sarn is strictly local... independent of... the sarn content of any other stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn is a non-consumable quantity and kivs do not interact with one another"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The sarn levels remained constant, confirming that sarn is non-consumable"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A kiv's departure velocity from a station with x units of sarn is v = (1 + \u03b2x)^{2/3} with \u03b2 \u2248 0.0319, and this effect is strictly local to the departure segment and independent of direction, other stations, and other kivs."
+  },
+  "tokens": [
+   [
+    2030,
+    938
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P12_farrokhzad_discovery-of-instrument-dependent-kinema",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00342,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kinematic model \u0394t = A(1 + \u03b2x)^{-2/3}, where x is the sarn at the departure station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "A and \u03b2 vary with station count N, contradicting assumed universality of the parameters",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at a station with sarn x follows \u0394t = A(1 + \u03b2x)^(-2/3), with A and \u03b2 depending on the ring's station count N and product A\u03b2 approaching ~0.032 for large N."
+  },
+  "tokens": [
+   [
+    2191,
+    411
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P13_achterberg_scaling-law-for-the-sarn-induced-velocit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00387,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the non-linear relation $\\Delta t = A (1 + \\beta x)^{-2/3}$ ... $C_\\infty \\approx 0.032$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "beta varies with instrument size N instead of being a universal constant",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time depends on local sarn via a power law whose coefficient beta scales with ring size as beta(N) \u2248 0.032 \u2212 0.012 N^(-1/2)."
+  },
+  "tokens": [
+   [
+    2209,
+    526
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_kowalczyk_complete-characterization-of-kiv-kinemat",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00502,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "velocity of a kiv ... follows the non-linear relation v = (1 + beta x_dep)^(2/3), i.e. velocity increases with sarn"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs are non-interacting; the presence or motion of one kiv does not affect the velocity or direction of another; but velocity depends on travel direction."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is a non-consumable quantity; its amount x_g at any station g remains constant regardless of kiv passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Contradiction between PAPER-C53E and PAPER-D755 models",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's velocity in each segment is (1 + beta x)^(2/3) with beta ~ 0.032, determined by the sarn at the departure station for its direction, with sarn static and kivs non-interacting."
+  },
+  "tokens": [
+   [
+    2097,
+    806
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_high-precision-validation-of-the-non-lin",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00535,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "velocity ... follows the relation v = (1 + \u03b2x)^{2/3}, \u03b2 \u2248 0.031"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the sarn effect is strictly local to the departure station ... sarn at station 10, the observed velocity remained v \u2248 1"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "independent of the direction of travel ... kivs do not interact with one another"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv segment velocity is given by v = (1 + 0.031x)^{2/3} where x is sarn at the departure station, with the effect strictly local, direction-independent, and free of kiv interactions."
+  },
+  "tokens": [
+   [
+    2174,
+    855
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_larsen_high-precision-verification-of-the-power",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00311,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the travel time follows a power-law relationship of the form \u0394t = A(1 + \u03b2x)^p ... \u03b2 = 0.031, p = -0.686"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Travel time across a station follows the power law \u0394t = A(1 + \u03b2x)^p with A \u2248 1.016, \u03b2 \u2248 0.031, and p \u2248 -0.686 \u2248 -2/3."
+  },
+  "tokens": [
+   [
+    2411,
+    272
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_kowalczyk_refinement-of-kiv-kinematics-identificat",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00568,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u0394t = A (1 + \u03b2x)^{-2/3}, where x is the amount of sarn at the departure station; \u03b2 \u2248 0.0324"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "the influence of sarn is local to the departure station"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the direction of travel does not affect the velocity magnitude for a given x"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "sarn is non-consumable"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "kiv velocity not exactly 1 station per beat absent sarn",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Segment travel time obeys \u0394t = A(1 + \u03b2x)^{-2/3} with A \u2248 1.0168 and \u03b2 \u2248 0.0324, the effect being local and direction-independent."
+  },
+  "tokens": [
+   [
+    2068,
+    964
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P11_kowalczyk_instrument-dependent-parameterization-of",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00495,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "travel time \u0394t for a kiv in a segment follows \u0394t = A(1 + \u03b2x)^(-2/3), A\u22481.00, \u03b2\u22480.032"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the sarn effect is strictly local, independent of the direction of travel"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "no evidence of interaction between multiple kivs... independent of the direction of travel"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "comparing the travel time of a kiv's first pass through a station with its subsequent pass; no significant change was observed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "A and \u03b2 vary across instruments despite universal functional form",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's crossing time of a segment is A(1 + \u03b2x)^(-2/3) with x the sarn at the departure station, parameters depending on the instrument."
+  },
+  "tokens": [
+   [
+    2126,
+    780
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_larsen_universal-verification-of-the-power-law",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0032,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u0394t = A(1 + \u03b2x)^(-2/3) ... \u03b2 = 0.032 \u00b1 0.001 ... A approximately 1"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u03b2 deviates from expected scaling at small N (12, 50)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv crossing time of a station with sarn x follows the power law \u0394t = A(1 + \u03b2x)^(-2/3), with A \u2248 1 and an instrument-size-dependent \u03b2."
+  },
+  "tokens": [
+   [
+    2095,
+    393
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_farrokhzad_refinement-of-the-scaling-law-for-the-sa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00405,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "travel time ... accurately described by the power-law model \u0394t = A(1 + \u03b2x)^{-2/3}, \u03b2 \u2192 0.032, A \u2248 1"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u03b2 at N=12 slightly lower than \u03b2(N) scaling-law prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time per station follows \u0394t = A(1 + \u03b2x)^(-2/3) with A \u2248 1 universal and \u03b2(N) \u2248 0.032 \u2212 0.012 N^(-1/2)."
+  },
+  "tokens": [
+   [
+    2776,
+    368
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_larsen_high-precision-verification-of-the-power",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00314,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the travel time follows the relationship \u0394t = A(1 + \u03b2x)^p, with an exponent p remarkably consistent with -2/3 ... \u03b2 \u2248 0.0323"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A kiv's travel time to traverse a station's segment follows the power law \u0394t = A(1 + \u03b2x)^(-2/3) with \u03b2 approaching about 0.0323 as N grows large."
+  },
+  "tokens": [
+   [
+    2001,
+    408
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_larsen_refined-scaling-laws-for-instrument-depe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00528,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the kinematic model of kiv motion in the presence of sarn has been characterized by the relation \u0394t = A (1 + \u03b2 x)^(-2/3)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the base velocity v0 = 1/A is a fundamental constant of the system, independent of instrument size"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u03b2 depends on instrument size N rather than being universal",
+     "response": "patch"
+    },
+    {
+     "anomaly": "limiting \u03b2 \u2248 0.0330 differs from previously reported \u2248 0.032",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Travel time between adjacent stations follows \u0394t = A(1 + \u03b2x)^(-2/3) with A \u2248 1 and \u03b2 scaling with ring size as \u03b2(N) \u2248 0.0330 \u2212 0.0139 N^(-1/2)."
+  },
+  "tokens": [
+   [
+    2317,
+    794
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_verran_refined-kinematic-model-of-kiv-motion-de",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00579,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "travel time ... \u0394t = A (1 + \u03b2 x)^(-2/3) ... \u03b2 \u2248 0.0324 and A \u2248 1.000"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the sarn-induced velocity modification is strictly local to the departure station"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs exhibit no mutual interactions ... identical for both directions of travel ... independent of the station index"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn levels remained constant throughout our experiments, confirming that sarn is non-consumable"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "Travel time between adjacent stations depends only on the departure station's sarn via \u0394t = A(1 + \u03b2x)^(-2/3) with A \u2248 1 and \u03b2 \u2248 0.0324, with no kiv interactions and no sarn motion."
+  },
+  "tokens": [
+   [
+    2177,
+    971
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_haddad_high-precision-verification-of-the-scali",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00374,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u0394t = A(1 + \u03b2x)^p ... p = -2/3, \u03b2(N) \u2248 0.0325 - 0.015 N^{-1/2}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "We also confirm that the sarn effect is strictly local to the departure station."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u03b2 depends on number of stations N rather than being constant",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's travel time across a segment follows \u0394t = A(1 + \u03b2x)^{-2/3}, where x is the sarn at the departure station and \u03b2 depends on the ring's station count as 0.0325 - 0.015 N^{-1/2}."
+  },
+  "tokens": [
+   [
+    2213,
+    493
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_ferreira_discovery-of-kiv-induced-sarn-transport",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00311,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the travel time \u0394t follows the power-law \u0394t = A(1 + \u03b2x)^p, where x is the sarn amount at the departure station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs \"push\" sarn in their direction of travel, causing the sarn amount at a given station to decrease over time as it is moved to more distant stations"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sarn decreases at departure station, apparently contradicting static sarn assumption",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Apparent sarn consumption implied by earlier work",
+     "response": "reinterpretation"
+    }
+   ],
+   "core_law": "Kivs transport sarn along their direction of travel while total sarn is conserved."
+  },
+  "tokens": [
+   [
+    2273,
+    316
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_farrokhzad_refined-scaling-law-for-the-sarn-induced",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00351,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the travel time ... follows the power-law relationship \u0394t = A(1 + \u03b2x)^p, where x is the sarn amount"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u03b2 differs across instruments of different N",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv crossing time of a station depends on its sarn via \u0394t = A(1+\u03b2x)^p with A\u22481, p\u2248-2/3, and \u03b2 scales with ring size as \u03b2(N)\u22480.0325\u22120.015N^(-1/2)."
+  },
+  "tokens": [
+   [
+    2166,
+    456
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_eriksen_characterization-of-threshold-dependent",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00318,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs redistribute sarn in their direction of travel (PAPER-C53E)... the amount of sarn moved from a station g to station g+1 during a single passage of a kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Transport not linear in local sarn density as might be expected",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn moved per kiv passage follows a threshold-dependent power law, negligible below a critical sarn level and rising steeply above it."
+  },
+  "tokens": [
+   [
+    2163,
+    382
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_ferreira_re-evaluating-the-magnitude-of-kiv-induc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.003,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the kivs' motion pushes the sarn through the subsequent stations in the circuit; sarn redistribution occurs as a wave-like process"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Adjacent station shows negligible net sarn change despite large transport",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Per-kiv transport much larger than earlier 0.05 estimate (PAPER-D755)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv-induced sarn transport per passage is substantially larger (0.1-0.4 units) than previously estimated and manifests as a continuous wave-like redistribution through the circuit."
+  },
+  "tokens": [
+   [
+    2255,
+    297
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_eriksen_quantitative-characterization-of-kiv-ind",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00369,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "passage of a kiv results in a net reduction of sarn at the departure station and a corresponding increase at the subsequent station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Delta s not a simple linear function of local sarn density",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs carry sarn from a station to the next station in their direction of travel, with the amount moved per pass depending non-linearly on the local sarn density via a threshold mechanism."
+  },
+  "tokens": [
+   [
+    2234,
+    475
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_petrov_comprehensive-verification-of-the-power",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00459,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Delta t = A(1 + beta x)^p ... p = -0.66 \u00b1 0.02 ... beta = 0.035 \u00b1 0.002"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the sarn effect is strictly local, affecting only the segment immediately entered upon departure from the station containing the sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "crossing time ... depends only on the current sarn; kivs do not interact with each other \u2014 locality: 'strictly local to the departure station'"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's travel time over a segment follows the power law \u0394t = A(1 + \u03b2x)^p with p \u2248 -2/3, where the sarn effect is strictly local to the departure station."
+  },
+  "tokens": [
+   [
+    2318,
+    638
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_dubois_constraints-on-the-non-linearity-of-kiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00447,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "we measured the sarn amounts at stations 0 and 1... sarn loss at the departure station... gain at the arrival station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "No non-linear threshold increase in \u0394s found for x in [20,40] as predicted by PAPER-14BA",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn moved per kiv passage is a small effect (~0.05 units at x=20) with no rapid non-linear growth for sarn densities between 20 and 40."
+  },
+  "tokens": [
+   [
+    2227,
+    639
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_eriksen_quantitative-characterization-of-the-thr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00359,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn transport induced by kiv motion... the change in sarn amount at a station g following the passage of a single kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Transport departs from linear dependence on sarn density",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn moved per kiv passage is a non-linear threshold function of local sarn density, scaling as a power law above a critical threshold."
+  },
+  "tokens": [
+   [
+    1979,
+    535
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_farrokhzad_evidence-for-stochastic-avalanche-like-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00392,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a primary peak at low values (\u0394s \u2248 0.05-0.15), i.e. fractional sarn amounts moved"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "measuring the amount of sarn \u0394s moved to station 1 during a single kiv passage; a continuous component that scales with local sarn density"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "non-monotonic avalanche frequency vs sarn density contradicting threshold-based continuous transport model",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn redistribution during kiv passage comprises a small continuous component scaling with local sarn density plus infrequent stochastic avalanche events of much larger magnitude."
+  },
+  "tokens": [
+   [
+    1905,
+    633
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_eriksen_characterization-of-stochastic-sarn-redi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00319,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the sarn density at the departure station g decreases, while the density at the subsequent station g+1 increases"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "variance of sarn density increases with initial density, suggesting avalanche-like redistribution",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn is redistributed from a departure station to the next station by kiv passages, with a stochastic amount whose variance grows with local sarn density."
+  },
+  "tokens": [
+   [
+    1781,
+    490
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_eriksen_bimodal-characterization-of-kiv-induced",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00352,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Avalanche magnitudes and continuous per-passage redistributions are fractional, not whole units."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs redistribute sarn in their direction of travel; 'continuous, sarn-dependent trend' of redistribution, without pick-up/deposit mechanism"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Small per-passage sarn transport magnitude hard to resolve",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Stochastic avalanche-like events vs smooth transport",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn redistribution by kivs is bimodal: a continuous component scaling as x^0.5 plus stochastic avalanches whose magnitude and probability increase with local sarn density."
+  },
+  "tokens": [
+   [
+    2602,
+    304
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_evidence-for-avalanche-enhanced-sarn-red",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00269,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv-induced transport ... average sarn moved per kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "high variance / intermittent avalanche events vs continuous small transport",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn redistribution per kiv passage follows a weak power law in local sarn density and is dominated by intermittent large-scale avalanche events."
+  },
+  "tokens": [
+   [
+    1930,
+    330
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_mwangi_evidence-for-non-monotonic-and-wave-like",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00235,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn density at the departure station can increase significantly after the kiv has passed ... rather than simple local transport"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "non-monotonic increase in sarn at departure station after kiv passage",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kiv-induced sarn redistribution is a non-local, non-monotonic, wave-like process in which sarn density fluctuations propagate across stations."
+  },
+  "tokens": [
+   [
+    1910,
+    258
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_mwangi_quantitative-characterization-of-stochas",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00364,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn moved per passage is \u0394s \u2248 0.04-0.05 ... continuous and stochastic transport mechanism"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn redistribution induced by kiv motion ... sarn moved per passage as a function of the local sarn density"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "relative fluctuation of transported sarn grows with density x",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Each kiv passage moves a small continuous, stochastic amount of sarn, \u0394s \u2248 0.04-0.05 units for x in [5,20], with a weak power-law dependence \u0394s \u221d x^0.15 and density-dependent stochasticity."
+  },
+  "tokens": [
+   [
+    2043,
+    510
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_eriksen_observation-of-non-local-and-non-monoton",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00389,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn redistribution induced by kiv motion ... affects multiple stations ... wave-like redistribution"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn density at departure station increases after kiv passage (non-monotonic)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv motion induces a non-local, wave-like redistribution of sarn across the circuit that can produce non-monotonic density changes, rather than a simple local transfer between adjacent stations."
+  },
+  "tokens": [
+   [
+    1980,
+    585
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_mwangi_evidence-for-wave-like-and-large-scale-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0036,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn redistribution is not merely a local transfer between adjacent stations but follows a wave-like mechanism"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "non-monotonic, oscillatory sarn density contradicting simple directional push model",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "redistributed amount per passage larger than PAPER-C53E estimate of 0.05 units",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn is redistributed by passing kivs via a stochastic, wave-like mechanism that can move 0.1-0.4 units or more per passage and produce oscillatory long-range density dynamics."
+  },
+  "tokens": [
+   [
+    1973,
+    522
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_evidence-for-non-local-large-scale-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00353,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "we observe redistribution magnitudes of \u0394s \u2248 0.3 at stations... fractional sarn changes"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn redistribution induced by kiv motion... a cascade of sarn redistribution that propagates through the instrument"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn density changes at stations far from kiv path, inconsistent with local transport models",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn redistribution is a non-local, wave-like process triggered by kiv motion, affecting stations far from the kiv's path."
+  },
+  "tokens": [
+   [
+    2091,
+    469
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_kowalczyk_non-monotonic-and-non-local-sarn-redistr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00374,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn redistribution induced by kiv motion; significant sarn density changes at stations far from the kiv's trajectory"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "non-monotonic \u0394s vs initial density x",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "departure station sarn increases during passage",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "non-local redistribution far from kiv path",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv passage redistributes sarn non-locally and non-monotonically, with density changes at distant stations and net changes depending irregularly on initial sarn density."
+  },
+  "tokens": [
+   [
+    2123,
+    507
+   ]
+  ]
+ }
+]

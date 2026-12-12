@@ -1,0 +1,276 @@
+[
+ {
+  "paper": "G01-P02_ruiz_kinematics-of-kivs-and-interaction-with",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0275,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(S_s) = 1 + k S_s, where k \u2248 0.0195"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "negligible dependence on sarn at neighboring stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity of a kiv at station s is primarily determined by the sarn at station s"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity at a station increases linearly with that station's sarn alone, and passing kivs do not consume sarn."
+  },
+  "tokens": [
+   [
+    3191,
+    4160
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_castellanos_summary-of-the-kinematic-state-of-the-sp",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02563,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u0394t(s) = (1 + \u03b2s \u2212 \u03b3s^2)^{-1} where s is the local sarn density."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "non-local kinematic effects are absent in the span instrument at the tested sarn densities."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The transit time \u0394t_i through station i is determined by the local sarn density s_i"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "other",
+   "anomaly_responses": [
+    {
+     "anomaly": "reported non-local adjacent-station effects on transit time",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit time depends only on local sarn through \u0394t=(1+\u03b2s\u2212\u03b3s^2)^{-1}, with non-local adjacent terms negligible."
+  },
+  "tokens": [
+   [
+    3215,
+    3488
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_greenberg_constraints-on-non-local-kinematic-resis",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03962,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "local quadratic model \u0394t(s) = (1 + \u03b2s - \u03b3s\u00b2)^{-1} remains a sufficient description"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "adjacent sarn amounts do not exert a measurable non-local influence on \u0394t_i"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "adjacent sarn non-local resistance (PAPER-14BA)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Transit time depends only on local sarn through a quadratic local model and is unaffected by adjacent stations."
+  },
+  "tokens": [
+   [
+    3465,
+    6089
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_lindqvist_constraints-on-non-local-kinematic-effec",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03833,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit time is excellently described by the local quadratic model \u0394t(s) = (1 + \u03b2s - \u03b3s\u00b2)^{-1}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kinematics of the span instrument are determined by the local sarn density"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "prior reports of non-local kinematic effects",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Transit time depends only on local sarn as \u0394t(s) = (1 + \u03b2s \u2212 \u03b3s\u00b2)^{-1}, with no detectable non-local influence."
+  },
+  "tokens": [
+   [
+    3412,
+    5891
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_high-precision-characterization-of-sarn",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02911,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "depletion does not follow sqrt(s) scaling",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "near-zero depletion at s=5",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv depletes sarn locally by an approximately density-independent amount at moderate to high densities."
+  },
+  "tokens": [
+   [
+    3228,
+    4416
+   ]
+  ]
+ }
+]

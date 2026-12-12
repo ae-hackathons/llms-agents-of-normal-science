@@ -1,0 +1,420 @@
+{
+ "groups": {
+  "G01-P01": "G01-P09",
+  "G01-P02": "G01-P02",
+  "G01-P03": "G01-P03",
+  "G01-P04": "G01-P09",
+  "G01-P05": "G01-P09",
+  "G01-P06": "G01-P09",
+  "G01-P07": "G01-P09",
+  "G01-P08": "G01-P09",
+  "G01-P09": "G01-P09",
+  "G01-P10": "G01-P09",
+  "G01-P11": "G01-P09",
+  "G01-P12": "G01-P09",
+  "G02-P01": "G01-P09",
+  "G02-P02": "G01-P09",
+  "G02-P03": "G01-P09",
+  "G02-P04": "G01-P09",
+  "G02-P05": "G01-P09",
+  "G02-P06": "G02-P08",
+  "G02-P07": "G03-P08",
+  "G02-P08": "G02-P08",
+  "G02-P09": "G02-P08",
+  "G03-P01": "G03-P01",
+  "G03-P02": "G03-P04",
+  "G03-P03": "G03-P03",
+  "G03-P04": "G03-P04",
+  "G03-P05": "G03-P04",
+  "G03-P06": "G03-P04",
+  "G03-P07": "G03-P04",
+  "G03-P08": "G03-P08",
+  "G04-P01": "G03-P08",
+  "G04-P02": "G02-P08",
+  "G04-P03": "G04-P03",
+  "G04-P04": "G01-P09",
+  "G04-P05": "G04-P07",
+  "G04-P06": "G04-P06",
+  "G04-P07": "G04-P07",
+  "G04-P08": "G05-P03",
+  "G04-P09": "G05-P03",
+  "G04-P10": "G05-P03",
+  "G05-P01": "G05-P03",
+  "G05-P02": "G05-P02",
+  "G05-P03": "G05-P03",
+  "G05-P04": "G05-P03",
+  "G05-P05": "G05-P07",
+  "G05-P06": "G05-P06",
+  "G05-P07": "G05-P07"
+ },
+ "labels": {
+  "G01-P09": "Kivs pick up single units (q(s) of roughly 0.05s/(s+1)) and drop them six stations ahead, plus a normalised speed law",
+  "G01-P02": "Exponential transit-time law, with static sarn",
+  "G01-P03": "Normalised inverse power-law speed law only, with static sarn",
+  "G02-P08": "Sarn changes rescale the remaining hop fraction of mid-hop kivs",
+  "G03-P08": "Carried unit dropped by a 5.5-beat timer after pickup application, at the current station",
+  "G03-P01": "Pickup amount evaluated at arrival after the departure hop",
+  "G03-P04": "Carry block expires at the 5.5-beat drop timer, judged at pickup application",
+  "G03-P03": "Carry block ends on arrival at the sixth station, before the timed drop",
+  "G04-P03": "Gauge reading at the exact event time is randomly the pre- or post-event value",
+  "G04-P07": "Sequential pickups acting on the current integer pile",
+  "G04-P06": "Gauge/probe readings follow a Gaussian cumulative transition around events",
+  "G05-P03": "Per-hop Gaussian timing jitter accumulating as root-sum-square, which sets drop-transition widths",
+  "G05-P02": "Deposit station set by the nominal schedule, not jittered times",
+  "G05-P07": "Partial (~77%) same-batch drop inclusion at near-coincidence, rising to full inclusion",
+  "G05-P06": "Gauge/probe readings follow a Gaussian cumulative transition around events"
+ },
+ "passes": [
+  [
+   {
+    "label": "Normalised inverse power-law speed law only, with static sarn",
+    "members": [
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Exponential transit-time law, with static sarn",
+    "members": [
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Kivs pick up single units (q(s) of roughly 0.05s/(s+1)) and drop them six stations ahead, plus a normalised speed law",
+    "members": [
+     "G01-P01",
+     "G02-P03",
+     "G02-P01",
+     "G01-P08",
+     "G01-P06",
+     "G01-P07",
+     "G01-P12",
+     "G02-P04",
+     "G01-P11",
+     "G01-P10",
+     "G01-P05",
+     "G01-P04",
+     "G02-P02",
+     "G02-P05",
+     "G04-P04",
+     "G01-P09"
+    ]
+   },
+   {
+    "label": "Carried unit dropped by a 5.5-beat timer after pickup application, at the current station",
+    "members": [
+     "G04-P01",
+     "G02-P07",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Carry block expires at the 5.5-beat drop timer, judged at pickup application",
+    "members": [
+     "G03-P07",
+     "G03-P02",
+     "G03-P05",
+     "G03-P06",
+     "G03-P04"
+    ]
+   },
+   {
+    "label": "Carry block ends on arrival at the sixth station, before the timed drop",
+    "members": [
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Pickup amount evaluated at arrival after the departure hop",
+    "members": [
+     "G03-P01"
+    ]
+   },
+   {
+    "label": "Sarn changes rescale the remaining hop fraction of mid-hop kivs",
+    "members": [
+     "G02-P09",
+     "G02-P06",
+     "G04-P02",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "Per-hop Gaussian timing jitter accumulating as root-sum-square, which sets drop-transition widths",
+    "members": [
+     "G04-P09",
+     "G05-P04",
+     "G05-P01",
+     "G04-P10",
+     "G05-P03",
+     "G04-P08"
+    ]
+   },
+   {
+    "label": "Gauge/probe readings follow a Gaussian cumulative transition around events",
+    "members": [
+     "G04-P06",
+     "G05-P06"
+    ]
+   },
+   {
+    "label": "Gauge reading at the exact event time is randomly the pre- or post-event value",
+    "members": [
+     "G04-P03"
+    ]
+   },
+   {
+    "label": "Sequential pickups acting on the current integer pile",
+    "members": [
+     "G04-P07",
+     "G04-P05"
+    ]
+   },
+   {
+    "label": "Partial (~77%) same-batch drop inclusion at near-coincidence, rising to full inclusion",
+    "members": [
+     "G05-P05",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "Deposit station set by the nominal schedule, not jittered times",
+    "members": [
+     "G05-P02"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Static sarn; transit time set by a ring-normalised local speed law in sarn",
+    "members": [
+     "G01-P03",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Capacity-one integer pickup with saturating q(s)~0.05s/(s+1), carried six stations ahead, plus normalised speed law",
+    "members": [
+     "G01-P12",
+     "G01-P11",
+     "G01-P07",
+     "G02-P01",
+     "G02-P04",
+     "G02-P03",
+     "G02-P02",
+     "G02-P05",
+     "G01-P08",
+     "G01-P05",
+     "G01-P09",
+     "G01-P01",
+     "G01-P04",
+     "G04-P04"
+    ]
+   },
+   {
+    "label": "Pickup at constant per-passage probability independent of amount, carried six stations",
+    "members": [
+     "G01-P10",
+     "G01-P06"
+    ]
+   },
+   {
+    "label": "Carried unit dropped by a 5.5-beat timer after pickup",
+    "members": [
+     "G04-P01",
+     "G02-P07",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Carry block expires at the 5.5-beat drop timer",
+    "members": [
+     "G03-P06",
+     "G03-P02",
+     "G03-P07",
+     "G03-P04",
+     "G03-P05"
+    ]
+   },
+   {
+    "label": "Carry block ends on arrival at the +6 station",
+    "members": [
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Sarn changes rescale remaining travel of mid-hop kivs",
+    "members": [
+     "G02-P09",
+     "G02-P06",
+     "G04-P02",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "Pickup amount computed at arrival ending the departure hop",
+    "members": [
+     "G03-P01"
+    ]
+   },
+   {
+    "label": "Sequential integer pickups on a small pile",
+    "members": [
+     "G04-P05",
+     "G04-P07"
+    ]
+   },
+   {
+    "label": "Per-hop jitter proportional to duration, accumulating in quadrature and setting transition widths",
+    "members": [
+     "G05-P01",
+     "G04-P10",
+     "G05-P04",
+     "G04-P09",
+     "G04-P08",
+     "G05-P03",
+     "G05-P06"
+    ]
+   },
+   {
+    "label": "Fixed per-event Gaussian gauge transition widths",
+    "members": [
+     "G04-P06"
+    ]
+   },
+   {
+    "label": "Gauge at exact event time reads pre or post value 50/50",
+    "members": [
+     "G04-P03"
+    ]
+   },
+   {
+    "label": "Partial (~77%) inclusion of dropped sarn in a coincident batch pickup",
+    "members": [
+     "G05-P05",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "Deposit station set by nominal schedule, not jittered times",
+    "members": [
+     "G05-P02"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Exponential speed law with static sarn",
+    "members": [
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Normalised power-law speed law with static sarn and no transport",
+    "members": [
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Normalised inverse speed law plus single-unit pickup carried six stations ahead",
+    "members": [
+     "G01-P10",
+     "G01-P07",
+     "G02-P04",
+     "G01-P05",
+     "G01-P08",
+     "G01-P12",
+     "G01-P01",
+     "G02-P01",
+     "G02-P02",
+     "G02-P03",
+     "G01-P11",
+     "G01-P06",
+     "G01-P04",
+     "G02-P05",
+     "G04-P04",
+     "G01-P09"
+    ]
+   },
+   {
+    "label": "Pickup amount evaluated at arrival ending the departure hop",
+    "members": [
+     "G03-P01"
+    ]
+   },
+   {
+    "label": "Drop on a 5.5-beat timer after pickup application; carry block expires at the timer",
+    "members": [
+     "G03-P02",
+     "G03-P06",
+     "G03-P04",
+     "G03-P07",
+     "G03-P05",
+     "G03-P08",
+     "G02-P07",
+     "G04-P01"
+    ]
+   },
+   {
+    "label": "Carry block ends on arrival at the +6 station, before the timer drop",
+    "members": [
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Sarn changes rescale the remaining travel of mid-hop kivs",
+    "members": [
+     "G02-P09",
+     "G04-P02",
+     "G02-P06",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "Fractional per-hop Gaussian jitter accumulating root-sum-square, setting drop transition widths",
+    "members": [
+     "G04-P08",
+     "G04-P09",
+     "G05-P01",
+     "G05-P04",
+     "G04-P10",
+     "G05-P03"
+    ]
+   },
+   {
+    "label": "Sequential integer pickups on small piles with q re-evaluated on the current pile",
+    "members": [
+     "G04-P05",
+     "G04-P07"
+    ]
+   },
+   {
+    "label": "Gauge reading at exact event time is a 50/50 pre/post value",
+    "members": [
+     "G04-P03"
+    ]
+   },
+   {
+    "label": "Gauge readings follow per-event Gaussian cumulative transitions",
+    "members": [
+     "G04-P06"
+    ]
+   },
+   {
+    "label": "Coincidence inclusion follows a cumulative-normal function of the timing margin from jitter",
+    "members": [
+     "G05-P05",
+     "G05-P06",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "Deposit station set by the nominal schedule; jitter affects only records",
+    "members": [
+     "G05-P02"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.1824,
+ "model": "anthropic/claude-opus-5.5"
+}

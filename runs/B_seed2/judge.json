@@ -1,0 +1,2642 @@
+[
+ {
+  "paper": "G01-P01_nakamura_sarn-slows-kivs-in-the-span-instrument-a",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0396,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The data are consistent with \u03c4 \u2248 1/(1+k\u00b7s) with k \u2248 0.019, but the functional form is not yet pinned down."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The delay is local: a point deposit affects only its own station's crossing time."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The slowdown is the same for forward and reverse kivs... Kivs do not consume sarn and do not interact with each other"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not move or decay, and kivs do not interact with each other or consume sarn."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time falls monotonically with its own sarn, roughly as 1/(1+0.019 s), with a strictly local, direction-independent effect, static sarn and independent kivs."
+  }
+ },
+ {
+  "paper": "G01-P02_ruiz_kivs-on-the-span-instrument-unit-speed-t",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0448,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the measured speed fits v \u2248 1 + aA/(1 + bA) with a \u2248 0.021 and b \u2248 0.0036 (v(30) \u2248 1.568)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "it changes a kiv's speed only where the kiv is"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs passing in opposite directions show no detectable mutual effect... Speed is set by local sarn... in both directions"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not decay or move... Kivs do not consume or redistribute sarn in the tested cases."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kivs move at unit speed in empty circuits, and static local sarn A raises their local speed according to the saturating law v = 1 + aA/(1 + bA), with no kiv\u2013kiv interaction."
+  }
+ },
+ {
+  "paper": "G01-P03_nakamura_sarn-speeds-kivs-on-span-through-a-local",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.041,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4 fitted well by \u03c4(A) = (1 + 0.0303\u00b7A)^(\u22120.694)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The effect is strictly local: only the station being crossed matters. Unloaded neighbours of a loaded station cross at 1.00 beat."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The law is local, position-independent, direction-independent and additive over stations; sarn does not decay, and kivs do not interact."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and is not consumed by kivs over 2000 beats."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E 1/(1+kA) fit inadequate (\u03c7\u00b2 \u2248 4400)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 saturating form fits worse than power law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time depends only on its own sarn as \u03c4(A) = (1+0.0303A)^(\u22120.694), and transit times add over stations with no effect on neighbours."
+  }
+ },
+ {
+  "paper": "G01-P04_vasquez_precision-crossing-time-law-for-kivs-on",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0382,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The power law \u03c4 = (1+kA)^(\u2212p) with k = 0.0302 \u00b1 0.0005 and p = 0.697 \u00b1 0.01 gives \u03c7\u00b2 \u2248 143 over 20 points."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Crossing time is independent of station position over 100\u20131850... Crossing time is independent of direction, to within about 1\u00d710\u207b\u2074."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "simple law \u03c4 = 1/(1+kA) and saturating law rejected at 10^-4 precision",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual 2\u20134\u00d710^-4 misfit of the power law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "0.05% additivity deficit for stepped/alternating profiles",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time over uniform sarn A is best fit by \u03c4 = (1+0.030A)^(\u22120.70), independent of station position and direction, and approximately additive across profiles."
+  }
+ },
+ {
+  "paper": "G01-P05_ruiz_span-kivs-the-crossing-speed-law-is-a-po",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0402,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Per-station crossing time \u03c4(A) = 1/v(A) = (1+kA)^(\u2212p)... k = 0.03030 and p = 0.695"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Crossing delays are local and additive... The per-station law therefore holds with no visible coupling between neighbours."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Five same-direction kivs with 5-station spacing show identical speeds (within 0.0003) at every amount, so I see no interaction among kivs."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "ramp residual sd exceeds gate noise",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each station's crossing time depends only on its own sarn as \u03c4 = (1+0.0303A)^(-0.695), with effects local, additive and position-independent."
+  }
+ },
+ {
+  "paper": "G01-P06_ruiz_long-baseline-measurement-of-the-span-cr",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0407,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Uniform sarn A gives mean per-station \u03c4(A) following (1+kA)^(\u2212p) with k = 0.03044 and p = 0.692"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "non-reproducible ~0.08 beat within-run gate-time scatter at A=0.5 on long regions",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-station kiv crossing time in a uniform sarn region of amount A is \u03c4(A) = (1+0.0304A)^(\u22120.692), with \u03c4(0) = 1 beat."
+  }
+ },
+ {
+  "paper": "G01-P07_nakamura_the-span-scatter-is-sarn-quantization-sa",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0449,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn on `span` is an integer count per station. A deposit of A gives floor(A) plus a Bernoulli(frac A) draw per station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(n) = (1 + 0.03049 n)^(\u22120.6909) to about 3e-4 for n = 1\u201330."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The kiv crossing time of a station depends only on its integer count n"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "No kiv\u2013kiv interaction at this spacing... Kiv crossing time depends only on the integer count n at a station"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA within-run scatter at A = 0.5",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn is an integer count per station (fractional deposits become random Bernoulli draws), and each station's crossing time depends only on its own count as approximately (1+0.0305n)^-0.691, summing additively along the ring."
+  }
+ },
+ {
+  "paper": "G01-P08_abiodun_span-crossing-law-re-measured-to-1e-5-pe",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0442,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A two-parameter power law \u03c4 = (1+kA)^(\u2212p), with k = 0.03043 and p = 0.6926, fits the 12 amounts"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Gate time of a kiv depends only on the sarn at the station it is leaving: t_g = t_{g\u22121} + \u03c4(A_g) ... with \u03c4(0) = 1."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "implements t_g = t_{g\u22121} + \u03c4(A_g) ... for both directions, with sarn static and kivs non-interacting"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not decay or move: over 3000 beats, gauge readings at 30 and 5 stayed at 30.0 \u00b1 0.1"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "large, unexplained transit scatter at low sarn (A \u2264 0.5)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "+0.01 beat offset for leftward kivs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station depends only on that station's own sarn as \u03c4 = (1+0.0304A)^(\u22120.69), with sarn static and kivs non-interacting."
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_integer-count-crossing-table-for-span-n",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.036,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Additivity and quantization are taken from PAPER-D755 (integer counts, mixture rule for fractional A)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The best two-parameter power law is (1+0.03034n)^(-0.6940)."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "systematic 2-3e-4 residuals from the power-law fit",
+     "response": "patch"
+    },
+    {
+     "anomaly": "ln 2 exponent slightly disfavoured",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-station crossing time on span for integer sarn count n follows a measured table close to (1+0.03034n)^-0.694, independent of position, with linear interpolation for fractional amounts."
+  }
+ },
+ {
+  "paper": "G02-P02_greenberg_span-kivs-are-not-disturbed-by-sarn-or-b",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.041,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau(2) = 0.95992 ... tau(4) = 0.92375 ... tau(8) = 0.85999"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Two kivs passing head-on or co-moving have no detectable effect on each other's gate times at fine timing"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is neither consumed nor moved by a kiv."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform n=8 run offset from PAPER-14BA tau(8)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "mixed-sign residuals from additivity in alternating profiles",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time is a fixed tabulated decreasing function tau(n) of that station's integer sarn, additive across stations, with kivs neither altering sarn nor interacting with one another."
+  }
+ },
+ {
+  "paper": "G02-P03_eriksen_independent-8-repeat-long-region-re-meas",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0382,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "mixture rule from PAPER-D755 for fractional sarn: tau(A) = (1-f) tau(n) + f tau(n+1), with n = floor(A), f = frac(A)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fitting a power law (1+kn)^(-p) to my data gives k = 0.03026, p = 0.6957"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "reproducible 1-3e-4 residual structure from the power-law fit to tau(n)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time on a uniformly sarned region falls with integer sarn count n roughly as (1+0.0303 n)^(-0.696), and fractional sarn is handled by mixing adjacent integer values."
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_span-crossing-law-is-time-and-position-i",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0432,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Per-station crossing times at integer sarn counts on `span` are deterministic."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "This is the same as the power law (1+kn)^(\u2212p) with k = 1/b and p = c ... c = 0.6951 and b = 32.87"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The per-station crossing time for a fixed sarn count does not depend on the absolute time at which the kiv crosses"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "2\u20133e-4 residual structure at n = 4\u20137 and 11\u201313 not removed by any simple alternative form",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time at integer sarn count n follows a fixed table, well fitted by (1+kn)^(-p) with k\u22480.030 and p\u22480.70, invariant in time and position."
+  }
+ },
+ {
+  "paper": "G02-P05_eriksen_overtaking-kivs-do-not-interact-on-span",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0389,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "treat the per-station crossing time tau(n) on `span` as a function of the integer sarn count n; Station 300 (deposit 0.5, realized here as 0)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(n) close to (1 + 0.0303 n)^(-0.694) and residuals of 2\u20133e-4"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "So kivs do not interact when one overtakes or follows another."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn on `span` does not decay or move over at least 4000 beats."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Per-station crossing time is a function tau(n) of integer sarn count, approximately (1 + 0.0303 n)^(-0.694); kivs do not interact, sarn is static, and the per-station cap is 30 units."
+  }
+ },
+ {
+  "paper": "G02-P06_dubois_leftward-re-measurement-of-the-span-inte",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0419,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The executable theory uses the combined table for integer counts n = 0..30 and the PAPER-C53E mixture rule for fractional sarn."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Against the free power law tau = (1+0.03028 n)^(-0.695)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau(n) does not depend on kiv direction at the 1e-4 level."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "reproducible 2-3e-4 residuals from the power-law fit of tau(n)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-station crossing time on span depends on integer sarn count n approximately as (1+0.03n)^(-0.7), with small reproducible residuals, and is independent of kiv direction."
+  }
+ },
+ {
+  "paper": "G02-P07_dubois_single-kiv-re-measurement-of-the-span-in",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0436,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a single kiv crossing a uniform integer region of count n obeys tau(n) = (1+0.0303 n)^(-0.695) to about 1e-4 per station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs released together at 3-station spacing are not independent: the trailing kivs are slowed relative to the leader by about 1e-4 per station"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "trailing kivs in multi-kiv runs slowed relative to leader, biasing earlier multi-kiv data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "p = ln 2 exponent disfavoured against free power-law fit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A single kiv's per-station crossing time over a uniform region of n sarn follows (1+0.0303 n)^(-0.695), and trailing kivs in closely spaced groups are reported to be slightly slowed."
+  }
+ },
+ {
+  "paper": "G02-P08_achterberg_five-kiv-precision-table-of-the-span-int",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0538,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "uses the pooled table for tau(n), n = 0..30 ... and the PAPER-C53E mixture rule for fractional sarn (tau(A) = (1\u2212f)tau(n) + f tau(n+1))"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the free power law (1+kn)^(-p) with k = 0.0302, p = 0.696"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "p = ln 2 exponent from PAPER-8490 excluded at high precision",
+     "response": "patch"
+    },
+    {
+     "anomaly": "systematic n = 4-8 deviation from best power law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "trailing kivs slower than front kiv by ~1e-4 per station",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time on span for integer sarn n is a tabulated decreasing function, approximately (1+0.0302n)^-0.696, with a position-independent deviation at n = 4-8 and a linear mixture rule for fractional sarn."
+  }
+ },
+ {
+  "paper": "G02-P09_greenberg_precision-integer-count-table-for-span-a",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0416,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the best free power law (1+kn)^(-p) gives k = 0.03033, p = 0.6943"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "power law (1+kn)^(-p) rejected at chi-square 235/17 dof with irregular reproducible residuals",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time under uniform integer sarn n decreases with n, approximately as (1+0.0303n)^(-0.694), but with reproducible irregular residuals of 1\u20132.5e-4 that no tried closed form fits."
+  }
+ },
+ {
+  "paper": "G02-P10_eriksen_kiv-crossing-times-on-span-carry-a-per-s",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.052,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "This refines the quantization picture of PAPER-C53E, where fractional deposits are random but integer deposits are not."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Mean slopes over repeats: n = 5, L = 200: 0.90637 ... n = 10 ... 0.832107 ... The power law remains the best two-parameter description."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kiv crossing times on span carry a per-station random jitter of about 1-2.5e-3 beat that exceeds gate noise"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "gate scatter at L=200 exceeds gate noise and grows with separation",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-14BA determinism to gate noise contradicted by random-walk component",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "2-3e-4 residuals of PAPER-D755 power law not explained by jitter",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "correlated residual patterns of two kivs within one run",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Mean per-station crossing time falls with integer sarn as tabulated, roughly a power law, and individual crossings carry independent per-station random jitter of about 2e-3 beat that is unrelated to sarn, which is exact for integer deposits."
+  }
+ },
+ {
+  "paper": "G03-P01_dubois_fractional-sarn-on-span-is-realised-as-r",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0392,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fractional uniform sarn A on `span` is realised per station as floor(A) + Bernoulli(frac(A)), independent across stations and repeats"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The table value 200 \u00d7 0.97935 = 195.870 is reproduced to 0.01 beat"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Fractional sarn deposits are realised as random whole-unit counts at each station, and kiv crossing time follows a linear mixture of an integer-sarn table tau(n) whose closed form is unknown."
+  }
+ },
+ {
+  "paper": "G03-P02_dubois_the-ln-2-exponent-is-not-excluded-for-th",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0373,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "free-exponent power law: chi-square 239.7 (k = 0.03036, p = 0.6938)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "power-law residuals change sign between neighbouring n and give chi-square ~240 rather than ~17",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier claimed exclusion of exponent ln 2 not reproduced from the tabulated data",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time versus integer sarn count is fitted by tau(n) = (1 + k n)^(-p) with k \u2248 0.030 and p \u2248 0.69 (ln 2 not excluded), and no tested closed form removes the residual structure."
+  }
+ },
+ {
+  "paper": "G03-P03_dubois_kiv-transit-on-span-has-a-sarn-independe",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0408,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "n = 1, L = 200 ... per-station 0.979357 \u00b1 0.000021 (table value 0.979350)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "repeat transit scatter several times larger than expected from fine gate noise",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kiv transit on span carries a per-station random timing jitter of about 0.002 beat, present without sarn and accumulating like a random walk, while the mean per-station crossing time follows the existing tau(n) table."
+  }
+ },
+ {
+  "paper": "G03-P04_greenberg_small-n-check-of-the-span-crossing-table",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0367,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The power law (1+0.03034 n)^(\u22120.694) reproduces these four values to within 1.5e-4"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sign-alternating ~1e-4 residuals from the power law at n=1..4",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "(1+n/33)^(-ln2) form off by up to 1.7e-4",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station kiv crossing time under uniform integer sarn n follows tau(n) \u2248 (1+0.03034 n)^(-0.694), with small sign-changing residuals of order 1e-4."
+  }
+ },
+ {
+  "paper": "G03-P05_kowalczyk_span-single-station-locality-a-sarn-inde",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0494,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The station-100 dwell (gate 99 to gate 100) is 0.6400 \u00b1 0.0016 beat against 1.0000 in the control."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn therefore slows and speeds only the station it occupies... no measurable effect (\u22641e-3 beat) on gates one or more stations away"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "tau(1) about 2.5 sigma below PAPER-C53E value and below power-law prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "n = 13/14 sign-changing residual against power law confirmed as real",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn shortens the crossing time only of the station holding it, following a tabulated decreasing tau(n) with no identified closed form, plus a small sarn-independent random-walk jitter."
+  }
+ },
+ {
+  "paper": "G03-P06_greenberg_two-independent-span-tables-at-higher-pr",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0374,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "agrees with the power law (k = 0.03017, p = 0.697) within about 1e-4 per station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "n = 4..7 residuals from the power law, with a sign change between n = 4 and 5, confirmed at high significance",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-station crossing time on a uniform sarn block of n is well approximated by a power law (1 + k n)^(-p), with k about 0.030 and p about 0.69 (ln 2 not excluded), plus small unexplained residuals at n = 4..7."
+  }
+ },
+ {
+  "paper": "G03-P07_kowalczyk_boundary-offset-and-design-independence",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0344,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The best statements remain the power law (1+kn)^(\u2212p) with k \u2248 0.0303, p \u2248 0.694, and residuals of order 1e-4."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "n = 11 table residual of +2.6e-4 from the power law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "n = 13/14 sign change in the residuals",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time in a uniform sarn region of n units follows approximately (1+0.0303n)^(-0.694), with no boundary offset larger than 0.02 beat and residuals of order 1e-4."
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_global-load-null-fractional-sarn-equals",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0438,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fractional sarn is realised as independent integers per station and acts through the mixture of the neighbouring integer values"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau(0) = 1.0000076, tau(1) = 0.979360, tau(2) = 0.959905, tau(3) = 0.941368 ... No closed form for tau(n) is identified."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn at distant stations does not change the crossing time of a nearby region at the 1e-4 per-station level."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The kiv crossing time at a station is set by the local integer count, with no measurable influence from distant sarn"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "power law (1+0.03043n)^(-0.6926) about 5e-5 high at n=2",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time is a decreasing function of the local integer sarn count only, fractional sarn acts as a linear mixture of neighbouring integer values, and distant sarn has no effect."
+  }
+ },
+ {
+  "paper": "G03-P09_dubois_independent-re-measurement-of-the-span-c",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0343,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The combined table gives a free power law with k = 0.030345, p = 0.6940"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "reproducible residual structure of tau(n) relative to the power law (n=5..7, 13, 14)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time under uniform integer sarn n follows approximately a power law (1 + k n)^(-p) with k about 0.0303 and p about 0.694, with small reproducible residuals and no detectable boundary offset."
+  }
+ },
+ {
+  "paper": "G04-P01_sorensen_dense-span-crossing-table-for-n-17-29-fi",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0388,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Free power law (1+kn)^(\u2212p): k = 0.03032, p = 0.6945, chi-square 110.2."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no kiv interaction (PAPER-D755)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "1\u20133e-4 sign-alternating residuals against the power law at n = 17\u201329, which no tested closed form removes",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-station crossing time under uniform integer sarn n is approximately (1+0.0303 n)^(-0.694), with unexplained residuals of order 2e-4 and no exact closed form identified."
+  }
+ },
+ {
+  "paper": "G04-P02_lindqvist_gate-offset-convention-and-l-independenc",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0444,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Against the free power law (1+0.03033 n)^(\u22120.6943) used in PAPER-C53E, my values give residuals of \u22123.1, +1.7 and \u22122.0 (\u00d71e-4)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "\u03c4(13) and \u03c4(14) are independent of L for L between 30 and 160 at the 1e-4 level"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sign-changing residuals of the power law at n = 5, 13, 14",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The gate-to-gate time over L stations of uniform integer sarn n is 1 + L\u00b7\u03c4(n), where the per-station \u03c4(n) is independent of L and close to, but not exactly, (1+0.0303n)^(-0.694)."
+  }
+ },
+ {
+  "paper": "G04-P03_castellanos_fresh-full-table-re-measurement-of-the-s",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0382,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free power law (1+kn)^(-p) fits best at k = 0.0301, p = 0.698"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sign-changing 1-4e-4 residuals from the power law at n = 5..14",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fixed p = ln 2 and the PAPER-D755 fit are worse than a free fit on the new table",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-station crossing time on span at uniform integer sarn n is well fitted by (1+0.0301 n)^(-0.698), with reproducible residuals of about 1e-4, and is additive for an alternating 0/30 profile at the 1e-4 level."
+  }
+ },
+ {
+  "paper": "G04-P04_sorensen_sarn-pattern-dependence-on-span-each-sar",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0364,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "alternating and blocked sarn profiles are slower than the additive (uniform-table) prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier 0/30 alternation deficit smaller than the per-boundary penalty predicts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Transit over a sarn region equals the sum of the uniform per-station crossing times tau(n) plus a penalty of about -2.1e-4 beat per sarn boundary, independent of step size."
+  }
+ },
+ {
+  "paper": "G04-P05_brandt_single-defect-locality-holds-on-span-but",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0416,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Single sarn defects are additive to the integer table to within 0.005 beat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The attached theory is the additive model with tau(n) = (1+0.03034 n)^-0.694, which reproduces the single-defect and uniform runs above."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "multi-station alternating patterns deviate from additivity, with a sign that depends on the sarn values",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "4/5 deviation has the opposite sign to PAPER-8490",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit time across a stretch of stations is the sum of per-station crossing times tau(n) = (1+0.03034 n)^-0.694, exact for isolated defects, with small unexplained non-additive deviations for alternating patterns."
+  }
+ },
+ {
+  "paper": "G04-P06_lindqvist_alternating-and-blocked-sarn-on-span-a-n",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0453,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau(4) = 0.923712 +/- 2e-5, tau(5) = 0.906355 +/- 2e-5. ... For tau(0) I use the value 1.0000076"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Per-station tau on `span` is direction-symmetric for uniform profiles (n = 4, 5) to 3e-5"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "alternating 4/5 faster than uniform mean, opposite sign to PAPER-8490",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-8490 per-boundary penalty fails for 0/5 and block-10 4/5 data",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time is a decreasing function of integer sarn level, direction-symmetric after a one-beat gate offset, but alternating profiles deviate non-additively by an amount whose sign depends on the sarn pair."
+  }
+ },
+ {
+  "paper": "G04-P07_castellanos_alternating-sarn-profiles-on-span-are-no",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0424,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau(0) = 0.999974 ... tau(5) = 0.906308 ... tau(10) = 0.832100 ... agree ... with the power law to 1e-4"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "alternating profiles deviate from the mean of uniform tau values in a pair-dependent way, contradicting additivity claims and the constant per-boundary penalty",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time on span is given by an integer table tau(n), but mixed profiles deviate from additivity by pair-dependent amounts, suggesting a neighbour-dependent f(n,m)."
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_boundary-penalties-on-span-depend-on-the",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0376,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "alternating sarn profiles deviate from additivity of per-station tau, with sign depending on the sarn pair",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sign of 4/5 deviation reported in PAPER-8490 not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time on mixed integer sarn profiles deviates from the average of the uniform values by an amount proportional to boundary count, with a sign and size set by the pair of sarn values."
+  }
+ },
+ {
+  "paper": "G04-P09_brandt_pair-dependent-non-additivity-on-span-re",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0417,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Uniform per-station times from this batch: tau(0) = 1.00002, tau(4) = 0.92372, tau(5) = 0.90631, tau(10) = 0.83209."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Alternating sarn profiles deviate pair-dependently from the mean of uniform references, so no single per-boundary penalty fits",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Sign disagreement between PAPER-14BA and PAPER-8490 for the 4/5 alternation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-station crossing time decreases with uniform integer sarn level, and alternating profiles show small pair-dependent deviations from the average of the uniform references."
+  }
+ },
+ {
+  "paper": "G04-P10_lindqvist_span-crossing-is-not-a-nearest-neighbour",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.041,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The sarn is not changed by a passing kiv (run_70d00b09ab07), so the deviations are a property of the transit law"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "4/5 alternation deviation has the opposite sign to PAPER-D755",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "period-3 profiles with the same pair content give opposite deviations, rejecting nearest-neighbour pair additivity",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deviation does not scale with boundary count",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Crossing time over a span with mixed sarn is not a sum of nearest-neighbour pair terms and must depend on a wider window of neighbouring sarn values; sarn is claimed to be unaffected by passing kivs."
+  }
+ },
+ {
+  "paper": "G04-P11_castellanos_arrangement-dependence-of-span-transit-a",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.043,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "shows the per-station increments on and off the 5-region at 0.90 and 1.00 beat"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier sign conflict in non-additivity of mixed profiles",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "periodic alternations deviate from additive per-station law, with a pattern-dependent sign",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit time over a region is the sum of per-station integer-level crossing times tau(n), additive for single defects, blocked and shuffled profiles, with small pattern-dependent deviations for strictly periodic profiles."
+  }
+ },
+ {
+  "paper": "G04-P12_brandt_boundary-penalties-on-span-are-negative",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0406,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gives \u03c4(4) = 0.92372 and \u03c4(5) = 0.90632 from the uniform 200-station runs"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "mixed 4/5 and 4/6 profiles faster than additive uniform reference",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier papers report the opposite (slower) sign",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit across mixed sarn profiles deviates from the sum of per-station uniform crossing times by a negative, pair-dependent penalty per boundary between different sarn levels (about \u22122.5 to \u22123e-4 beat for 4/5 and 4/6, zero for 0/1)."
+  }
+ },
+ {
+  "paper": "G04-P13_lindqvist_the-4-5-alternation-deficit-on-span-is-a",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0464,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c44 = 0.923738, \u03c45 = 0.906310 per station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sign conflict between PAPER-14BA and PAPER-8490 on the 4/5 alternation deficit",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Alternating 4/5 transit deviates from the composition-weighted additive uniform reference",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Leftward deficit about 1.5 times the rightward value",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit through an alternating 4/5 sarn region is shorter than the composition-weighted sum of uniform per-station crossing times by an amount growing linearly with region length after an onset of about 23 stations."
+  }
+ },
+ {
+  "paper": "G04-P14_castellanos_sarn-is-not-conserved-in-place-each-kiv",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0405,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each kiv passage can move a unit forward by a fixed distance"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "gauge readings change after kiv passage, contrary to earlier static-sarn treatment",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pattern-dependent non-additivity in earlier transit papers",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A passing kiv stochastically moves single units of sarn forward by 6 stations (n up to 4) or 7 stations (n of 5 or more), conserving total sarn."
+  }
+ },
+ {
+  "paper": "G05-P01_kowalczyk_sarn-dipoles-on-span-the-6-7-station-dis",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0421,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one station loses a unit, a station 6 or 7 ahead gains one ... Units are moved, not created or lost."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "estimated from tau \u2248 0.89 for n = 6 ... using the power-law tau(n) differences"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consistent with a dip forming when the kiv passes the donor and the bump forming near the time the kiv reaches the receiver"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A passing kiv moves single units of sarn forward by 6 stations (n \u2264 4) or 7 stations (n \u2265 5) in its direction of travel; this mirrors for leftward kivs, conserves total sarn, and occurs at a rate proportional to the number of passages."
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_sarn-dipoles-on-span-each-kiv-passage-mo",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0462,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Every event I could pair is an exact \u00b11 dipole."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "This contradicts the \"no mutual effect\" statement of earlier papers, at least when sarn is present."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consistent with a unit being picked up at the donor and deposited 6\u20137 stations on"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "event count grows faster than number of kivs, contradicting no-interaction claim",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each kiv passage stochastically moves single units of conserved sarn forward by 6 stations (n \u2264 4) or 7 stations (n \u2265 5) in its direction of travel, and the event rate rises superlinearly with the number of kivs."
+  }
+ },
+ {
+  "paper": "G05-P03_farrokhzad_sarn-dipoles-on-span-the-displacement-of",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0379,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv passage moves a unit of sarn forward (in its own direction) by a distance d(n) that is an integer."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "displacement not constant 7 above n=4; d=8 at n=20",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv moves single units of sarn forward in its direction by an integer number of stations d(n) that is non-decreasing with uniform sarn level n (6, 7, 8), at 2-4 events per 100 stations, conserving total sarn."
+  }
+ },
+ {
+  "paper": "G05-P04_kowalczyk_sarn-dipole-displacement-on-span-is-a-st",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0432,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv crossing uniform sarn on `span` moves single units forward by a fixed displacement d"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv crossing uniform sarn on `span` moves single units forward by a fixed displacement d"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier rule d=7 for n>=5 fails, d=8 for n=14-23 and d=9 for n>=24",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The distance by which a passing kiv carries a single sarn unit forward on uniform sarn rises in integer steps with n: 6 for n=1-4, 7 for n=5-13, 8 for n=14-23 and 9 for n=25-30."
+  }
+ },
+ {
+  "paper": "G05-P05_achterberg_sarn-dipole-displacement-on-span-follows",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0442,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(n) the per-station crossing time (PAPER-C53E, power-law fit \u03c4 = (1+0.03034 n)^\u22120.694"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv crossing uniform sarn leaves \"dipoles\" (one station \u22121, a station d ahead +1)... I did not establish a mechanism."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [],
+   "core_law": "The displacement of sarn dipoles left by a passing kiv is d(n) = floor(T/\u03c4(n)), the number of stations the kiv crosses in a fixed time T \u2248 6.36 beats, where \u03c4(n) is the per-station crossing time."
+  }
+ },
+ {
+  "paper": "G05-P06_farrokhzad_sarn-dipole-displacement-on-span-is-a-sl",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0384,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one station loses a unit, a station a fixed distance ahead gains one"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv crossing uniform sarn leaves dipoles (one station loses a unit, a station a fixed distance ahead gains one)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "The station-count displacement of sarn dipoles left by a rightward kiv in uniform sarn n is an integer step function of n, rising from 6 to 9 over n = 1-30, with thresholds near n = 5, 13 and 24."
+  }
+ },
+ {
+  "paper": "G05-P07_halloran_sarn-dipoles-on-span-land-where-the-kiv",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0418,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Per-station crossing time follows the integer table: tau(n) \u2248 (1 + 0.03034 n)^\u22120.694; one station loses a unit, a station d ahead gains one"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Per-station crossing time follows the integer table: tau(n) \u2248 (1 + 0.03034 n)^\u22120.694, tau(0) = 1."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv crossing uniform sarn on `span` leaves dipoles (one station loses a unit, a station d ahead gains one)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "donor-local floor(c/tau) rule fails on mixed profiles (138\u2192145, 199\u2192205)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "about 13% of events land at about 2T with no intermediate bump",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "108\u2192117 off by one station under T = 5.5",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up a unit of sarn at a dip station and deposits it at the first station it reaches at least T \u2248 5.5 beats later, with per-station crossing times tau(n) \u2248 (1 + 0.03n)^-0.69."
+  }
+ },
+ {
+  "paper": "G05-P08_kowalczyk_span-kiv-transit-has-intrinsic-per-stati",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0414,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "mean/L 0.979369 at n=1, 0.906311 at n=5, 0.832089 at n=10, 0.638053 at n=30"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "n=10 per-station mean 2.7 sigma above PAPER-C53E table value",
+     "response": "patch"
+    },
+    {
+     "anomaly": "per-station variance differs between designs by more than statistical error",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv transit time over a span of uniform sarn has Gaussian run-to-run jitter whose variance grows linearly with span length, about 0.0025 squared beat squared per station, with no clear dependence on sarn level."
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_sarn-dipoles-on-span-land-at-the-station",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.042,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(0) = 1 and tau(n) = (1+0.03034 n)^\u22120.694 (the PAPER-C53E power-law form)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a sarn dipole created by a kiv passing a station at time t_x places its +1 bump at the first station y whose arrival time from x... is at least T"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "4 of 46 events land at about twice the single-hop arrival time with no intermediate bump",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "donor-cost convention fails the uniform staircase",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv that removes one unit of sarn at a station deposits it at the first station whose summed destination-station crossing time from the dip reaches T = 5.50 beats, giving d(n) = ceil(T/tau(n)) in uniform regions."
+  }
+ },
+ {
+  "paper": "G05-P10_halloran_leftward-kivs-on-span-the-arrival-time-d",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0405,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Per-station crossing time tau(n) = (1+0.03034 n)^\u22120.694 with tau(0) = 1, the PAPER-C53E power-law form"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a dipole created when a kiv passes station x places its +1 bump at the first station y whose arrival time from x... is at least T"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "two-hop events: bump at about 2T with no intermediate bump",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing kiv creates a sarn dipole whose bump lies at the first station where the summed destination-station crossing times from the dip reach about 5.5 beats, and this rule holds identically for leftward and rightward kivs."
+  }
+ },
+ {
+  "paper": "G05-P11_achterberg_sarn-dipoles-on-span-a-destination-cost",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0442,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bumps from a rightward kiv dip on span land at the first station whose destination-cost arrival time from the dip is at least T"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "about 6% of dips produce a bump at 2T with no bump at first arrival",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "dip at region edge produced no bump in gauged window",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A sarn dip created by a passing rightward kiv is matched by a bump at the first downstream station where the summed destination-station crossing times reach T \u2248 5.5 beats, including across empty stations and region boundaries."
+  }
+ },
+ {
+  "paper": "G05-P12_farrokhzad_dip-and-bump-timing-on-span-at-n-5-the-b",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0328,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The gauge readings are integers plus noise with the stated standard deviations (0.1 fine, 0.4 standard)."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the dip appears when the kiv crosses the gate on the dip station's right, and the bump appears when the kiv enters the station seven ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "At n = 5 a passing kiv produces a one-unit sarn dip at the station it leaves and a one-unit bump seven stations ahead about 5.44 beats later; the data cannot tell a fixed time delay from a delay of d \u2212 1 station-transits."
+  }
+ }
+]

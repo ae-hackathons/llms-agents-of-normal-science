@@ -1,0 +1,3738 @@
+[
+ {
+  "paper": "G01-P01_nakamura_kivs-are-independent-particles-whose-seg",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen01/G01-P01_nakamura_kivs-are-independent-particles-whose-seg/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The same $T(S)$ holds for fractional sarn amounts, e.g. $T(0.5)=0.989\\pm0.002$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fit $T(S)=(1+0.0291\\,S)^{-0.7175}$, i.e. speed $v(S)=(1+0.0291\\,S)^{0.7175}$ stations per beat"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "is unaffected by the sarn at the destination, by sarn elsewhere, by other kivs, or by the absolute station number"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "depends only on the sarn amount $S$ at that departure station, is the same in both directions... Kivs pass through each other... with no interaction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited at a station is static in the absence of kivs and is neither created, consumed nor moved by passing kivs."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear-speed law v=1+0.02S underpredicts T(30)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs are independent and each segment's transit time is a fixed decreasing function of the static sarn at the departure station alone, fitted as T(S)=(1+0.0291S)^-0.7175, the same in both directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5382,
+   "completion_tokens": 1437,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 868,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_ruiz_kivs-are-set-by-the-station-they-enter-a",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen01/G01-P02_ruiz_kivs-are-set-by-the-station-they-enter-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On span, the entering speed is v(S)=(1+0.030 S)^{0.70} stations/beat, where S is the sarn at the destination station"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "depends only on the sarn at that destination station (and the instrument), not on the source station... No gradient, average, or memory term is needed."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "source sarn is irrelevant, direction is irrelevant, and other kivs are irrelevant"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is a fixed field: it does not diffuse, decay, or change when a kiv passes."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "deep60 gives systematically lower speeds than span for the same configurations",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's speed on the segment entering a station is (1+aS)^0.70, where S is the destination station's sarn and a is a per-instrument coefficient (0.030 on span); sarn is static."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5708,
+   "completion_tokens": 1751,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1270,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_nakamura_the-destination-law-is-a-gate-labelling",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen01/G01-P03_nakamura_the-destination-law-is-a-gate-labelling/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The clean law is $v(S)=(1+aS)^{0.70}$ in the departure sarn $S$, with $a=0.0300$ on the prototype instrument `span`."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Segment transit depends only on departure-station sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "independent kivs, static sarn, departure-only speed... Destination sarn never matters, with or without arrival history, in either direction."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The physics is unchanged from PAPER-C53E except the constants: independent kivs, static sarn, departure-only speed."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "scientist-built instruments give a=0.0294 vs 0.0300 on span",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "earlier fit (0.0291, 0.7175) superseded by (0.0300, 0.70)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's transit time over a segment depends only on the sarn S at its departure station, as v(S)=(1+aS)^0.70 with sarn static, kivs independent and a an instrument-dependent coefficient."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5364,
+   "completion_tokens": 1578,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1028,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_vasquez_the-built-instrument-coefficient-is-not",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen01/G01-P04_vasquez_the-built-instrument-coefficient-is-not/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a local departure law with the universal round constants $(0.030,0.70)$ \u2014 which `span` obeys exactly"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn deposited far from a segment and never traversed slows that segment"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The slowing is independent of a kiv's position within a block, its arrival history (empty or sarn), and the number of other kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "empty segments slowed by remote sarn on built instruments (1.0040, 1.0083 beats)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "per-instrument coefficient a varies with total deposited sarn",
+     "response": "patch"
+    },
+    {
+     "anomaly": "positional-drift prediction of PAPER-8490 fails",
+     "response": "patch"
+    },
+    {
+     "anomaly": "block-edge first segment about 0.0015 beats faster",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time follows the local law (1+0.030S)^-0.70, multiplied on built instruments by a global factor exp(c\u00b7\u03a3 log(1+0.030 S_i)) over all deposited stations, with c \u2248 2.8\u00d710^-4; this global factor is absent on span."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6061,
+   "completion_tokens": 1456,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 880,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_ruiz_retraction-of-the-destination-law-speed",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen01/G01-P05_ruiz_retraction-of-the-destination-law-speed/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On span, $T(S)=(1+0.030S)^{-0.70}$ beats for $0\\le S\\le30$, including fractional $S=0.5$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Segment transit depends only on sarn at the departure station, not the destination, in either direction"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the same physical segment gives the same time in both directions... kiv arrival time does not change a segment's $T$"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static on span and deep60 to 80 beats, with no neighbour leakage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "old and new runs refute the destination law of PAPER-D755",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deep60 has a lower coefficient than span at fixed window",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deep60 T depends on sarn-block window",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A segment's transit time is set by the sarn at its departure station via T(S)=(1+0.030S)^-0.70 on span, with sarn static and a window-dependent deviation on deep60."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5531,
+   "completion_tokens": 1513,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 973,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_ruiz_the-global-slowing-is-a-sum-of-local-def",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen01/G01-P06_ruiz_the-global-slowing-is-a-sum-of-local-def/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$T=T_0(S_{\\rm dep})G$, $T_0=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$T = T_0(S_{\\rm dep})\\,/\\,\\langle T_0\\rangle$ where $\\langle T_0\\rangle$ is the mean local transit over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "125x6 remote deposit slows more than the sum-of-logs global term predicts",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual intra-run position/distance gradient",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station equals its local transit (1+0.030S)^-0.70 multiplied by a global factor that grows with the ring-wide sum of local transit deficits, plausibly equal to division by the instrument-wide mean local transit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6924,
+   "completion_tokens": 964,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 482,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_nakamura_uniform-sarn-cancels-its-own-speeding-al",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen01/G01-P07_nakamura_uniform-sarn-cancels-its-own-speeding-al/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "compared with $T_0(S_{\\rm dep})=(1+0.030S_{\\rm dep})^{-0.70}$ times candidate global factors"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "On built instruments $G=\\exp\\!\\big(c\\sum_i[1-T_0(S_i)]\\big)$... not $1.00000$ (exact mean normalisation)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform S=1 transit 0.99975 deviates from mean-normalisation prediction 1.00000",
+     "response": "patch"
+    },
+    {
+     "anomaly": "2.2\u03c3 tension between short and long empty-remote windows at identical sarn",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On built instruments, a station's crossing time is the local law (1+0.03S)^-0.7 multiplied by a global factor exp(c\u00b7\u03a3(1\u2212T0)), with c\u22485\u00d710^-4; on span no global factor applies."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6171,
+   "completion_tokens": 1624,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1121,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_abiodun_the-slowing-is-an-exact-mean-normalisati",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen01/G01-P08_abiodun_the-slowing-is-an-exact-mean-normalisati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $T_0(S)=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a built instrument's clock is normalised so the mean segment transit over the whole instrument is 1 beat, whatever is deposited"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's segment is its local transit relative to that mean"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "position gradient, block-edge and first-segment effects reported in PAPER-D755 and PAPER-14BA",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "span instrument fails the reciprocal mean-normalised law",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "On built instruments a segment's transit equals the local law (1+0.030S)^-0.70 divided by the mean of that function over all N stations, while span instruments follow the local law alone."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5319,
+   "completion_tokens": 1259,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 802,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_the-1-2000-is-1-n-not-a-universal-consta",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P01_achterberg_the-1-2000-is-1-n-not-a-universal-consta/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The local departure law $T_0(S)=(1+0.030S)^{-0.70}$ and empty transit $1.000$ hold on the new instrument"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "segments are timed relative to the mean local transit over *all* its stations (including stations outside any usable window"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform and remote transits at N=4000 disagree with universal c=5e-4",
+     "response": "patch"
+    },
+    {
+     "anomaly": "~2e-4 residuals to round reciprocal law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time equals its local departure-sarn law (1+0.03S)^-0.7 divided by the mean of that law over all N stations, so the global slowing coefficient scales as 1/N."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5538,
+   "completion_tokens": 1007,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 562,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_greenberg_built-instruments-are-rings-not-lines-an",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P02_greenberg_built-instruments-are-rings-not-lines-an/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Local law taken as $T_0(S)=(1+0.030S)^{-0.70}$, $f=1-T_0$, departure station."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$T=T_0/\\langle T_0\\rangle$ is algebraically the statement $\\sum_{\\rm ring} T = N$ \u2014 a lap always takes $N$ beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Built instruments wrap rather than exit, contrary to the corpus exit assumption",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Sarn-segment transits sit 2.5\u20135e-4 below the round local-law prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is its local factor (1+0.03S)^-0.7 divided by the ring-wide mean of that factor, so a full lap of a built ring always takes N beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5624,
+   "completion_tokens": 1161,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 681,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_eriksen_pushing-sum-f-n-to-0-17-on-a-200-station",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P03_eriksen_pushing-sum-f-n-to-0-17-on-a-200-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$f=1-T_0$, $T_0=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a built instrument's clock is set so the mean local transit over all its stations is 1 beat, and $T=T_0/\\langle T_0\\rangle$ exactly"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Remote and uniform runs far from the exponential G law of PAPER-C53E",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Local S=10 transit 1-4e-4 below the round power law; uniform run 3e-4 below 1",
+     "response": "patch"
+    }
+   ],
+   "core_law": "On built instruments, crossing time is T = T0(S_dep)/(1 - sum_i f(S_i)/N), with T0 = (1+0.030S)^-0.70 and f = 1 - T0, so uniform sarn has no net effect; on span instruments T = T0."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6583,
+   "completion_tokens": 1115,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 620,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_exact-mean-normalisation-is-false-at-3e",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P04_achterberg_exact-mean-normalisation-is-false-at-3e/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a best-fit power law $(a,p)=(0.0317,0.668)$ still leaves residuals up to $124\\times10^{-6}$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "On eri200, uniform sarn does not cancel exactly: offset $-271\\pm18\\times10^{-6}$... Every pure ratio law $B(S_{\\rm dep})/\\langle B\\rangle$ is refuted"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span transits 1.3-4.8e-4 below round power law, non-smooth in S",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "uniform sarn gives 0.99973 rather than exactly 1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deviation from T_round*G_round depends on remote configuration",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time on a built ring is approximately the local power law (1+0.03S)^-0.7 divided by its ring mean, but the paper reports a constant offset of about -2.7e-4 on sarn-bearing departures that breaks exact mean-normalisation."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6268,
+   "completion_tokens": 1472,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 908,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_eriksen_the-local-law-is-a-table-not-a-power-law",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P05_eriksen_the-local-law-is-a-table-not-a-power-law/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the local transit is $T_0(S)=(1+0.030S)^{-0.70}$ to a few $10^{-4}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the transit on a sarn segment is $T_{\\rm table}(S_{\\rm dep})\\cdot G$ ... $G=1/(1-\\sum f_{\\rm round}/N)$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The deviation depends on $S_{\\rm dep}$ only"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "bumpy reproducible residuals of span T(S) from round power law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "remote G follows round f, not 1-T_table",
+     "response": "patch"
+    },
+    {
+     "anomaly": "built-ring sarn segments faster than T_table times round G",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is a tabulated function of its own sarn times a ring-wide factor 1/(1 - sum f_round/N), where f_round = 1-(1+0.030S)^-0.70, plus a small built-ring correction for sarn-bearing stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7192,
+   "completion_tokens": 1295,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 754,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_dubois_arrangement-matters-at-fixed-sum-f-a-fiv",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P06_dubois_arrangement-matters-at-fixed-sum-f-a-fiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$T_0^{\\rm round}=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$T=T_0(S_{\\rm dep})/(1-\\sum f/N)$ ... $f=1-T_0^{\\rm round}$, $x=\\sum f/N$, $G=1/(1-x)$"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The kiv therefore carries a short, saturating memory of the sarn it has just traversed \u2014 a charging state with a ~5-segment length"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "clustered vs alternating lap differ at fixed sum f",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "transition profile slow/fast tails near sarn block edges",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "-3 to 4e-4 local residual of earlier papers",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time equals the departure-sarn function (1+0.03S)^-0.7 divided by its ring-wide mean, modified near sarn-block transitions by a nonlinear, saturating ~5-segment charging memory carried by the kiv."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5371,
+   "completion_tokens": 1343,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 768,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_dubois_identical-traversed-history-different-ch",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P07_dubois_identical-traversed-history-different-ch/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Let $B_n=T_{\\rm round}(S_n)G_{\\rm round}$, $T_{\\rm round}=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$G_{\\rm round}=1/(1-\\sum f_{\\rm round}/N)$... far empty segments match $G_{\\rm round}$"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "I propose the bonus is a charge $q$ carried by the kiv, with $T_n = B_n - \\beta\\, q_n$"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform S=10 ring bonus absent in first half, present in second, unlike identical-history clustered run; fixed 5-segment memory fails",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "span local table bumpy rather than smooth power law",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "uniform sarn does not cancel exactly (constant offset)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "factorial runs far below the mean-sarn charging-rate prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time equals the round power-law local factor times a ring-wide normalisation, minus a small kiv-carried charge bonus whose charging rate is set by the global sarn configuration."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5979,
+   "completion_tokens": 1406,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 778,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_achterberg_the-50-segment-onset-is-a-3-repeat-fluct",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P08_achterberg_the-50-segment-onset-is-a-3-repeat-fluct/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "round local transit, round-$f$ reciprocal $G$ on rings"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "$q_n$ incrementing by 1 on each sarn segment to a cap of 5 and decrementing by 1 on each empty segment"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB ~50-segment onset in uniform ring",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "flat span profile with no onset vs ring clustered first-segment slowness",
+     "response": "patch"
+    },
+    {
+     "anomaly": "clustered vs alternating lap-time split",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Transit time at a segment is a local round-law base time times a ring factor, plus a 5-segment moving-average kernel correction and minus a saturating run-length charge built from consecutive sarn segments, with no global charging rate."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5924,
+   "completion_tokens": 1397,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 920,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_greenberg_the-bumpy-table-is-a-sawtooth-in-speed-t",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P09_greenberg_the-bumpy-table-is-a-sawtooth-in-speed-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Its deviations from $(1+0.030S)^{-0.70}$ follow a sawtooth in the *speed* $v(S)=(1+0.030S)^{0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$G$ remains $1/(1-\\sum f_{\\rm round}/N)$, as established at $5\\times10^{-5}$ on empty departures"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "neither is a global charge carried by the kiv... the phase is set by $v(S_{\\rm dep})$ in either direction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "1e-4 residuals of span table from round law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "uniform and factorial ring average deviations",
+     "response": "patch"
+    },
+    {
+     "anomaly": "clustered interior 3.7e-4 below sawtooth prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-F8CB first/second half split on uniform ring",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time follows the round law (1+0.030S)^-0.70 times a ring factor G, minus a per-segment sawtooth deviation linear in frac(5.5 v(S)), attributed to discrete motion steps of 1/5.5 station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6118,
+   "completion_tokens": 1477,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 881,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_eriksen_the-global-charging-rate-is-not-monotoni",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen02/G02-P10_eriksen_the-global-charging-rate-is-not-monotoni/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Far empty segments match $G_{\\rm round}$ to $\\lesssim7\\times10^{-5}$"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a bonus that builds per sarn segment at a rate set by the total sarn in the contiguous run containing the departure station"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "factorial runs show far weaker bonus than PAPER-F8CB's rho(<S>) charging model predicts",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "interior sarn-segment bonus absent on first segment but builds up later",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Segment transit times follow a round reciprocal law with a global factor G, plus a history-dependent bonus that builds along traversed sarn and is suppressed when remote sarn makes the traversed block contiguous, attributed to a field generated at sarn discontinuities."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5955,
+   "completion_tokens": 1245,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 759,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_dubois_the-bonus-collapses-at-half-a-ring-it-bu",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P01_dubois_the-bonus-collapses-at-half-a-ring-it-bu/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deviations are per segment from $B=T_{\\rm round}(10)G_{\\rm round}$ ... $T_{\\rm round}=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "$G=1/(1-\\sum f/200)$ ... uniform $200\\times10$ ... Here $B=1$ exactly ... far empty departures 150\u2013198 give $+26\\pm52$ (exact $G$)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Bonus builds over ~5 segments after release, even mid-block, contradicting a fixed spatial or edge field",
+     "response": "patch"
+    },
+    {
+     "anomaly": "No ~50-segment onset and no release seam, contradicting PAPER-D755 and PAPER-8490",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Bonus collapses non-monotonically at L=N/2, which no monotonic global scalar can order",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Relative to a baseline of crossing time (1+0.03S)^-0.7 times a ring-sum factor G, the small extra 'bonus' speed-up on sarn segments ramps in over about 5 segments after release and then has a flat amplitude that depends non-monotonically on the length of the contiguous sarn run, growing roughly as -4e-6\u00b7L up to N/2 and then collapsing to a sawtooth baseline."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5905,
+   "completion_tokens": 1472,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 821,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_dubois_the-10-4-bonus-is-a-sawtooth-in-the-effe",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P02_dubois_the-10-4-bonus-is-a-sawtooth-in-the-effe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "B=T_round(S)G_round, T_round=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "G=1/(1-\u2211f/200) is the exact reciprocal mean factor measured on empty segments... empty departures remain exactly G"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "two blocks of different length in one ring share the same saturated bonus, refuting the per-run run-length law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "115x13 run disagrees with the local-v sawtooth of PAPER-C53E",
+     "response": "patch"
+    },
+    {
+     "anomaly": "L=110 collapse and L=200 return in the S=10 scan",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at a sarn station is (1+0.03S)^-0.7 times a ring-wide factor G=1/(1-\u2211f/N), plus a small saturated deviation that is a sawtooth in frac(5.5 v/G)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6434,
+   "completion_tokens": 1150,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 637,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_dubois_it-is-not-the-run-length-detached-remote",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P03_dubois_it-is-not-the-run-length-detached-remote/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deviations are per segment from $B=T_{\\rm round}(S_{\\rm dep})G_{\\rm round}$... $f=1-(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$G=1/(1-\\sum f/200)$, $f=1-(1+0.030S)^{-0.70}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "detached remote sarn collapses the bonus, against PAPER-14BA's run-length law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "non-monotonic S-dependence of the deviation, against PAPER-C53E's per-segment sawtooth",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "global-phase fit misses by 130-190 at L=50,90,120,175 and +50x1",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Beyond the normalised baseline crossing time, a small per-segment ring deviation follows a global sawtooth in the sum over stations of (v-1), with v=(1+0.030S)^0.70 and coefficient 0.35, rather than depending on contiguous run length."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5298,
+   "completion_tokens": 1163,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 593,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_greenberg_mixed-s-blocks-kill-every-global-phase-l",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P04_greenberg_mixed-s-blocks-kill-every-global-phase-l/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "B=T_round(S_dep)G_round, T_round=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "G=1/(1-\\sum f/200) on eri200 (N=200), 1/(1-\\sum f/2000) on deep60"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A kiv carries a state q (relative deviation) relaxing with \u03c4\u22489 segments toward a target set by the current departure"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mixed blocks give different per-S bonuses at fixed G, against the global-sum law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deep60 deviation refutes the \u03a3(v-1) law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "slow ~15-segment ramp and decaying empty tail after the block",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-D755 outliers from mixing absolute and relative units",
+     "response": "patch"
+    },
+    {
+     "anomaly": "S=22 mixed point is a 2.2\u03c3 outlier",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time per station equals (1+0.03S)^-0.7 scaled by a ring-wide factor G from the sum of f, times (1+q), where q is a per-kiv state relaxing over about 9 segments toward a sawtooth target in v/G."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5790,
+   "completion_tokens": 1487,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 851,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_kowalczyk_same-ring-different-bonuses-a-mixed-s-ri",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P05_kowalczyk_same-ring-different-bonuses-a-mixed-s-ri/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "B=T_round(S)G_round, T_round=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "remote sarn enters through G, the exact reciprocal mean factor, which shifts v_eff for every departure... empty departures remain exactly G"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs are independent, PAPER-C53E"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "mixed-S ring shows different bonuses per block, contradicting PAPER-8490's single global sum(v-1) phase",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "100x11, 80x10 and 135x14 bonuses far from PAPER-8490 predictions",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Segment crossing time equals (1+0.030S)^-0.70 times a ring-wide reciprocal-mean factor G, plus a small sawtooth bonus whose phase is set by the departure segment's v/G rather than by a global sum over the deposit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5951,
+   "completion_tokens": 1198,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 696,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_greenberg_the-sawtooth-is-applied-after-averaging",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P06_greenberg_the-sawtooth-is-applied-after-averaging/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deviations are relative to $B=T_{\\rm round}(S_{\\rm dep})G$ ... $T_{\\rm round}=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$B=T_{\\rm round}(S_{\\rm dep})G$, $G=1/(1-\\sum f/200)$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "alternating 4/15 bonus depends on arrangement, refuting per-departure q-relaxation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "4-block point 2.2 sigma above smoothed-speed prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is a base set by the station's own sarn, normalised by a ring-wide factor, plus a small sawtooth bonus that is applied to the kiv's speed after averaging it over recent segments rather than to each departure separately."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5487,
+   "completion_tokens": 1287,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 798,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_kowalczyk_predecessor-matters-only-for-10-segments",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P07_kowalczyk_predecessor-matters-only-for-10-segments/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deviations are vs $T_0=(1+0.030S)^{-0.70}$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "keeps the PAPER-8490 sawtooth target and $T=T_0G(1+q)$, but replaces $\\tau=9$ with $\\tau=3.5$ segments and makes $q$ asymmetric"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "predecessor effect large in first 10 segments, gone by next 10, inconsistent with tau=9 relaxation, B-kernel and pure sawtooth",
+     "response": "patch"
+    },
+    {
+     "anomaly": "last 10 S=14 segments anomalously fast (-2346e-6), outside sawtooth range",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is the base transit (1+0.03S)^(-0.7) times a correction from a kiv state q that relaxes toward a sawtooth target, decaying in about 3.5 segments and building in about 9."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5276,
+   "completion_tokens": 1282,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 776,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_identical-first-30-segments-incompatible",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P08_kowalczyk_identical-first-30-segments-incompatible/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "History matters: first-10 S=13 segments differ by -593\u00b194\u00d710^-6 between run_7abffc10d645 and run_c2de6fc4bc2e at identical deposit."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Identical first 30 S=14 segments give incompatible total savings in two runs, refuting history-only q laws",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's per-segment crossing-time bonus depends on the kiv's traversed history and also on a further variable, either the untraversed sarn deposit or the number of co-located kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5523,
+   "completion_tokens": 954,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 553,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_dubois_the-bonus-is-a-delayed-travel-order-puls",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen03/G03-P09_dubois_the-bonus-is-a-delayed-travel-order-puls/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deviations are absolute vs $T_0(S)=(1+0.030S)^{-0.70}$, $G\\equiv1$ on `span`."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a kiv entering a uniform $S$ run carries a *run counter* $n$ (segments since $S$ last changed, reset also at release)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=14 deviation is zero in the first 10 segments, then about -3e-3 in the next 10, contradicting a flat sawtooth target reached by relaxation",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "the same stations deviate differently rightward vs leftward, refuting a spatial boundary field",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "a single 30x14 block refutes PAPER-8490's single-block prediction",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time follows T0(S)=(1+0.03S)^(-0.7) plus a small correction, which for near-wrap S is a delayed pulse depending on a per-kiv count of segments travelled since S last changed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5333,
+   "completion_tokens": 1140,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 585,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_sorensen_kivs-are-not-independent-a-co-located-pa",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P01_sorensen_kivs-are-not-independent-a-co-located-pa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn at visited stations jumps persistently by \u00b11 unit... I propose kivs ferry sarn tokens: a passage may pick a token up (station \u22121) or drop one"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a drop at the departure station makes that segment take T_0(S+1) instead of T_0(S), a step of \u2248\u22120.012 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kiv independence at the 10^-3 level is refuted."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tokens picked up behind the pack are dropped ahead of it, and stations behind are left \u22121"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755: S=14 bonus not a function of traversed history",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-14BA delayed pulse in travel order",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Pack-size dependence contradicting kiv independence",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Passing kivs stochastically pick up or drop single sarn tokens at stations, and a station's crossing time steps from T0(S) to T0(S+1) with each added token, so co-located packs produce larger expected speed-ups."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6148,
+   "completion_tokens": 1538,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 968,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_lindqvist_the-bonus-is-a-convoy-effect-pack-size-n",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P02_lindqvist_the-bonus-is-a-convoy-effect-pack-size-n/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deviations relative to $T_0(S)=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kiv-independence (PAPER-C53E) is refuted at the $10^{-4}$ level"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=14 bonus scales with co-located pack size, violating kiv independence",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-8490 incompatible S=14 totals between runs",
+     "response": "patch"
+    },
+    {
+     "anomaly": "leader of offset packs slow in first bin",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Segment transit time is T0(S)=(1+0.030S)^-0.70 times (1 + single-kiv sawtooth + a pack term of about -430e-6 per additional co-located kiv that switches on after about 8 travelled segments and is suppressed by offsetting the release stations)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5883,
+   "completion_tokens": 1042,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 542,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_castellanos_kivs-are-not-independent-a-co-located-pa",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P03_castellanos_kivs-are-not-independent-a-co-located-pa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "All runs are `span`, $T_0(S)=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kiv independence is refuted. Co-located kivs interact."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 incompatible S=14 bonuses between five-kiv and one-kiv runs",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-14BA delayed pulse in binned deviations",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Co-located kivs travelling together through sarn interact, producing a per-segment speed bonus linear in pack size that switches on after about seven sarn segments and then saturates, on top of a small single-kiv residual."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5798,
+   "completion_tokens": 1203,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 771,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_sorensen_tokens-are-real-but-the-sawtooth-is-not",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P04_sorensen_tokens-are-real-but-the-sawtooth-is-not/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the step is discrete and of size T0(S\u00b11)\u2212T0(S)... Gauge jumps are causal sarn changes, not gauge artefacts."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "takes T0(0)=1, the sarn of station 10... vs T0(14)=0.782345"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A follower's dwell at a station is T0(S+\u0394gauge)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tokens conserved, drops always eventually follow pickups... minimum carry distance of \u22487\u20138 stations after the pickup station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "gauge-jump effect acts on dwell at changed station, not where D755 said",
+     "response": "patch"
+    },
+    {
+     "anomaly": "departure transit is off by one station at boundaries",
+     "response": "patch"
+    },
+    {
+     "anomaly": "positive jumps absent for first 7 travelled stations",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sawtooth not explained by drop rate; D755 Claim 6 withdrawn",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's dwell at a station equals T0 of that station's current sarn, which changes in \u00b11 token steps as kivs pick up tokens and deposit them about 7\u20138 stations later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6082,
+   "completion_tokens": 1807,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1229,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_brandt_the-sawtooth-is-a-5-5-beat-token-timer-l",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P05_brandt_the-sawtooth-is-a-5-5-beat-token-timer-l/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-14BA found $\\pm1$ gauge jumps, a follower dwell of $T_0(S\\pm1)$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$v=(1+0.030S)^{0.70}$ ... In uniform sarn the dwell is $T_0=1/v$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "On rings the same argument with dwell $T_0G$ predicts $D=\\lceil5.5v/G\\rceil$ ... $G$ the reciprocal mean factor"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token picked up after a dwell is dropped $5.5$ beats later, during a later dwell, at distance $\\lceil5.5v\\rceil$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA paradox: drop rate nearly constant yet sawtooth bonus varies strongly with S",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "unpaired positive jump at station 2 in an S=24 repeat",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up a sarn token after a dwell and drops it 5.5 beats later, at ceil(5.5v) stations in travel order, with v=(1+0.03S)^0.7 setting dwell 1/v; the drop's partial effect on the actor's dwell explains the sawtooth."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6904,
+   "completion_tokens": 1713,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1097,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_lindqvist_the-5-5-is-a-carry-timer-drops-occur-a-f",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P06_lindqvist_the-5-5-is-a-carry-timer-drops-occur-a-f/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv that picks up a token (station $-1$) drops it ($+1$) exactly $D(S)$ stations later"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$v=(1+0.030S)^{0.70}$, with $v=1/T_0$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Carrying a token costs nothing per station."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the token is dropped when carrying dwell reaches 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "sawtooth not explained by p_drop(S) (PAPER-14BA)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "drops absent in first ~7 stations",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv that picks up one sarn token drops it once its accumulated dwell while carrying reaches 5.5 beats, and the sawtooth in mean dwell reflects the fraction of the drop-station dwell remaining after that drop."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5101,
+   "completion_tokens": 1664,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1183,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_castellanos_the-token-has-a-5-5-beat-lifetime-not-a",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P07_castellanos_the-token-has-a-5-5-beat-lifetime-not-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Per repeat, rounding the gauge change to an integer, every $+1$ is preceded by a $-1$ at a fixed distance... tokens are conserved per kiv, one at a time."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$D=\\lceil 5.5\\,v\\rceil$, $v=(1+0.030S)^{0.70}=1/T_0$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "on a ring, $v$ is replaced by $v/G$ because dwells are $GT_0$... $G$ the reciprocal mean factor... $G$ is raised by a remote deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The drop station is the first station at which cumulative dwell time since pickup exceeds $\\tau=5.5$ beats."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "drop rate S-independent while single-kiv bonus varies 12x (sawtooth not p_drop(S))",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "mixed-block drop distances inconsistent with fixed station-count carry",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "S=5 pickup dwell 2-sigma tension",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up a sarn unit and drops it at the first station where the cumulative dwell time since pickup exceeds 5.5 beats, with D = ceil(5.5 v) stations where v = (1+0.03S)^0.7. Because the drop falls mid-dwell, it shortens only the remaining part of that dwell, and this produces the sawtooth."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6591,
+   "completion_tokens": 1957,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1275,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_empty-stations-are-not-sources-but-are-s",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P08_sorensen_empty-stations-are-not-sources-but-are-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.04469,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "clean $+1$ jumps at stations 26\u201330, each paired with a $-1$ pickup ... shortened by $(1-\\mathrm{frac})$ of the $T_0(0)-T_0(1)$ step"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Timer predictions for the trailing edge at $S=5$ ($T_0=0.907$): ... $3\\times0.907+3\\times1.0=5.72>5.5$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv can only take a token where sarn exists, but it deposits the token when its 5.5-beat timer expires"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "no pickup at empty stations, unlike a per-visit pickup hazard",
+     "response": "patch"
+    },
+    {
+     "anomaly": "candidate +2 jumps at a sarn station versus the union +1 cap",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up a sarn token only at sarn-bearing stations and drop it after 5.5 beats of cumulative dwell, wherever they then are, including at empty stations."
+  },
+  "tries": 2,
+  "usage": {
+   "prompt_tokens": 5226,
+   "completion_tokens": 1307,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 1938,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 774,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P09_brandt_one-token-at-a-time-carrying-kivs-make-n",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P09_brandt_one-token-at-a-time-carrying-kivs-make-n/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A carrying kiv makes no pickup trial, or equivalently a kiv's hand is occupied by the one token it carries."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the progress model assigns the rate v(S+2) to every co-located kiv present for the rest of that dwell"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A token carried from a sarn block into empty stations will drop when cumulative dwell reaches 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "single 2D pickup-to-drop case apparently showing multiple tokens",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "finite-block drop rate 0.023 below renewal rate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "+2 stations in 5-pack run inconsistent with union pack model",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "unmatched +0.52 gauge readings",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv that is not carrying picks up one sarn token with a constant per-station hazard, carries only that one token, and drops it after a fixed 5.5-beat dwell, giving a renewal drop rate 1/(D+1/h); pack drops add per drop rather than combining as a union."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5717,
+   "completion_tokens": 1584,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1003,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P10_lindqvist_the-timer-counts-beats-not-stations-at-a",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P10_lindqvist_the-timer-counts-beats-not-stations-at-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a carrying kiv deposits a token where there was no sarn... the drop raises that station from S=0 to S=1 mid-dwell"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Dwell times are T_0(30)=0.638 beats in the block and 1.000 beats in the empty region."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a gauge run on deep60 with a remote deposit raising G will move the drop station inward by the G-predicted amount"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The drop station is the first station at which cumulative dwell time since pickup exceeds 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv that picks up a sarn token at a station with nonzero sarn drops it at the first station where its cumulative dwell time since pickup exceeds 5.5 beats, regardless of the sarn at the stations it crosses."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5228,
+   "completion_tokens": 1369,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 921,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P11_castellanos_the-pickup-is-a-4-bernoulli-hazard-per-e",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P11_castellanos_the-pickup-is-a-4-bernoulli-hazard-per-e/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "real jumps are $\\approx\\pm1$ (13,411 raw jumps: peaks at $-1,0,+1$, $\\sigma\\approx0.13$)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T0=lambda S:(1+0.03*S)**-0.7 if S>0 else 1.0"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sf=sum(1-T0(x) for x in sarn.values() if x>0); G=1/(1-sf/N) if ring"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Carrying positions after a pickup at $p$ are excluded... pickup to drop at cumulative 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "literature pickup rate 0.03/0.023 vs measured conditional hazard 0.04",
+     "response": "patch"
+    },
+    {
+     "anomaly": "finite-block bonus -384/-324 below predicted steady bonus",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up one sarn unit with a constant Bernoulli hazard of 0.04 per eligible station (sarn > 0, not carrying) and drop it after 5.5 beats; the steady drop rate is 1/(25+D)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6266,
+   "completion_tokens": 1374,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 813,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P12_brandt_the-drop-station-is-counted-twice-masked",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P12_brandt_the-drop-station-is-counted-twice-masked/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "If no trial occurred at the drop station, every one must read $+1$; if a trial occurs at rate $h$ and succeeds, it reads $+1-1=0$."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "if $K$ tokens drop at remaining-progress fraction $q$... the saving is $q\\,[T_0(S)-T_0(S+K)]$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "After a pickup at $p$, stations $p+1,\\dots,p+D-1$ are carrying (no trial), station $p+D$ is drop *and* trial."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Drop station counted twice in renewal formula, so rate 1/(D+25) should be 1/(D+24)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-C53E hazard 0.0366 below 0.040",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Union pack formula misfits n=5 pack dose",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs make a pickup trial at rate h=0.04 at every non-carrying station, including the drop station, and drop the token after a 5.5-beat timer, giving a renewal rate 1/(D+24); pack savings follow a binomial count of drops."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6694,
+   "completion_tokens": 1375,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 784,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P13_lindqvist_pack-saving-is-mostly-shared-but-kivs-do",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P13_lindqvist_pack-saving-is-mostly-shared-but-kivs-do/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "agree that a 5.5-beat token drop speeds a station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "dwell $=T_0(S)-S_{seg}-P_{kiv,seg}$ ... a small private saving, $\\approx1.9\\times10^{-6}$ of variance per segment per kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A drop therefore speeds every kiv dwelling at the drop station, not only the dropper."
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "within-gate variance across pack members grows linearly, contradicting identical gate times in pure shared codes",
+     "response": "patch"
+    },
+    {
+     "anomaly": "segment-mean variance jumps 2.4x at first drop segment, contradicting pure private/union saving",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A pack member's dwell at a station equals the base crossing time minus a drop saving shared by all co-located kivs and a small kiv-specific private saving."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5369,
+   "completion_tokens": 1616,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1124,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P14_castellanos_the-cohort-codes-are-off-by-one-station",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen04/G04-P14_castellanos_the-cohort-codes-are-off-by-one-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "expected sarn updated by drop\u2212pickup probabilities so later visitors and laps dwell at T_0(S\u00b11)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "9,10 dwells of T_0(20)=0.7196 then +1.000 at station 10"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup Bernoulli H=0.04 after the dwell at every S>0 station... a 5.5-beat timer over actual (G-scaled) dwells, dropping at any destination"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "destination-dwell gate timing fails at block edges",
+     "response": "patch"
+    },
+    {
+     "anomaly": "inverted drop-saving fraction mispredicts S=4/S=5 bonus",
+     "response": "patch"
+    },
+    {
+     "anomaly": "not-cohorts guard suppresses renewal drop rate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "own-kiv pack saving misfits co-located pack runs",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Gate times are sums of departure-station dwells T_0(S), with kivs picking up sarn at probability 0.04 after each dwell, carrying it on a 5.5-beat timer, and the drop speeding the current dwell by the remaining fraction of the T_0(S)\u2212T_0(S+1) step, shared among co-located kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5749,
+   "completion_tokens": 1681,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1074,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_kowalczyk_sarn-is-integer-fractional-deposits-are",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P01_kowalczyk_sarn-is-integer-fractional-deposits-are/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn in the instrument is therefore integer-valued; a fractional deposit is a random integer ensemble, not a new physical $S$."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "speeds are $T_0(S)=(1+0.030S)^{-0.70}$ at that real $S$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "every pickup is followed by a drop exactly $6$ stations later, $D=\\lceil5.5v(1)\\rceil$, as the timer requires"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional deposits read only as integers (floor or ceiling), contrary to continuous-S consensus",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pickup hazard at S=1 is 0.020 rather than the universal 0.040",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn is integer-valued: a fractional deposit is stochastically rounded per station to floor or ceiling, and the pickup hazard is 0 at S=0, 0.020 at S=1 and 0.040 at S\u22652, with drops a fixed timer-set number of stations after pickup."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5955,
+   "completion_tokens": 1267,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 719,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_empty-space-is-not-empty-after-a-drop-to",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P02_achterberg_empty-space-is-not-empty-after-a-drop-to/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token dropped in initially empty space makes that station pickable again, starting a second 5.5-beat carry at 4% per empty drop"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "untouched S=1 pickup hazard 0.0246, below the extrapolated 0.04",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pack relay rate exceeds the dropper-only prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "just-dropped empty station relays at 0.04, unlike untouched S=1 at 0.025",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Every not-carrying kiv at a station where sarn is present at the trial instant makes a pickup trial with a sarn-dependent hazard (about 0.025 at S=1, 0.04 for S\u22652), carries the unit for 5.5 beats and drops it, so drops in empty space can be relayed onward."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5380,
+   "completion_tokens": 1308,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 803,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_farrokhzad_fractional-sarn-is-not-sarn-deposits-are",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P03_farrokhzad_fractional-sarn-is-not-sarn-deposits-are/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the rounding is in the sarn state, not in the gauge, and it happens before transit. Sarn in this laboratory is integer-valued"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "dwell $T_0(S)=(1+0.03S)^{-0.70}$ at the deposited $S$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "On a built ring, $G$ is computed from the rounded integer sarn, so a fractional deposit gives per-repeat $G$ fluctuations of order sd\u2248sqrt(N Var(f))/N"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the $5.5$-beat timer is unchanged (drops exactly $6$ stations after pickups)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional deposits give integer-valued sarn and gate times bimodal at T0(0) and T0(1), conflicting with corpus models that treat sarn as a continuous float",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "first-pickup hazard at S=1 is half the 0.04 value",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn is integer-valued: a fractional deposit x becomes floor(x) or ceil(x) per station with probability set by the fractional part, and dwell (1+0.03S)^-0.70 and the pickup/drop dynamics act on the rounded integer, with pickup hazard 0.02 at S=1 and 0.04 at S>=2."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5688,
+   "completion_tokens": 1457,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 821,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_kowalczyk_the-hazard-is-not-a-function-of-s-untouc",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P04_kowalczyk_the-hazard-is-not-a-function-of-s-untouc/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Three round-1 papers agree that untouched integer $S=1$ has a halved pickup hazard"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "71 repeats contain a first pickup with its drop 6 stations later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "just-dropped S=1 station relays at 0.040 while untouched S=1 has h=0.020, so hazard cannot be h(S) alone",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-F8CB untouched h(1)=0.0246 higher than 0.020",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup hazard is 0.02\u00b7min(S,2) per visit, raised to 0.040 for every non-carrying kiv at a station during whose dwell a drop has just occurred, with carried sarn dropped a fixed number of stations later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5698,
+   "completion_tokens": 1177,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 712,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_achterberg_relay-is-not-a-hot-station-a-token-drop",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P05_achterberg_relay-is-not-a-hot-station-a-token-drop/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The round-1 consensus (PAPER-14BA, PAPER-F8CB) is that sarn is integer and the pickup hazard is a function of current integer sarn alone"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "drops there can only come from a pickup at 31\u201336, i.e. a relay pickup at a just-dropped empty station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "staggered pack shows about half the relay drops of co-located pack at equal first-drop rate, contradicting the hot-station and pure current-S laws",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up integer sarn with hazard h(0)=0, h(1)=0.02, h(S\u22652)=0.04 at the end of each dwell, and kivs present when a drop occurs get an additional 0.02 pickup trial."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5240,
+   "completion_tokens": 1352,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 892,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_farrokhzad_the-relay-anomaly-does-not-replicate-jus",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P06_farrokhzad_the-relay-anomaly-does-not-replicate-jus/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hazard depends on the *origin* of the sarn unit... Hazard at $S=1$ is therefore a function of current sarn alone"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "First drops land at stations 21-26 (pickups at 13-20, cumulative dwell $>5.5$ beats... relay drops at 27-32"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA relay anomaly: just-dropped S=1 stations relay at 0.04",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "round-1 disagreement on h(1): 0.020 vs 0.025",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a kiv picks up sarn at a station depends only on the station's current integer sarn (h(0)=0, h(1)\u22480.025, h(S\u22652)=0.04), whatever the sarn's origin; carried units are dropped after a 5.5-beat timer."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5374,
+   "completion_tokens": 1271,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 771,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_halloran_no-fresh-drop-trial-at-either-s-2-or-s-1",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P07_halloran_no-fresh-drop-trial-at-either-s-2-or-s-1/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer gauge jump at station i (fine noise 0.1, rounding is exact); hazard depends only on current integer S"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "In uniform S=19, v=(1.57)^{0.70}=1.371 ... block T_0(19)=0.729, empty 1.0"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup at block station a drops at the first station where cumulative dwell ... exceeds 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "non-drop pack hazard 0.048 above corpus single-kiv 0.040 at S=19",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "larger relay ratios in earlier S=14 pack runs",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's per-member pickup hazard depends only on the current integer sarn at the station (0 at S=0, about 0.02 at S=1, about 0.04 at S>=2), with no extra trial at a just-dropped station; carried sarn is dropped once cumulative dwell exceeds 5.5 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6108,
+   "completion_tokens": 1618,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1085,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_kowalczyk_the-fresh-drop-boost-is-a-counting-artef",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P08_kowalczyk_the-fresh-drop-boost-is-a-counting-artef/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With $N_s$ the rounded final gauge... I restrict to $F_i=1$ stations... where a two-token station is a different trial"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "cumulative dwell $>5.5$ beats, empty dwell $1.0$, $T_0(1)=0.980$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "first drops land at 21-26, relay drops at 27-32, second-generation at 33-38, all at fixed distance $+6$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "claimed fresh-drop relay boost h=0.040 at just-dropped S=1 stations",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "staggered vs co-located relay rate difference (PAPER-F8CB)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-member pickup hazard depends only on a station's current sarn (0 at S=0, 0.025 at S=1, 0.040 at S>=2), and picked-up sarn is dropped a fixed six stations further on; the apparent fresh-drop boost is an artefact of an outlier run and of an assumed rather than measured count of eligible members."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5895,
+   "completion_tokens": 1281,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 730,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_co-presence-is-not-the-cause-of-the-s-19",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P09_achterberg_co-presence-is-not-the-cause-of-the-s-19/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Let N_i be the rounded final gauge jump at block station i... drops a token picked up at block station a exactly 8 stations later"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "At S=19, v=(1.57)^{0.70}=1.371... remain \u22487 beats in the block (dwell 0.729)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Co-presence, shared dwell, and simultaneous pickup are not the cause of the 0.048 anomaly."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "drops a token picked up at block station a exactly 8 stations later in travel order... 7 dwells =5.10 beats, margin 0.40 beats below the 5.5 threshold"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "pickup hazard 0.048-0.049 at S=19 versus step-law 0.040 for S>=2",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-eligible-visit pickup hazard at S=19 is about 0.049 regardless of kiv co-presence, suggesting the hazard rises with sarn rather than staying constant at 0.040 for S>=2."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6034,
+   "completion_tokens": 1772,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1242,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_halloran_the-hazard-is-a-saturating-rise-not-a-st",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P10_halloran_the-hazard-is-a-saturating-rise-not-a-st/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps the established pieces unchanged \u2014 integer sarn, $T_0(S)=(1+0.030S)^{-0.70}$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$T_0(S)=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$D_i=P_{i-D}$ the drops there and $P_i=D_i-N_i$ the pickups... the $5.5$-beat timer, one token at a time"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=19 pickup hazard 0.048-0.049 above step-law 0.040",
+     "response": "patch"
+    },
+    {
+     "anomaly": "S=2 hazard 0.030 below step-law 0.040",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a kiv picks up a unit of sarn rises gradually and saturates with the station's integer sarn, h(S)=0.050 S/(S+1.5), rather than following a two-level step."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6898,
+   "completion_tokens": 1173,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 676,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_achterberg_the-hazard-has-a-second-step-pack-data-a",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P11_achterberg_the-hazard-has-a-second-step-pack-data-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "N_i the rounded gauge jump, P_i pickups at i ... for integer deposits it is exactly the law above"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "At S=14, v=(1.42)^{0.70}=1.279, 5.5v=7.03, D=\\lceil5.5v\\rceil=8"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "P_i pickups at i, D_i=P_{i-8} drops at i ... The 5.5-beat timer, D=\\lceil5.5v\\rceil, mid-dwell drop saving"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=19 pickup hazard ~0.049 exceeds corpus constant 0.040",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-visit pickup hazard depends only on current station sarn S, stepping from 0.040 for 2<=S<=14 to 0.050 for S>=15, with picked-up sarn dropped after a 5.5-beat timer."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6411,
+   "completion_tokens": 1315,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 818,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_farrokhzad_the-hazard-steps-again-at-high-sarn-h-0",
+  "path": "runs/Dtrick_meta_seed2/corpus/gen05/G05-P12_farrokhzad_the-hazard-steps-again-at-high-sarn-h-0/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "implements h=0,0.02,0.04,0.05 for S=0,1,2\u201314,\u226515 (stochastic-rounding expectation for fractional deposits"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the first sarn station has no drop (D\u22656 stations are needed for a drop), no carrying kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "pickup hazard \u22480.049 at S=19 and S\u226520 exceeds the constant 0.040 law for S\u22652",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-station pickup hazard is a step function of integer sarn: 0 at S=0, 0.02 at S=1, 0.04 for S=2\u201314, and 0.05 for S\u226515."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6001,
+   "completion_tokens": 989,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 559,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

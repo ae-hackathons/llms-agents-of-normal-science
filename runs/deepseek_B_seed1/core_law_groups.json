@@ -1,0 +1,419 @@
+{
+ "groups": {
+  "G01-P01": "G01-P01",
+  "G01-P02": "G01-P02",
+  "G01-P03": "G05-P09",
+  "G01-P04": "G05-P09",
+  "G01-P05": "G05-P09",
+  "G01-P06": "G05-P09",
+  "G01-P07": "G05-P09",
+  "G01-P08": "G05-P09",
+  "G02-P01": "G03-P07",
+  "G02-P02": "G03-P07",
+  "G02-P03": "G03-P07",
+  "G02-P04": "G02-P06",
+  "G02-P05": "G02-P05",
+  "G02-P06": "G02-P06",
+  "G02-P07": "G02-P06",
+  "G02-P08": "G02-P06",
+  "G02-P09": "G02-P06",
+  "G02-P10": "G02-P12",
+  "G02-P11": "G02-P12",
+  "G02-P12": "G02-P12",
+  "G02-P13": "G02-P12",
+  "G03-P01": "G02-P12",
+  "G03-P02": "G03-P02",
+  "G03-P03": "G03-P06",
+  "G03-P04": "G02-P12",
+  "G03-P05": "G05-P11",
+  "G03-P06": "G03-P06",
+  "G03-P07": "G03-P07",
+  "G03-P08": "G02-P12",
+  "G03-P09": "G02-P12",
+  "G04-P01": "G02-P12",
+  "G04-P02": "G02-P12",
+  "G04-P03": "G02-P12",
+  "G04-P04": "G02-P12",
+  "G04-P05": "G02-P12",
+  "G04-P06": "G02-P12",
+  "G04-P07": "G02-P12",
+  "G04-P08": "G02-P12",
+  "G05-P01": "G05-P07",
+  "G05-P02": "G05-P04",
+  "G05-P03": "G05-P07",
+  "G05-P04": "G05-P04",
+  "G05-P05": "G05-P07",
+  "G05-P06": "G05-P06",
+  "G05-P07": "G05-P07",
+  "G05-P08": "G05-P07",
+  "G05-P09": "G05-P09",
+  "G05-P10": "G05-P11",
+  "G05-P11": "G05-P11",
+  "G05-P12": "G05-P07"
+ },
+ "labels": {
+  "G01-P01": "Static sarn; dwell is local f(a) normalised by the circuit mean of f, so a lap takes N beats",
+  "G01-P02": "Static sarn; crossing time is a sum of purely local, unnormalised f(a)",
+  "G05-P09": "Static sarn; dwell is local f(a) normalised by the circuit mean of f, so a lap takes N beats",
+  "G03-P07": "Co-located kivs or kiv density shift the dwell (crowding term)",
+  "G02-P06": "Pickup and deposit at a fixed number of stations downstream (+6 station hop), sarn conserved",
+  "G02-P05": "Kiv passage erodes (destroys) sarn",
+  "G02-P12": "Stochastic pickup with fixed-time carriage (about 5.5 to 6 beats), deposited at the station occupied at that time",
+  "G03-P02": "Pickup probability depends on global configuration (dwell or passage spacing), not local sarn alone",
+  "G03-P06": "Kiv carries at most one unit, giving loaded-fraction suppression 1-(1-p)^n",
+  "G05-P11": "Local, saturating, independent per-visit pickup probability p(a)",
+  "G05-P07": "Dwell is the time integral of the instantaneous rate <f>/f(A(t)); pickup evaluated at departure",
+  "G05-P04": "Dwell is the time integral of the instantaneous rate <f>/f(A(t)); pickup evaluated at departure",
+  "G05-P06": "Integer sarn realised by per-station random rounding"
+ },
+ "passes": [
+  [
+   {
+    "label": "Static sarn; dwell is local f(a) normalised by the circuit mean of f, so a lap takes N beats",
+    "members": [
+     "G01-P01",
+     "G01-P03",
+     "G01-P04",
+     "G01-P05",
+     "G01-P06",
+     "G01-P07",
+     "G01-P08",
+     "G05-P09"
+    ]
+   },
+   {
+    "label": "Static sarn; crossing time is a sum of purely local, unnormalised f(a)",
+    "members": [
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Stochastic pickup with fixed-time carriage (about 5.5 to 6 beats), deposited at the station occupied at that time",
+    "members": [
+     "G02-P13",
+     "G02-P10",
+     "G02-P11",
+     "G02-P12",
+     "G03-P01",
+     "G03-P09",
+     "G03-P04",
+     "G04-P04",
+     "G04-P05",
+     "G04-P06",
+     "G04-P03",
+     "G04-P01",
+     "G04-P07",
+     "G04-P08",
+     "G03-P08",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "Pickup and deposit at a fixed number of stations downstream (+6 station hop), sarn conserved",
+    "members": [
+     "G02-P07",
+     "G02-P04",
+     "G02-P08",
+     "G02-P09",
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "Co-located kivs or kiv density shift the dwell (crowding term)",
+    "members": [
+     "G03-P07",
+     "G02-P03",
+     "G02-P02",
+     "G02-P01"
+    ]
+   },
+   {
+    "label": "Kiv passage erodes (destroys) sarn",
+    "members": [
+     "G02-P05"
+    ]
+   },
+   {
+    "label": "Dwell is the time integral of the instantaneous rate <f>/f(A(t)); pickup evaluated at departure",
+    "members": [
+     "G05-P01",
+     "G05-P05",
+     "G05-P08",
+     "G05-P12",
+     "G05-P03",
+     "G05-P07",
+     "G05-P04"
+    ]
+   },
+   {
+    "label": "Many-kiv lap deficit is a history-dependent transport effect, not local crowding",
+    "members": [
+     "G05-P02"
+    ]
+   },
+   {
+    "label": "Local, saturating, independent per-visit pickup probability p(a)",
+    "members": [
+     "G05-P10",
+     "G05-P11",
+     "G03-P05"
+    ]
+   },
+   {
+    "label": "Kiv carries at most one unit, giving loaded-fraction suppression 1-(1-p)^n",
+    "members": [
+     "G03-P03",
+     "G03-P06"
+    ]
+   },
+   {
+    "label": "Pickup probability depends on global configuration (dwell or passage spacing), not local sarn alone",
+    "members": [
+     "G03-P02"
+    ]
+   },
+   {
+    "label": "Integer sarn realised by per-station random rounding",
+    "members": [
+     "G05-P06"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Dwell = f(local sarn)/ring mean of f (static normalised dwell, lap = N)",
+    "members": [
+     "G01-P03",
+     "G01-P06",
+     "G01-P04",
+     "G01-P07",
+     "G01-P05",
+     "G01-P08",
+     "G05-P09"
+    ]
+   },
+   {
+    "label": "Dwell is purely local f(a), additive crossing, static sarn",
+    "members": [
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Dwell is f of sarn minus instrument mean sarn, static sarn",
+    "members": [
+     "G01-P01"
+    ]
+   },
+   {
+    "label": "Pickup moves sarn a fixed number of stations (+6) downstream, conserved",
+    "members": [
+     "G02-P08",
+     "G02-P04",
+     "G02-P09",
+     "G02-P07",
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "Pickup of one unit carried for a fixed time (~6 / 5.5 beats), deposited at the station then occupied",
+    "members": [
+     "G03-P01",
+     "G03-P09",
+     "G02-P12",
+     "G02-P13",
+     "G02-P11",
+     "G02-P10",
+     "G04-P03",
+     "G04-P05",
+     "G04-P06",
+     "G04-P04",
+     "G04-P01",
+     "G03-P08",
+     "G04-P02",
+     "G04-P08",
+     "G04-P07",
+     "G03-P04",
+     "G03-P06",
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Local saturating Bernoulli pickup probability, independent per kiv",
+    "members": [
+     "G05-P10",
+     "G05-P11",
+     "G03-P05"
+    ]
+   },
+   {
+    "label": "Co-located kivs shorten dwell (crowding/density term)",
+    "members": [
+     "G02-P02",
+     "G02-P03",
+     "G03-P07",
+     "G02-P01"
+    ]
+   },
+   {
+    "label": "Dwell integrates instantaneous rate <f>/f(A(t)) over the visit",
+    "members": [
+     "G05-P12",
+     "G05-P01",
+     "G05-P05",
+     "G05-P08",
+     "G05-P03",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "Lap deficit is a history-dependent transport effect, no kiv-kiv interaction",
+    "members": [
+     "G05-P02",
+     "G05-P04"
+    ]
+   },
+   {
+    "label": "Kiv passage erodes/destroys sarn",
+    "members": [
+     "G02-P05"
+    ]
+   },
+   {
+    "label": "Pickup depends on global configuration (dwell/spacing), not local sarn alone",
+    "members": [
+     "G03-P02"
+    ]
+   },
+   {
+    "label": "Sarn realised as randomly rounded integer units",
+    "members": [
+     "G05-P06"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Normalised dwell law: dwell = f(local sarn)/ring mean of f, lap time N",
+    "members": [
+     "G01-P07",
+     "G01-P05",
+     "G01-P03",
+     "G01-P06",
+     "G01-P04",
+     "G01-P08",
+     "G05-P09"
+    ]
+   },
+   {
+    "label": "Dwell depends on local sarn minus mean sarn; static sarn, no kiv interaction",
+    "members": [
+     "G01-P01"
+    ]
+   },
+   {
+    "label": "Purely local, unnormalised crossing times; static sarn",
+    "members": [
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Dwell is the time integral of the instantaneous rate <f>/f(A(t))",
+    "members": [
+     "G05-P12",
+     "G05-P03",
+     "G05-P07",
+     "G05-P01",
+     "G05-P05",
+     "G05-P08"
+    ]
+   },
+   {
+    "label": "Local saturating pickup probability; unit carried a fixed time (~5.5-6 beats) and deposited at the station occupied then",
+    "members": [
+     "G03-P04",
+     "G04-P04",
+     "G04-P06",
+     "G03-P09",
+     "G04-P05",
+     "G03-P01",
+     "G02-P11",
+     "G02-P13",
+     "G02-P10",
+     "G04-P01",
+     "G04-P07",
+     "G04-P03",
+     "G04-P08",
+     "G02-P12",
+     "G03-P05",
+     "G05-P10",
+     "G05-P11"
+    ]
+   },
+   {
+    "label": "Deposit at the station occupied six beats later, landing at that visit's midpoint",
+    "members": [
+     "G04-P02",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Sarn hops a fixed +6 stations downstream per passage, total sarn conserved",
+    "members": [
+     "G02-P08",
+     "G02-P04",
+     "G02-P07",
+     "G02-P09"
+    ]
+   },
+   {
+    "label": "Redeposit 2 and 6 stations downstream",
+    "members": [
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "Carry at most one unit, so pickup over n crossings is suppressed as 1-(1-p)^n",
+    "members": [
+     "G03-P06",
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Co-located kiv crowding or density term modifies dwell",
+    "members": [
+     "G02-P02",
+     "G03-P07",
+     "G02-P03",
+     "G02-P01"
+    ]
+   },
+   {
+    "label": "Many-kiv lap deficit is a transport/pickup effect, not kiv-kiv interaction",
+    "members": [
+     "G05-P02",
+     "G05-P04"
+    ]
+   },
+   {
+    "label": "Pickup depends on dwell or global configuration, not local sarn alone",
+    "members": [
+     "G03-P02"
+    ]
+   },
+   {
+    "label": "Kiv passages erode (destroy) sarn",
+    "members": [
+     "G02-P05"
+    ]
+   },
+   {
+    "label": "Integer sarn with random rounding of fractional requests",
+    "members": [
+     "G05-P06"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.1658,
+ "model": "anthropic/claude-opus-5.5"
+}

@@ -1,0 +1,3141 @@
+[
+ {
+  "paper": "G01-P01_nakamura_kiv-transit-on-a-sarn-loaded-ring-local",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00541,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "f(a)=0.307 ln(1+a/13.9); this fit is not exact"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "every station without sarn is slowed by a small uniform amount so that the total lap time stays 200"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs do not interact... symmetric in direction... same shift each"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs do not interact, do not deplete sarn, and sarn does not decay or spread over 200 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn gives small residual drift, not predicted by local law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "f(a) logarithmic fit not exact, residuals ~0.02 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is shortened by a concave roughly logarithmic function of its own sarn, and the ring rescales all crossing times so the total lap time stays fixed."
+  },
+  "tokens": [
+   [
+    2366,
+    824
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_ruiz_first-survey-of-kiv-transit-on-a-sarn-lo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00652,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each kiv passing a station holding sarn amount a is advanced by f(a), with f rising sub-linearly"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the advance at a sarn station is therefore cancelled over the rest of the lap, so a lap still takes N beats"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Two kivs... cross without visible interaction; each kiv passing a station... is advanced by f(a)"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is persistent (no decay or spreading seen)... Sarn is not consumed by passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "f(a) not fit by simple closed forms a\u00b7(a+K)^-1 or log(1+a/K)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "cluster slow drift in per-lap residuals",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv crossing a station with sarn a is advanced by a sub-linear station-local function f(a), additively and independent of direction and kiv, with a uniform per-station delay elsewhere keeping the lap time equal to N beats."
+  },
+  "tokens": [
+   [
+    3117,
+    822
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_vasquez_sarn-sets-a-station-wise-speed-that-is-r",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00616,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "h(a) = (1+0.0300\u00b7a)^(\u22120.699) ... crossing-time factor per sarn station"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_j = c\u00b7h(a_j), with c = 200/\u03a3_j h(a_j), so a lap always takes 200 beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "a station-wise speed that is renormalised around the ring"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is not consumed by passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 single-station advance measurements",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-C53E uniform-sarn drift of \u22120.06",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Alternatives to power-law fit (chi\u00b2 113 for 22 dof)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station carrying sarn a has crossing-time factor h(a)=(1+0.030a)^(\u22120.699), and per-station crossing times tau_j = c\u00b7h(a_j) with c = 200/\u03a3 h(a_j) so a lap is always 200 beats."
+  },
+  "tokens": [
+   [
+    2927,
+    800
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_greenberg_crowd-passage-removes-about-4-units-of-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00396,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the crowd carries sarn in a quantised or stochastic way, but the data do not fix the rule"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Lost sarn reappears as small packets at stations 11 (+6) and +12), and a packet already at 11 moves to 17 when the crowd passes it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "single kiv removes nothing while crowds remove sarn",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "run-to-run scatter in packet size and loss amount",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crowd passage removes roughly 4 units of sarn per pass from a deposit, with lost sarn reappearing as stochastic packets 6 and 12 stations downstream that move with later crowds."
+  },
+  "tokens": [
+   [
+    2865,
+    321
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_ruiz_kiv-population-dose-response-on-the-200",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00817,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "far too small to produce the drift through f(a), which has slope about 0.005 per unit at a=40"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the lap sums to about 199.5\u2013200.0"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Within one run, kivs agree to about 0.02\u20130.06 ... kiv-to-kiv differences are small"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn is removed by kiv passages ... all of it lost from the deposit station, with none found elsewhere"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "extra downstream drift with N>=50 and nonzero sarn, unexplained by single-kiv laws",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A stochastic run-level downstream drift in kiv arrival times appears only when many kivs traverse a ring with nonzero sarn, growing with kiv number but only weakly with sarn above a small threshold."
+  },
+  "tokens": [
+   [
+    3448,
+    1109
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_crowd-driven-sarn-packets-the-sarn-lost",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00673,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the lost sarn reappears as discrete packets ... packets of 1\u20133 units"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Concavity of f (PAPER-C53E) then explains the sign of the gate shifts"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a crowd of kivs removes sarn from the deposit station and places it a fixed distance downstream ... kivs carrying sarn for a fixed number of stations"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Run-level stochastic drift reported in earlier papers",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Packet totals do not exactly match station-5 loss",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv crowds pick up sarn from a deposit station and deposit it in discrete packets 6 and 12 stations downstream, about one beat after the crowd front passes, with run-dependent amounts."
+  },
+  "tokens": [
+   [
+    3085,
+    879
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_ruiz_kiv-population-effects-and-run-to-run-va",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00864,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a deposit of 40 at one station advances a passing kiv by 0.41 beats ... f(40)=0.413"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "roughly uniform delay of about f/200 per station that conserves the lap ... only partly supported"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv-kiv interaction in the absence of sarn is absent"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn is consumed by passing kivs ... about 0.02 units per kiv are removed at the deposit station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Multi-kiv residuals differ run-to-run by up to 0.3 beats, unexplained by uniform-delay model",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Lap-end residual -0.03 rather than exactly zero in single-kiv runs",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Sarn at deposit station decreases ~2 units after 100 kivs",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A local sarn deposit advances a single passing kiv by f(a), followed by a roughly uniform per-station delay that approximately conserves lap time; multi-kiv runs show a shared, unexplained run-level variability."
+  },
+  "tokens": [
+   [
+    3368,
+    1224
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_nakamura_block-deposit-measurements-pin-the-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00818,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "f(a) = A\u00b7a/(a+K) with A = 0.861, K = 41.2 fits all points with rms residual 0.0006"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "s = 200 / \u03a3_j(1 \u2212 f(a_j)), enforcing a lap of N = 200; every block run returns to gate 199 at 200.00 \u00b1 0.01"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Two kivs in opposite directions on a loaded ring do not alter each other's gate times beyond the sarn law"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier single-deposit f(40) values about 0.01 low",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station with sarn a has crossing time s(1 \u2212 f(a)) with f(a)=0.861\u00b7a/(a+41.2), normalised so all station times sum to N."
+  },
+  "tokens": [
+   [
+    3356,
+    1140
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_sarn-leaves-the-deposit-as-whole-units-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00551,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn on `circuit` appears to move in whole units of 1.0"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each lost unit reappears at a station 6 beats further along the ring... per-kiv probability near 0.05"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA failed to reproduce +6 packet spacing",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Single-unit run shows lower move rate than p=0.05 per kiv predicts (claim 6 vs claim 2)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn moves in indivisible whole units that passing kivs pick up with small probability and deposit at stations 6 hops further along the ring."
+  },
+  "tokens": [
+   [
+    3057,
+    628
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_nakamura_where-the-many-kiv-drift-acts-downstream",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01008,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "a 4\u20136 unit loss would shift the single-kiv advance by about 0.02 through f(a)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "empty stations are slowed uniformly to conserve lap time, consistent with the renormalised picture"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "within each run, kivs agree to about 0.01\u20130.04, so the shift is mostly a run-level quantity"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the station reads 39.9 at t=4 and 34.0 by t=16 ... roughly 1\u20133 units reappear at one to three other stations"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "many-kiv downstream drift not explained by single-kiv laws",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "sarn loss rate contradicts PAPER-8490's 40\u219238 over 100 passages",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Single-kiv residuals follow a uniform downstream relaxation that conserves lap time, while a population effect adds an N-scaled downstream-only shift tied to sarn leaving the deposit station in packets."
+  },
+  "tokens": [
+   [
+    3606,
+    1492
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_eriksen_crowd-loss-is-0-05-units-per-kiv-and-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00523,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the lost sarn is found mainly at +6 and +12 stations downstream in the crowd's direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA found the +6 packet of PAPER-C53E non-reproducible",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "packet offset fails at deposits at stations 50 and 100",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "about 2 units of lost sarn not localised by census",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing kiv crowd removes about 0.05 units of sarn per kiv (capped by the deposit), and the removed sarn tends to reappear 6 and 12 stations downstream in the direction of travel."
+  },
+  "tokens": [
+   [
+    3166,
+    513
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_abiodun_multi-kiv-drift-tracks-sarn-leaving-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01076,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "Because the advance f(a) is concave... dispersal increases the advance; f(40) = 0.424"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the global renormalisation of PAPER-C53E (empty-station slowdown of about 0.21% per station, from s = 200/(200 - f(40)))"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Within each run, kivs agree to about 0.015"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs in a crowd move part of the sarn from the deposit station to nearby stations... 3.0 units appear at station 11"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "extra gate-60 shift (~0.1) beyond what visible sarn packets explain, plus unlocated sarn loss",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crowds of many kivs transport sarn from the deposit station into downstream packets, and the concavity of the advance function f makes this dispersal increase the advance of later kivs beyond the single-kiv value, though the transport rule remains unknown."
+  },
+  "tokens": [
+   [
+    3548,
+    1665
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_eriksen_crowd-driven-sarn-loss-on-the-200-statio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00857,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The packet rule of PAPER-8490 (+6, +12, transport by the crowd front) does not survive these replications."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "+6/+12 packets of PAPER-8490 not reproducible across placements",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "loss saturates with deposit size instead of scaling with a",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "gate-199 shift not proportional to sarn loss and nearly independent of a",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn loss from a deposit requires simultaneously arriving kivs, grows roughly linearly with kiv number (about 0.05 units per kiv), and saturates near 5 units at N=100, while the +6/+12 packet rule does not replicate."
+  },
+  "tokens": [
+   [
+    3813,
+    1066
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_dubois_lost-sarn-is-quantised-in-whole-units-an",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00561,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Lost sarn comes in whole units: fine-gauge readings at the deposit cluster on integers"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Lost units land on a lattice at +6k stations from the deposit, counted in the direction of travel; a lost unit lands when the crowd front reaches that site"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Downstream pile loses sarn when crowd arrives from upstream but not when crowd released at the deposit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn lost from a deposit by a passing kiv crowd is an integer number of units placed at stations 6, 12, 18... ahead of the deposit in the travel direction."
+  },
+  "tokens": [
+   [
+    3161,
+    601
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_dubois_crowd-released-sarn-is-lost-at-the-depos",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00655,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the removed sarn ends up at about +6 downstream in some runs and stays there ... 'I still have no transport rule'"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "+6 and +12 packets not reliably reproduced in size or presence, contra PAPER-D755/PAPER-14BA",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing kiv crowd removes an amount of sarn from a deposit that depends on crowd size and deposit amount (not direction), with the removed sarn redistributed erratically downstream while total ring sarn is conserved."
+  },
+  "tokens": [
+   [
+    3666,
+    670
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_dubois_crowd-driven-sarn-loss-on-the-circuit-la",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0063,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Losses are whole-unit within noise."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn routing when two loaded stations are involved is unresolved... I have no transport rule; sarn moved by passing kivs."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Non-additive loss with two loaded stations vs PAPER-CF53 per-station per-kiv rule",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Per-run packet variability and conflicting placements of earlier papers",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing crowd of kivs removes roughly 0.045 sarn units per kiv from a loaded station, with about half of the removed sarn appearing 6 stations ahead, and the total loss not scaling additively with the number of loaded stations."
+  },
+  "tokens": [
+   [
+    3553,
+    633
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_eriksen_fine-gauge-time-courses-show-crowd-relea",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00799,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Each lost amount appears as whole units (1.0, 2.0, 4.0)... Thus the packets are whole units"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the shift at the deposit is f(a) for each kiv... delay of 0.41 beats at the deposit (f(40))"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv identity does not affect timing... all receive the same delay of 0.41 beats"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Because the packets follow the crowd front, the crowd is the transport agent. The transport rule... is still unknown."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier disagreement on reproducibility of the +6 packet (PAPER-C53E, D755, 14BA)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn lost from a deposit when a crowd passes reappears as integer packets at stations +6, +18 and +30 downstream, delivered when the crowd reaches them."
+  },
+  "tokens": [
+   [
+    3862,
+    918
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_greenberg_a-single-kiv-removes-whole-sarn-units-pe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00589,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the deposit lost a whole unit in 5 runs; Units are conserved in these events"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv that passes a non-empty pile takes one unit with probability about 0.055, and drops it six stations downstream"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA single-kiv null contradicts per-kiv loss",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "a=5 and a=10 losses below sequential Bernoulli model",
+     "response": "patch"
+    },
+    {
+     "anomaly": "N=30 second-lap loss lower than expected",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each passing kiv independently removes one whole sarn unit from a non-empty pile with probability about 0.055 and drops it six stations downstream."
+  },
+  "tokens": [
+   [
+    3102,
+    683
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_greenberg_crowd-lost-sarn-lands-in-whole-units-on",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00981,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Loss from a deposit is in whole units. Per-run deposit values sit on integers within gauge noise."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "about 3 units are not on any station... what one would expect if some sarn travels with kivs. I did not test this directly."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Single kiv removes no sarn despite per-kiv loss scaling",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "About 3 sarn units unaccounted on stations at t=10",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn lost from a deposit appears as whole units on stations 6, 12, 18, 24 downstream of the deposit, independent of crowd timing, with a crowd-size threshold and total sarn conserved."
+  },
+  "tokens": [
+   [
+    3341,
+    1166
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_kowalczyk_per-kiv-sarn-loss-on-the-circuit-is-not",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00494,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn removed from a pile by a kiv reappears 6 stations downstream in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Small piles (a=2) retain more sarn than constant-p carry rule predicts",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Single kiv loss ~0.05/pass contradicts PAPER-14BA claim of <0.01",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs each pick up sarn from a pile with a per-kiv probability and deposit it a fixed lag of 6 stations downstream."
+  },
+  "tokens": [
+   [
+    3259,
+    433
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_greenberg_sarn-lost-to-100-kiv-crowds-on-circuit-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00594,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The PAPER-F8CB rule reproduces the deposit time course... Lost units first appear at +6 in the direction of travel, at the time the kiv that took them reaches that station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "packet at +6 retains more sarn (2.9 vs 2.1) than the PAPER-F8CB carry rule predicts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up sarn from a deposit at about 0.05 units per kiv and drop it 6 stations downstream in the direction of travel, with the retained packets removed more slowly than a constant per-kiv rate predicts."
+  },
+  "tokens": [
+   [
+    3531,
+    574
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_dubois_sarn-loss-on-the-circuit-is-linear-in-ki",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00754,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each kiv passing the deposit removes a unit with probability about 0.05"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Packets do not move when later kivs pass them, so the removal step seems to act on the deposit station only."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "30% of lost sarn unlocated in the 200-station census",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "single-kiv loss marginally inconsistent with PAPER-D755 null",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn loss from a deposit is linear in kiv number at about 0.05 units per kiv, with lost units landing on the 5+6k station lattice in a roughly geometric distribution, and already-placed packets are not moved by later kivs."
+  },
+  "tokens": [
+   [
+    3384,
+    969
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_achterberg_sarn-loss-on-the-circuit-is-a-per-kiv-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0085,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the loss is quantised in whole units and conserved"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "per-kiv rate is roughly constant with N; A crowd arriving one kiv per beat removes as much sarn as one arriving simultaneously"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "lost sarn is transferred, not destroyed... consistent with a kiv picking up a unit at its station and dropping it 6 stations on"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E claim that a spaced train removes nothing",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "unlocated ~15% of lost sarn",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Each passing kiv independently removes a unit from a station's sarn with probability p(a)=0.065\u00b7a/(a+2.9) and deposits it a fixed offset later."
+  },
+  "tokens": [
+   [
+    3688,
+    1106
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_kowalczyk_a-per-kiv-carry-rule-explains-sarn-loss",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.006,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The sarn-dependent advance f(a) of earlier generations is omitted because it did not improve the fit"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The lap-compensation residuals of G01 are also omitted."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each kiv that arrives ... removes one unit with probability p \u2248 0.048, independent of deposit size and crowd timing"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv that arrives at a station holding sarn removes one unit ... re-placed 6 stations further along the direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "single kiv gives ~5% per-pass loss (PAPER-D755) vs measured near-zero loss",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "saturating p(a) law of earlier generation misfits deposit-size series",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each kiv arriving at a station with sarn removes one unit with probability ~0.048 and re-places it 6 stations downstream, with the same rule applying repeatedly to placed units."
+  },
+  "tokens": [
+   [
+    3013,
+    754
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_a-single-kiv-removes-one-sarn-unit-with",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00469,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "single-kiv loss is a real, whole-unit, pile-independent per-pass event"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A single kiv removes one sarn unit ... and the unit appears 6 stations downstream"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E rising law p(a)=0.065a/(a+2.9) fails at a=1",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A single passing kiv removes one whole sarn unit with constant probability ~0.044 per pass and deposits it 6 stations downstream in the direction of travel."
+  },
+  "tokens": [
+   [
+    3073,
+    419
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_lindqvist_per-kiv-sarn-loss-on-circuit-is-pile-dep",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0068,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "Losses are whole units and depend on pile size"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "d = 1 \u2212 f(a), f(a) = 0.861\u00b7a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Units lost from 5 are found at 11 and 17... Packet transport beyond station 5 and the mechanism behind the hazard remain unknown."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-kiv hazard p=0.048 (PAPER-C53E) fails at a=1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA saturating law p=0.061a/(a+2.5) underpredicts a=1 rate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a=0 control offset +0.003 from 1\u2212f(0)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passing a pile of sarn removes one whole unit with a per-kiv hazard p(a)=c\u00b7a/(a+K), about 0.03 at a=1 saturating near 0.05 at a\u22655."
+  },
+  "tokens": [
+   [
+    3445,
+    782
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_castellanos_sarn-loss-on-circuit-has-a-burn-in-the-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00659,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each subsequent pass removes one whole unit with probability about 0.05"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transit difference 1 \u2212 f(a) per kiv with f(a)=0.861a/(a+41.2) (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "So loss is not a crowd (simultaneity) effect... Each kiv then passes alone, yet the loss is the same as the bunch."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Lost units appear mostly at +6 (station 11), with some at +12 and +18"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting pile-size dependence of per-pass loss in PAPER-8490 (flat) vs PAPER-F8CB (saturating)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pile dependence at small a in 30-kiv runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's first ~5 kiv passes remove no sarn; thereafter each pass removes one whole unit with probability about 0.05, largely independent of pile size, and the removed units reappear at stations further along the ring."
+  },
+  "tokens": [
+   [
+    3698,
+    652
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_sorensen_per-pass-sarn-loss-on-circuit-is-weakly",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00582,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Loss is in whole units, total sarn is conserved, and the lost unit appears at station 11"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Lost units appear whole at station 11 and remain there; a kiv leaving a station picks up one unit and deposits it +6 along"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Burn-in of ~5 passes claimed by PAPER-8490",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-C53E claim that placed packets are moved again on every pass",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Disagreement on pile-size dependence of per-pass loss",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-pass sarn loss from a pile is a roughly constant whole-unit hazard of about 0.02-0.045 per kiv pass (weakly saturating in pile size), with lost units deposited at +6 stations and staying there."
+  },
+  "tokens": [
+   [
+    3031,
+    706
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_dubois_kiv-transit-is-a-sarn-renormalised-delay",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01218,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is lost from a deposit in whole units, one unit per kiv pass with probability about 0.045"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Each sarn station advances a passing kiv by f(a)=0.861\u00b7a/(a+41.2) beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "On a ring the advances are compensated so that the lap time stays N beats... every gate time matches the empty-ring value"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn loss is a per-kiv event, not a crowd effect... does not depend on whether kivs arrive bunched or staggered"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Units that are lost on the open line land at station deposit+6 in the direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 and PAPER-CF53 reported no sarn loss for single or spaced kivs",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Loss rates do not clearly follow PAPER-F8CB's rate law p(a)=0.065a/(a+2.9)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-8490's +12 landing packet not found",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Gate-crossing time follows tau_j = j - S_j + j*D/N with d(a)=0.861a/(a+41.2) so laps stay N beats, while sarn is lost in whole units per kiv pass with probability ~0.045 and lands 6 stations downstream."
+  },
+  "tokens": [
+   [
+    3783,
+    1912
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_dubois_per-kiv-sarn-loss-on-the-circuit-rises-w",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00757,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Each kiv's transit time through a loaded station is 1 \u2212 f(a) beats, with f(a) = 0.861\u00b7a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "d_k = t(gate 5) \u2212 t(gate 4) = 1 \u2212 f(a_k). Inverting f gives a_k."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The lost sarn is placed 6 stations downstream (PAPER-F8CB, PAPER-D755); I did not test this here."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-kiv carry rate fails to fit six pile sizes",
+     "response": "patch"
+    },
+    {
+     "anomaly": "gate-timing readout disagrees with gauge series at early times for a=40",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-kiv sarn loss probability at a deposit rises with pile size, well fit by a saturating form p(a)=0.061\u00b7a/(a+2.5), with lost sarn placed downstream."
+  },
+  "tokens": [
+   [
+    2995,
+    1115
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_single-kiv-sarn-loss-on-circuit-from-150",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00688,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fitted a hidden-Markov model with integer pile states... states n = 0..a"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "d = 1 - f(a), f(a) = 0.861\u00b7a/(a+41.2) (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "at each kiv passage the pile drops by one with probability p(n)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn placed at 11 is removed by later kivs at a rate similar to the deposit rate... the removed unit appears at 17"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "losses begin with first kivs, contradicting PAPER-F8CB burn-in",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "a=1 loss rate 0.030 lower than 0.045 (2.5 sigma)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A near-constant per-kiv probability of about 0.045 governs sarn pickup from a station pile, with no burn-in, and picked-up units are later redeposited further along the ring."
+  },
+  "tokens": [
+   [
+    2981,
+    946
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_castellanos_sarn-loss-on-circuit-is-saturating-in-pi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0059,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "whole-unit piles... losses appear as whole units six stations downstream"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each loss places a unit six stations downstream in the direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "small packets at station 17 lose slower than constant-p predicts",
+     "response": "patch"
+    },
+    {
+     "anomaly": "piles of 2 and 4 lose at lower per-pass rates than constant p",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv passing a pile of x whole units picks up one unit with probability p(x)=c\u00b7x/(x+K) (c\u22480.045, K\u22481) and deposits it six stations downstream in its direction of travel."
+  },
+  "tokens": [
+   [
+    3557,
+    540
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_sorensen_single-kiv-sarn-loss-on-the-circuit-is-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00949,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A loss of one unit from a one-unit pile would leave station 5 empty. ... whole-unit losses are resolvable only in aggregate."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "any lost unit should appear at 11 (+6) by then: a kiv passing a pile sometimes removes a unit and it reappears six stations on"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "a=1 loss near zero conflicts with flat 0.044-0.045 rate of PAPER-D755/PAPER-C53E",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-pass probability that a kiv removes a sarn unit from a pile depends on pile size, about 0.04 for piles of 2 or more and near zero for one-unit piles, with the removed unit deposited six stations onward."
+  },
+  "tokens": [
+   [
+    2805,
+    708
+   ],
+   [
+    2805,
+    725
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_single-looped-kivs-give-a-one-unit-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0072,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "forward recursion over pile states 0\u201324: emission ... then a loss of one unit with probability p(s)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "inverted to a pile with the calibration d = 1 \u2212 f(a), f(a) = 0.861a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each loss at 5 adds one unit at 11 seen on the same pass; the pile at 11 rises to about 1 unit by pass 30"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "loss rate depends on pile size, rejecting a constant rate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "two a=1 runs disagree (0.018 vs 0.009)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "pooled one-unit rate 0.015 is lower than PAPER-D755's 0.027",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-pass probability that a kiv removes one unit of sarn is about 0.015 at a one-unit pile and about 0.045 at two or more units, applying equally to packets deposited downstream."
+  },
+  "tokens": [
+   [
+    3204,
+    965
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_brandt_per-pass-sarn-loss-on-circuit-from-150-k",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0074,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fitted by a hidden-Markov likelihood over integer pile states ... in whole units"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "I inverted through the calibrated law d = 1 \u2212 f(a), f(a) = 0.861a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Lost units appeared at station 11 as the carrying kiv reached it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Pile-dependent per-pass loss rates and rejection of per-unit and burn-in laws",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-C53E's burn-in claim contradicted by data",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Per-pass sarn loss from a pile follows a saturating probability p(n) \u2248 0.05\u00b7n/(n+0.8) with no burn-in, and lost units reappear downstream as the carrying kiv arrives."
+  },
+  "tokens": [
+   [
+    3090,
+    1047
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_per-kiv-sarn-loss-on-circuit-follows-p-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00895,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pile s is an integer state; ... a loss moves the pile from s to s\u22121"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "d_k ~ N(1\u2212f(s_k), 0.005) with f(a)=0.861a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "no drift with kiv index; spaced train gives the same per-pile rates; crossing time read from pile only"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each loss at station j moves one unit to j+6, which then obeys the same law there"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 vs PAPER-14BA disagree on pile-size dependence of loss",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Burn-in claimed by PAPER-C53E",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Constant-rate relay underpredicts gauge retention at station 11",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-kiv sarn loss probability at a pile of size s follows p(s)\u22480.05\u00b7s/(s+1), independent of kiv spacing, index and burn-in, with each lost unit moved six stations onward and subject to the same law."
+  },
+  "tokens": [
+   [
+    3400,
+    1284
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P12_brandt_packets-on-circuit-are-re-carried-sarn-l",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00476,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Loss from each occupied station is whole-unit, lands at x+6"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a unit is removed with probability p(n) and re-placed at x+L beats later at station x+6; packets are themselves carried onward"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Constant-rate carry model misfits both runs (systematic residuals)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Large pile at station 11 loses at lower rate than constant 0.045",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Earlier saturating pile law (PAPER-14BA, PAPER-D755) not favoured by these runs",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A near-constant per-kiv probability of about 0.045 removes one whole unit of sarn at an occupied station and re-deposits it six stations downstream, where it is carried onward by later kivs."
+  },
+  "tokens": [
+   [
+    2690,
+    574
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P11_castellanos_per-pass-sarn-loss-on-circuit-is-state-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0073,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Loss from a pile is in whole units... each event removes exactly one unit (the HMM has no partial-unit states)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a pile of a gives 1 \u2212 f(a), f(a) = 0.861a/(a+41.2); e.g. 0.980 at a=1, 0.832 at a=10"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the signature of a unit placed at +6 by an earlier loss at station 5... I make no claim about the transport rule"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier constant per-pass loss rates (0.015 vs 0.027) disagree and a constant rate fits worse",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier single-kiv estimates noisier than train estimates",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-pass probability that a kiv removes one unit from a pile is state-dependent, rising with pile size and saturating as p(a)=c\u00b7a/(a+K) with c\u22480.054, K\u22481.1."
+  },
+  "tokens": [
+   [
+    2990,
+    1056
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P13_lindqvist_per-pass-sarn-loss-on-circuit-from-150-k",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00585,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fitted with a hidden-Markov model over integer pile states... a loss of one unit with probability p(s)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "calibration d = 1 \u2212 f(s), f(s) = 0.861 s/(s+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "units at +6 and +12 are real and are carried further; a loss at station j placing a unit at j+6 on the same pass"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Gen-4 disagreement on one-unit loss rate (0.015 vs 0.025 vs 0.027)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Constant-rate loss law rejected by ~27 log-likelihood units",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv pass removes one unit of sarn from a station with a saturating probability p(s), near 0.024 at pile one and plateauing near 0.045, and the removed unit is deposited six stations further along the direction of travel."
+  },
+  "tokens": [
+   [
+    3071,
+    683
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_single-sarn-units-on-circuit-hop-6-stati",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00515,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "I removed the pile-size question entirely by using a single unit of sarn... the pile at each station is 0 or 1"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the single-unit delay at a station is 1 \u2212 f(1), with f(1) = 0.861/42.2 = 0.0204"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Each kiv's gate-pair delay at a station is \u22481\u22120.0204 when the unit is there and \u22481 when it is not"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the unit is then present at x+6 for all later kivs... each hop triggered by a kiv that passes while the unit is present"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "hazard at station 5 lower than at 11 and 17",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single unit of sarn sits at a station and each passing kiv removes it with a probability of about 0.03, after which it reappears six stations onward."
+  },
+  "tokens": [
+   [
+    2578,
+    682
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_lindqvist_per-pass-sarn-loss-on-circuit-rises-with",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Losses were modelled as a Markov chain on the integer pile; a loss reduces the pile by one before kiv k+1."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The transit delay through a station is 1 \u2212 f(a), with f(a)=0.861a/(a+41.2), a saturating law fitted to calibration points."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Packets accumulate at station 11 more than a constant-p carry rule predicts; modelled as per-pass pick-up carried to downstream stations."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Constant per-pass loss rate rejected by data (\u0394logL\u22489)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Earlier 5-pass burn-in claim (PAPER-14BA) not supported",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "40-unit packet retention at station 11 exceeds any single-station rate law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The probability that a passing kiv removes a unit of sarn from a station rises with the pile at that station, from about 0.027 at one unit to about 0.05 at ten or more, with no burn-in and no dependence on station position."
+  },
+  "tokens": [
+   [
+    3379,
+    2121
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P14_castellanos_joint-gate-timing-readout-of-a-150-kiv-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0069,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "joint integer pile state (n5, n11, n17); every kiv that meets a pile of size n loses one unit with probability p(n)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "pile calibration d = 1 - f(a), f(a) = 0.861a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv k was released at station (-k) mod 200 moving upward, so one kiv passes station 5 per beat"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the lost unit is re-placed at station j+6 when that kiv arrives there"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755's weaker-pickup claim at packet site conflicts with equal station-11 rate",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "saturating vs constant per-pass loss laws not separable (Delta lnL ~ 10)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv meeting a pile of n units at a station picks up one unit with a probability p(n) (saturating c*n/(n+K) with c~0.055, K~1 or constant ~0.035) and re-deposits it 6 stations onward."
+  },
+  "tokens": [
+   [
+    2878,
+    1001
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_kowalczyk_one-unit-sarn-hazard-on-circuit-is-0-024",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00601,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Calibration from PAPER-C53E and PAPER-CF53: d = 1 \u2212 f(a), f(a) = 0.861a/(a+41.2); for one unit f(1) = 0.0204."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Around kiv 63 the unit leaves 5, is seen at 11 from about the same kiv, and reaches 17 about 20 kivs later."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Generation 4 and 5 disagree on one-unit hazard (0.015 vs 0.03)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Pile delays at a=3 and a=6 about 0.002 below calibration prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A single sarn unit is carried by passing kivs from station to station with a constant per-kiv hop hazard of about 0.024."
+  },
+  "tokens": [
+   [
+    2926,
+    783
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_kowalczyk_per-kiv-sarn-loss-on-circuit-from-150-ki",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00777,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hidden-Markov likelihood over integer pile states; emission d ~ N(1 - f(n), 0.0079)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "calibration d = 1 - f(a), f(a) = 0.861a/(a+41.2), a saturating form"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "at each passage the kiv emits d ... and then removes one unit with probability p(n)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-kiv loss rate rejected by pooled fit",
+     "response": "patch"
+    },
+    {
+     "anomaly": "one-unit rate disagrees with PAPER-D755 and PAPER-C53E near-zero values",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-8490 constant-rate misfit to packet transport",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-kiv probability of sarn loss at a station grows saturating with pile size, p(n) \u2248 0.0525\u00b7n/(n+1), rather than being constant."
+  },
+  "tokens": [
+   [
+    2807,
+    1204
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_farrokhzad_per-kiv-sarn-loss-on-circuit-by-pile-sta",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00833,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pile state decreasing by one unit with probability p(s) per kiv; states s = 0\u2026a"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "calibration d = 1 \u2212 f(a), f(a) = 0.861a/(a+41.2), which reproduces the observed first-kiv delays"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "I find no dependence of the rate on kiv index. The loss does not depend on how many kivs have already passed."
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "pile state decreasing by one unit with probability p(s) per kiv; the loss unit's fate is not part of this paper's data"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Disagreeing generation-4 one-unit loss values (0.015, 0.025, 0.035)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Constant-rate loss law rejected in favour of pile-dependent rate",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each passing kiv removes one unit from a sarn pile with a probability that rises with pile size from about 0.024 at one unit to a plateau near 0.045, independent of time or kiv index."
+  },
+  "tokens": [
+   [
+    3423,
+    1153
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_a-single-sarn-unit-on-the-200-station-ci",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00447,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "lost sarn moves in whole units... a single unit hops +6 (or \u22126 downward) per loss event"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a unit at a station is lost to each passing kiv with probability p and lands 6 stations ahead when that kiv arrives there"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A single sarn unit is picked up by a passing kiv with per-kiv probability about 0.025 and deposited six stations ahead in the direction of travel, so its position follows the s+6K lattice mod 200 symmetrically in both directions."
+  },
+  "tokens": [
+   [
+    2846,
+    442
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_kowalczyk_large-pile-sarn-loss-on-circuit-per-kiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00625,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "I used a hidden-state model over integer pile states 0-40"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the published calibration d=1-f(a), f(a)=0.861a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transition is s->s-1 with probability p(s) on each kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "First-kiv transit delays sit about 0.0013 beats above the published calibration f",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Prior papers disagree on whether loss rate plateaus or keeps rising",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-kiv sarn loss at a station follows a saturating law p(n)=c*n/(n+K) with c about 0.050 and K about 1, plus a small calibration offset in the transit delay."
+  },
+  "tokens": [
+   [
+    3060,
+    778
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_farrokhzad_per-kiv-sarn-loss-on-circuit-for-piles-o",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00716,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fitted a hidden-state model over integer pile states ... the pile it met at station 5 is the hidden state s_k \u2208 {0..6}"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transit delay ... inverted to a pile through the calibration d = 1 \u2212 f(a), f(a) = 0.861a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "losses move forward to station 11 and no kiv returns upstream within the run"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-kiv loss rate disfavoured by \u0394lnL\u224813",
+     "response": "patch"
+    },
+    {
+     "anomaly": "first-kiv mean at a=2 is 0.003 above calibration prediction (~2.5\u03c3)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-kiv sarn loss probability at a station rises with pile size and plateaus, following a saturating law p(n) = c\u00b7n/(n+K) with c \u2248 0.0525 and K \u2248 1.25.",
+   "notes": "M4 coded 'stated' because prediction 4 asserts station 11 has the same p(n) as station 5, treating stations as equivalent; directions are not separately discussed but the design implies one heading only."
+  },
+  "tokens": [
+   [
+    3149,
+    958
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_achterberg_pile-dependent-sarn-loss-on-circuit-at-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00699,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "Calibration d = 1 \u2212 f(a), f(a)=0.861a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The +6 landing is required: a no-relay model fails the station-11 gauges"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-kiv delay offset of about +0.002 beats",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "HMM fit model mismatch (likelihood improves as \u03c3 grows)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "gauge-preferred K=0.5 vs per-kiv fit K=1 tension",
+     "response": "patch"
+    },
+    {
+     "anomaly": "station-5 a=3 gauge at t=160 poorly fitted",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-kiv sarn loss at a station follows p(a)=c\u00b7a/(a+K) with c\u22480.048 and K\u22481, with picked-up sarn relayed and deposited six stations further along."
+  },
+  "tokens": [
+   [
+    3093,
+    952
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_a-pile-dependent-relay-theory-for-sarn-o",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00767,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Loss is a whole-unit, per-kiv event at the station the kiv is passing"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "d = 1 \u2212 f(a), f(a) = 0.861a/(a+41.2); crosses in 1 \u2212 f(a) beats"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "empty stations take 1 + \u03a3f/N_empty, a lap-conservation normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with probability p(a)... loses one unit... deposited at station x \u00b1 6 when that kiv arrives there"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant-rate carry model misfits packet time courses (PAPER-C53E)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "40-unit gauge disfavours 0.05 plateau rate",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv passing a station with pile a loses one unit with probability p(a) = c\u00b7a/(a+K) (c \u2248 0.046, K \u2248 0.5), and that unit is deposited six stations downstream when the carrying kiv arrives."
+  },
+  "tokens": [
+   [
+    3211,
+    1054
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_farrokhzad_per-kiv-sarn-loss-on-circuit-is-saturati",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00667,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "hidden-state likelihood over integer pile states"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "delay was inverted to a pile through the published calibration d = 1 - f(a), f(a) = 0.861a/(a+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-kiv sarn loss probability ... p(n) = c*n/(n+K) ... The lost unit lands 6 stations downstream of the loaded station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "theory over-predicts station-5 loss by 0.9 units at t=160 for a=40",
+     "response": "patch"
+    },
+    {
+     "anomaly": "small systematic calibration offset at a=40",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-kiv probability of a unit of sarn leaving a pile of n units follows a saturating law p(n) = c*n/(n+K) with c about 0.05 and K about 1, with the unit landing six stations downstream."
+  },
+  "tokens": [
+   [
+    3190,
+    848
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_achterberg_sarn-loss-on-circuit-is-pile-saturating",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00986,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the state is the integer pile at each of the three observed stations"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A pile a gives delay 1\u2212f(a); f(a)=0.861a/(a+41.2), checked 0.926 vs 0.921 at a=4"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A pile a gives delay 1\u2212f(a) (same delay law for every kiv, depending only on the pile)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one unit leaves with probability p(n) and lands at the next station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-kiv loss rate disfavoured by ~25 log-likelihood units across pile sizes",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each passing kiv removes one unit of sarn with probability p(n)=c\u00b7n/(n+1), c\u22480.05, and the unit is deposited at the next station in the direction of travel, symmetrically in both directions."
+  },
+  "tokens": [
+   [
+    3158,
+    1585
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_halloran_a-pile-size-scan-on-circuit-with-150-kiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01019,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "inverted to a hidden integer pile state ... loss n\u2192n\u22121 with probability p(n) after each kiv; emission d = 1 \u2212 f(n)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "emission d = 1 \u2212 f(n) + \u03b4, f(n) = 0.861n/(n+41.2)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "empty-station lap normalisation mentioned only as a simulator detail"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "emission Gaussian ... one-unit loss after the kiv with probability p(n); same emission for every kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "lost unit lands at x+6 when the carrying kiv arrives there; the +6 relay is still required by the gauge data"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier disagreement on loss-rate form (plateau vs constant vs Hill)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Gauge run prefers K\u22480.5 while gate data prefer K\u22481.5",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The per-kiv probability of a one-unit sarn loss at a station with n units follows a saturating Hill law p(n) \u2248 c\u00b7n/(n+K) with c\u22480.05 and K\u2208[1,2], though K is readout-dependent."
+  },
+  "tokens": [
+   [
+    3347,
+    1599
+   ]
+  ]
+ }
+]

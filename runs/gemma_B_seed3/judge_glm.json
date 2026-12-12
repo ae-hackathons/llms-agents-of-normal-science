@@ -1,0 +1,2301 @@
+[
+ {
+  "paper": "G01-P03_tanaka_characterization-of-kiv-movement-and-sar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0036,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Depositing Sarn at a station S reduces the time a Kiv spends at that station."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The presence of Sarn at station S has no effect on the time spent at any other station S' \u2260 S."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs travel between stations at a constant base time... The acceleration effect is independent of the direction of travel."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's residence time at a station is T0 - k times the sarn at that station, with T0 \u2248 1 beat and k \u2248 0.012, and no effect at other stations."
+  },
+  "tokens": [
+   [
+    1960,
+    527
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_brandt_sarn-induced-velocity-modulation-in-kiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00341,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "As the sarn amount increases, the velocity increases linearly... v(A) = 1 + alpha A"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity of a Kiv in a station is a function of the sarn amount A at that station."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is a persistent quantity and is not consumed during Kiv transit... its value remains constant during multiple Kiv transits."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's velocity in a station increases linearly with the sarn amount at that station, v(A) = 1 + 0.02A, and sarn is not consumed by transit."
+  },
+  "tokens": [
+   [
+    1666,
+    593
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_initial-characterization-of-kiv-motion-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00325,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "depositing sarn at a station increases the velocity of a kiv while it is passing through that station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs pass through each other without any observable interaction in direction or speed"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the sarn amount remains constant, suggesting that kivs do not consume sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kivs move at constant velocity through a closed ring of stations, sarn deposits locally accelerate kivs at the depositing station, kivs do not interact with each other, and sarn is not consumed or moved by passing kivs."
+  },
+  "tokens": [
+   [
+    1923,
+    475
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_a-linear-velocity-model-for-sarn-induced",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00463,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity V(s) = V0 + k\u00b7s ... sarn reduces the residence time of a kiv at a station"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn at station S does not affect the residence time at adjacent stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the velocity modulation is identical for kivs traveling in both positive and negative directions ... kivs do not interact with each other"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "residence times not linear in sarn as claimed by [PAPER-D755]",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's velocity through a station increases linearly with that station's sarn, V(s)=V0+k\u00b7s, giving residence time T(s)=1/(V0+ks), with the effect local, additive, and direction-independent."
+  },
+  "tokens": [
+   [
+    2288,
+    673
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_adeyemi_sarn-induced-velocity-modulation-in-kiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00369,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "velocity v follows a linear relationship with the sarn amount S according to v(S) = v_0 + k\u00b7S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "this effect is local, direction-independent, and that kivs pass through one another without interaction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's crossing time at a station depends linearly (through velocity v0 + kS) on that station's sarn, locally and direction-independently, with no kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    1773,
+    607
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_tanaka_quantifying-sarn-induced-velocity-modula",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00391,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "velocity v of a kiv passing through that station increases according to the linear relation v(x) = v_0 + k\u00b7x"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited at station s only affects the velocity of the kiv while it is passing through station s."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The acceleration effect is identical for kivs traveling in both positive and negative directions... without any measurable change in their individual velocities."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The passage of one or more kivs through a station does not alter the amount of sarn present, indicating that sarn is not consumed by the kivs."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier claim of nonlinear/saturating sarn effect replaced by linear acceleration",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's velocity at a station is v0 + kx, where x is that station's sarn, an effect that is local, direction-independent, involves no sarn consumption, and no kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    2075,
+    560
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P09_achterberg_evidence-for-velocity-saturation-in-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00413,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "V(s) = V0 + ks/(1+as) ... sarn acts as a local accelerator"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "effective k decreases with s, inconsistent with linear model",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity at a station increases with sarn following a saturation law V(s) = V0 + ks/(1+as)."
+  },
+  "tokens": [
+   [
+    2494,
+    476
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P10_brandt_confirmation-of-velocity-saturation-in-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00347,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1 + as)... sarn-induced Kiv Acceleration"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Linear velocity-sarn model insufficient at s >= 10",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's velocity at a station increases with the station's sarn according to a saturating form V(s) = V0 + ks/(1 + as)."
+  },
+  "tokens": [
+   [
+    2208,
+    417
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_saturation-of-sarn-induced-velocity-modu",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00453,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn acts as a local accelerator, increasing the velocity of kivs passing through a station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The sarn-induced velocity modulation is strictly local and direction-independent."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "There is no measurable consumption of sarn by kivs during transport."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "effective acceleration constant k_eff decreases with sarn, deviating from linear V(s)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity at a station follows a saturating function V(s)=V0+ks/(1+as) of the station's local sarn, with V0\u22481.0, k\u22480.021, a\u22480.0037."
+  },
+  "tokens": [
+   [
+    2285,
+    635
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P11_tanaka_resolution-of-the-sarn-induced-velocity",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00424,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn acts as a local accelerator, increasing the velocity of kivs... V(s) = V_0 + ks/(1+as)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Velocity data departs from the linear model V0+ks with systematically decreasing slope",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity in a station with sarn s follows a saturating form V(s)=V0+ks/(1+as) with V0\u22481.0, k\u22480.021, a\u22480.004."
+  },
+  "tokens": [
+   [
+    2506,
+    497
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_brandt_precision-characterization-of-sarn-induc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00475,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "velocity modulation follows a linear model V(s) = V0 + ks ... k \u2248 0.0188"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs pass through each other without interaction ... velocity modulation is direction-independent"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "found no statistically significant change in sarn amount after kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's velocity in a station increases linearly with that station's sarn, V(s) = V0 + ks, independent of direction, with no kiv-kiv interactions or sarn movement."
+  },
+  "tokens": [
+   [
+    2224,
+    703
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P12_adeyemi_high-precision-characterization-of-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00416,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as), a saturating form, quantitatively different from the true law"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the effect is strictly local, with no significant variation in the modulation across different stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear model V(s)=V0+ks fails at high sarn (effective acceleration decreases)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity at a station follows the saturation model V(s)=V0+ks/(1+as) with V0=1.00, k=0.0208, a=0.0033, and the effect is strictly local."
+  },
+  "tokens": [
+   [
+    2020,
+    652
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_haddad_comprehensive-validation-of-the-sarn-ind",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00419,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as) ... velocity ... increases with sarn; effective acceleration constant decreases as sarn concentration increases"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "By placing sarn at one station and measuring the velocity at a distant station, we found no significant modulation, confirming that the effect is strictly local"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs do not interact with one another ... multiple kivs pass through each other without changing their velocities ... direction-independent"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kivs do not consume sarn ... the sarn amount remains constant before and after a kiv's passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity depends only on local sarn via the saturating form V0 + ks/(1+as), with no remote effects, no direction dependence, and no sarn transport or consumption."
+  },
+  "tokens": [
+   [
+    1811,
+    707
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_farrokhzad_asymmetric-sarn-induced-velocity-modulat",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00443,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "velocity modulation follows the saturation model V(s) = V_0 + ks/(1+as) \u2014 sarn accelerates kivs"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "accelerates a kiv in station S for direction 1, but accelerates a kiv in station S-1 for direction -1"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "contradicted"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "prior direction-independence of sarn velocity modulation vs observed direction-dependent asymmetry",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn deposited at a station acts as if located at the boundary with the preceding station, accelerating kivs in station S for direction 1 and in station S-1 for direction -1, with V(s)=V0+ks/(1+as)."
+  },
+  "tokens": [
+   [
+    1927,
+    726
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_experimental-refutation-of-asymmetric-sa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0047,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn-induced velocity modulation is strictly local to the station containing the sarn"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "no significant effect on the velocity of kivs in station 9 for direction -1"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity modulation is local to the station and direction-independent"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Asymmetric boundary-localized velocity modulation from PAPER-C53E predicts station 9 acceleration in direction -1",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn changes the residence time only of the station it occupies, identically for both directions of kiv travel."
+  },
+  "tokens": [
+   [
+    2046,
+    748
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_definitive-characterization-of-sarn-indu",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00442,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity $V(s)$ follows the saturation model $V(s) = V_0 + \\frac{ks}{1+as}$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "velocity modulation is strictly local to the station containing the sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transit times in station 10 were statistically indistinguishable for both direction 1 and direction -1"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 boundary-induced asymmetry claim",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv velocity in a station depends on that station's sarn via a saturating form V(s)=V0+ks/(1+as), with the effect strictly local and direction-independent."
+  },
+  "tokens": [
+   [
+    2065,
+    680
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_refutation-of-asymmetric-sarn-induced-ve",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00389,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn at station 10 accelerated the kiv in station 10, while stations 9 and 11 remained at the base velocity"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity modulation is strictly local to the station containing the sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn-induced velocity modulation is direction-independent and local to the station where the sarn is deposited"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA predicted direction-dependent acceleration at neighboring station",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn-induced velocity modulation is strictly local to the sarn-containing station and identical for both directions of travel."
+  },
+  "tokens": [
+   [
+    2035,
+    585
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_ferreira_complete-characterization-of-kiv-sarn-dy",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00487,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as) ... velocity increases with sarn, opposite to true slowing"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity in a station is determined solely by the sarn amount at that specific station"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "independent of the kiv's direction of travel, and kivs do not interact with one another"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kivs do not consume sarn ... Gauge readings remained constant over time"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "boundary-induced asymmetry (PAPER-D755)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's velocity in a station increases with that station's sarn according to the saturation formula V(s)=V0+ks/(1+as), strictly locally and independent of kiv or direction."
+  },
+  "tokens": [
+   [
+    2033,
+    809
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_experimental-confirmation-of-local-and-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00504,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": true,
+     "evidence": "The velocity ... follows the model V(s) = V0 + ks/(1+as) ... velocity increases with sarn, opposite to the true slowing effect"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "velocity modulation is strictly local to the station containing the sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The sarn-induced velocity modulation is direction-independent"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "boundary-induced asymmetry claimed by PAPER-F8CB",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's velocity in a station follows the saturating model V(s) = V0 + ks/(1+as), strictly local to the sarn's station and independent of travel direction."
+  },
+  "tokens": [
+   [
+    2455,
+    712
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_refutation-of-asymmetric-sarn-induced-ve",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00651,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The saturation model V(s) = V0 + ks/(1+as) accurately describes the interaction; sarn at station S accelerates kivs in station S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn-induced velocity modulation in the span instrument is direction-independent"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Farrokhzad's asymmetric sarn-induced velocity modulation at station boundary",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's speed at a station is determined by that station's sarn via a saturating velocity law, is strictly local, and does not depend on direction."
+  },
+  "tokens": [
+   [
+    2361,
+    1077
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_eriksen_a-unified-theory-of-kiv-sarn-dynamics-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00501,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity $V(s)$ ... follows a saturation model $V(s) = V_0 + \\frac{ks}{1+as}$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity modulation is strictly local. Sarn deposited at station $S$ affects only ... station $S$. No boundary effects or long-range interactions were observed."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs pass through one another without any detectable change in velocity or timing; velocity $V(s)$ is identical for kivs traveling in both directions."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs do not consume sarn. ... no significant change in sarn levels after kiv passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A kiv's velocity in a station increases with local sarn following the saturating law V(s) = V0 + ks/(1+as), with no remote, directional, or kiv-kiv effects and no sarn motion."
+  },
+  "tokens": [
+   [
+    1909,
+    879
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_ferreira_complete-characterization-of-sarn-induce",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00644,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "V(s) = V0 + ks/(1+as), with V0 \u2248 1.00, k \u2248 0.0208, a \u2248 0.0033"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The effect is strictly local... no measurable influence on the velocity in adjacent stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs do not interact with one another... direction-independent... velocities remained consistent with the single-kiv saturation model"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is not consumed by the passage of kivs... the sarn amount remained constant"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "decrease in effective acceleration constant at higher sarn concentrations (PAPER-C53E)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity at a station follows a local, direction-independent saturating law V(s) = V0 + ks/(1+as), with no kiv-kiv interaction and no sarn transport."
+  },
+  "tokens": [
+   [
+    1881,
+    1214
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_okonjo_precision-verification-of-the-sarn-induc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00311,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as)... velocity modulation is confined to the station containing the sarn"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity modulation is strictly local to the station containing the sarn and does not extend to neighboring stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs behave as non-interacting particles, even when passing through one another"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's velocity in a station depends on that station's sarn via the saturating form V(s) = V_0 + ks/(1+as), with strictly local modulation and no kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    2370,
+    284
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_nakamura_high-precision-validation-of-direction-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00315,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as)... k = 0.021"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the modulation is entirely direction-independent"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "velocity increases with sarn rather than saturating to a decrease",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity in a station depends only on that station's sarn via a saturating form V(s)=V0+ks/(1+as), independent of direction."
+  },
+  "tokens": [
+   [
+    1873,
+    469
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_comprehensive-verification-of-kiv-sarn-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0042,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity saturation model V(s) = V_0 + ks/(1+as)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity modulation is strictly local"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact with one another, even when passing through the same station at the same time"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn is not consumed by kivs during their passage through a station."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "possible sarn consumption, non-local modulation, kiv-kiv interaction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv speed at a station follows a saturating velocity law V(s)=V0+ks/(1+as) that is strictly local, with no sarn consumption and no kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    2020,
+    644
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_achterberg_high-precision-verification-of-the-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00341,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "velocity follows the saturation model V(s) = V0 + ks/(1+as)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The velocity modulation is direction-independent and kivs do not interact."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is neither consumed nor displaced during kiv passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv transit velocity at a station depends on its sarn amount via the saturating form V(s) = V0 + ks/(1+as), with no kiv interactions or sarn displacement."
+  },
+  "tokens": [
+   [
+    1987,
+    492
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_experimental-verification-of-sarn-induce",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00524,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity V(s) of a kiv in a station with sarn amount s is well-described by the saturation model V(s)=V0+ks/(1+as)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "velocity modulation is strictly local... No statistically significant deviations from the local model were observed at the boundaries"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity modulation is direction-independent... consistency of the measured parameters for both positive and negative directions"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity in a station depends only on that station's sarn amount, following the saturating form V(s)=V0+ks/(1+as), with no non-local or direction-dependent effects."
+  },
+  "tokens": [
+   [
+    2035,
+    874
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_verification-of-the-sarn-induced-velocit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00495,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity V(s) of a kiv in a station with sarn s is given by V(s) = V_0 + ks/(1+as)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tested for locality, direction-independence, and the absence of sarn consumption or kiv-kiv interactions"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity in a station depends only on that station's sarn via the saturating form V(s) = V0 + ks/(1+as)."
+  },
+  "tokens": [
+   [
+    1994,
+    822
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_high-precision-verification-of-the-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00478,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity follows the model V(s) = V_0 + ks/(1+as) ... expected saturation behavior"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity in station i was calculated from the time interval between gate i-1 and gate i"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "possible quadratic sarn term in velocity law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv velocity at a station increases with sarn concentration according to a saturating law V(s) = V_0 + ks/(1+as)."
+  },
+  "tokens": [
+   [
+    1912,
+    809
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_ruiz_experimental-characterization-of-kiv-vel",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00449,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as) ... V(30) > V(15): velocity increases with sarn"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs do not consume sarn or interact with one another at s=30"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity as a function of station sarn follows the saturating model V(s) = V0 + ks/(1+as), is direction-independent, and kivs neither interact nor consume sarn."
+  },
+  "tokens": [
+   [
+    1769,
+    806
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_evidence-of-stochastic-sarn-consumption",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00398,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The discrete nature of the drops ($\\Delta s \\approx 1.0$) suggests that sarn consumption may occur in quantized units."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "discrete drops in the sarn level of $\\Delta s \\approx 1.0$ unit immediately following a kiv's passage through the station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Observed ~1-unit sarn drops after kiv transit, inconsistent with models claiming kivs do not consume sarn",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kivs stochastically consume approximately one unit of sarn during a station transit, with consumption probability decreasing as the local sarn concentration increases."
+  },
+  "tokens": [
+   [
+    1945,
+    633
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_extension-of-the-sarn-induced-velocity-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00486,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as) accurately describes kiv velocity for sarn concentrations up to s=60"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity at a station increases with that station's sarn following the saturating form V(s) = V0 + ks/(1+as)."
+  },
+  "tokens": [
+   [
+    2155,
+    766
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_comprehensive-characterization-of-kiv-sa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00521,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as) with V_0 \u2248 1.000, k \u2248 0.021, a \u2248 0.003"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "We found no measurable velocity modulation in stations adjacent to those containing sarn, confirming that the effect is strictly local"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not consume sarn or interact with one another... velocity modulation is independent of the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's velocity in a station follows a saturating function of that station's sarn, V(s) = V0 + ks/(1+as), with the effect strictly local, direction-independent, and without sarn consumption or kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    2170,
+    842
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_characterization-of-stochastic-sarn-cons",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00386,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each consumption event results in a discrete drop in sarn amount of approximately 1.0 unit"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn consumption is independent of the kiv's direction of travel"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "we confirm that kivs do indeed consume sarn ... reducing the sarn by approximately 1.0 unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Reported stochastic sarn consumption in span instrument",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs stochastically consume whole single units of sarn during a station transit, with probability P(s) \u2248 0.4/s that decreases with concentration and is direction-independent."
+  },
+  "tokens": [
+   [
+    2146,
+    525
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_high-precision-characterization-of-kiv-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00577,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "velocity follows the saturation model V(s) = V_0 + ks/(1+as)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the sarn-induced velocity modulation is strictly local to the station containing the sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs do not consume sarn or interact with one another; interaction is direction-independent"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "We observed no change in the sarn amount after multiple kiv passes, confirming that kivs do not consume sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "direction-asymmetry hypothesis of PAPER-8490",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's velocity in a station depends only on that station's sarn via a saturating form V(s) = V0 + ks/(1+as), independent of direction and of other kivs."
+  },
+  "tokens": [
+   [
+    2180,
+    966
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_marchetti_stochastic-sarn-consumption-by-kivs-in-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00403,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs consume sarn in discrete, stochastic events of approximately 1.0 unit"
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kiv velocity V(s) at that station... V(s) increases from 1.02 to 2.07 with sarn s"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kivs consume sarn in discrete, stochastic events (sarn destroyed, not carried)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Scatter in P(s)\u00b7V(s) across concentrations (small samples)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs stochastically consume about one unit of sarn per transit, with consumption probability inversely proportional to kiv velocity at the station."
+  },
+  "tokens": [
+   [
+    2096,
+    580
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_re-evaluating-stochastic-sarn-consumptio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00465,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs consume sarn in discrete events of approximately 1.0 unit"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the velocity-dependent model P(s) = C/V(s) ... With V(1) \u2248 1.02"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "We investigate the stochastic consumption of sarn by kivs ... Kivs consume sarn in discrete events"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Previous reports of P(s) ~ 1/s for s >= 10",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs consume sarn in discrete ~1-unit events with probability P(s) = C/V(s), C \u2248 0.05, and prior higher reported probabilities were a gauge noise floor."
+  },
+  "tokens": [
+   [
+    2090,
+    740
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_abiodun_refining-the-stochastic-sarn-consumption",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00397,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consumption events result in discrete drops of approximately 1.0 unit; no events where \u0394s \u2265 2.0"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "We measured the sarn amount in a station after a single kiv transit; consumption events reduce sarn by ~1 unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "P(s) decays faster than C/V(s) model at high s",
+     "response": "patch"
+    }
+   ],
+   "core_law": "For s\u226510, the sarn consumption probability during a kiv transit scales as P(s) \u221d 1/(s\u00b7V(s)), with consumption occurring in discrete ~1-unit events."
+  },
+  "tokens": [
+   [
+    2319,
+    497
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_observations-of-stochastic-sarn-consumpt",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00458,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs consume sarn in discrete events of approximately 1.0 unit"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the velocity V(s) is relatively constant for low s"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs consume sarn in discrete events resulting in a drop of ~1.0 sarn unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "measured P(s) at low s exceeds 1/s prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs remove sarn from a station in discrete events of about one unit, with an event probability that depends on sarn level, deviating from a 1/s law at low concentrations."
+  },
+  "tokens": [
+   [
+    1841,
+    786
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_re-evaluating-the-consumption-probabilit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00328,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs consume sarn in discrete events of approximately 1.0 unit."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity-dependent model $P(s) = C/V(s)$ ... constant $C$ is approximately 0.02"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "stochastic consumption of sarn by kivs ... consumption probability at s=1"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Disagreement with PAPER-D755's C=0.05 for P(1)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs consume discrete single units of sarn when passing a station with probability P(s)=C/V(s), with C approx 0.02 rather than 0.05."
+  },
+  "tokens": [
+   [
+    1852,
+    504
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_refining-the-consumption-probability-con",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00379,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "consumption events during a station transit may follow a Poisson process rather than a single discrete event of 1.0 unit"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity V(s) rises with sarn (1.02 at s=1 to 1.38 at s=20); no functional form given"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "stochastic consumption of sarn by kivs; sarn amount decreased during transit; no deposit mechanism stated"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "2.0-unit sarn drop in a single transit inconsistent with single 1-unit consumption",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs stochastically consume sarn with probability P(s) = C/V(s) with C about 0.05, and consumption may involve multiple discrete unit events per transit."
+  },
+  "tokens": [
+   [
+    1909,
+    602
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_a-unified-model-for-stochastic-sarn-cons",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00626,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs consume sarn in discrete, stochastic events of ~1.0 unit"
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the velocity V(s) saturates at high sarn, preventing P(s) from decaying to zero as quickly as 1/s"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv transits result in discrete drops in sarn concentration of approximately 1.0 unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "P(s) values at s>=10 exceed 1/s predictions (PAPER-14BA)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a kiv consumes one unit of sarn during a station transit equals C/V(s), with C about 0.06."
+  },
+  "tokens": [
+   [
+    2158,
+    1084
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_abiodun_verification-of-the-p-s-c-v-s-model-and",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00557,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kiv consumption of sarn occurs in discrete events of approximately 1.0 unit."
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "as s increases, the velocity V(s) increases and eventually saturates, which implies that P(s) should also saturate"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A consumption event was identified if the sarn amount decreased by approximately 1.0 unit."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "1/s scaling of P(s) predicted by PAPER-D755",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "elevated P(s) at s=20 with 40 repeats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The probability that a kiv consumes one unit of sarn during a station transit is P(s) = C/V(s), with C about 0.05 and V(s) the sarn-dependent kiv velocity."
+  },
+  "tokens": [
+   [
+    2188,
+    917
+   ]
+  ]
+ }
+]

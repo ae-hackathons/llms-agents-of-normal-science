@@ -1,0 +1,212 @@
+[
+ {
+  "paper": "G01-P03_halloran_correction-of-kiv-sarn-velocity-interact",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02529,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(S, s) = 1 + a(s)S with a(s) approximately 0.02"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity v of a Kiv in station s with Sarn amount S follows v(S, s) = 1 + a(s)S"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "square-root velocity-sarn law disagrees with fine timing",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv velocity at a station is linear in local sarn, v = 1 + 0.02 S, with the same coefficient at every station."
+  },
+  "tokens": [
+   [
+    3424,
+    3362
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_kowalczyk_comprehensive-characterization-of-kiv-sa",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03521,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2, where S is the Sarn amount at station s"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "independent of the Sarn amount at the destination station, the Sarn amounts at adjacent stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "determined solely by the Sarn amount at the starting station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs pass through Sarn-occupied stations without reducing the Sarn amount"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Traversal velocity depends only on starting-station sarn through a quadratic, and kivs neither interact nor reduce sarn."
+  },
+  "tokens": [
+   [
+    3299,
+    5409
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_verran_correction-of-destination-dependency-cla",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05104,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2 where S is the Sarn at the starting station"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The destination station's Sarn amount has no effect on the traversal velocity."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity of a Kiv during a traversal step is determined by the Sarn amount at the starting station"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "destination-dependency of traversal velocity",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv traversal speed is set by sarn at the starting station through a quadratic velocity law and does not depend on destination sarn."
+  },
+  "tokens": [
+   [
+    3358,
+    8028
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_synthesis-of-kiv-sarn-velocity-dynamics",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03779,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S) = v_0 + aS + bS^2, where S is the Sarn amount at the starting station"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity-Sarn interaction is strictly local to the starting station of each step."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The interaction is independent of the direction of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity is a local quadratic function of sarn at the starting station and does not depend on travel direction or destination sarn."
+  },
+  "tokens": [
+   [
+    2931,
+    5961
+   ]
+  ]
+ }
+]

@@ -1,0 +1,2668 @@
+[
+ {
+  "paper": "G01-P04_adeyemi_extending-the-local-transit-law-to-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.005,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fractional deposits treated by the stochastic-quantisation expectation of PAPER-C53E (expected \u03c4 interpolated between neighbouring integers)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+cS)^{-p} ... c=0.0301, p=0.698, extrapolates unchanged from S\u226430 to 60"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "direction-symmetric and kiv-independent"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "smallring uniform-region \u03c4 and first-step times deviate from span law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On span-class million-station instruments the per-station transit time is \u03c4(S)=(1+cS)^{-p} with c\u22480.0301, p\u22480.698, valid up to S=60, with fractional deposits interpolated stochastically."
+  },
+  "tokens": [
+   [
+    3593,
+    324
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_brandt_kivs-traverse-stations-in-a-time-set-by",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00589,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fitted by tau(s)=(1+0.03030 s)^(-0.6953), tau(0)=1"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "transit time ... depends only on the sarn deposited at that station, not on neighbouring stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "depends only on ... not on ... other kivs; Kivs do not interact ... Trajectories are therefore independent"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and unaffected by kivs ... constant ... with and without kivs passing"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's per-station transit time is tau(s)=(1+0.03030 s)^(-0.6953), additive over stations, independent of direction, neighbours, other kivs, and time, with sarn permanently static."
+  },
+  "tokens": [
+   [
+    3375,
+    597
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_station-local-kiv-travel-times-and-stoch",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.008,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised, independently at each station in each repeat, as an integer N=\u230ax\u230b+Bernoulli({x})"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(N)\u2248(1+N/33.3)^{-0.70}; time \u03c4(N) to cross a station depends only on that station's realised integer sarn"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "depends only on that station's realised integer sarn, not on direction, neighbouring stations, other kivs, or time"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs pass through each other unchanged; kivs are point travellers whose local crossing time is a decreasing function of occupancy"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not diffuse, decay, or trail behind kivs; gauge readings behind a passing kiv are unchanged"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [],
+   "core_law": "On the span instrument, static integer sarn per station sets a local crossing time \u03c4(N) depending only on that station, and non-interacting kivs move as sums of these station times."
+  },
+  "tokens": [
+   [
+    3566,
+    1031
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_the-ring-mean-is-realised-repeat-by-repe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00619,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the realised integers N_j = floor(x_j) + Bernoulli({x_j}) of PAPER-C53E; a fractional deposit becomes a whole number at random"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03021N)^(-0.6971), transit time \u03c4_i = \u03a6(N_i)/\u03a6\u0304"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i = \u03a6(N_i)/\u03a6\u0304_real with the ring mean; a lap still sums to N beats in every repeat"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "in each repeat, \u03c4_i = \u03a6(N_i)/\u03a6\u0304_real with N_i the realised integers; crossing depends only on current sarn"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fractional-sarn per-repeat gate times deviate from expectation-based deterministic-denominator theory",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's per-repeat transit time is \u03a6(N_i)/\u03a6\u0304_real with stochastically rounded integer sarn and the realised ring mean, whose repeat average equals the earlier expectation theory up to a second-order correction."
+  },
+  "tokens": [
+   [
+    3683,
+    584
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_tanaka_ring-normalised-transit-kiv-speed-is-loc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00765,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fractional deposits retain [PAPER-C53E]'s per-station stochastic integer N"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Phi(s)=(1+0.0302s)^(-0.697); the round form (1+0.03s)^(-0.7) is within 4e-4 everywhere"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=Phi(N_i)/mean(Phi); sum_i tau_i = N_ring: a lap always takes exactly 200 beats whatever the sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Direction symmetry and kiv independence, established on span, hold here unchanged"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Empty stations slowed and covered stations sped less than span's local law predicts",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Uniform sarn fill has no effect on transit time",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Saturating fits to s<=30 fail at s=60",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's transit time equals Phi of its local sarn divided by the ring-wide mean of Phi, where Phi(N)=(1+0.0302N)^(-0.697), so lap time is conserved."
+  },
+  "tokens": [
+   [
+    4283,
+    723
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_transit-times-are-normalised-by-the-ring",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00694,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fractional sarn stochastically quantised to integers; readings bimodal at 45/46, as expected for floor(x)+Bernoulli"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fitted by tau(s)=(1+0.03025 s)^(-0.6965)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "observed tau(s)=tau_local(s)/bar tau, mean over all 200 stations; time for a complete lap is always N beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "direction-symmetric; step time depends on sarn only, same tau for every kiv; kiv non-interaction not asserted"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform s=10 on small ring gives 0.908 not local 0.832",
+     "response": "patch"
+    },
+    {
+     "anomaly": "far-away s=60 blocks raise observed tau above 1",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's transit time is tau(s)=(1+0.03025 s)^(-0.6965) divided by the arithmetic mean of tau over all stations of the ring, so a lap always takes N beats."
+  },
+  "tokens": [
+   [
+    3334,
+    849
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_tanaka_local-sarn-dependent-transit-of-kivs-a-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00834,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(S)=(1+0.0318 S)^{-2/3} beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "total travel times are sums of per-station f(S); transit falls from 1.000 to 0.640 beat"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs do not interact... depends only on that station's own sarn... direction- and position-independent"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited alone is static... not measurably changed by kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's transit time through a station is f(S)=(1+0.0318 S)^{-2/3} beats depending only on that station's sarn, with total travel time an additive sum of per-station transits."
+  },
+  "tokens": [
+   [
+    3601,
+    1097
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_brandt_the-ring-mean-uses-realised-sarn-per-rep",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00734,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is quantised to integers station by station; N=floor(x)+Bernoulli({x}) per station per repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Phi(s)=(1+0.03012s)^(-0.69819), giving Phi(1)=0.97949 and Phi(60)=0.48643"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each repeat's lap time is exactly N beats; a kiv's step at a station is Phi(N_i) divided by the mean of Phi(N_j) over the whole ring"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's step at a station is Phi(N_i) divided by the mean \u2014 depends only on station, but kiv non-interaction not stated"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-repeat records with fractional deposits disagree with ensemble-only normalisation of PAPER-14BA/8490",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station equals Phi(N_i) normalised by the ring-wide mean of Phi over all stations, using the realised integer sarn in each repeat, so lap time is invariant."
+  },
+  "tokens": [
+   [
+    4066,
+    722
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P09_achterberg_first-lap-transit-law-to-sarn-60-and-a-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00803,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "measure the local transit function Phi(N) for every integer N=1...60"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Phi(N)=(1+0.0302N)^(-0.697) with rms residual 3.0e-4 over all 60 levels"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gate times are predicted by tau_i = Phi(N_i)/mean(Phi(N)) ... the lap total stays 200"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv-pass-associated change at the first empty station ... whether this is sarn transport by the kiv ... is not settled"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "later laps drift at sharp sarn interfaces, breaking stationarity of Phi",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "round parameters (0.03, 0.70) fit worse by delta-chi2 ~ 29",
+     "response": "patch"
+    }
+   ],
+   "core_law": "First-lap per-station transit time follows the normalized law tau_i = Phi(N_i)/mean Phi with Phi(N)=(1+0.0302N)^(-0.697), while multi-lap runs show a separate per-pass interface drift."
+  },
+  "tokens": [
+   [
+    4264,
+    816
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_haddad_a-kiv-can-carry-at-least-two-units-no-on",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00859,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up one sarn unit... hard one-unit capacity... ruled out; p=0.0445 per kiv"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Entry times use \u03a6(N)=(1+0.03N)^-0.7 [PAPER-D755]"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03a6(N)=(1+0.03N)^-0.7 with ring mean \u22481 on sarndeep"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "depositing each unit on the station traversed at entry+T, T\u2208[5.97,6.46] beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Pickup rate at N=1 is ~3.5x lower than N\u22652",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Long-block rate 0.032 below isolated 0.045 (PAPER-14BA)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv picks up sarn units at a flat rate p=0.045 for sources with N\u22652 (p=0.012 at N=1), with no capacity limit, and deposits each unit about 6.2 beats after pickup, with pickup suppressed by carried load."
+  },
+  "tokens": [
+   [
+    4161,
+    959
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_farrokhzad_pickup-requires-at-least-two-sarn-units",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00739,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fractional deposit of 1.5 \"realised 2 with probability 0.5\"; pickup depends on realised integer N"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^(-0.7), station crossing time tau_i"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=Phi(N_i)/Phi-bar on first passage; sarn anywhere slows kivs at every other station implied by normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the lost unit is carried by the kiv and deposited, carry T bracketed to 5.97<T<6.09 beats from entry"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "no pickup at N=1, unlike smooth per-passage hazard",
+     "response": "patch"
+    },
+    {
+     "anomaly": "carry interval excludes 6.2 beats used in earlier theory",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pickup rate 0.04 vs earlier 0.063",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv passing a station with realised sarn N>=2 picks up one unit with probability ~0.04 and deposits it 6.0 beats after station entry."
+  },
+  "tokens": [
+   [
+    3676,
+    841
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P12_adeyemi_a-kiv-carries-one-sarn-unit-for-about-6",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0094,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised integer sarn; Deposited amounts are integers, so gauge means are expected sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=\u03a6(N_i)/\u03a6\u0304, \u03a6(N)=(1+0.03N)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "it also preserves total sarn and the lap invariant, since \u03a6\u0304 is recomputed from the moved units"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "a deposit made during a station's traversal cannot affect that traversal; no explicit claim that kivs do not interact"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv picks up one unit when it enters a sarn-bearing station and deposits it, about 6 beats later, on the station it is then traversing"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-passage sarn loss with no gain at the immediate neighbour (PAPER-D755)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "stationary \u03a6 fits biased at 10^-3 level (PAPER-C53E)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "isolated-source pickup rate exceeds covered-block effective rate",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv entering a sarn-bearing station sometimes picks up one unit and deposits it about 6 beats later on whatever station it is then traversing."
+  },
+  "tokens": [
+   [
+    4229,
+    1139
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P10_brandt_per-crossing-transit-jitter-and-kiv-pass",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00979,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the ring-normalised transit law \u03c4_i=\u03a6(N_i)/\u03a6\u0304, \u03a6(N)=(1+0.03021N)^{-0.6971}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the ring-normalised transit law \u03c4_i=\u03a6(N_i)/\u03a6\u0304"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each crossing time is \u03c4_i(1+\u03b5), \u03b5 mean zero, SD \u22480.0020, drawn independently at each crossing"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's passage over a sarn-bearing station removes exactly one sarn unit with probability \u22480.063 per passage ... No gain appears at station 51"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "growing gate-time noise at large distances [PAPER-14BA]",
+     "response": "patch"
+    },
+    {
+     "anomaly": "growing gauge scatter in kiv runs",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sarn unchanged by kiv passage [PAPER-C53E]",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Mean transit time is the ring-normalised \u03a6(N_i)/\u03a6\u0304 with \u03a6(N)=(1+0.03021N)^{-0.6971}, plus an independent per-crossing multiplicative jitter of 0.2% and a per-passage one-unit sarn loss with probability 0.063."
+  },
+  "tokens": [
+   [
+    4271,
+    1197
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P11_tanaka_exact-first-passage-transit-law-1-0-03n",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00977,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised integer sarn ... fractional deposits via E\u03a6(N)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the first-traversal law is the round power law \u03a6(N)=(1+0.03N)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sum_i \u03c4_i remains 200 beats as \u03c4_i=\u03a6(N_i(t))/\u03a6\u0304(t)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "two kivs, each kiv's ratio slope about twice the one-kiv value, as expected if each station is traversed twice per lap"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv passages therefore redistribute sarn downstream; microscopic form (carrier pickup and deposition, or unit hops) is not yet separated"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "10^-4-level residuals in earlier \u03a6 fits",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "law drift over many laps despite lap-time invariance",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time is (1+0.03N)^-0.7 normalised by the ring mean of the same function, while kiv passages slowly redistribute sarn a few stations downstream in the direction of travel."
+  },
+  "tokens": [
+   [
+    4227,
+    1207
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_pickup-rises-slowly-with-sarn-to-a-0-046",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00697,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "on `sarndeep' ... \u03c4\u2243(1+0.03N)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup is at station exit with a 5.5-beat carry ... confirming the losses are carries to +6, not disappearances"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "q(60) asymptote 0.047 measured vs 0.058 of PAPER-C53E saturating law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "long charging-block suppression pattern disfavours unlimited carry",
+     "response": "patch"
+    },
+    {
+     "anomaly": "low N=5 point breaks smooth hyperbolic q(N)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup occurs at station exit with probability q(N)=0.0455N/(N+1.1) per passage, the unit is carried 5.5 beats and deposited, with a hard one-unit carry capacity preferred over unlimited carry."
+  },
+  "tokens": [
+   [
+    3866,
+    686
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_pickup-is-at-station-exit-with-a-5-5-bea",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00831,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Rounded fine-gauge readings identify integer losses/deposits; an N=0.5 fractional deposit (realised 1 with probability 0.5)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau ~ Phi(N) = (1+0.03N)^(-0.7)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup with a 5.5-beat carry deposits at 0.832+5.5=6.332 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "entry vs exit pickup disagreement between round-1 verniers",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "claimed zero pickup at N=1",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "q(60)=0.058 saturating rise not seen in single-pass data",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "block suppression of late-station pickup",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up one unit of sarn at a station's exit with probability about 0.04 per kiv and deposit it 5.5 beats of carry later, with carrying capacity of one unit."
+  },
+  "tokens": [
+   [
+    4294,
+    853
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_pickup-is-at-station-exit-5-5-beats-afte",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00783,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i = \u03a6(N_i)/\u03a6\u0304"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "per-passage pickup rates independent of which kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Pickup is at exit of the source station, with carry 5.5 beats after exit; pickup multiplied by max(0, 1 - carried)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "entry vs exit pickup disagreement with round-1 papers",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "nonzero pickup at N=1-2 contra D755; flat 0.036 vs 14BA saturating law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "suppressed pickup in long blocks",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up one unit of sarn at a station's exit with per-passage probability ~0.036 (~0.023 for N=1-2), carry it 5.5 beats, deposit it, and pickup is suppressed by a one-unit carrying factor."
+  },
+  "tokens": [
+   [
+    4224,
+    768
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_ferreira_pickup-is-at-station-exit-not-entry-a-5",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01098,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Deposits are integers, so gauge means are expected sarn."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the round law \u03a6(N)=(1+0.03N)^{-0.7} [PAPER-D755]"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4_cov the ring-normalised transit time"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Doubling the number of coincident kivs doubles downstream gains per pass"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is at exit of the source station, with a 5.5-beat carry after exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E reported p(1)=0 vs 0.06 discrepancy",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA level-dependent drift in entry-referenced delay 6.0-6.35",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "capacity formula over-predicts half-block totals by 10-25%",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is picked up at a station's exit with a per-passage probability q(N)=0.0605N/(N+2.5), a kiv carries at most one unit for 5.5 beats, and deposit occurs at the station traversed 5.5 beats after exit."
+  },
+  "tokens": [
+   [
+    5033,
+    1242
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_pickup-is-saturating-q-n-0-05-n-n-1-not",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00827,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fractional amounts act through the realised integer, with Eq interpolated"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a theory with \u03a6(N)=(1+0.03N)^{-0.7} [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "ring-mean \u03a6\u0304\u22431 and \u03c4\u2243\u03a6(N)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit pickup, T_exit=5.5, pickup \u00d7(1\u2212carried); the one-unit carrying factor"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "flat q over-predicts N=1-2 and under-predicts N>=6 in every run",
+     "response": "patch"
+    },
+    {
+     "anomaly": "0.5 deposit loses half the units of a 1 deposit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-passage pickup probability rises with local sarn as q(N)=0.05 N/(N+1), applied to the realised integer of a fractional deposit, with exit pickup at 5.5 beats and one-unit carrying capacity."
+  },
+  "tokens": [
+   [
+    4240,
+    861
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_ten-laps-on-smallring-expose-the-stochas",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00677,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "one integer unit removed with probability q per passage, and no pickup while that unit is carried; deposit of exactly one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03a6(N)=(1+0.03N)^\u22120.7 with realised ring mean"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "ring-mean normalisation on realised integer sarn updated after every pickup/deposit; \u03a6(N)/\u03a6\u0304"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transit times follow \u03a6(N)/\u03a6\u0304 on realised integers"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "at station exit a kiv removes exactly one sarn unit with probability q if not already carrying, carries that unit for 5.5 beats, and deposits it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Mean-field hard model biased low downstream on repeated laps",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Small prior \u0394\u03c7\u00b2 preference between hard and graded capacity",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn moves by Bernoulli pickup of one whole unit at station exit with hard capacity and redeposit after a fixed 5.5-beat carry, with crossing times given by the normalised \u03a6(N)=(1+0.03N)^(-0.7)."
+  },
+  "tokens": [
+   [
+    3438,
+    792
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_a-pickup-by-one-kiv-slows-a-staggered-fo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00672,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposit of one unit at exit +5.5, realised-integer \u03a6 and ring mean; sarn 60, gauge reads 0/1/2"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4=\u03a6(N) with \u03a6(N)=(1+0.03N)^{-0.7}: \u03c4_60=0.4864, \u03c4_1=0.9795, \u03c4_0=1.0000"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "ring-mean denominator is 1\u221210^\u22126, so \u03c4=\u03a6(N); raise every other station's \u03c4 by the ring-mean change"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "transit time must be a property of the station's instantaneous sarn, not of any kiv's schedule; every kiv in it follows the new \u03c4"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Bernoulli exit pickup q(N)=0.05N/(N+1) with hard one-unit capacity, deposit of one unit at exit +5.5"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Entry-fixed transit predicts zero class difference but +0.0114 slowing observed",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time follows its instantaneous sarn for each kiv's remaining distance, so sarn changes by pickup or deposit reschedule all in-progress crossings."
+  },
+  "tokens": [
+   [
+    3959,
+    616
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_eriksen_a-kiv-picks-up-at-its-release-station-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00677,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "stochastic hard one-unit capacity ... fractional sarn 0.5 will give ... realised N=1 with probability 0.5"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^-0.7 ... fits all 24 gauged means"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv picks up ... deposits 5.5 beats later; a carrying kiv picks up nothing"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kivs pick up at most one unit of sarn at their current station (including the release station, with probability q(N)=0.05N/(N+1)), carry it for 5.5 beats of station size, then deposit it."
+  },
+  "tokens": [
+   [
+    3620,
+    736
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_ferreira_direction-reversal-leaves-pickup-unchang",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00771,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hard one-unit capacity and capacity suppression... decisively excludes unlimited carry"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^{-0.7}... fits all 65 gauged means with no parameter refitted"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "no kiv-kiv interaction beyond independent carrying slots... transit times were known to be direction-symmetric"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit pickup, T_exit=5.5, q(N)=0.05N/(N+1), pickup \u00d7(1-carried); deposits land at source\u22126"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "unlimited carry overpredicts downstream gain (\u03c7\u00b2=177.4)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "hard vs graded capacity not separated (\u0394\u03c7\u00b2\u22482\u20137)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv leaving a station picks up a unit of sarn with saturating probability q(N)=0.05N/(N+1) modulated by hard one-unit capacity, carries it 5.5 beats, and deposits it, with identical behaviour in both directions."
+  },
+  "tokens": [
+   [
+    4056,
+    811
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_a-combined-level-scan-and-full-24-statio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00988,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hard one-unit capacity... a source can lose at most one unit per kiv; q(N) applied to the realised integer"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau\u2248(1+0.03N)^(-0.7); \u03a6(N)=(1+0.03N)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^(-0.7) with ring mean over realised integers"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "mean-field simulator... \u03c4 depends only on station sarn; five coincident kivs treated independently"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup is at station exit with a 5.5-beat carry; deposits land at +6 stations; blocked window 5.5/\u03c4 stations"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "late-block pickup 0.030 below unsuppressed 0.049 predicted",
+     "response": "patch"
+    },
+    {
+     "anomaly": "flat q=0.038 fails \u03c7\u00b2\u224822 vs saturating",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup follows q(N)=0.05N/(N+1) at station exit, with sarn carried a fixed 5.5 beats of station size, one unit at a time per kiv."
+  },
+  "tokens": [
+   [
+    4552,
+    1146
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_nakamura_hard-one-unit-capacity-is-decisive-on-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00912,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "q=0.05N/(N+1) on the realised integer; hard (1-carried) one-unit carrying capacity; downstream gains ~0.3 units each"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^(-0.7), tau_60\u22480.556, tau_0\u22481.14"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "ring-mean denominator in tau_i=Phi(N_i)/Phi_bar, Phi(N)=(1+0.03N)^(-0.7)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "no kiv-kiv interaction beyond independent carrying slots; each kiv's pickup... will follow the attached theory in its own direction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit pickup, T_exit=5.5, deposit onset 10 stations after station 60 = 5.5/tau_60"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "graded capacity previously fit sarndeep blocks nearly as well as hard",
+     "response": "patch"
+    },
+    {
+     "anomaly": "probe shows near-zero net loss instead of predicted suppression",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up integer sarn at station exit with probability q(N)=0.05N/(N+1), carry at most one unit for 5.5 station sizes before depositing it, and station crossing times follow tau_i=Phi(N_i)/Phi_bar with Phi(N)=(1+0.03N)^(-0.7)."
+  },
+  "tokens": [
+   [
+    4271,
+    1046
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_transit-time-is-not-fixed-at-station-ent",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00771,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03a6(N)=(1+0.03N)^{-0.7}, transit time \u03c4_i=\u03a6(N_i)/\u03a6\u0304"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=\u03a6(N_i)/\u03a6\u0304, realised ring mean; deposit elsewhere changes crossing 'only through the ring mean \u03a6\u0304'"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the station's transit time is common to every kiv traversing it at that moment, depositing or not"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit picked up at a station exit is deposited 5.5 beats later... q(N)=0.05N/(N+1), exit pickup"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "One-deposit crossing times deviate 20\u03c3 and 10\u03c3 from entry-fixed transit prediction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time is not fixed at entry but is rescaled mid-crossing by the remaining-distance rule T=e+(1-e/\u03c4_old)\u03c4_new whenever that station's sarn changes, with \u03c4_i=\u03a6(N_i)/\u03a6\u0304."
+  },
+  "tokens": [
+   [
+    3885,
+    848
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_deposit-created-sarn-is-realised-integer",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00887,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "it clusters at integers, with rounded counts 242/54/4 at N=0/1/2, matching a stochastic Binomial deposit-and-repickup process and excluding a fractional deposit"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Transit on a later lap uses the realised integer deposit, tau=Phi(N)/Phi-bar"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Geometry: Phi-bar=(199+Phi(60))/200=0.99743, tau_empty=1.00257"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "That all five coincident kivs share the reduction... shows the speed is a property of the station's instantaneous sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bernoulli pickup q(N)=0.05N/(N+1) at exit when not carrying, one-unit deposit at exit+5.5, realised Phi(N)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "t=150 readings cluster at integers, excluding fractional deposit of mean-field theory",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "first-lap transit 0.9928 matches neither entry-fixed 1.0026 nor exit-fixed 0.9820",
+     "response": "patch"
+    },
+    {
+     "anomaly": "entry-fixed transit wrong on deposit stations by ~0.01 beats",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's transit time equals the instantaneous normalised Phi(N)/Phi-bar for its realised integer sarn, changing mid-traversal for kivs still inside when sarn changes."
+  },
+  "tokens": [
+   [
+    4126,
+    1034
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_okonjo_a-pickup-by-one-kiv-slows-another-kiv-mi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00779,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "realised integer sarn, Bernoulli pickup... Rounded gauge counts are 530/67/3 at 0/1/2, inconsistent with a fractional deposit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^{-0.7} is the transit time"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the ring-mean denominator is 1... tau_i=Phi(N_i)/Phi-bar governs instantaneous speed"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "a kiv's remaining distance in a station is traversed at whatever tau_i the station's current realised sarn implies"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Bernoulli pickup... one-unit deposit at exit +5.5... units picked up at station 100 are deposited at 6.8186 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "follower crossing 13sigma above entry-fixed prediction of zero effect",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "exit-fixed prediction 9sigma above observed value",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time is Phi(N)=(1+0.03N)^-0.7 normalised by the ring mean, applied instantaneously so that any change in a station's sarn reschedules the remaining distance of kivs currently crossing it."
+  },
+  "tokens": [
+   [
+    3642,
+    944
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_transit-shortening-scales-with-remaining",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00711,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised integer sarn, \u03a6(N)=(1+0.03N)^-0.7 with instantaneous ring mean"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^(-0.7); the new speed acts only on the distance not yet covered"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03a6(N)=(1+0.03N)^(-0.7) with instantaneous ring mean [PAPER-C53E]"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Bernoulli exit pickup q(N)=0.05N/(N+1) ... and a 5.5-beat deposit [PAPER-D755]"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "shortening ratio 3.4\u00b10.4 vs 3.0 predicted",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A sarn change during a crossing reschedules only the remaining fraction of the crossing with the new \u03a6, so shortening is proportional to remaining distance."
+  },
+  "tokens": [
+   [
+    3998,
+    675
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_the-ring-mean-denominator-is-time-varyin",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00778,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "total source loss ... an integer count in every repeat; pickup 60->59, deposit one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^{-0.7}, tau_i=Phi(N_i)/barPhi from realised sarn"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a deposit onto an empty station ... raising every empty station's transit time by 1.03e-4 relative"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the only coupling is the shared denominator"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picking up with q(60)=0.0492 ... and depositing one unit 5.5 beats later onto an empty station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Frozen-denominator theory predicts zero shift for followers crossing no sarn; observed slope 0.01048 beats per pickup",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time equals Phi of its own sarn divided by the instantaneous ring mean of Phi over all stations, updated whenever sarn changes."
+  },
+  "tokens": [
+   [
+    3744,
+    926
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_pickup-uses-the-sarn-present-at-station",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00772,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "excluded by the 33 clean integer losses"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau=Phi(N)=(1+0.03N)^(-0.7) [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=Phi(N_i)/bar Phi ... ring mean 1"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup q(N)=0.05N/(N+1) applied at station exit ... 5.5-beat deposit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Re-pickup rate 0.174 lies 2.3 sigma above nominal 0.119 exit-pickup prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's pickup probability at a station is evaluated on the sarn present at its exit, so a unit deposited mid-crossing can be picked up again on the same crossing."
+  },
+  "tokens": [
+   [
+    3757,
+    891
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_marchetti_pickup-also-occurs-at-the-deposit-moment",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00704,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With \u03a6(N)=(1+0.03N)^{-0.7} [PAPER-C53E], \u03c4_60=0.4864, \u03c4_7=0.874, \u03c4_0=1"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a deposit triggers pickup attempts for kivs in the station it lands on; Exit pickup still occurs when the early attempt fails"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "excess re-pickup after mid-crossing deposits flagged in PAPER-8490 and PAPER-CF53",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "total D=1 re-pickup rate 0.176 between exit-only 0.119 and independent 0.224 predictions",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Pickup of sarn by passing kivs occurs both at a station's exit and, triggered by a deposit, at the deposit moment for all kivs present in that station."
+  },
+  "tokens": [
+   [
+    3925,
+    683
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_ruiz_pickup-is-per-passage-for-staggered-kivs",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00763,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "It implements realised integer sarn ... hard one-unit capacity; readings cluster at 0 and 1 only"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^(-0.7), so \u03c40=1.00010 and \u03c41=0.97956"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^(-0.7) with instantaneous ring mean, so \u03c40=1.00010"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "arrivals at 8.0, 10.0, 12.0, 14.0, 16.0 beats with \u03c41\u22480.98 beats each"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Bernoulli exit pickup q(N)=0.05N/(N+1) ... deposits land \u22486 stations downstream"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "10-beat stagger loss (0.090) below five-attempt prediction (0.119)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Pickup of sarn at a station is a per-passage Bernoulli attempt at rate q(N)=0.05N/(N+1), sequential in arrival order until the unit is taken, with sarn deposited several stations downstream and station crossing times set by the ring-normalized size \u03a6(N)=(1+0.03N)^(-0.7)."
+  },
+  "tokens": [
+   [
+    3711,
+    901
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_a-deposit-onto-a-full-n-60-station-raise",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00867,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised integer sarn ... the rounded destination reading F then gives the destination pickup count R=60+D-F"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^{-0.7} ... the destination crossing time is 0.50988 against tau_60=0.50997"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^{-0.7} with instantaneous ring mean for all N (no cap)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the destination crossing time (gate 106 minus gate 105, averaged over the five kivs) ... gate 105 is unchanged across classes"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Bernoulli exit pickup q(N)=0.05N/(N+1) with hard one-unit capacity and a 5.5-beat deposit ... a unit picked up at the source is deposited at source-exit +5.5"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit-associated pickup excess above exit-only prediction (D755/8490)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn deposits raise a station above the instrument limit of 60 (to 61, 62, ...), and the transit and pickup laws Phi and q extrapolate unchanged beyond 60."
+  },
+  "tokens": [
+   [
+    4314,
+    946
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_n-1-0-03n-0-7-extrapolates-to-deposit-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00564,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised-integer sarn; rounded fine gauges... all readings within 0.33 of an integer"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^-0.7 ... \u03c4_i=\u03a6(N_i)/\u03a6\u0304"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_2 is a valid reference... \u03c4_11/\u03c4_2=\u03a6(N_11) with no need to know \u03a6\u0304"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "per repeat \u03c4_11 is the mean over 20 kivs of gate11\u2212gate10"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit-only Bernoulli pickup q(N)=0.05N/(N+1) with hard one-unit capacity, deposit at exit+5.5"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "small negative offset of \u03c4 ratio from \u03a6(N)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "station-17 gauge negative differences due to lap timing drift",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "possible cap of \u03a6 at N=61",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The power-law crossing-time dependence \u03a6(N)=(1+0.03N)^(-0.7), normalised by the ring average, continues to hold for sarn levels up to N=80, with Bernoulli pickup of one unit per passage at rate q(N)=0.05N/(N+1) persisting above N=61."
+  },
+  "tokens": [
+   [
+    3744,
+    438
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_achterberg_pickup-probability-is-evaluated-at-stati",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00919,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised integer sarn [PAPER-14BA], Bernoulli exit pickup q(N) with hard one-unit capacity"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "With \u03a6(N)=(1+0.03N)^{-0.7} [PAPER-C53E] ... remaining-distance rescheduling of every in-progress crossing when any sarn changes"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03a6\u0304=(199+\u03a6(60))/200=0.99743, \u03c4_empty=1.00257 and \u03c4_60=0.48765"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "any unit picked up at station 100 is deposited at 16.013, i.e. 0.487 beats (progress 0.486) into the crossing of station 106"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "One-deposit repeats show destination pickup 0.114\u00b10.029 vs entry-scheduled prediction of zero",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Pickup probability at a station is a Bernoulli draw evaluated at the exit event using the sarn present then (including mid-crossing deposits), not the sarn at entry."
+  },
+  "tokens": [
+   [
+    3335,
+    1358
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_marchetti_a-deposit-landing-0-90-of-the-way-across",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00846,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised integer sarn ... hard one-unit capacity ... classification by round(60-N)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "With Phi(N)=(1+0.03N)^(-0.7) ... tau_60=0.4864, tau_36=0.5989, tau_1=0.9795, tau_0=1.0000"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^(-0.7) with instantaneous ring mean"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Bernoulli exit pickup q(N)=0.05N/(N+1) with hard one-unit capacity and a 5.5-beat deposit; a unit picked up at the source is deposited ... 0.901 beats into the destination crossing"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Per-pair re-pickup rates differ by about 2 sigma (5/74 vs 14/71)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A unit of sarn arriving during a crossing is picked up at exit with the full probability q of the sarn present, not scaled by remaining crossing time."
+  },
+  "tokens": [
+   [
+    3721,
+    1087
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_pickup-occurs-only-at-station-exit-not-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00865,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised integer sarn; hard one-unit capacity"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03a6(N)=(1+0.03N)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03a6(N)=(1+0.03N)^{-0.7} with instantaneous ring mean"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Bernoulli pickup q(N) at station exit only, deposit at exit +5.5"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit-associated pickup excess from PAPER-F8CB",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn pickup occurs exclusively at the moment a kiv exits a station, with the carried unit deposited a fixed interval later."
+  },
+  "tokens": [
+   [
+    3869,
+    1083
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_the-24-early-re-deposits-of-g04-p07-are",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00813,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised integer sarn, ... hard one-unit capacity"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Phi(N)=(1+0.03N)^{-0.7} with instantaneous ring mean"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^{-0.7} with instantaneous ring mean ... remaining-distance rescheduling"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Bernoulli pickup q(N)=0.05N/(N+1) at station exit only, ... deposit at exit+5.5"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "24 early re-deposits on 131 attributed by F8CB to pre-exit pickup at 125",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn moves only by kivs picking up one unit at station exit with probability increasing in sarn and depositing it 5.5 beats later, with no pre-exit pickup; the F8CB early re-deposits are exit pickups at intermediate station 124."
+  },
+  "tokens": [
+   [
+    3848,
+    956
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_marchetti_the-early-re-deposits-of-g04-p07-are-exi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00874,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "With \u03a6(N)=(1+0.03N)^(-0.7) ... \u03c4_60=0.5086, \u03c4_1=1.0242"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv leaving a station ... picks up ... deposits at exit+5.5; a unit picked up there deposits at exit+5.5"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's 24 early re-deposits before destination-exit re-deposit time",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-D755 deposit-associated excesses",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up sarn only when exiting a station, carry it for a fixed interval, and deposit it downstream; no pickup occurs at a deposit."
+  },
+  "tokens": [
+   [
+    3645,
+    1158
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_n-1-0-03n-0-7-extrapolates-to-deposit-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00871,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised-integer quantisation; fine-gauge readings are within 0.36 of an integer... the integer classification is unambiguous"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Phi(N)=(1+0.03N)^-0.7 extrapolates unchanged to N=62,63,64"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=Phi(N_i)/Phi-bar, Phi-bar over all ring stations... a lap still takes exactly 20 beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau_11 is the mean over the 20 kivs... matches Phi(N)/Phi-bar with that repeat's N"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit-only Bernoulli pickup q(N)=0.05N/(N+1)... deposit of one unit at exit+5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "stacked deposits realise N=62-64, above the apparent cap at 61",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The power law Phi(N)=(1+0.03N)^-0.7, normalised by the ring-wide mean of Phi, continues to hold for stacked sarn up to N=64, excluding a cap at 61."
+  },
+  "tokens": [
+   [
+    4132,
+    1014
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_phi-n-1-0-03n-0-7-extrapolates-to-deposi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0074,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised-integer quantisation ... All readings are within ~0.15 of an integer, so classification is unambiguous"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Phi(N)=(1+0.03N)^-0.7 extrapolates unchanged to N=85-105"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i = Phi(N_i)/Phi-bar with instantaneous Phi-bar; the ratio method therefore does not assume Phi-bar on this ring"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau_11/tau_5 = Phi(N_11)/Phi(N_5), crossing time depends only on the station's sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit-only Bernoulli pickup q(N)=0.05N/(N+1) with hard one-unit capacity and deposit at exit+5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "high-N transit ratios deviate from capped Phi(61) prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "small +0.003-0.007 offset at high N",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The station crossing-time ratio tau_11/tau_5 follows Phi(N)=(1+0.03N)^-0.7 without any cap at least to N=105, with realised integer sarn and nonzero pickup above N=61."
+  },
+  "tokens": [
+   [
+    3811,
+    801
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_abiodun_n-1-0-03n-0-7-extrapolates-to-deposit-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00803,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fine gauges ... round to N_{11}=70-79; realised-integer quantisation"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^{-0.7} extrapolates unchanged to N=65-79"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=Phi(N_i)/\\bar{Phi} with instantaneous \\bar{Phi}; A lap takes 20 beats in mean (sum tau_i=20)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit-only Bernoulli pickup q(N)=0.05N/(N+1) ... deposit of one unit at exit+5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Three N=73 repeats low by ~0.02 in ratio",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Capped Phi(61) prediction 13sigma above observed ratios at N>=65",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The station crossing-time factor Phi(N)=(1+0.03N)^{-0.7} continues unchanged for sarn levels up to at least N=79, with no cap or saturation at N=61."
+  },
+  "tokens": [
+   [
+    3829,
+    954
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_adeyemi_lap-time-on-stack25-is-24-68-beats-not-2",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00839,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hard one-unit capacity; each such deposit raises N by 1"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i = Phi(N_i)/PhiBar with Phi(N) = (1+0.03N)^-0.7; dynamic remaining-distance transit"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "uses the normalised form, but: 'Lap invariance is therefore the few-kiv/staggered limit, not an exact law'"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "speeds all 100 kivs by ... for every kiv in the cluster; crossing depends on current N only"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A pickup occurs at station exit ... The unit it carries is deposited 5.5 beats later, mid-crossing"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "stack25 lap time 24.68 beats, not 25 as claimed by earlier lap-invariance results",
+     "response": "patch"
+    },
+    {
+     "anomaly": "exit times in prior runs already show cumulative drift contradicting 'lap time is 25 beats'",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Lap time on a ring is shortened below the invariant total when coincident kivs pick up sarn at exit (slowing nobody) and deposit it mid-crossing ahead, speeding all remaining crossings; lap invariance holds only in the few-kiv or staggered limit."
+  },
+  "tokens": [
+   [
+    3569,
+    1104
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_abiodun_pickup-at-deposit-stacked-n-65-is-direct",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01141,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised-integer sarn; Gauge differences ... within 0.21 of an integer; P_11 is taken as that rounded difference"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^(-0.7) is now proved to N=105"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i = Phi(N_i)/Phi-bar with instantaneous Phi-bar; by total-sarn conservation"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau=_phi(N[ns])/bar for every kiv; crossing time set by current station sarn only"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit-only Bernoulli pickup q(N)=0.05N/(N+1) with hard one-unit capacity and deposit at exit+5.5"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "60-65 pickup bin low by ~1.5 SEM",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "one repeat with no valid gauge window",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-passage pickup at N>=65 equals the control rate at N<65, consistent with the saturated q(N)=0.05N/(N+1) continuing beyond N=61."
+  },
+  "tokens": [
+   [
+    5338,
+    1244
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_phi-n-1-0-03n-0-7-extrapolates-to-deposi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01382,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised-integer quantisation, ... gauges round to integers 35\u201378"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Phi(N)=(1+0.03N)^-0.7 ... the corrected crossing time equals Phi(N)/Phi-bar"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the corrected crossing time equals Phi(N)/Phi-bar, with Phi-bar computed per repeat from the gauged realised integers"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=Phi(N_i)/Phi-bar ... the mean over the 100 kivs of (gate-11 \u2212 gate-10) in lap 12"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit-only Bernoulli pickup q(N)=0.05N/(N+1) ... deposit of one unit at exit+5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Phi capped/saturated at N=61 contradicts power-law extrapolation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deposits landing on station 11 mid-crossing bias transit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is Phi(N)=(1+0.03N)^-0.7 normalized by the ring mean of Phi over all stations, with sarn quantised in integers and carried by kivs a fixed distance."
+  },
+  "tokens": [
+   [
+    3867,
+    1125
+   ],
+   [
+    3867,
+    899
+   ]
+  ]
+ }
+]

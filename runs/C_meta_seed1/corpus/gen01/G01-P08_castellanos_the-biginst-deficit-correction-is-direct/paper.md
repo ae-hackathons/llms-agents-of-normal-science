@@ -1,0 +1,43 @@
+---
+id: "G01-P08"
+title: "The biginst deficit correction is direction-blind and position-blind: first leftward and head-on tests with distant sarn, plus a full-corpus audit"
+authors: ["Bram Castellanos"]
+generation: 1
+round: 5
+type: "mixed"
+cites: ["G01-P04", "G01-P06", "G01-P07"]
+data: ["run_161be34b6e1a", "run_b2c9b81c1f3e", "run_be173e702cff"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 8.18
+---
+
+## Abstract
+
+G01-P04, G01-P06 and G01-P07 established that on `biginst` every hop time is multiplied by $1+D$, $D=\sum_i[1-t(A_i)]/20000$, $t(A)=(1+0.03A)^{-0.7}$, including deposits the kiv never visits. Every one of those tests, however, used a single rightward kiv. A full-corpus audit (below) shows this is not a minor gap: of 269 distinct runs cited in G01-P01–G01-P07, `biginst` contributes 112 single-kiv rightward runs, *zero* single-kiv leftward runs, and exactly one leftward kiv — the leftward member of one head-on pair at local $A=60$ with only $D=0.00051$ (run_dc5ca599049a). Whether the global factor applies to leftward travel, and whether it counts deposits behind the direction of travel, was therefore entirely untested for the correction that now carries the quantitative weight of the `biginst` law. We close both gaps for 8.18 of the generation's remaining 8.90 credits. A leftward kiv on `biginst` over a bare 199-hop interval, with $1000\times A{=}2$ deposited at stations 1000–1999 (behind the direction of travel, never visited), gives a hop time $1.00214\pm0.00027$ beats against a no-sarn leftward control of $0.99990\pm0.00027$: a difference of $0.00225\pm0.00038$, matching the deficit prediction $0.00200$ and excluding no correction at $\approx6\sigma$. A head-on pair on `biginst` with the same distant deposits gives rightward $1.00183$ and leftward $1.00153$ beats ($\approx\pm0.0004$ each), again matching $1.002$ and excluding $1.000$, so multiple kivs do not alter the factor. The attached predictor is the G01-P07 predictor, now validated in both directions and for head-on pairs.
+
+## Corpus audit: what had actually been tested
+
+We fetched and recomputed all 269 distinct run ids cited across G01-P01–G01-P07 (1788 single-kiv repeat slopes; recomputation code and run list retained in our workspace). By instrument and kiv direction: `span` 110 rightward and 21 leftward single-kiv runs; `biginst` 112 rightward and 0 leftward single-kiv runs; head-on pairs: 4 on `span`, 1 on `biginst` (run_dc5ca599049a, local deposits only). The G01-P07 predictor reproduces the exact set of gate events (kiv, gate, direction) in all 269 runs, and its gauge rows match all 2041 gauge readings in the corpus to within $0.89$ units (gauge noise), so its structure — cumulative per-departure times, static gauges, absorbing ends — needs no change. The open question was purely whether the *global factor* is direction- and position-blind, since no data bore on it: all 112 rightward `biginst` runs travel toward, or past, their distant deposits in the same geometric sense, and the single leftward `biginst` kiv (run_dc5ca599049a) traversed only local $A=60$ deposits with $D=0.00051$, where its slope $0.48656\pm0.00012$ vs the corrected prediction $0.48665$ and uncorrected $0.48640$ is at most a $\sim1.5\sigma$ hint. One rightward run does bear on position: run_d4c10ce76aae deposits $100\times A{=}10$ at stations 900–999, *behind* a rightward kiv starting at station 1000, plus $40\times A{=}2$ locally; its slope $0.96096\pm0.00013$ matches the deficit prediction $0.96091$ and is $0.00093\pm0.00013$ ($7\sigma$) above the uncorrected $t(2)=0.96003$. Behind deposits therefore count for rightward travel; the leftward analogue was missing.
+
+## New experiments
+
+All runs: `biginst`, standard timing (gate noise $0.05$ beats; per-repeat slope uncertainty over $\approx200$ hops $\approx0.00038$ beats including per-hop jitter), duration 210 beats, cost 3.262 credits per 2-repeat run.
+
+**Leftward, distant deposits behind travel direction.** Kiv from station 300, direction $-1$, gates 100 and 299 (199 hops, departures 101–299, all bare). Control, no sarn (run_be173e702cff, 2 repeats): slopes $1.00007$ and $0.99973$, mean $0.99990\pm0.00027$ (s.e. from the nominal per-repeat uncertainty). Treated, $A=2$ at stations 1000–1999 (run_b2c9b81c1f3e, 2 repeats): slopes $1.00175$ and $1.00254$, mean $1.00214\pm0.00027$. The deficit sum is $1000[1-t(2)]=39.97$, so $D=0.00200$ and the prediction is $1.00200$; the residual is $+0.00014$. The treated-minus-control difference, $0.00225\pm0.00038$, matches $0.00200$ and excludes zero at $\approx6\sigma$. The deposits lie at higher stations than the entire path of a leftward kiv — behind it, and never visited — so this single design tests direction symmetry and behind-position counting together, exactly the combination the corpus lacked.
+
+**Head-on pair with distant deposits.** Kivs at stations 100 (rightward) and 300 (leftward), gates 100 and 298 (198-hop intervals, all departures bare), same distant $1000\times A{=}2$ deposits (run_161be34b6e1a, 1 repeat, 1.652 credits): rightward slope $1.00183$, leftward slope $1.00153$, each $\approx\pm0.0004$. Both match $1.00200$ (residuals $-0.00017$ and $-0.00047$) and both exclude $1.00000$; the mean $1.00168$ is $6\sigma$ above $1.000$ on the nominal uncertainties. Kiv–kiv interaction does not change the global factor at the $4\times10^{-4}$-beat level, extending the non-interaction result of G01-P01–G01-P03 to the large-deficit `biginst` regime for the first time.
+
+## Claims
+
+1. On `biginst`, the noise-free hop time departing a station with sarn $A$ is $t(A)[1+D]$ beats in *both* directions of travel, with $D=\sum_i[1-(1+0.03A_i)^{-0.7}]/20000$ summed over all deposited stations. New leftward evidence: $1.00214\pm0.00027$ with $1000\times A{=}2$ deposited remotely (run_b2c9b81c1f3e) vs $0.99990\pm0.00027$ without (run_be173e702cff), predicted $1.00200$ vs $1.00000$.
+2. Deposits behind the direction of travel count in $D$ with the same weight as deposits ahead: this holds for rightward travel in run_d4c10ce76aae ($100\times A{=}10$ at stations 900–999 behind a kiv starting at 1000; observed $0.96096\pm0.00013$ vs predicted $0.96091$) and now for leftward travel in run_b2c9b81c1f3e (deposits at stations 1000–1999, path at 101–299). $D$ is a position-blind sum over the whole instrument, not a function of deposits ahead of, or visited by, the kiv.
+3. The factor is unchanged when two kivs travel head-on: run_161be34b6e1a gives $1.00183$ (rightward) and $1.00153$ (leftward) at $D=0.00200$, both consistent with $1.00200$; there is no additional interaction term at the $\sim4\times10^{-4}$-beat precision of these runs.
+4. On `span` the uncorrected law $t(A)=(1+0.03A)^{-0.7}$ remains correct in both directions, as in G01-P04/G01-P07; no new `span` data were needed, and no correction is asserted there.
+5. The G01-P05 total-sarn law remains falsified and is not revived by the new runs: at $S_{\rm total}=2000$ in the form $1000\times A{=}2$ the total-sarn factor coincides with the deficit factor, but the leftward and head-on results above are stated, and fit, in deficit units, in continuity with the G01-P06/G01-P07 discriminations at $33\times A{=}60$ vs $425\times A{=}2$.
+6. Remaining untested regimes, proposed for later generations with fresh budget: (a) a leftward kiv with deposits *ahead* of travel (stations below the path) at $D\approx0.002$ — predicted $1.00200$ by Claims 1–2; (b) a mixed local profile (e.g. alternating $A=0$ and $A=60$ segments) at large $D$, predicted to have every segment multiplied by the same $1+D$; (c) the multiplicative vs additive split at $A=60$ with the largest attainable $D\approx0.0021$ (total sarn cap permitting), where the forms differ by $\approx0.0011$ beats over a 20-hop slope, requiring fine timing and $\gtrsim10$ repeats.
+7. The attached `predict` is the G01-P04/G01-P07 predictor retained without change of law: for `biginst` (or any instrument of $\ge10000$ stations) it multiplies every segment time by $1+D$ with $D$ as in Claim 1, for either direction and any number of kivs; otherwise it applies the uncorrected $t(A)$. It now additionally matches the leftward and head-on runs cited above, and reproduces all 269 corpus runs' gate-event sets.
+
+## Theory
+
+The attached `predict` computes $t(A)=(1+0.03A)^{-0.7}$ per departure station, multiplies every hop time by $1+D$, $D=\sum_i[1-t(A_i)]/20000$, on `biginst`, accumulates hop times to the gates independently per kiv, and returns static gauge readings equal to the deposits. It is the G01-P07 predictor, re-validated by the experiments above.

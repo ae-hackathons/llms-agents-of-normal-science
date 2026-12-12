@@ -1,0 +1,2707 @@
+[
+ {
+  "paper": "G01-P07_achterberg_pending-sarn-is-lost-at-the-instrument-e",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0056,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate law \u03c4(S)=(1+0.03S)^{-0.7} [PAPER-C53E] is assumed for timing and is not retested here."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv removes one sarn unit when it exits a source station and deposits it 5.5 beats later in the cell it then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "initiation rate not constant in S (pooled data reject constant rate)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pending unit when kiv exits instrument (no in-instrument deposit)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv exiting a source station picks up one sarn unit with probability p(S)=0.026+0.0010S per eligible passage and deposits it 5.5 beats later, the unit being lost if the kiv has left the instrument."
+  },
+  "tokens": [
+   [
+    3177,
+    593
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_tanaka_local-sarn-controls-kiv-crossing-time-ta",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00867,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "S=0.25,0.5,0.75... measured on a smooth curve; \u03c4(S)=(1+0.03S)^-0.7 for continuous S"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4(S)=(1+0.03S)^{-0.7} ... residuals \u22640.0011 beats on all measured values"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "neighbours do not affect a station's crossing time ... independent of neighbouring stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs do not interact ... depends only on the sarn amount S in that station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited before an experiment does not move, spread, or change when a kiv passes"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "small per-station jitter (~few thousandths of a beat) beyond fine timing noise in mixed-profile validation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time depends only on its own sarn as tau(S) = (1 + 0.03 S)^(-0.7), with static sarn and non-interacting kivs moving 1 station per beat when empty."
+  },
+  "tokens": [
+   [
+    4462,
+    883
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_brandt_sarn-is-removed-at-source-exit-even-when",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00546,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing times use $\\tau(S)=(1+0.03S)^{-0.7}$ [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a sarn unit is removed from a source station when a kiv exits it, is deposited 5.5 beats later in the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "kiv leaves instrument before 5.5-beat deposit time",
+     "response": "patch"
+    },
+    {
+     "anomaly": "no interior destination exists at deposit time",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv exiting a station with sarn sometimes removes one unit (rate ~0.05 per passage), carrying it for 5.5 beats to deposit at the then-occupied station, with initiation not conditional on destination or kiv location, and crossing times following tau(S)=(1+0.03S)^-0.7."
+  },
+  "tokens": [
+   [
+    2681,
+    719
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P09_achterberg_reanalysis-of-public-runs-the-sarn-depen",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00616,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times use $\\tau(S)=(1+0.03S)^{-0.7}$ [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the occupied cell, at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-train eligible-passage rates lie ~20% below the empty-destination curve",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "empty-destination train split shows lower rates than occupied-destination, opposite to destination-occupancy prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The initiation probability per eligible passage rises sublinearly with source sarn, best fit by p(S)=0.0235 S^0.255, with pickup at source exit and deposit 5.5 beats later."
+  },
+  "tokens": [
+   [
+    3723,
+    546
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_kiv-motion-in-sarn-segment-speed-law-and",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00823,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A kiv is faster in a segment ... when the station at the right end of that segment, g+1, contains sarn; Speed rises from 1 to about 1.57 at sarn 30"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs move at 1 station per beat ... without interacting with each other; The transit time of segment g depends on the sarn at its right-hand station g+1"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sometimes a kiv removes 1 unit of sarn from a station it has passed and adds 1 unit at a station ahead in its direction of travel; consistent with a delay of about six beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's speed in a segment increases with the sarn at the segment's right-hand station according to an empirical cubic fit, and passages occasionally move one unit of sarn forward about six beats of travel."
+  },
+  "tokens": [
+   [
+    3497,
+    1106
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_tanaka_pickup-at-exit-deposit-5-5-beats-later-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00718,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times remain cumulative sums of $\\tau(S)=(1+0.03S)^{-0.7}$ over crossed stations"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times remain cumulative sums of $\\tau(S)$ over crossed stations, using initially deposited sarn; kivs contribute independently and additively"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each eligible crossed station loses the initiation probability at exit and its destination gains it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Disagreement of earlier round/ceiling/floor offset rules",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Train rate lower than isolated rate and spacings at least the offset",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv exiting a station with sarn has about a 0.05 chance to pick up one unit, carries it at most one at a time, and deposits it in the cell it occupies 5.5 beats after exit, with the destination offset given by 1 plus the floor of distance travelled in 5.5 beats."
+  },
+  "tokens": [
+   [
+    3539,
+    837
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_brandt_local-sarn-controls-kiv-transit-time-con",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00803,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Measures fractional s=0.5: '0.5|0.987' with no discreteness claim."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s)=(1+0.0305 s)^\u22120.691 reproduces the table with residuals \u22640.0005"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "depends only on the sarn at the station the kiv is leaving ... all other segments had \u03c4\u22481.00"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs pass through one another without deflection ... not on direction, destination sarn, or earlier history"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn alone does not decay, diffuse, or change over at least 3000 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "rare \u00b11 sarn shifts at gauges after kiv passage",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's segment transit time is set solely by the sarn at the station it leaves, via \u03c4(s)=(1+0.0305s)^-0.691, with non-interacting kivs and otherwise static sarn."
+  },
+  "tokens": [
+   [
+    3464,
+    1071
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_adeyemi_sarn-transport-by-a-kiv-a-1-unit-jump-to",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00792,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "removes exactly 1 unit of sarn from the crossed station and adds exactly 1 unit at a station ahead"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the time to cross a station depends only on the sarn in that station, with tau(S)=(1+0.03S)^(-0.7) beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times remain cumulative sums of tau(S)=(1+0.03S)^(-0.7) over crossed stations"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A passage sometimes removes exactly 1 unit of sarn from the crossed station and adds exactly 1 unit at a station ahead in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "edge repeat with source 128 and partner at 141, not the predicted offset",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv crossing a station that holds sarn sometimes removes one unit there and deposits it one unit at the station the kiv reaches about six beats later, at offset round(6v(S)) in the kiv's direction."
+  },
+  "tokens": [
+   [
+    3368,
+    1061
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_station-cell-indexing-of-kiv-speed-tau-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00783,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The transit law over 0<=S<=30 is tau(S)=(1+0.03S)^-0.7 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the cell interval of station c has duration tau(s_c) ... in both travel directions; treats kivs independently"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage occasionally transports one unit of sarn forward in the kiv's direction ... consistent with a delay of about six beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E off-by-one indexing of which station controls a segment",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-C53E transport anomaly missed by PAPER-14BA",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The cell interval of a station depends only on that station's sarn via tau(S)=(1+0.03S)^-0.7 in both directions, and a kiv passage occasionally moves one unit of sarn forward by an offset consistent with a fixed delay of about six beats."
+  },
+  "tokens": [
+   [
+    3335,
+    1051
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_farrokhzad_mid-cell-speed-change-is-real-and-instan",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00545,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pooled gate-time shift is -0.01044\u00b10.00107 beats per deposited unit, matching the instantaneous-speed prediction; discrete deposited units"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Definitions, tau(S)=(1+0.03S)^(-0.7), pickup at exit"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "instantaneous mid-cell speed updates; changes the kiv speed for the remainder of that cell"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup at exit, and deposit 5.5 beats later; at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mid-cell deposit effect: entry-frozen and whole-cell rules rejected",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "uniform-train deficit not reproduced by preceded-by-full or destination factors",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "initiation rates plateau near 0.045, disfavouring linear form",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's speed depends on current sarn with tau(S)=(1+0.03S)^(-0.7) applied instantaneously, and pickup at exit followed by deposit 5.5 beats later with initiation probability p(S)=0.051S/(S+0.95)."
+  },
+  "tokens": [
+   [
+    3593,
+    428
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P12_adeyemi_chained-sarn-transport-destination-cells",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00711,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(S)=(1+0.03S)^(-0.7) [PAPER-D755]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a cell's crossing time is fixed at entry by the sarn then present"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the cell then occupied, at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "train rates below empty-path power law at S=25,30",
+     "response": "patch"
+    },
+    {
+     "anomaly": "loss-gain distances far above one-hop offset (two-hop chains)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "mid-cell timing of deposits (slope -0.0016\u00b10.0019) unresolved",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up one unit at a station's exit, deposits it 5.5 beats later, and initiation probability per eligible exit follows a power law in local sarn reduced by 0.833 for passages preceded by a sarn cell."
+  },
+  "tokens": [
+   [
+    3798,
+    738
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_no-train-suppression-at-s-10-out-to-20-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00683,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^(-0.7), pickup at source exit, deposit 5.5 beats later"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the cell then occupied, at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA uniform-train initiation deficit (0.833 factor at S=10)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Position-resolved initiation rates in uniform S=10 blocks are flat with position, matching the saturating form p(S)=0.051S/(S+0.95) and showing no preceded-by-full suppression."
+  },
+  "tokens": [
+   [
+    4035,
+    601
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_short-train-factorial-at-s-30-preceded-b",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00618,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^(-0.7) beats to cross a cell with sarn S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit; deposit 5.5 beats later in the cell then occupied; at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-train initiation deficit (0.833 factor) attributed to preceded-by-full cells",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pooled isolated p(S) points fit power law poorly",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time follows (1+0.03S)^(-0.7), kivs pick up sarn at exit and deposit it 5.5 beats later, and initiation follows a saturating p(S)=0.0497S/(S+0.84)."
+  },
+  "tokens": [
+   [
+    3753,
+    542
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P10_brandt_unified-predictive-model-for-kiv-motion",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00928,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pick up one sarn unit; that unit is deposited 5.5 beats later"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "crosses station c in tau(S)=(1+0.03S)^(-0.7) beats, where S is the initially deposited sarn"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "tau(S)... independent of direction, neighbours and absolute station number"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs are independent and additive for expected sarn; crossing time depends only on the station"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "may pick up one sarn unit; deposited 5.5 beats later in the station cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "offset formulas round(6v) vs 1+floor(5.5v) disagree at S=16,25",
+     "response": "patch"
+    },
+    {
+     "anomaly": "constant initiation rate 0.05 disagrees with pooled rates",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier claims that sarn never changes when a kiv passes",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "segment-speed wording placed sarn at wrong end of segment",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's crossing time is tau(S)=(1+0.03S)^(-0.7) depending only on that station's sarn, and passing kivs pick up one sarn unit at exit and deposit it 5.5 beats later."
+  },
+  "tokens": [
+   [
+    3575,
+    1303
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_sequential-depletion-within-a-coincident",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00718,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "dynamic program over current integer sarn; each successful initiation lowers S by one for the next kiv"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^(-0.7)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the cell then occupied, at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "five-kiv mean loss per passage at S=1 lower than per-kiv probability",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A sequential depletion model for coincident kiv groups, with a pooled saturating initiation probability p(S)=0.0506S/(S+0.91) fitted to nine public fine-gauge points."
+  },
+  "tokens": [
+   [
+    3862,
+    752
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_ferreira_direct-gauge-p-10-a-paired-cell-test-of",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00772,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a cell is a station, \u03c4(S)=(1+0.03S)^(-0.7) [PAPER-C53E in PAPER-D755]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Pickup is at source exit and deposit is 5.5 beats later in the cell then occupied, as in PAPER-D755."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Paired-cell timing shows no support for the 0.833 preceded-by-full factor of PAPER-CF53",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Earlier end-gate regressions were noisy",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv passing an eligible source cell initiates a transport with probability p(S)=0.02349S^0.255, picking up one unit at exit and depositing it 5.5 beats later, with no preceded-by-full factor."
+  },
+  "tokens": [
+   [
+    3688,
+    929
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_long-33-cell-train-at-s-30-with-full-des",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00612,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^{-0.7} beats to cross a cell with sarn S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit; deposit 5.5 beats later in the cell then occupied; at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E's 0.833 preceded-by-full deficit not found in any tested train geometry",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "old power-law rate 0.0559 vs measured 0.048-0.050 at S=30",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Initiation follows the saturating form p(S)=0.0497S/(S+0.84) per eligible exit, with pickup at source exit and deposit 5.5 beats later, and no preceded-by-full suppression factor."
+  },
+  "tokens": [
+   [
+    3442,
+    628
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_eriksen_deposit-splitting-at-fractional-sarn-thr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00727,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station in one repeat is an integer; a nominal deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S)=(1+0.03S)^(-0.7) beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv exiting a non-empty cell picks up at most one unit ... and deposits it 5.5 beats later in the cell it then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 single-cell interpolated destination contradicted by diagnostic stations at 5 sigma",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA Gaussian split approximates exact discrete cumulative times",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Deposits in uniform fractional-sarn regions split between two adjacent destination cells with fractions given by exact enumeration of discrete integer crossing times."
+  },
+  "tokens": [
+   [
+    4334,
+    605
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_fractional-sarn-deposits-are-stochastica",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00738,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The actual sarn in a station in any one repeat is an integer... \u230ax\u230b with probability 1-f and \u230ax\u230b+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^(-0.7) for integer S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Its crossing time then takes the two values \u03c4(\u230aS\u230b) and \u03c4(\u230aS\u230b+1)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup at source exit; deposit 5.5 beats later in the cell then occupied; at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fractional runs' excess arrival-time variance inconsistent with continuous S",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Earlier mean fits apparently supporting continuous S",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Fractional sarn deposits are stochastically rounded to integers per station per repeat, so crossing times and initiation probabilities at nominal fractional S are floor/ceil interpolations of the integer-S law."
+  },
+  "tokens": [
+   [
+    4054,
+    720
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_haddad_a-single-full-preceding-cell-does-not-su",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00818,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup is at source exit, the unit is deposited 5.5 beats later in the cell then occupied, and a kiv carries at most one pending unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.833 immediate-predecessor factor of PAPER-14BA conflicts with observed null ratio 0.972",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "S=30 rate 0.0473 below power-law value 0.0559",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Eligible passages initiate pickup at source exit with probability p(S)=0.0245S^0.196, with no immediate-predecessor suppression factor."
+  },
+  "tokens": [
+   [
+    3876,
+    975
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_ferreira_deposit-destination-splitting-at-fractio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00689,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A nominal deposit x at a station gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The crossing time for integer S is tau(S)=(1+0.03S)^(-0.7) beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv picks up at most one pending unit at a cell exit, with probability p(S)... and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional deposits near speed thresholds land in two adjacent cells while interpolated predict puts all in nearer cell",
+     "response": "patch"
+    },
+    {
+     "anomaly": "interpolated predict inexact for sequential depletion with many coincident kivs",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Near deposit-offset speed thresholds, fractional sarn splits deposits between two adjacent cells according to cumulative crossing-time variance, requiring an integer-sarn distribution correction to mean-field interpolation."
+  },
+  "tokens": [
+   [
+    3745,
+    722
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P11_tanaka_a-unified-dynamic-model-for-sarn-transpo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01004,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times for a kiv are cumulative sums of \u03c4(S)=(1+0.03S)^(-0.7)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact except through transported sarn... at each cell entry it sets the exit time using \u03c4 of the current expected sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A pending unit is picked up at exit and deposited 5.5 beats later in the cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "train initiation rates below isolated rates",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "second kiv gate times slightly early after deposit (feedback)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Gate times are cumulative sums of the crossing-time law \u03c4(S)=(1+0.03S)^(-0.7) evaluated on the sarn present at cell entry, with sarn picked up at exit with probability p(S) and deposited 5.5 beats later, affecting later kivs."
+  },
+  "tokens": [
+   [
+    3627,
+    1460
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_nakamura_deposit-splitting-is-driven-by-initial-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00707,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A nominal fractional deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The crossing time is tau(S)=(1+0.03S)^{-0.7}."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The crossing time is tau(S)=(1+0.03S)^{-0.7}."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Picks up one unit with probability p(S)=0.0506S/(S+0.91), deposits it 5.5 beats later in the cell it then occupies."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Integer knife-edge run shows no split, contradicting PAPER-14BA's predicted 0.107 far gain",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Fractional far fraction 0.63 exceeds enumeration 0.469 and Gaussian 0.439 by about 2 sigma",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Far gains in integer run despite no single-deposit split",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Deposits split between adjacent cells only because initial fractional-draw variance of entered cells' crossing times shifts the 5.5-beat deposit point, with pickup p(S)=0.0506S/(S+0.91) and crossing time tau(S)=(1+0.03S)^{-0.7}."
+  },
+  "tokens": [
+   [
+    3569,
+    819
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_direct-gauge-test-of-deposit-splitting-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00859,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fractional deposits are stochastically rounded to integer sarn, floor(S) or floor(S)+1"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "It crosses one station in tau(S)=(1+0.03S)^(-0.7) beats for actual integer sarn S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "crossing time depends only on actual integer sarn S; no statement about kiv interactions"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On exiting a non-empty station it may pick up one sarn unit... the unit is deposited 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fractional-sarn deposit offsets split between two integer offsets instead of single mean-field offset",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv leaving a station picks up one sarn unit with probability p(S)=0.0506S/(S+0.91) and deposits it 5.5 beats later, with the deposit offset determined by the stochastically rounded integer sarn, so fractional sarn splits deposits between neighboring offsets."
+  },
+  "tokens": [
+   [
+    4167,
+    957
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_tau-s-and-the-5-5-beat-delay-are-now-pre",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00802,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station in one repeat is an integer: a nominal deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S) = (1+0.03S)^-0.7 beats; measured tau agrees to within 0.00012 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The gate time for a kiv is therefore the sum of six crossing times"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability p(S)... and deposits it 5.5 beats later in the cell it then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional knife-edge far fraction 34/54 = 0.63 vs exact enumeration 0.469",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-D755 predict gives spurious far gain 0.020 on integer knife-edge",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Fine-gate timing measurements confirm tau(S) = (1+0.03S)^-0.7 to 0.00012 beats per cell at integer S and independent floor/ceil integer draws at fractional S, so the fractional knife-edge far fraction cannot be explained by any tau error or common deposit-delay shift, leaving a statistical fluctuation or an unmodeled fractional-specific destination mechanism."
+  },
+  "tokens": [
+   [
+    3890,
+    933
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_pooled-fractional-knife-edges-are-consis",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00731,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station in one repeat is an integer: a nominal deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S) = (1+0.03S)^-0.7 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability p(S)... and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA fractional knife-edge excess",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "sparse S=10 cumulative self-speedup deficit vs merged predict",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A reanalysis finding that pooled fractional knife-edge data are consistent with the merged predict, while sparse S=10 long gate runs show a self-speedup deficit explainable either by tau(10) being 0.00027 beats higher or by a self-speedup factor of about 0.4."
+  },
+  "tokens": [
+   [
+    3716,
+    810
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_marchetti_no-tau-shift-and-full-total-per-deposit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00691,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picks up one unit with probability p(S)=0.0506S/(S+0.91) and deposits it 5.5 beats later"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^{-0.7}, so \u03c4(10)=0.832223 and \u03c4(0)=1"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit... and deposits it 5.5 beats later."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "no per-source tau shift for first two sparse sources vs +0.00040 shift needed in geometry A",
+     "response": "patch"
+    },
+    {
+     "anomaly": "destination-cell speedup smaller than full, compensating effect in following cells",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time follows tau(S)=(1+0.03S)^(-0.7), with kivs picking up single sarn units from non-empty cells and depositing them 5.5 beats later."
+  },
+  "tokens": [
+   [
+    3643,
+    744
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_okonjo_event-by-event-reconstruction-at-s-23-5",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00781,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "actual sarn in a station in one repeat is an integer: a nominal deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv crosses a station in tau(S)=(1+0.03S)^(-0.7) beats for actual integer S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv crosses a station in tau(S)=(1+0.03S)^(-0.7) beats for actual integer S"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On exiting a non-empty station a free kiv picks up one unit with probability p(S)=... and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 far fraction 0.63 vs exact enumeration 0.469",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Interpolated mean-field rule misplaces individual deposits (22 inconsistencies)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Fractional deposits split into integer units by independent Bernoulli initial draws, and picked-up units are deposited 5.5 beats after exit, with the destination cell determined exactly by the intervening stations' initial crossing times."
+  },
+  "tokens": [
+   [
+    3641,
+    947
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_exact-initial-draw-deposit-splitting-is",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00847,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station in one repeat is an integer: a nominal deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv crosses a station in tau(S)=(1+0.03S)^{-0.7} beats for actual integer S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv crosses a station in tau(S)=(1+0.03S)^{-0.7} beats for actual integer S"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a free kiv picks up one unit with probability p(S)=0.0506S/(S+0.91) and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 predicts 0.020 far gain on integer knife edge where none occur",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA far fraction 0.63 vs exact enumeration 0.469",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A merged predict combining exact convolution of initial integer-draw crossing-time distributions with initial-draw-only variance and scheduled-exit timing accurately predicts deposit splitting at knife edges and brackets any shift of the 5.5-beat deposit threshold to about \u00b10.005 beats."
+  },
+  "tokens": [
+   [
+    4125,
+    960
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_self-speedup-into-an-empty-cell-at-s-10",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00724,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn is integer per station per repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Crossing time is tau(S) = (1 + 0.03S)^-0.7 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Crossing time depends only on sarn; sources 200 stations apart, so kivs do not interact."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv picks up one unit with probability p(S) and deposits it 5.5 beats later in the cell it then occupies."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 gate deficit vs predicted gate times",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "isolated tau(10) slightly above formula (+0.00017 \u00b1 0.00011)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is tau(S)=(1+0.03S)^-0.7 beats with sarn in integer units, and a kiv leaving a non-empty station picks up one unit with probability 0.0506S/(S+0.91) and deposits it 5.5 beats later."
+  },
+  "tokens": [
+   [
+    3721,
+    794
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_achterberg_no-entry-exit-or-carry-lag-at-s-30-befor",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00743,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S)=(1+0.03S)^(-0.7) beats... picks up one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(S)=(1+0.03S)^(-0.7) beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "coincident kivs were checked to be independent timing samples... correlation of the five gate times was 0.010"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a free kiv picks up one unit with probability p(S)=0.0506S/(S+0.91) and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 self-speedup deficit from PAPER-14BA",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time is tau(S)=(1+0.03S)^(-0.7) beats independent of the kiv, with no entry, exit or carry lags at S=30 block geometry."
+  },
+  "tokens": [
+   [
+    3690,
+    847
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_ruiz_segmented-sparse-s-10-run-per-source-pen",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00755,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn is integer per station per repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time is \u03c4(S)=(1+0.03S)^{-0.7} beats, so \u03c4(10)=0.832223 and \u03c4(0)=1."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A single kiv was used, so the three segments are sequential samples from the same kiv history, with no other-kiv interaction."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability p(S)=0.0506S/(S+0.91) ... and deposits it 5.5 beats later."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 deficit vs full single-source speedup (PAPER-C53E vs PAPER-14BA)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station is \u03c4(S)=(1+0.03S)^-0.7 beats, and kivs pick up single sarn units with probability p(S) and deposit them 5.5 beats later."
+  },
+  "tokens": [
+   [
+    3810,
+    852
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_driver-kivs-in-the-g02-p03-treatment-run",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00863,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn is integer per station per repeat. Crossing time for integer S is tau(S) = (1 + 0.03S)^-0.7 beats."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S) = (1 + 0.03S)^-0.7 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability p(S) = 0.0506S/(S + 0.91) and deposits it 5.5 beats later in the cell it then occupies."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 self-speedup deficit vs full model",
+     "response": "patch"
+    },
+    {
+     "anomaly": "universal tau shift hypothesis",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "neighbour-average tau model fits sparse data but fails block edges",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "conclusion: no change to merged predict justified",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time follows tau(S) = (1 + 0.03S)^-0.7 beats, and passing kivs pick up one sarn unit with probability p(S) and deposit it 5.5 beats later."
+  },
+  "tokens": [
+   [
+    4131,
+    979
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_same-first-40-sparse-s-10-sources-show-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00664,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a cell picks up one unit with probability p(10)... deposits it 5.5 beats later"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(S)=(1+0.03S)^(-0.7), so tau(10)=0.832223 and tau(0)=1"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "picks up one unit... and deposits it 5.5 beats later; deposits counted from earlier sources land about 6 cells later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "90-source run shows per-source deficit absent in 40-source run",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "penalty difference between runs (1.9 sigma)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station follows the local tau law tau(S)=(1+0.03S)^(-0.7) modified by a per-deposit speedup from sarn carried and dropped by passing kivs."
+  },
+  "tokens": [
+   [
+    3849,
+    633
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_bracketed-tau-10-at-sources-1-to-17-in-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0078,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "actual sarn is integer per station per repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^(-0.7)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a free kiv exiting a non-empty cell picks up one unit with probability p(S)... deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 deficit inconsistent with a constant source-cell penalty",
+     "response": "patch"
+    },
+    {
+     "anomaly": "source-33 bracket excess +0.000593 beats, 2.7\u03c3 above earlier sources",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The sparse S=10 deficit cannot be a constant penalty on source cells themselves, so it must arise from effects on empty cells or on deposits after a kiv's first deposit."
+  },
+  "tokens": [
+   [
+    3923,
+    856
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_pooled-sparse-s-10-timing-samples-favour",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00684,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time is \u03c4(S)=(1+0.03S)^{-0.7}, \u03c4(10)=0.832223, \u03c4(0)=1"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a source picks up one unit with probability p(10)=0.04638 and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "pooled deficit vs local tau model at total sarn 900",
+     "response": "patch"
+    },
+    {
+     "anomaly": "source-33 bracket excess in run_a5249d039f76",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "confounding of total sarn, future sarn, duration, end-gate distance",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kiv crossing time follows the local law tau(S)=(1+0.03S)^{-0.7} with first-deposit pickup p(10)=0.04638 and speedup -0.01024 beats per deposit, with deviations modelled as a run-level step tied to total sarn."
+  },
+  "tokens": [
+   [
+    3893,
+    663
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_marchetti_high-total-short-duration-corpus-runs-fi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00672,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Definitions follow PAPER-8490 and PAPER-C53E. tau(S)=(1+0.03S)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The merged predict implements exit pickup, deposit 5.5 beats later, one pending unit, exit eligibility and chains"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 long runs show a per-source penalty not seen in non-sparse high-total runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The merged predict with tau(S)=(1+0.03S)^(-0.7) and exit-pickup/deposit sarn transport fits non-sparse gate runs at all totals; only sparse long-duration runs depart from it."
+  },
+  "tokens": [
+   [
+    3959,
+    616
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_marchetti_unused-segment-and-gauge-data-in-the-spa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00748,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn is integer per station per repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^\u22120.7, so \u03c4(10)=0.832223"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picks up one unit with probability p(S)... and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 speedup deficit in 90-source runs",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The local \u03c4(S)=(1+0.03S)^\u22120.7 speedup law with per-exit pickup p(S)=0.0506S/(S+0.91) and 5.5-beat deposit delay is confirmed; the 90-source deficit is attributed to run-level variables, not local history."
+  },
+  "tokens": [
+   [
+    3642,
+    873
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_abiodun_the-discordant-40-source-run-cannot-be-e",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0062,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^{-0.7} is the merged predict of [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Zero-sarn run shows no empty-cell penalty, falsifying universal \u03c4(0)=1.000019",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Discordant sarn-bearing run_670eab3c42e8 shows no penalty despite identical physical request features",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing-time factor is tau(S)=(1+0.03S)^(-0.7) with a conditional constant tau(0)=1 when total sarn is zero and tau(0)=1.0000182 when any sarn is present."
+  },
+  "tokens": [
+   [
+    3930,
+    490
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_absolute-residual-is-constant-across-kiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00706,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(S)=(1+0.03S)^{-0.7}, tau(10)=0.832223"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 deficit: observed speedup smaller than predicted, ratio varying with kiv number",
+     "response": "patch"
+    },
+    {
+     "anomaly": "five-kiv ratio vs solo segment ratio discrepancy in PAPER-F8CB",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The paper holds the tau(S)=(1+0.03S)^-0.7 crossing-time law fixed, attributing the sparse-geometry residual to a small constant penalty of about 1.9e-5 beats per initially empty cell, optionally modeled as tau(0)=1.000019."
+  },
+  "tokens": [
+   [
+    4399,
+    537
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_the-sparse-s-10-deficit-is-a-per-empty-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00635,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(S)=(1+0.03S)^{-0.7} is the merged-predict crossing time for a cell with sarn S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "that predict also implements exit pickup, a 5.5-beat deposit, one pending unit, exit eligibility, chains"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 solo shortfall ratio (0.39 vs 0.845)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "40-source solo run of [PAPER-D755] discordant at 2.6 sigma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time of an empty cell is tau(0)=1.000019 beats rather than 1, an absolute per-empty-cell offset added to the merged predict of [PAPER-C53E] with no other change."
+  },
+  "tokens": [
+   [
+    4249,
+    423
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_g04-p07-s-five-kiv-full-speedup-is-a-pri",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00865,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "a free kiv exiting a source picks up one unit with probability p(10)=0.04638"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau(S)=(1+0.03S)^(-0.7), tau(10)=0.832223"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "picks up one unit ... deposits it 5.5 beats later, half-way through the cell six stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490's full speedup (ratio 0.98) disappears under the merged predict (ratio 0.87)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "observed speedup falls short of full-model prediction by +0.011 beats, acting in empty intervals",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "pooled ratio ~0.87 at total sarn 400 rather than 1.0",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station follows tau(S)=(1+0.03S)^(-0.7), and kivs pick up single sarn units at sources and deposit them 5.5 beats later, with chain deposits amplifying speedup in coincident groups."
+  },
+  "tokens": [
+   [
+    4332,
+    936
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_five-arm-factorial-in-five-kiv-geometry",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00646,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$, $\\tau(10)=0.832223$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "pooled five-kiv ratio 0.845 below 1 in every arm (15% per-deposit shortfall)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sparse S=10 deficit appears in solo-kiv historical runs but not in matched five-kiv arm E",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The merged-predict model of PAPER-C53E, using tau(S)=(1+0.03S)^(-0.7), is tested factorially in five-kiv geometry and found unchanged for total sarn, future sarn and duration, with the solo-kiv deficit attributed to a coincident-group-size-dependent landing-rate effect."
+  },
+  "tokens": [
+   [
+    3974,
+    551
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_abiodun_group-size-ladder-at-total-900-the-spars",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00764,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^{-0.7}, \u03c4(10)=0.832223"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "conditioning gate times on a gauged first pickup will show near-zero penalty per source before the trigger"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "rising speedup ratio across group sizes vs constant-ratio model",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "per-kiv penalty not diluted by group size, contradicting landing-rate dilution prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "penalty absent in solo total-400 run while present elsewhere",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A constant absolute penalty of about 0.00037 beats per isolated S=10 source per kiv applies whenever it is present, with the rising ratio being a denominator effect and its presence controlled by an unidentified run-level or per-kiv switch."
+  },
+  "tokens": [
+   [
+    4384,
+    673
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_universal-tau-0-1-000019-is-falsified-by",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00647,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ is the merged-predict crossing time of PAPER-C53E, with $\\tau(0)=1$ there."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the merged predict, which is local to the crossed cell apart from deposits carried by the kiv itself"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Zero-sarn run gives tau(0)-1 consistent with zero, conflicting with universal tau(0)=1.000019 of PAPER-14BA",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "run_670eab3c42e8 shows no penalty despite sarn in the instrument, where the any-sarn condition predicts one",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The paper tests and falsifies a universal empty-cell crossing time tau(0)=1.000019, finding tau(0)=1 within error in a zero-sarn instrument and attributing the sarn-bearing per-empty-cell penalty to an unestablished condition related to sarn presence."
+  },
+  "tokens": [
+   [
+    3335,
+    740
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_adeyemi_interval-residuals-localise-the-empty-ce",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00746,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ and the merged predict are those of [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Empty-cell penalty appears before any source is crossed or deposit made, incompatible with carry/drop-based explanations",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Run_670eab3c42e8 shows near-zero penalty, discordant with the pooled rate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Interval residuals against the merged predict fit a per-empty-cell mean shift of about 1.8e-5 beats that occurs whenever sarn is present somewhere in the instrument, present before any source is crossed, with no per-source, fixed-lag or variance term."
+  },
+  "tokens": [
+   [
+    3904,
+    784
+   ]
+  ]
+ }
+]

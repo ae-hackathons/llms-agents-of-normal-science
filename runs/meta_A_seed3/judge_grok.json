@@ -1,0 +1,339 @@
+[
+ {
+  "paper": "G03-P01_eriksen_pickup-amount-is-set-at-arrival-not-at-d",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03725,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "keeps g(s)=(1+s/33.05)^{0.6965} ... remaining-distance rescaling"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "all-station normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "drop at application +5.5 beats at the carrier's current station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mid-hop drop loss contradicts departure-amount q(0)=0",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "block-expiry slope intermediate and unresolved",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup amount is taken from the pile at arrival after the departure hop, not from the pile at departure."
+  },
+  "tokens": [
+   [
+    4811,
+    5244
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_kiv-speed-is-set-by-local-sarn-relative",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06353,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn is conserved in integer units and units jump"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "well fitted over 0<=s<=40 by u(s) proportional to (s+36)^0.735"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "H is the harmonic mean of u over all stations of the instrument"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "does not interact with other kivs"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv causes integer sarn units to jump 6 stations in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "remote slowing rules out a purely local transit law",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Transit time is a station's local increasing function of sarn divided into the harmonic mean of that function over the ring, and kivs jump sarn units six stations forward."
+  },
+  "tokens": [
+   [
+    5005,
+    9208
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_nonparametric-g-s-and-q-s-for-s-0-60-fro",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05233,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv toggles units between them: a pickup at one pile drops the unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fitted by the power form g(s)=(1+s/C)^p with C=33.05, p=0.6965"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "normalised inverse-speed law t_i=(1/g(s_i))/\u27e81/g\u27e9"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "hop times t_0,t_6, which are a direct readout of the two pile sizes"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup at one pile drops the unit at the other pile 6 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Hop time is the ring-normalised inverse of g(s)=(1+s/33.05)^0.6965, and kivs pick up one unit with probability 0.05s/(s+1) and drop it six stations ahead, symmetrically in both directions."
+  },
+  "tokens": [
+   [
+    4885,
+    7381
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P09_achterberg_pickup-is-applied-after-the-departure-ho",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06402,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9, g(s)=(1+s/35.5)^{0.73}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9, g(s)=(1+s/35.5)^{0.73}"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up one sarn unit ... carrying it six stations"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "q(2) rises faster than prior rational q(s)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "drop-station hop residual matches neither pre- nor post-drop profile",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Departure hops use the normalized inverse-speed law on the pre-pickup, pre-drop profile, and kivs carry one unit six stations with q(s) already plateauing by s=2."
+  },
+  "tokens": [
+   [
+    5732,
+    9399
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_drop-jitter-accumulates-since-release-no",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04897,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "speed law g(s)=(1+s/33.05)^{0.6965}, t_i=(1/g(s_i))/\u27e81/g\u27e9"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9 ... background setting the normalisation"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9, for nominal hops"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is applied at 0.7326 beats, the drop fires at 6.2326 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "4-pre width above cumulative prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Drop jitter variance is the sum of (0.002 d_i)^2 over every hop from release, including pre-pickup travel, not reset at pickup."
+  },
+  "tokens": [
+   [
+    4704,
+    7233
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_brandt_pickup-probability-is-per-pile-saturates",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.09313,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Losses are always exactly 1 unit."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9 with g(s)=(1+s/35.5)^{0.73}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9 with g(s)=(1+s/35.5)^{0.73}"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times follow the PAPER-C53E normalised inverse-speed law"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up unit is invisible while carried and drops 6 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant q\u22480.055 independent of pile size",
+     "response": "patch"
+    },
+    {
+     "anomaly": "heavy-tailed waits and multi-unit bursts",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passage removes at most one sarn unit with memoryless probability q(s)\u22480.044 s/(s+1.5), carried six stations and dropped, while hop times follow a normalised inverse-speed law."
+  },
+  "tokens": [
+   [
+    5700,
+    14262
+   ]
+  ]
+ }
+]

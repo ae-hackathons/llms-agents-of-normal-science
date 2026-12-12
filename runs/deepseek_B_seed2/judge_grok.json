@@ -1,0 +1,229 @@
+[
+ {
+  "paper": "G03-P04_greenberg_the-high-sarn-transfer-plateau-is-flat-s",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03267,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a station holding integer \u03c3 ... still reads above \u03c3\u22120.5"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-departure single-unit transfer s\u2192s+6d at p(\u03c3)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 high-\u03c3 rise in p(60)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-visit sarn transfer is a memoryless single-unit Bernoulli event whose probability is a flat plateau near 0.0465 for \u03c3=30\u201360, with no high-\u03c3 rise."
+  },
+  "tokens": [
+   [
+    5875,
+    4127
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_halloran_one-unit-at-a-time-a-conservation-census",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05307,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv carries at most one sarn unit at any instant"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "uniform loading of any small ring provides an exact clock (hop=1, lap N)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a carrying kiv moves exactly like an empty one"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "carries one unit for a fixed \u03c4=5.50 beats and releases it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "in-flight count below independent-pickup 5p\u03c4",
+     "response": "patch"
+    },
+    {
+     "anomaly": "adjacent-source transfer deficit",
+     "response": "patch"
+    },
+    {
+     "anomaly": "occupancy 1.9\u03c3 above L/(1+L)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv carries at most one unit, so loaded-circuit transfer is realized at p/(1+L)."
+  },
+  "tokens": [
+   [
+    5466,
+    7663
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_transfer-is-intrinsic-and-kiv-number-ind",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.07153,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "down to the single-unit regime"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "a full lap takes exactly N=33 beats regardless of the (stochastic) sarn configuration"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "+6 transport never returns a unit to its source within n\u226446 departures"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA five-kiv plateau shift of +0.005",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Hill versus stretched form dispute",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-visit sarn-transfer probability is an intrinsic function of local occupancy, independent of kiv number, and memoryless."
+  },
+  "tokens": [
+   [
+    5638,
+    10682
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_achterberg_the-complete-transport-law-composes-gate",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.07152,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer deposition at the kiv's station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "m(a)=(1+a/33.04)^{-0.6954}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "global hop law m(\u03c3_s)/M"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Opposite-direction kivs are independent and additive."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposited at the carrying kiv's station 5.50 beats after the kiv crosses the gate"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kivs move single sarn units and deposit them 5.50 beats after the source-gate crossing, with hops given by the global-mean law m(\u03c3_s)/M."
+  },
+  "tokens": [
+   [
+    5209,
+    10824
+   ]
+  ]
+ }
+]

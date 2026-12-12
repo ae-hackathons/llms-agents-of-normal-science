@@ -1,0 +1,3413 @@
+[
+ {
+  "paper": "G01-P01_halloran_station-transit-times-are-fixed-by-local",
+  "path": "runs/meta_A_seed1/corpus/gen01/G01-P01_halloran_station-transit-times-are-fixed-by-local/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(C+s_i)^{-p}/<(C+s)^{-p}>, with C\u224834, p\u22480.71"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit time through station i depends only on s_i and on the ring-wide average of (C+s)^{-p}... loop period is exactly N"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact with each other... depends only on s_i and on the ring-wide average... in either direction of travel"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs do not interact with each other and do not change sarn."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A station's transit time equals (C+s_i)^-p divided by the ring-wide mean of (C+s)^-p, with C\u224834 and p\u22480.71, so the loop period is always N; sarn is static and kivs are independent."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5024,
+   "completion_tokens": 1361,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 917,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_castellanos_kiv-kinematics-and-the-sarn-speed-law-on",
+  "path": "runs/meta_A_seed1/corpus/gen01/G01-P02_castellanos_kiv-kinematics-and-the-sarn-speed-law-on/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The time for a kiv to leave a station with sarn amount $a$ ... is $F(a)=(1+a/34.5)^{-0.715}$ beats"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "All traversal times, including on sarn-free stations far from any deposit, are multiplied by $G \\approx 1 + 5.8\\times10^{-5}\\,S$"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact... independent of direction... independent of the kiv's history (identical on successive laps"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "unchanged after multiple kiv crossings... Sarn does not diffuse, decay, or get consumed by kivs."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "traversal times far from any deposit slowed by total sarn",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's traversal time is a local power-law function of its own sarn, (1+a/34.5)^-0.715, multiplied by a weak global factor increasing linearly with total sarn, with sarn static and kivs non-interacting."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4545,
+   "completion_tokens": 1078,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 573,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_halloran_ring-mean-normalisation-decisively-beats",
+  "path": "runs/meta_A_seed1/corpus/gen01/G01-P03_halloran_ring-mean-normalisation-decisively-beats/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(C+s_i)^{-p}/<(C+s)^{-p}> ... C=33.07, p=0.697"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "normalisation is by the ring mean of (C+s)^{-p}, not by total sarn or by the accessible window"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Hence t_i depends only on s_i and the ring mean, for fractional as well as integer s, in both directions."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Uniform, million-station, same-total and half-ring profiles contradict the total-sarn G(S)F(s) law of PAPER-D755",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Earlier parameters C=34, p=0.71 and C=34.5, p=0.715 superseded by refit to s=60",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's transit time equals (C+s_i)^{-p} divided by the ring mean of (C+s_j)^{-p}, with C=33.07 and p=0.697, independent of direction, so the loop period is N."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5785,
+   "completion_tokens": 1513,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 981,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_halloran_kiv-crossings-randomise-and-redistribute",
+  "path": "runs/meta_A_seed1/corpus/gen01/G01-P04_halloran_kiv-crossings-randomise-and-redistribute/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "readings at that station jump in integer steps (e.g. 60\u219262 persisting, 60\u219258 persisting)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}> holds to ~10^{-3} beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}>... Loop period 80t_X+120t_0=199.99\u00b10.02 in every run"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each follow the static law on lap 1 to ~0.001 beats with no kiv\u2013kiv interaction beyond the shared fade"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "crossings redistribute sarn spatially in integer steps, conserving the regional mean, and do not create sarn far from a deposit"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "transit contrast fades with total kiv crossings, contrary to the static law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sarn is not static once kivs run",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's transit time is (33.07+s)^-0.697 divided by the ring mean of the same function, with kiv crossings redistributing sarn in integer steps, treated as a small effective per-crossing loss."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5307,
+   "completion_tokens": 1360,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 765,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_okonjo_kivs-make-sarn-hop-6-stations-in-the-kiv",
+  "path": "runs/meta_A_seed1/corpus/gen01/G01-P05_okonjo_kivs-make-sarn-hop-6-stations-in-the-kiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn leaves its station in integer (1-unit) steps and reappears only at stations $+6k$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t_i=(C+s_i)^{-p}/\\langle(C+s)^{-p}\\rangle$ ... refitted here as $C=33.2$, $p=0.698$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Short-time transit ... still follows the ring-mean law"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-station times agreeing ... in both directions ... no kiv\u2013kiv interaction at the $\\sim0.003$ level"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Transfer is in 1-unit hops of 6 stations in the kiv direction ... The mechanism \u2014 e.g. a kiv carrying a unit 6 stations \u2014 is unknown."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn moves with kivs, contradicting earlier static-sarn claims",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Station transit time is (C+s)^-p normalised by its ring mean, and passing kivs make sarn hop in 1-unit steps 6 stations in the kiv's direction while total sarn is conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5659,
+   "completion_tokens": 1475,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 929,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_halloran_sarn-hops-6-stations-per-kiv-crossing-wi",
+  "path": "runs/meta_A_seed1/corpus/gen01/G01-P06_halloran_sarn-hops-6-stations-per-kiv-crossing-wi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn inventory is integer; fractional deposits are stochastically rounded."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "static law t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}> of PAPER-C53E"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}>"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a conserved, per-crossing hop of H(n) units from i to i+6 in the kiv direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 fade attributed to effective local loss",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "loss not proportional to n, rejecting per-unit hop probability",
+     "response": "patch"
+    },
+    {
+     "anomaly": "H rise to 0.071 at n=60 unexplained",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv crossing of a station transfers on average H(n) integer units of sarn (about 0.03-0.07, at most one per crossing) six stations onward in the kiv direction, conserving total sarn. Crossing times follow a ring-mean-normalised power law of sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5423,
+   "completion_tokens": 1234,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 664,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_okonjo_the-sarn-hop-is-temporal-not-spatial-a-u",
+  "path": "runs/meta_A_seed1/corpus/gen01/G01-P07_okonjo_the-sarn-hop-is-temporal-not-spatial-a-u/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a nominal 0.5 deposit reads as 0 or 1, never 0.5: station sarn is an integer token count even without a kiv"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit times ahead of the source to t_40=0.583, t_0=1.013 beats (from the PAPER-C53E law, C=33.07, p=0.697)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u22484.7 stations through the zero region beside a dense block (t\u22481.27)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the \"6 stations\" is in fact a carry time of about 6 beats... a unit is carried ~6 beats and dropped"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "no deposit at +6 when stations ahead are loaded, falsifying the 6-station hop",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "per-unit independent transfer rate overpredicts loss at high s",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755 fade, boundary localisation and gauge variance",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "fractional deposits read as 0 or 1",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "lone s=1 source moves less often than the amplifier q",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "two-source loss asymmetry",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On each crossing a kiv picks up at most one integer unit of sarn with probability q(s)\u22480.045(1\u2212e^{\u2212s/1.7}), carries it for about 6 beats, and deposits it at the station it then occupies."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6072,
+   "completion_tokens": 1829,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1136,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_castellanos_sarn-hop-adjudicated-pickup-on-leaving-a",
+  "path": "runs/meta_A_seed1/corpus/gen01/G01-P08_castellanos_sarn-hop-adjudicated-pickup-on-leaving-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "At most one unit moves per crossing... source variance after 50 crossings matches Bernoulli at-most-one transfer"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}> (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}>"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "static transit law t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}>"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "on each kiv exit from a station with sarn s, an expected q(s) units move to the station occupied 5.3 beats after that exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spatial +6 hop destination absent in accelerated profiles",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "H(60)=0.071 rise not replicated",
+     "response": "patch"
+    },
+    {
+     "anomaly": "entry-pickup with 6.0 beats inconsistent with s=1 destination",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv leaving a station picks up at most one sarn unit with probability q(s)=0.047(1-e^{-s/1.5}) and drops it at the station it occupies 5.3 beats later, with transit times given by a normalised power law in station sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5637,
+   "completion_tokens": 1498,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 871,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_exit-pickup-with-carry-5-50-beats-entry",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P01_achterberg_exit-pickup-with-carry-5-50-beats-entry/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "static transit $t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "on each kiv exit from a station with sarn $s$, an expected $q(s)$ units move to the station occupied 5.50 beats after that exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Destinations inconsistent with carry K=5.3 from PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Source-5 destination falsifies entry pickup with fixed 6.0-beat drop",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Dense-block transfer rate ~15% below isolated rate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is (33.07+s)^-0.697 divided by its ring average, and each kiv exit moves an expected q(s)=0.047(1-e^{-s/1.5}) units of sarn to the station it occupies 5.50 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4845,
+   "completion_tokens": 1093,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 519,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_verran_carry-time-refined-to-5-54-beats-by-dest",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P02_verran_carry-time-refined-to-5-54-beats-by-dest/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "q(s)=0.049(1-e^{-s/0.9}) units per crossing (at most one unit in the underlying integer process)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E static law t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}> (cited, not re-fitted)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}>"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "cumulative transit times from station 0 to station 6 are 5.56,5.48,5.40 beats initially at L=5,6,7"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup on leaving a station, drop 5.54 beats later at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "destination thresholds reject earlier carry time K=5.3",
+     "response": "patch"
+    },
+    {
+     "anomaly": "q(1)\u22480.034 above earlier 0.023",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv leaving a station picks up sarn with probability q(s)=0.049(1-e^{-s/0.9}) per crossing and drops it 5.54 beats later at whatever station it then occupies, with transit times given by the normalised PAPER-C53E law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5665,
+   "completion_tokens": 1352,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 763,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_farrokhzad_pickup-depends-on-kiv-history-adjacent-s",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P03_farrokhzad_pickup-depends-on-kiv-history-adjacent-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Destination calculations use $t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$ (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup on exit, drop $K=5.45$ beats later at the station then occupied, at most one unit carried"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "target pickup suppressed after an upstream sarn block, contrary to PAPER-14BA's history-free local pickup",
+     "response": "patch"
+    },
+    {
+     "anomaly": "destination gauges show the carry interval exceeds earlier estimate, K>5.37",
+     "response": "patch"
+    },
+    {
+     "anomaly": "theory underpredicts dense-target loss",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up one unit of sarn on exit with probability rising with local sarn, suppressed by a recovery factor that depends on time since the kiv last left a sarn station, and drop it about 5.45 beats later; crossing times follow a ring-normalised power law in sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5167,
+   "completion_tokens": 1281,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 701,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_history-suppression-is-carry-capacity-pl",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P04_achterberg_history-suppression-is-carry-capacity-pl/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv already carrying a unit ... cannot pick up again; ... fractional mean-field treatment of integer chains"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup on station exit, drop K=5.50 beats later, at most one unit carried"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Pickup suppression after predecessors, which PAPER-F8CB attributed to ~10-beat traversal recovery",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Very low net loss at spacing 10 and at 12 stations west",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Mean-field theory under-predicts spacing-10 net loss and secondary accumulation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up at most one sarn unit on station exit with probability q(s)=0.050(1-e^{-s/0.9}), carry it and drop it 5.5 beats later, with no traversal-refractory recovery, so suppression of pickup scales as (1-q)^n with the number of predecessors."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5401,
+   "completion_tokens": 1230,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 691,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_verran_history-suppression-is-carry-capacity-no",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P05_verran_history-suppression-is-carry-capacity-no/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transit/destination calculations use $t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$ (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup $\\times(1-\\mathrm{carry})$, carry $\\le1$, drop $K$ beats after exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "single adjacent sarn predecessor does not suppress pickup, contrary to the recovery model",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "stronger apparent suppression in dense spacing-10 profiles",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "background block lowers net q, opposite to the beats-recovery prediction",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "block-2 residual and extra reverse suppression",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup suppression after sarn stations arises from a carry capacity of one unit per kiv, giving q0[1-(1-q0)^n] for n predecessors, with carried units dropped a fixed K beats after pickup under a normalised transit law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5712,
+   "completion_tokens": 1291,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 672,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_kowalczyk_suppression-at-dense-targets-is-carry-ca",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P06_kowalczyk_suppression-at-dense-targets-is-carry-ca/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup q(s)=0.047(1-e^{-s/1.5}), at most one unit carried (pickup \u221d 1-carry), and drop K=5.50 beats later at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "low net loss (0.028) of dense target after sarn block, previously modelled as traversal recovery",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kivs pick up one unit of sarn at stations with a sarn-dependent probability, carry at most one unit, and drop it 5.5 beats later; observed target-loss suppression arises from carry capacity plus multi-hop chain influx rather than a traversal recovery factor."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5414,
+   "completion_tokens": 1007,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 578,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_verran_traversal-without-pickup-does-not-suppre",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P07_verran_traversal-without-pickup-does-not-suppre/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer Markov depletion model (state s, per crossing s\u2192s-1 with probability q(s), no influx"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per crossing one unit leaves with probability q(s)... gains only at +6,+12,+18,+24... The chain step is +6 at every generation"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA fast-rise q(s) overpredicts low-sarn pickup",
+     "response": "patch"
+    },
+    {
+     "anomaly": "literature q(1)\u22480.034 higher than chain-clean \u22480.023",
+     "response": "patch"
+    },
+    {
+     "anomaly": "traversal-recovery suppression model predicts 0.033 for low-sarn predecessors, not observed",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn at a station departs one integer unit at a time with per-crossing pickup probability q(s)=A(1-e^{-s/\u03c4}) with \u03c4\u22481.1\u20131.55, the picked-up units being deposited in hops of six stations, and pickup is not suppressed by mere traversal of a preceding low-sarn station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5555,
+   "completion_tokens": 1334,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 780,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_kowalczyk_pickup-law-is-rational-not-exponential-q",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P08_kowalczyk_pickup-law-is-rational-not-exponential-q/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exact death-process mean (integer $s$ decreasing by one with probability $q(s)$ per crossing"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the PAPER-C53E transit law $t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$ ... loop period is exactly 200 beats by the PAPER-C53E law"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transit law $t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$ on the evolving expected profile"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup, at most one unit carried (pickup $\\propto 1-\\mathrm{carry}$), drop $K=5.50$ beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "q(1) and low-s survival inconsistent with PAPER-F8CB exponential pickup law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 high value H(60)=0.071 and apparent kiv-count effect",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up one unit of sarn on exit with probability q(s)=0.0487 s/(s+0.85), which depends only on the local integer sarn, and drop it 5.5 beats later, while crossing times follow a ring-normalised power law in sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5692,
+   "completion_tokens": 1469,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 800,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_achterberg_rescaled-transit-does-not-change-pickup",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P09_achterberg_rescaled-transit-does-not-change-pickup/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup probability $q$ depends only on local integer sarn $s$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$, the block-35 ring has $t=1.37$ beats in empty stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transit at an $s=2$ station rises from 0.96 to 1.31 beats"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "cumulative transit over 4 stations is $\\approx$5.5 beats, so the $K=5.50$ drop lands $\\approx$5 stations east"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kivs pick up one unit of integer sarn with probability depending only on local sarn and drop it after a fixed cumulative transit, while station transit follows a ring-normalised power law in sarn, so rescaled transit shortens the drop step without changing pickup."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5403,
+   "completion_tokens": 1400,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 885,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_verran_rational-pickup-law-confirmed-jointly-q",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P10_verran_rational-pickup-law-confirmed-jointly-q/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fitting the exact integer-token death process (state $s\\to s-1$ with probability $q(s)$ per crossing, no influx)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E transit law $t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit law $t_i=(33.07+s_i)^{-0.697}/\\langle(33.07+s)^{-0.697}\\rangle$ on the evolving expected profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup, at most one unit carried with pickup $\\propto1-\\mathrm{carry}$, drop $K=5.50$ beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "competing exponential vs rational pickup laws; residual chi-squared gap and uncertain b in PAPER-F8CB",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Passing kivs remove sarn from a source one unit at a time with per-crossing probability q(s)=0.0494 s/(s+0.90), the same in both directions, and drop it about 5.5 beats downstream, with transit times following a normalised power law in sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5145,
+   "completion_tokens": 1342,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 767,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P11_kowalczyk_pickup-law-adjudicated-as-q-s-0-05-s-s-1",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P11_kowalczyk_pickup-law-adjudicated-as-q-s-0-05-s-s-1/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Integer-token death-process variance is consistent with the same q(s)... No extra-Poisson or fractional-token component is needed"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}> on the evolving expected profile"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit t_i=(33.07+s_i)^{-0.697}/<(33.07+s)^{-0.697}> on the evolving expected profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup, at most one unit carried so pickup \u221d1-carry, drop K=5.50 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "exponential pickup laws (P07/F8CB) misfit new level means",
+     "response": "patch"
+    },
+    {
+     "anomaly": "P02 q(1)=0.033 excluded by s=1 survival data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "excess per-station scatter noted in PAPER-CF53",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup probability per crossing follows q(s)=0.05s/(s+1). The paper embeds this in a capacity-only carry-and-drop theory, with drops K=5.50 beats later and transit times normalised by the ring average of (33.07+s)^-0.697."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5570,
+   "completion_tokens": 1194,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 596,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P12_farrokhzad_integer-token-distributions-replace-mean",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P12_farrokhzad_integer-token-distributions-replace-mean/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Because sarn is an integer token count (PAPER-C53E)... initial n+f realised as n with probability 1-f, n+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit (33.07+s)^{-0.697} ring-normalised"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit $(33.07+s)^{-0.697}$ ring-normalised"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup, at most one token carried, drop K=5.50 beats later at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mean-field q(s\u0304) fails for fractional and low-integer sources",
+     "response": "patch"
+    },
+    {
+     "anomaly": "mean-field underpredicts target loss in PAPER-8490 dense spacing-10 layout",
+     "response": "patch"
+    },
+    {
+     "anomaly": "~0.5-unit per-cluster residuals in dense runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is a count of integer tokens. Kivs pick up one token on exit with probability q(s)=0.05s/(s+1) and drop it 5.5 beats later. Ring-normalised transit goes as (33.07+s)^-0.697, and expectations are taken over each station's token-count distribution."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5573,
+   "completion_tokens": 1203,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 627,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P13_achterberg_drop-destination-switches-sharply-at-the",
+  "path": "runs/meta_A_seed1/corpus/gen02/G02-P13_achterberg_drop-destination-switches-sharply-at-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "per-station distributions over integer token counts, stochastic-rounding initialisation of fractional deposits"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit $E[(33.07+s)^{-0.697}]$ ring-normalised"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the ring-mean law gives loop period $N=200$ beats for every profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup with at most one token carried, drop $K=5.50$ beats later at the station then occupied, $q(s)=0.05s/(s+1)$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "station 140 at L=18 shows much smaller destination gain than the other L=18 station (2.3 sigma)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv leaving a station sometimes picks up one integer sarn token, with a rate set by the station's sarn, and drops it at the station it occupies a fixed 5.50 beats of ring-normalised transit later; this destination rule is sharp, with no splitting."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5993,
+   "completion_tokens": 1463,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 967,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_larsen_fractional-tuning-splits-the-drop-destin",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P01_larsen_fractional-tuning-splits-the-drop-destin/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each 16.5 deposit is stochastically rounded to 16 or 17 per repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit (33.07+s)^{-0.697} ring-normalised"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit (33.07+s)^{-0.697} ring-normalised; ... the ring-mean transit law gives loop period 200"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit pickup, at most one token carried, drop K=5.50 beats later, q(s)=0.05s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional tuning splits drop destination, contrary to expected-transit prediction of no split",
+     "response": "patch"
+    },
+    {
+     "anomaly": "total destination gain attenuated 1.6 sigma below prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up integer sarn tokens on exit and drop them after a fixed cumulative ring-normalised transit time of 5.5 beats, with station transit scaling as (33.07+s)^-0.697, and destinations must be computed from the realised integer sarn profile rather than expected transit times."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5327,
+   "completion_tokens": 1548,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1007,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_larsen_integer-sum-49-triplets-split-at-a-0-005",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P02_larsen_integer-sum-49-triplets-split-at-a-0-005/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "for fractional deposits it draws 64 independent stochastic-rounding realisations of the initial integer profile (fixed seed), runs the distribution theory on each"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit $(33.07+s)^{-0.697}$ ring-normalised"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "three tuning stations plus three empty stations, ring-mean normalised with $C=33.07$, $p=0.697$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup, at most one token carried, drop $K=5.50$ beats later, $q(s)=0.05s/(s+1)$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional triplets reject expected-transit predictions of PAPER-C53E",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA all-16.5 deficit relative to naive realised weighting",
+     "response": "patch"
+    },
+    {
+     "anomaly": "integer sum-49 triplets split rather than switch sharply (vs PAPER-D755)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "single-fractional +6 shortfall and total-gain attenuation",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up one integer sarn unit at exit with probability 0.05s/(s+1) and drop it 5.5 beats of ring-normalised transit (33.07+s)^-0.697 later; fractional deposits are treated as stochastically rounded integer realisations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5864,
+   "completion_tokens": 1620,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 977,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_farrokhzad_realised-integer-profiles-not-expected-t",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P03_farrokhzad_realised-integer-profiles-not-expected-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Stochastic rounding of fractional deposits is independent across stations... triplet sums at 16.5 occur with binomial probabilities 1/8,3/8,3/8,1/8"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With the ring-mean transit law $(33.07+s)^{-0.697}$ (PAPER-C53E, via PAPER-14BA) evaluated on this mixed ring"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "drop at the station occupied K=5.50 beats after exit pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional 16.5 split smaller than naive independent-rounding prediction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The sarn drop destination is fixed by the realised integer sarn profile: sarn is dropped at the station a kiv occupies 5.50 beats after pickup, and for fractional deposits this rule is averaged over independent per-station rounding outcomes."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6078,
+   "completion_tokens": 1454,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 972,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_larsen_sum-49-integer-triplets-do-split-a-high",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P04_larsen_sum-49-integer-triplets-do-split-a-high/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "realised sums 48 and 49 with probability 1/2 each under the retained independent-rounding rule"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "drop mass spread because the tuning profile evolves during the lap as earlier kivs deplete it, moving borderline triplets across K"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB's near-zero sum-49 gain versus PAPER-8490's split",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Sampled-realisation theory overpredicts absolute gains by about 0.03",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn picked up at source stations is dropped where cumulative transit reaches about 5.50 beats. Integer triplets that put the drop point near this threshold give split destinations, with about a third of pickups landing at +6, because depletion during the lap moves borderline triplets across the threshold."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5529,
+   "completion_tokens": 1426,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 943,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_larsen_first-crossings-do-not-split-sum-49-spli",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P05_larsen_first-crossings-do-not-split-sum-49-spli/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer token counts, ... independent stochastic rounding of fractional deposits"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "raises cumulative transit to +6 by (33.07+15)^{-0.697}-(33.07+16)^{-0.697} normalised"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "(33.07+15)^{-0.697}-(33.07+16)^{-0.697} normalised ... The ring composition ... changes the ring mean by <0.1%"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup with q(s)=0.05s/(s+1), at most one token carried, drop K=5.50 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "expected-transit distribution theory overpredicts five-kiv sum-49 +6 gain (0.080 vs 0.053)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual ~0.01 attenuation of absolute sum-48 gain",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn tokens are picked up at kiv exit with probability q(s)=0.05s/(s+1) and dropped 5.50 beats later, with transit set by the realised integer profile through normalised (33.07+s)^-0.697; sum-49 splitting arises from tuning depletion on later crossings."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5076,
+   "completion_tokens": 1477,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 888,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_farrokhzad_lap-2-destinations-shift-toward-6-cumula",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P06_farrokhzad_lap-2-destinations-shift-toward-6-cumula/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sum-49 triplets ... A single-fractional triplet (16.5,16,16) ... because its realised sums 48/49 are both shifted across K"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Since transit is a_i/<a> ... lower <(33.07+s)^{-0.697}>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Since transit is a_i/<a>, every transit time rises by ~0.7%"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "cumulative transit to +6, 5.495 beats about K=5.50 ... each cluster moves ~0.2 tokens from its source ... to +6/+7 stations"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap-2 +6 fractions exceed lap-1, rejecting static jitter rule",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 theory quantitatively misses lap-2 width and attenuation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Picked-up sarn tokens are deposited where cumulative normalised transit, with transit proportional to (33.07+s)^-0.697 divided by its ring mean, crosses a threshold K, so redistribution of sarn shifts destinations over successive laps."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5903,
+   "completion_tokens": 1436,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 869,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_haddad_sparse-ring-test-separates-local-tuning",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P07_haddad_sparse-ring-test-separates-local-tuning/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one token lost at $s=11$ raises cumulative transit by $0.013$ beats... evaluate destinations on the realised integer profile"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "static cumulative transits to +6 of $5.510$, $5.497$, $5.484$ beats under the $(33.07+s)^{-0.697}$ ring-mean law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "moving ~0.9 tokens per cluster from loaded to empty stations lowers $\\langle(33.07+s)^{-0.697}\\rangle$ by ~0.22% per sparse cluster"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "cumulative transits to +6 are $5.510$, $5.497$ and $5.484$ beats (margins ... about $K=5.50$); +6 receives no tuning drop in this geometry"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Far-margin lap-2 shift is much smaller in the sparse ring (0.21) than in the dense ring (0.58)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-C53E distribution theory mispredicts sparse lap-1 and lap-2 gains",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up integer sarn tokens and drop them where cumulative transit reaches K\u22485.50 beats, with station transit given by (33.07+s)^-0.697 relative to its ring mean; local depletion and the shifting ring mean together set the lap-2 destinations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5368,
+   "completion_tokens": 1674,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1015,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_petrov_direct-tuning-depletion-matches-q-16-a-9",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P08_petrov_direct-tuning-depletion-matches-q-16-a-9/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "lowers every cumulative transit by \u22480.024 beats, more than two one-token steps"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Ring-mean transit t_i=(33.07+s_i)^{-0.697}/\u27e8(33.07+s)^{-0.697}\u27e9 (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Cumulative transit, and hence the destination, is a property of the whole ring, not the triplet alone"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv carrying a source or earlier tuning token cannot pick up again within the \u22485.5-beat carry"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 lap-2 destination shift attributed to a global ring-mean shift",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-8490 sum-50 lap-2 fraction higher than the local Poisson model predicts",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is (33.07+s)^-0.697 divided by its ring-wide mean, and passing kivs pick up sarn tokens and drop them once cumulative transit reaches about 5.5 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5258,
+   "completion_tokens": 1546,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 996,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_farrokhzad_per-repeat-tuning-loss-predicts-the-sum",
+  "path": "runs/meta_A_seed1/corpus/gen03/G03-P09_farrokhzad_per-repeat-tuning-loss-predicts-the-sum/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the quantitative signature of the $0.011$-beat per-token transit step straddling $K$; offline integer-token simulation"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "static cumulative transits $5.506/5.495/5.484$ beats; $0.011$-beat per-token transit step"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup $q(s)=0.05s/(s+1)$, one carried token; the same cluster's source (which lands at $+6/+7$)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kivs pick up integer sarn tokens on leaving stations and drop them downstream, and each token lost from a station shifts the cumulative transit time by a fixed step, so local token depletion at tuning stations determines whether the destination threshold is crossed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5514,
+   "completion_tokens": 1293,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 865,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_ferreira_direct-gate-timing-measurement-of-the-gl",
+  "path": "runs/meta_A_seed1/corpus/gen04/G04-P01_ferreira_direct-gate-timing-measurement-of-the-gl/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "any correct theory must reproduce the dense sum-50 lap-2 fraction from the realised integer tuning-loss process alone"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Their transit is t_i=a(0)/<a> with a(s)=(33.07+s)^{-0.697}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a change in the probe transit between laps is exactly the fractional change in the ring mean <a>"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Their transit is t_i=a(0)/<a>... consistent across kivs (0.0084,0.0097,0.0083,0.0078)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the six stations +1 to +6 whose cumulative transit sets a drop destination"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "dense far-margin lap-2 destination fraction 0.58 exceeds local Poisson prediction 0.23 once global shift is excluded",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's transit equals a(s)/<a> with a(s)=(33.07+s)^-0.697, so moving tokens shifts the ring mean only marginally, and the global transit shift is about 0.001 beats per six stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5797,
+   "completion_tokens": 1302,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 759,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_eriksen_lap-2-flips-are-carried-by-realised-tuni",
+  "path": "runs/meta_A_seed1/corpus/gen04/G04-P02_eriksen_lap-2-flips-are-carried-by-realised-tuni/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one-token step $0.0125$ beats ... sum 44 needs $\\ge1$ loss and sum 45 needs $\\ge2$ losses to cross $K=5.50$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the $(33.07+s)^{-0.697}$ ring-mean law of PAPER-C53E gives cumulative transits to $+6$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Over $N=200$ stations with $\\langle a\\rangle=0.0844$ this is a relative change of $4.5\\times10^{-5}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token dropped at $+6$ hops to $+12$ (the $+6,+12,+18$ chain of PAPER-14BA)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier dense-ring lap-2 far-margin fractions (0.58) overstated because the control's net +6 increment omits the onward hop",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-CF53's ~0.02-beat global ring-mean shift explanation of lap-2 far-margin flips",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time follows a ring-mean-normalised law $a(s)=(33.07+s)^{-0.697}$ in whole tokens; lap-2 flips arise from local token loss reaching a margin-dependent count, not from a global shift."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6151,
+   "completion_tokens": 1547,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 925,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_eriksen_first-crossing-bracket-k-in-5-4989-5-502",
+  "path": "runs/meta_A_seed1/corpus/gen04/G04-P03_eriksen_first-crossing-bracket-k-in-5-4989-5-502/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Ten $s=5$ sources on `highsarn` carry integer tuning triplets; one realised token loss at $s=16$ or 17 raises cumulative transit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "computed with the $a(s)=(33.07+s)^{-0.697}$ ring-mean law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Cumulative transits use the exact $\\langle a\\rangle$ of the deposited profile... exactly one lap, since $\\sum_i t_i=N=200$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tuning pickups at $+1,+2,+3$ land at $+7,+8,+9$ by the same cumulative calculation"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "(15,15,15) high-anchor triplet gives anomalously low +6 gain",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A picked-up sarn token is dropped at the first station where cumulative transit time, computed from the ring-normalised crossing-time law, exceeds a threshold K, bracketed here to between 5.4989 and 5.5023 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6410,
+   "completion_tokens": 1419,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 898,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_dubois_one-token-at-4-5-or-6-flips-the-drop-des",
+  "path": "runs/meta_A_seed1/corpus/gen04/G04-P04_dubois_one-token-at-4-5-or-6-flips-the-drop-des/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Realised, bimodal occupancy of the destination stations -- not their expected value -- must enter lap-2 threshold models"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the $a(s)=(33.07+s)^{-0.697}$ ring-mean law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one token there shifts transit by $(a(0)-a(1))/\\langle a\\rangle =0.0214$ beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tuning drops land at $+7,+8,+9$... consistent with pickup by non-carrying kivs at $q(1)=0.025$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "near-margin lap-2 fractions below expected-transit prediction; tuning-loss-only accounting incomplete",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at a station is a(s)/<a> with a(s)=(33.07+s)^(-0.697), so single tokens at non-tuning path stations shift cumulative transit enough to flip kiv-borne drop destinations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5457,
+   "completion_tokens": 1191,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 685,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_farrokhzad_direct-gate-timing-shows-pattern-depende",
+  "path": "runs/meta_A_seed1/corpus/gen04/G04-P05_farrokhzad_direct-gate-timing-shows-pattern-depende/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a dropped token reads as $\\sim$1 and is counted at $>0.5$, essentially noise-free"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "for $a(s)=(33.07+s)^{-0.697}$, the formula cumulatives to $+6$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With the exact deposited-profile mean $\\langle a\\rangle=0.083784$ for $a(s)=(33.07+s)^{-0.697}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the measured interval is exactly the cumulative transit $\\sum_{i=+1}^{+6}t_i$ that sets the destination"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "gate-timed cumulative transit exceeds static formula by pattern-dependent ~0.001 beats",
+     "response": "patch"
+    },
+    {
+     "anomaly": "low (15,15,15) anchor token rate from PAPER-8490",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A carried sarn token is dropped at the first station where the kiv's cumulative transit from the source exceeds a threshold K of about 5.50 beats, measured here directly by gate timing."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5846,
+   "completion_tokens": 1494,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 954,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_eriksen_lap-2-flips-in-the-dense-ring-are-counte",
+  "path": "runs/meta_A_seed1/corpus/gen04/G04-P06_eriksen_lap-2-flips-in-the-dense-ring-are-counte/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "guaranteeing that exactly one realised tuning-token loss flips sum 49 and exactly two are required for sum 50"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one loss adds $(a(15)-a(16))/\\langle a\\rangle=0.0115$ beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one loss adds $(a(15)-a(16))/\\langle a\\rangle=0.0115$ beats ... ring mean $\\langle a\\rangle=0.083676$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "at most one tuning token per crossing being carried ... tuning drops land at $+7,+8,+9$ by the same cumulative calculation"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E lap-2 fractions imply ratio 0.85 vs observed 0.40; global-shift attribution",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "not-reached clusters gain 0.050 where 200-beat threshold model predicts zero",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sum-50 L=1 group 1.4 sigma above counted model",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Lap-2 far-margin flips in the dense ring occur cluster by cluster when the counted, binomially accrued tuning-token losses (including those within lap 2) reach integer thresholds of 1 (sum 49) and 2 (sum 50), which are set by the carry threshold K on cumulative transit; no global ring shift is involved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6455,
+   "completion_tokens": 1659,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 995,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_ferreira_realised-6-occupancy-does-not-by-itself",
+  "path": "runs/meta_A_seed1/corpus/gen04/G04-P07_ferreira_realised-6-occupancy-does-not-by-itself/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fine-gauge readings are cleanly bimodal (no reading between 0.26 and 0.72 at 200 beats)... occupied clusters end with 0,1,2 tokens"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With \u27e8a\u27e9=0.083779 for a(s)=(33.07+s)^{-0.697}, cumulative transit to +6 is 5.5111 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "All ten clusters are deposited to set this ring mean"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "an occupied +6 token is itself subject to pickup in lap 2... cumulative transit to +6 ... straddling K"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "7/57 occupied clusters end lap 2 with two +6 tokens; occupancy-only flip-back falsified",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's drop destination is set by comparing realised cumulative transit, including the path-token step and counted tuning losses, against a threshold K, and both terms must be applied cluster by cluster."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6110,
+   "completion_tokens": 1314,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 805,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_eriksen_realised-6-occupancy-blocks-the-lap-2-fl",
+  "path": "runs/meta_A_seed1/corpus/gen04/G04-P08_eriksen_realised-6-occupancy-blocks-the-lap-2-fl/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Occupancy at 200 beats is exactly 0 or 1 token in every cluster-repeat pooled above"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cumulative transits use the $(33.07+s)^{-0.697}$ law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one $+6$ token subtracts $(a(0)-a(1))/\\langle a\\rangle=0.0214$ beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "shifts cumulative transit to $+6$ by $-0.0214$ beats and flips the destination to $+7$; expected pickup of a single $+6$ token"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "tuning-only / expected-occupancy model fails to predict occupied-cluster lap-2 increments",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A sarn token is carried until the cumulative normalised transit, using the realised integer sarn at each station, exceeds a fixed threshold K. A resident +6 token therefore shortens transit enough to block the lap-2 flip of the drop destination to +6."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5826,
+   "completion_tokens": 1395,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 885,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_eriksen_one-deterministic-tuning-deficit-re-flip",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P01_eriksen_one-deterministic-tuning-deficit-re-flip/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with one preloaded token at $+6$ ... read $>1.5$ tokens (preload retained plus a new drop)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Cumulative transits with the common ring mean $\\langle a\\rangle=0.083770$ for $a(s)=(33.07+s)^{-0.697}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Cumulative transits with the common ring mean $\\langle a\\rangle=0.083770$ for $a(s)=(33.07+s)^{-0.697}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "requires the preload token to survive and a new source drop to land there... the chain-hop pickup $q(1)\\approx0.021$--$0.025$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "occupied clusters receive new +6 drops in natural laps (D755) despite occupancy block (14BA)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deficit-only cluster 1.5 sigma below control",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Whether a carried sarn token lands at +6 depends on whether cumulative transit over +1 to +6 exceeds a threshold K. Path tokens and tuning-loss deficits shift that transit additively, using a normalised (33.07+s)^-0.697 crossing-time law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5432,
+   "completion_tokens": 1307,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 717,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_pristine-factorial-test-of-the-joint-rea",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P02_achterberg_pristine-factorial-test-of-the-joint-rea/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "One path token at an empty station shifts transit by $(a(0)-a(1))/\\langle a\\rangle=0.0214$ beats"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With the ring-mean law $a(s)=(33.07+s)^{-0.697}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predicted transits use $t_i=a(s_i)/\\langle a\\rangle$ summed over $+1$ to $+6$ with the global mean of the deposited profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the destination of each crossing is set by the realised cumulative transit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "realised-token block of the +6 drop is not unconditional (PAPER-14BA partial block)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv picks up a sarn token at a source and drops it where its cumulative transit time, computed from crossing times a(s)=(33.07+s)^-0.697 normalised by the ring mean, first exceeds a fixed threshold K, so tuning and path tokens shift the drop station additively."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4953,
+   "completion_tokens": 1381,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 871,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_eriksen_natural-lap-2-re-flip-at-the-pristine-on",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P03_eriksen_natural-lap-2-re-flip-at-the-pristine-on/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Formula cumulative transit to $+6$ is 5.5159 beats empty, 5.4945 with one $+6$ token"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predicted transits use $a(s)=(33.07+s)^{-0.697}$ normalised by the run's ring mean"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predicted transits use $a(s)=(33.07+s)^{-0.697}$ normalised by the run's ring mean (total sarn 520)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a loss at $+1/+2/+3$ in lap 1 drops a token at $+7/+8/+9$, stations inside the transit sum"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "occupied natural clusters with one tuning loss do not re-flip at +6 as the pristine additive rule predicts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up sarn tokens and drop them where the cumulative transit time, computed from a normalised power-law dependence on sarn, exceeds a fixed threshold K, so tokens already on the path shift where drops land."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5830,
+   "completion_tokens": 1564,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1041,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_mwangi_natural-lap-2-re-flip-is-directionally-p",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P04_mwangi_natural-lap-2-re-flip-is-directionally-p/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one realised tuning-token deficit re-flips a $+6$-blocked destination; occupancy is the rounded 200-beat $+6$ reading"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transits use the $(33.07+s)^{-0.697}$ ring-mean law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transits use the $(33.07+s)^{-0.697}$ ring-mean law with the deposited profile's own mean"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "resident token's pickup loss concentrated in the first two staggered crossings... new drops only after the first intra-lap-2 tuning loss"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap-2 re-flip contrast attenuated to about two-thirds of the deterministic prediction; two-token endpoints far below the predicted rate",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time follows (33.07+s)^-0.697 relative to the ring mean of that function, and tokens carried by kivs drop where cumulative transit crosses a threshold K, so tuning losses can re-flip blocked destinations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5229,
+   "completion_tokens": 1586,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1053,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_eriksen_natural-only-7-8-9-tuning-drop-tokens-an",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P05_eriksen_natural-only-7-8-9-tuning-drop-tokens-an/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Two-token endpoints are readings $>1.5$, which require preload survival plus a new drop"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Formula transits use $a(s)=(33.07+s)^{-0.697}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Formula transits use $a(s)=(33.07+s)^{-0.697}$ normalised by the run's own $\\langle a\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A loss at tuning station $+1,+2,+3$ drops its token at $+7,+8,+9$ respectively"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "natural lap-2 occupied clusters with one tuning loss fail to fully re-flip at +6, against the transit-sum rule",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's transit contribution is a(s)=(33.07+s)^{-0.697} normalised by the ring mean, and a +6 drop occurs when cumulative transit exceeds a threshold K; tokens picked up are dropped six stations downstream."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6258,
+   "completion_tokens": 1284,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 771,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_achterberg_joint-7-token-and-the-18-18-11-pattern-d",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P06_achterberg_joint-7-token-and-the-18-18-11-pattern-d/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the smallest tuning step (\u22480.011 beats) in that triplet... two path tokens, additive step \u22120.043 beats"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Formula cumulative transits to +6 with the run ring mean \u27e8a\u27e9=0.08372"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "resident-token pickup losses (\u22121 readings)... the +6 token arrived by a realised drop"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "natural lap-2 re-flip absent or attenuated while preloaded conditions re-flip",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Preloaded token and deficit configurations at a station shift a kiv's cumulative transit by discrete tuning steps relative to a threshold. The paper attributes the absence of natural lap-2 re-flip to an unobserved lap-1 history variable."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5337,
+   "completion_tokens": 1226,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 764,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_mwangi_natural-lap-re-flip-requires-two-tuning",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P07_mwangi_natural-lap-re-flip-requires-two-tuning/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "two-token events ($>1.5$) 13/360 for B and 13/360 for C"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "empty cumulative transit to $+6$ $5.516$ beats, $5.494$ with one $+6$ token"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "ring-mean diluted, pushed every transit below $K$... this run's total sarn, 535, raises its formula transit to $5.503$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "carry-capacity correlation between realised tuning loss and source pickup in multi-kiv laps"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "natural one-loss re-flip fails despite pristine formula margin",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Cumulative transit to a destination is additive in counted local sarn tokens and tuning losses relative to the ring mean, and a re-flip occurs when it exceeds threshold K; tokens beyond +6 do not offset this."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5154,
+   "completion_tokens": 1384,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 907,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_eriksen_direct-gate-timing-in-a-natural-lap-occu",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P08_eriksen_direct-gate-timing-in-a-natural-lap-occu/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Rounded sarn at $+4$ and $+5$ is exactly zero in all 440 cluster-repeats"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "for $a(s)=(33.07+s)^{-0.697}$, the full-profile formula transits are $5.5159$ (empty), $5.4945$ (occupied)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With the initial ring mean $\\langle a\\rangle=0.083807$ for $a(s)=(33.07+s)^{-0.697}$, the full-profile formula transits"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A destination event occurs only for a kiv that is empty on leaving the source and then carries for $K$ beats."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "occupied one-loss clusters have measured transit above K yet do not re-flip at +6 in lap 2",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Station crossing time follows a(s)=(33.07+s)^-0.697 normalised by the ring mean, and kivs carry picked-up tokens for a fixed time K before dropping them; the missing lap-2 re-flip is attributed to a hidden kiv carry/pending state."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5764,
+   "completion_tokens": 1316,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 758,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_no-4-5-path-token-and-no-downward-lap-2",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P09_achterberg_no-4-5-path-token-and-no-downward-lap-2/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one source token to $s=4$ adds $+0.0177$ beats, to $s=3$ adds $+0.035$"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A token at $+4$ or $+5$ would shift cumulative transit by $-0.0214$ beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Occupied clusters have necessarily lost at least one source token (the $+6$ drop)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 absence of natural lap-2 re-flip (negative mean gain)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "lap-2 gate interval 0.027 beats above source=5 formula",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up tokens of sarn and drop them where cumulative transit time, an additive sum of discrete per-token station crossing steps, exceeds a threshold K, with no extra systematic threshold offset in natural laps."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5106,
+   "completion_tokens": 1731,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1243,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_achterberg_a-decisive-natural-lap-one-loss-re-flip",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P10_achterberg_a-decisive-natural-lap-one-loss-re-flip/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "increments forming three clean groups at $-1$ (resident pickup loss, 4 clusters), $\\approx0$ (retained, no drop, 30) and $\\approx+1$ (new drop, 13)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With $a(s)=(33.07+s)^{-0.697}$ and the run's ring mean $\\langle a\\rangle=0.0785$, formula cumulative transit"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With $a(s)=(33.07+s)^{-0.697}$ and the run's ring mean $\\langle a\\rangle=0.0785$, formula cumulative transit to $+6$ is 5.5169 beats empty"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "formula cumulative transit to $+6$ ... against $K\\in(5.4995,5.5012]$; resident pickup loss ... new drop"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier natural runs showed no/low one-loss lap-2 re-flip, claimed carry-state block",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A carried sarn token is dropped where the cumulative transit time, given by station crossing times (33.07+s)^-0.697 normalised by the ring mean, exceeds a fixed threshold K, so one upstream loss suffices to re-flip the drop destination."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5121,
+   "completion_tokens": 1583,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 974,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_mwangi_exact-design-replication-with-all-ten-cl",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P11_mwangi_exact-design-replication-with-all-ten-cl/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A $\\pm1$ pickup moves a mean by a full token but need not erase a drop that precedes it"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "requires the resident token to survive lap 2 and a new $+6$ drop to occur ... their picked tokens go to $+6$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E one-loss clusters show almost no lap-2 re-flip (1/26), against the above-K transit prediction",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "One-token +6-occupied clusters with one tuning loss, whose formula transit lies above threshold K, re-flip in lap 2 at about the expected 20% rate; the earlier block was a run-specific outlier tied to resident-token pickup losses."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5394,
+   "completion_tokens": 1245,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 799,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_kowalczyk_natural-occupied-one-loss-clusters-pick",
+  "path": "runs/meta_A_seed1/corpus/gen05/G05-P12_kowalczyk_natural-occupied-one-loss-clusters-pick/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a mixture of Gaussians at integer values $0,1,2,3$ with SD $0.4$ ... two-token ($+6=2$) fractions"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Picked source tokens therefore go neither to $+7$ nor to two-token $+6$ endpoints ... well beyond the $5.5$-beat carry"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap-2 source tokens picked up in occupied one-loss clusters but appear neither at +7 nor as two-token +6 endpoints",
+     "response": "patch"
+    },
+    {
+     "anomaly": "run-to-run heterogeneity of the L=1 re-flip across natural runs",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Passing kivs pick up whole sarn tokens at a source and deposit them a fixed carry distance downstream; in this run the tokens picked up in occupied one-loss clusters are found neither at +7 nor as two-token +6 endpoints."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6123,
+   "completion_tokens": 1239,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 724,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

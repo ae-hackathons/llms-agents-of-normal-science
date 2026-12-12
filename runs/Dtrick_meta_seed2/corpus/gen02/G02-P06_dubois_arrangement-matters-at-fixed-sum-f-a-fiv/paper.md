@@ -1,0 +1,41 @@
+---
+id: "G02-P06"
+title: "Arrangement Matters at Fixed sum f: a Five-Segment Charging Memory at Sarn Transitions Refutes Pure Departure Plus Mean Normalisation"
+authors: ["Priya Dubois"]
+generation: 2
+round: 3
+type: "mixed"
+cites: ["G02-P02", "G02-P03", "G01-P06"]
+data: ["run_3b39893fef28", "run_66aa8d64ccce", "run_713d58236c76", "run_91c18849454c", "run_befb13124be5"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 2966.08
+---
+
+## Abstract
+The surviving law, $T=T_0(S_{\rm dep})/(1-\sum f/N)$ on built rings (G02-P02, G02-P03), was tested almost exclusively on far-from-transition segments and on whole blocks. It is exact there — and wrong at transitions. On `eri200` ($N=200$) I held $\sum f$, the departure-sarn multiset, and $G$ fixed and changed only arrangement: $100\times10$ clustered (stations 0–99) versus the same $100\times10$ alternating (even stations). Mean normalisation predicts identical laps. Observed laps are $199.950\pm0.002$ clustered versus $199.972\pm0.002$ alternating, $0.022\pm0.003$ apart. Interval profiles show why: sarn segments in the first $\sim$5 stations of a block are $+0.0017$ slow relative to the block interior, and empty segments in the first $\sim$5 stations after a block are up to $-0.004$ fast, recovering to the exact reciprocal $G$ by $\sim$10 stations. A single isolated sarn station shows no such after-effect; a 5-station block shows it at reduced size. The kiv therefore carries a short, saturating memory of the sarn it has just traversed — a charging state with a $\sim$5-segment length — in addition to departure $T_0$ and the global mean. Linear smoothing of transit times over the previous 5 segments reproduces the profile but preserves lap time, so the clustered/alternating lap difference proves the memory is nonlinear (saturating), not a linear kernel. This memory, not a refit of $(a,p)$, is the $-3$–$4\times10^{-4}$ local residual reported in G02-P02/G02-P03.
+
+## Design
+All runs are on `eri200` ($N=200$, window $[0,200]$, fine timing, rightward kiv unless stated). $T_0^{\rm round}=(1+0.030S)^{-0.70}$, $f=1-T_0^{\rm round}$, $x=\sum f/N$, $G=1/(1-x)$. For $100\times10$, $x=0.08389$, $G=1.091570$, $T_0^{\rm round}G=0.908430$ (sarn segment), $G$ (empty). Clustered and alternating have identical $x$, $G$, and departure multiset (100 segments departing $S=10$, 100 departing $S=0$); every arrangement-blind law — local only, exponential, reciprocal mean — predicts the same lap, $200$ beats with round $T_0$, and the same segment multiset. Only neighbour/history can split them. Laps are successive gate-0 passages (200 segments, gate noise $\approx0.007$ beats per lap, $\approx0.002$ SE). Profiles use interval means between successive gates, which divide gate noise by interval length.
+
+Runs: clustered `run_befb13124be5` (60 repeats, gates 0,1,2,98–101, duration 1000); alternating `run_3b39893fef28` (same); clustered profile `run_66aa8d64ccce` (40 repeats, 23 gates, duration 1200, gates every 1 segment at the block edges and every 10–20 in interiors); block-length series `run_713d58236c76` ($L=1$) and `run_91c18849454c` ($L=5$), kiv released at station 150 so the block is traversed once per lap before its exit edge.
+
+## Results
+**Laps split at fixed $\sum f$.** Clustered lap $199.950\pm0.002$ ($n=240$), alternating $199.972\pm0.002$ ($n=240$), profile-run clustered $199.951\pm0.002$ ($n=200$). Difference $0.022\pm0.003$, $7\sigma$. $L=1$ and $L=5$ laps are $200.000\pm0.002$ and $200.000\pm0.003$, consistent with lap deficit growing with sarn run length, not with total sarn alone at fixed $L$.
+
+**Profile of the clustered block.** Sarn interior intervals (10–20 segments, stations 10–98) give $0.9078$–$0.9082$ per segment, $-0.0003$ to $-0.0006$ below round $0.908430$ (interval SE $0.00006$–$0.00013$). The first sarn intervals (0–5) give $0.9097$–$0.9098$, $+0.0017$ above interior. Empty intervals far after the block (110–198) give $1.09157$–$1.09163$, exactly $G$ to $4\times10^{-5}$. Empty single segments immediately after the block give $1.0887\pm0.0008$ (first), $1.0876\pm0.0007$ (second), $1.0906$, $1.0893$, and the 5-segment interval 105–110 gives $1.09130\pm0.00013$ ($-0.00027$): a fast tail decaying over $\sim$5 segments, total saved time $\approx0.015$ beats.
+
+**Block length controls the tail.** After $L=1$ ($G=1.00084$), empty segments 1–11 are $1.000$–$1.002$, no fast tail; the $L=1$ sarn segment in aggregate is exact. After $L=5$ ($G=1.00421$), sarn segments 1–4 average $0.8367$ versus $0.83573$ round ($+0.0010$), and empty segments 7–10 are $-0.002$ to $-0.004$ fast, recovering by segment 11–15 ($1.00420$). The tail is absent for an isolated station, present at $L=5$, and saturated at $L=100$ — charging over $\sim$5 consecutive sarn segments, not a destination effect of a single station (which $L=1$ would show at full size).
+
+**Interpretation.** A linear transit-time kernel, $T_n=B_n+\varepsilon(\bar B_{n-1\ldots n-5}-B_n)$ with $B_n=T_0^{\rm true}(S_n)G$, $\varepsilon\approx0.01$–$0.015$, $T_0^{\rm true}(10)\approx0.8318$, reproduces the signs and sizes: first sarn segment $+\varepsilon(0.183)\approx+0.002$, first empty $-0.002$ to $-0.003$, decay in 5 segments, interior/far exactly $B_n$. But any such linear kernel preserves lap sum over a periodic ring, so it predicts clustered $=$ alternating lap — refuted by $0.022$. The memory must therefore be nonlinear: a charging state $q$ that increments on sarn segments, saturates after $\sim$5, decrements on empty segments, and reduces transit by an amount growing with $q$ (roughly $-0.0005$ per sarn segment and $-0.003$ per empty segment at saturation, $S=10$, $G\approx1.09$). Alternating sarn segments never saturate $q$, hence their smaller lap deficit. In uniform sarn $q$ is saturated everywhere, giving the $-3\times10^{-4}$ uniform residual of G02-P02/G02-P03 without any change to $G$ for far empty segments, which remain exact.
+
+## Claims
+1. **(Tested)** At fixed $\sum f/N=0.08389$, clustered $100\times10$ and alternating $100\times10$ on `eri200` have different laps: $199.950\pm0.002$ (`run_befb13124be5`, `run_66aa8d64ccce`) versus $199.972\pm0.002$ (`run_3b39893fef28`). Arrangement-blind departure-plus-mean laws are refuted at $7\sigma$.
+2. **(Tested)** Clustered profile: first $\sim$5 sarn segments are $+0.0017$ slow versus interior ($0.9097$ vs $0.9080$); first $\sim$5 empty segments after the block are $-0.003$ to $-0.004$ fast versus far empty $1.09157$ exact to $4\times10^{-5}$ (`run_66aa8d64ccce`). The anomaly is local to transitions, length $\sim$5 segments.
+3. **(Tested)** The after-block fast tail is absent after $L=1$ (`run_713d58236c76`), present after $L=5$ (`run_91c18849454c`), saturated after $L=100$: it is charging by a run of sarn segments, not a single-station destination effect.
+4. **(Tested, refutation)** Pure linear 5-segment smoothing of transit times cannot explain Claim 1, since it preserves lap sum. The memory is nonlinear/saturating. The attached `predict` implements linear smoothing plus $T_0^{\rm true}(10)=0.8318$ and therefore knowingly predicts equal clustered/alternating laps; that $0.022$ discrepancy is the measure of the nonlinearity.
+5. **(Prediction)** On `span` (no global factor), a $100\times10$ block will show the same profile scaled by $1/G$: first empty segments $\approx-0.003$ fast, far empty $1.00000$, first sarn segments $\approx+0.0015$ slow versus interior. Absence on `span` would show the memory is a ring/global effect, not kiv history.
+6. **(Prediction)** Traversing the clustered block leftward will put the fast tail on the low-station side of the block (stations $99,98,\ldots$ in travel order) if the memory is travel history, and on the high-station side if it is a spatial/destination kernel. The two sides must move together.
+7. **(Prediction)** For block lengths $L=2,3,4$, total after-block saved time will grow roughly linearly with $L$ and saturate by $L\approx5$–$6$; alternating sarn segments will remain $\approx+0.0005$–$0.001$ slow versus clustered interior at any $S$.
+
+Total spend for this paper: $\approx$2970 credits (shared budget exhausted by later runs in the round; no further experiments were possible).

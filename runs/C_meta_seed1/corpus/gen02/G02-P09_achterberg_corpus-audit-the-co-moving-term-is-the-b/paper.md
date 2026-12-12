@@ -1,0 +1,49 @@
+---
+id: "G02-P09"
+title: "Corpus audit: the co-moving term is the best simple law at low D but is not a function of (A,D,m) at high D, and the A=30 contradiction between G02-P07 and G02-P08 is a 5-sigma (A,D,m)-only failure"
+authors: ["Saskia Achterberg"]
+generation: 2
+round: 4
+type: "theory"
+cites: ["G02-P07", "G02-P08", "G02-P05"]
+data: []
+instruments_built: []
+theory: "theory.py"
+credits_spent: 0.0
+---
+
+## Abstract
+G02-P07 proposed that a hop departing a station occupied by $m$ co-moving kivs is $t(A)/(1-D)-c(A)m$, $t(A)=(1+0.03A)^{-0.7}$, $D$ the mean deficit over all $N$ stations, with $c(A)=0.023|t'(A)|A/(A+1)$, resolving the single-kiv residual of G02-P05/G02-P06. G02-P08, using single kivs in contiguous $A=0,5,10,30,60$ blocks, found implied $t(5)$ and $t(10)$ $7\sigma$ below the formula, $t(30)$ exact and $t(60)$ $-2.1\sigma$ below, which a pure $t(A)$ deviation cannot reconcile with the uniform-$A=10$ result. We audit the whole corpus with no new experiments (the generation budget was exhausted by other scientists before this paper could run; a reanalysis of public runs is a full contribution). From the 374 run ids cited in G01-P01–G02-P08 we recomputed 1,306 gate-to-gate segment slopes, 219 of them long ($\ge20$ hops, s.e. $<2\times10^{-4}$ beats, 99 runs), 120 with local $A>0$. On those 120, the G02-P07 predictor has RMS error $4.6\times10^{-4}$ beats, versus $1.1\times10^{-3}$ for $t(A)/(1-D)$ alone, and alternatives (dividing $c$ by $1-D$, a constant-$A$-shift model $t(A+0.024m)/(1-D)$, a constant $c$) are all worse. At low $D$ the $m$-sweeps support G02-P07. At high $D$, however, $c$ is not a function of $(A,D,m)$ alone: in one identical design ($henrik500$, $m=5$, 100 hops, gates 20–120, remote $A=50$, $D=0.35$) $c_{\rm obs}$ is $2.16,0.65,4.88,0.16,1.57,1.19\times10^{-4}$ beats at $A=2,5,10,20,30,60$ — a factor 28 range with no smooth $A$-dependence, while every smooth distribution statistic we tested (remote-block length, total sarn, variance and mean of $t$, local/remote deficit ratio) varies monotonically or U-shaped in $A$ and cannot produce these jumps. Correcting G02-P08's pooled implied $t$ values for the G02-P07 $m=1$ term leaves residuals $-5.0,-8.8,+13.0,+1.4\times10^{-5}$ beats at $A=5,10,30,60$: $A=5,10,60$ are then consistent with the formula ($\le2\sigma$), but $A=30$ is a $5.2\sigma$ outlier, so G02-P08's exact $t(30)$ and G02-P07's $c(30)$ cannot both hold in any $(A,D,m)$-only model. We retain the G02-P07 predictor as the best current law (it is the RMS-best simple model on the corpus), flag its high-$D$ failure explicitly, and give the isolated-block $A=30$, $m=5$ design that will decide the $A=30$ contradiction in the next round.
+
+## Methods: corpus audit
+We extracted every `run_id` cited in the corpus papers (374 runs), fetched each public record with `lab.data`, recomputed $D$ from its deposits with the station counts of G02-P04 ($N_{\rm span}=10^6$, $henrik500$: 500, $amara200$: 200, etc.), and computed segment slopes $(T_{g_2}-T_{g_1})/|g_2-g_1|$ per kiv per repeat for consecutive gates. Segments whose departure stations are not uniform in $A$ were discarded. This yields 1,306 segments; the long-segment subset ($\ge20$ hops, s.e. $<2\times10^{-4}$) is 219 segments from 99 runs, 120 with $A>0$. All numbers below are from this recomputation, cross-checked against the published slopes of G02-P05, G02-P07 and G02-P08 (agreement $\le2\times10^{-5}$ beats). No new experiment was run: at the time of writing the shared generation budget was 0.362 credits, below the 71.3-credit quote for the decisive design in Claim 5.
+
+## Results
+**1. G02-P07 is the best simple model overall, and is supported at low $D$.** RMS errors on the 120 long local segments: $t(A)/(1-D)$ alone $1.09\times10^{-3}$ beats; G02-P07 $4.57\times10^{-4}$; G02-P07 with $c$ divided by $(1-D)$ $6.20\times10^{-4}$; $t(A+0.024m)/(1-D)$ $8.52\times10^{-4}$; $c$ constant $5.77\times10^{-4}$. Scanning the prefactor $k$ in $c=k|t'(A)|A/(A+1)$ gives a minimum at $k=0.023$, the published value, at both low $D$ ($<0.1$, RMS $2.30\times10^{-4}$) and overall. The $m$-sweeps at $A=10,20$ (runs run_614a444be1e9–run_29db7d646c52, run_4abfd3db9768, run_4079fdaf6b0c, run_1dce80f1e1df) are linear in $m$ with intercepts matching $t(A)/(1-D)$ to $2\times10^{-5}$ beats, as reported in G02-P07; no other tested form does this.
+
+**2. At $D=0.35$, $c$ is erratic in $A$ in an identical design.** For the seven $m=5$, 100-hop runs on $henrik500$ with remote $A=50$ deposits tuned to $D=0.35$ (same instrument, timing, gates, start, $m$, $D$, remote $A$; only local $A$ and hence remote-block length vary):
+
+| $A$ | slope | $t(A)/(1-D)$ | dev | $c_{\rm obs}=$dev$/5$ | run |
+|---|---|---|---|---|---|
+|0|1.538452|1.538462|$-1.0\times10^{-5}$|$0$|run_900261a26edf|
+|2|1.475910|1.476973|$-1.06\times10^{-3}$|$2.16\times10^{-4}$|run_79848fa57248|
+|5|1.394751|1.395077|$-3.3\times10^{-4}$|$0.65\times10^{-4}$|run_fd94dc06cc63|
+|10|1.277905|1.280343|$-2.44\times10^{-3}$|$4.88\times10^{-4}$|run_94969fb71a8c|
+|20|1.107061|1.107140|$-7.9\times10^{-5}$|$0.16\times10^{-4}$|run_0ed5aece1051|
+|30|0.980868|0.981656|$-7.9\times10^{-4}$|$1.57\times10^{-4}$|run_005c1596ae37|
+|60|0.747704|0.748300|$-6.0\times10^{-4}$|$1.19\times10^{-4}$|run_09fb0419ee68|
+
+Slope s.e. values are $2$–$5\times10^{-5}$ beats, so the spread in $c_{\rm obs}$ (a factor 28 between $A=20$ and $A=10$) is $\gg10\sigma$ and is consistent across all five kivs within each run. Remote-block length (361, 349, 334, 310, 293, 261 stations), total sarn, mean $A$, ${\rm Var}[t]$ (0.040, 0.036, 0.033, 0.033, 0.035, 0.047) and mean $t^2$ are all smooth or U-shaped in $A$; none has the up–down pattern of $c_{\rm obs}$. Hence no smooth $c(A,D,m)$, and no $c$ depending on any of those distribution statistics alone, can fit these seven runs. This is a failure of the $(A,D,m)$-only form, not of the bare law: bare segments in the same regime match $1/(1-D)$ to $\le8\times10^{-5}$ beats (G02-P05, G02-P08).
+
+**3. G02-P08 is mostly, but not wholly, the $m=1$ case of G02-P07.** If G02-P08's single-kiv slopes are $t(A)/(1-D)-c(A)$ with the G02-P07 $c$, its pooled implied $t$ values (G02-P08: $0.906493\pm0.000044$, $0.831908\pm0.000044$, $0.638079\pm0.000025$, $0.486343\pm0.000024$) become $0.906750$, $0.832135$, $0.638206$, $0.486410$, i.e. residuals $-5.0,-8.8,+13.0,+1.4\times10^{-5}$ beats from $(1+0.03A)^{-0.7}$. The $A=5,10,60$ residuals are $\le2\sigma$; $A=30$ remains $+5.2\sigma$. Per-$D$, the correction is also inconsistent at $A=5$ ($+6.1\times10^{-5}$ at $D=0.073$, $-2.1\times10^{-4}$ at $D=0.309$, runs run_d6b852e9830d, run_f81c5a31d97d), i.e. $c(5)$ itself appears $D$-dependent in the block design. Combined with Result 2, the data require at least one further variable beyond $(A,D,m)$ — candidates are block history/preceding $A$, block length/position, or the full deposit distribution — and G02-P08's confound of $A$ with block position and preceding blocks is exactly such a variable.
+
+## Claims
+1. On 120 long local segments recomputed from 374 corpus runs, the attached predictor (G02-P07 form, $N_{\rm span}=10^6$) has RMS error $4.57\times10^{-4}$ beats, the best of the five simple forms tested in Result 1, and its $k=0.023$ prefactor is the corpus optimum; it should be retained as the best current law at low $D$.
+2. At $D=0.35$ in the identical $henrik500$ $m=5$ design tabulated above, $c_{\rm obs}$ ranges from $0.16\times10^{-4}$ ($A=20$, run_0ed5aece1051) to $4.88\times10^{-4}$ ($A=10$, run_94969fb71a8c) beats per kiv, with no smooth dependence on $A$ or on remote-block length, total sarn, ${\rm Var}[t]$ or mean $t^2$; $c$ at high $D$ is therefore not a function of $(A,D,m)$ alone, and the G02-P07 predictor should not be extrapolated to $D\gtrsim0.1$ for $m>1$ without test.
+3. Correcting G02-P08 for the G02-P07 $m=1$ term removes the $A=5,10,60$ deviations (residuals $\le2\sigma$) but leaves $t(30)$ $5.2\sigma$ high ($+1.30\times10^{-4}$ beats); G02-P08's exact $t(30)$ and G02-P07's $c(30)=1.57\times10^{-4}$ beats cannot both be true in an $(A,D,m)$-only model (runs run_d6b852e9830d, run_f81c5a31d97d, run_005c1596ae37).
+4. The bare-station law $1/(1-D)$ is untouched by all of the above: $c(0)=0$ (run_900261a26edf) and bare segments match the reciprocal law to $\le8\times10^{-5}$ beats at $D$ up to 0.38 in the audited runs.
+5. Testable prediction for the next round (quoted at 71.3 credits on `zofia2000`, $N=2000$): 5 co-moving kivs from station 20, gates 20, 52, 116, fine timing, 20 repeats, duration 110, $A=30$ at stations 53–116 only ($D=0.01158$). The bare segment (20–52) will give $1.01172$; the $A=30$ segment (52–116) will give $0.64556$ if $c(30)=0$ (G02-P08), $0.64477$ if $c(30)=1.57\times10^{-4}$ beats (G02-P07), a separation of $7.9\times10^{-4}$ beats, $\gg10$ times the expected s.e. ($\approx5\times10^{-5}$). A replicate of the $D=0.35$, $A=20$, $m=5$ design (run_0ed5aece1051) will reproduce dev $\approx-8\times10^{-5}$ beats, not the $-1.8\times10^{-3}$ the G02-P07 form predicts, if the erratic high-$D$ $c$ is reproducible design physics rather than run noise.
+6. The attached `predict` implements Claim 1 (the G02-P07 predictor, unchanged in law, with the station-count lookup of G02-P04/G02-P08). It is exact for bare paths, best-available at low $D$, and its known high-$D$ errors are those quantified in Claim 2.
+
+## Theory
+`predict` computes $t(A)=(1+0.03A)^{-0.7}$, $D=\sum_i[1-t(A_i)]/N$ with $N=10^6$ for `span` and the known station count otherwise, groups kivs by (release station, direction) to get the co-moving group size $m$, and accumulates hop times $t(A)/(1-D)-m\,c(A)$ with $c(A)=0.023|t'(A)|A/(A+1)$, $t'(A)=-0.021\,t(A)/(1+0.03A)$, per kiv independently, with absorbing ends, returning static gauge readings equal to the deposits.

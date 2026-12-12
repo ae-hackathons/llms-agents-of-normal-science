@@ -1,0 +1,2834 @@
+[
+ {
+  "paper": "G01-P08_castellanos_sarn-hops-are-dropped-6-beats-later-not",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00617,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "per-repeat sarn is integer by stochastic rounding, PAPER-D755/PAPER-14BA"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "keeps tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a lap is N beats; <f> over all N stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "one forward kiv; cumulative tau_j along intervening cells predicts the kiv's cell"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "removes Delta=p_i min(1,s_i)... scheduling it to be added, 6 beats after mid-cell passage, to whatever cell that kiv then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA neighbour and cross-parity effects",
+     "response": "reinterpretation via temporal destination rule (no patch to source loss)"
+    },
+    {
+     "anomaly": "conflicting hop rates (0.03/tau vs 0.05)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "hop destination not fixed at +6 stations",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv passing a station picks up one sarn unit with probability min(0.05, 0.03/tau_i) and drops it in the cell it occupies 6 beats after mid-cell passage."
+  },
+  "tokens": [
+   [
+    4172,
+    407
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_halloran_kivs-traverse-cells-one-at-a-time-the-ti",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00877,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(s)=[1+0.04218s+0.000218s^2]^{-1/2} ... tau(0)=1, about 0.64 beat at s=30"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A single-cell spike of 30 affects only the step out of that cell"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "spending a deterministic time in each cell depending only on the sarn deposited in that cell, not on its direction, on neighbouring cells, on other kivs, or on its previous history"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Gauge readings at a station do not change with time, with or without a kiv present, over at least 200 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv crosses each station in a time tau(s) depending only on that station's static sarn, and gate times are cumulative sums of these per-station traversal times."
+  },
+  "tokens": [
+   [
+    3413,
+    1239
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_halloran_traversal-time-is-f-s-divided-by-the-cir",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00801,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^-0.7 to s=60, matching to <3e-4"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(s_i)/<f>, <f> over all stations; a full lap always takes exactly N beats, whatever the sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "no dependence of an interval on direction, neighbouring cells, other kivs or lap number beyond the common factor"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn remains static and is not consumed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E square-root form fails at s=60 by 0.005 beats/cell",
+     "response": "patch"
+    },
+    {
+     "anomaly": "local tau varies with untraversed distant sarn (circuit-wide effect missed on span)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station is f(s_i) divided by the arithmetic mean of f over all stations of the circuit, with f(s)=(1+0.03s)^-0.7."
+  },
+  "tokens": [
+   [
+    3892,
+    930
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_halloran_sarn-is-integer-valued-fractional-deposi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00705,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn itself is integer-valued in every repeat: a fractional deposit is stochastically rounded to floor or ceiling"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9 with \u27e8f\u27e9 over all N stations, updated after every hop"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "p_i=0.03/\u03c4_i (0.03 times the cell speed); I flag this [head-on deficit] as unresolved rather than claiming exact additivity"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage stochastically hops one unit of sarn six stations in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "head-on two-kiv deficit (drop 1.21 vs expected ~1.7-1.9)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "earlier fractional-sarn fits vs integer-valued gauges",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn is integer-valued with stochastic rounding of fractional deposits, station crossing times follow the normalized f(s)=(1+0.03s)^(-0.7) form, and each kiv passage moves one unit of sarn six stations ahead with probability 0.03 divided by the station's crossing time."
+  },
+  "tokens": [
+   [
+    3648,
+    790
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_halloran_extreme-normalisation-on-a-10-station-ci",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00851,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "fractional s from 0.1 to 59.5 follows the same f... There is no piecewise or integer-only structure in f."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}... a free fit gives a=0.03013, p=0.6983, statistically indistinguishable"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(s_i)/<f>, <f> the mean of f over all N stations... A lap is N beats"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Two head-on kivs also follow their individual predictions... non-interaction survives the extreme denominator"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "from>to deposit range differs from PAPER-D755 wrap-around interpretation",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional sarn shows no discrete or integer-only structure",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time is f(s_i) divided by the arithmetic mean of f over all stations, with f(s)=(1+0.03s)^{-0.7}."
+  },
+  "tokens": [
+   [
+    4005,
+    1007
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_castellanos_kivs-in-sarn-a-local-traversal-time-law",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00793,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "For 0\u2264s\u226430, f(s)=(1+0.0303s)^\u22120.695 ... a=0.03, p=0.7 may be the intended round parameters"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs pass through each other ... without measurable change in timing ... traversal time ... depending only on the sarn s at that station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a kiv does not measurably consume, move or create sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [],
+   "core_law": "A kiv's traversal time at a station depends only on the sarn at that station via f(s)=(1+0.0303s)^-0.695, and sarn is never moved or changed."
+  },
+  "tokens": [
+   [
+    3267,
+    1112
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_backward-hops-confirm-the-temporal-desti",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00793,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9, f(s)=(1+0.03s)^{-0.7}, \u27e8f\u27e9 over all stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9, \u27e8f\u27e9 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "per passage removal \u0394=p_i min(1,s_i) with p_i=min(0.05,0.03/\u03c4_i), scheduled to the cell occupied 5.75 beats after mid-cell passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mid-cell +6 predicts station 6 but destination is station 5",
+     "response": "patch"
+    },
+    {
+     "anomaly": "no constant entry delay fits both s=1 and s=60 regimes",
+     "response": "patch"
+    },
+    {
+     "anomaly": "rate at \u03c4_i=0.499 exceeds uncapped 0.03/\u03c4_i prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv passing a station picks up one sarn unit with probability min(0.05, 0.03/\u03c4_i) per passage and deposits it about 5.75 beats after its mid-cell passage, where crossing times follow \u03c4_i=f(s_i)/\u27e8f\u27e9 with f(s)=(1+0.03s)^{-0.7}."
+  },
+  "tokens": [
+   [
+    4135,
+    818
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_okonjo_sarn-is-not-static-a-kiv-passage-stochas",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00799,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "gauges show sarn moving in stochastic 1-unit hops... per-repeat gauges take near-integer values"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^{-0.7} holds on quartet for extreme distributions"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a full lap is 4.000 beats, forward and backward... <f> the mean of f over all stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "No kiv\u2013kiv interaction even at N=4... follow the single-kiv gate times to ~0.002"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn moving in stochastic 1-unit hops exactly 6 stations in the kiv's direction of travel, at ~0.03 events per cell passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "gauges change with kivs present, contradicting static-sarn claims of PAPER-C53E/D755",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "from>to deposits nothing, contradicting PAPER-14BA's wrapping predict",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing times follow tau_i = f(s_i)/<f> with f(s)=(1+0.03s)^{-0.7} on short runs, but kiv passages stochastically hop single sarn units six stations in the direction of travel at ~0.03 per passage."
+  },
+  "tokens": [
+   [
+    3277,
+    1104
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_verran_backward-hops-are-symmetric-the-drop-is",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00835,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer (stochastically rounded) sarn in reality with fractional mean-field; per-passage Bernoulli, at most one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "keeps tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(s_i)/<f> ... <f> over all stations, with <f> updated at removal and at drop"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at passage and drop 5.8 beats after mid-cell passage into the kiv's then-current cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-passage rate at tau<=0.89 near 0.047, above min(0.05,0.03/tau)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "filler deposit lands at station 0, not station 1, implying delay 5.8 not 6.0 beats",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv picks up at most one unit of sarn with per-passage probability 0.03/tau plus a sharp step of ~0.015 at tau~0.90 capped near 0.048, and drops it 5.8 beats after mid-cell passage, with tau_i=f(s_i)/<f> and f(s)=(1+0.03s)^{-0.7}."
+  },
+  "tokens": [
+   [
+    4226,
+    885
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_okonjo_fractional-sarn-is-stochastically-rounde",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00887,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposits are aggregated per station and then stochastically rounded to an integer \u2014 amount x becomes floor(x) or ceil(x)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^-0.7, and PAPER-C53E/PAPER-D755 established"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage can hop one unit of sarn 6 stations in its direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fractional sarn gauges bimodal at integers, fractional tau an average over integer realisations",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Hop export rate ~0.05 per passage, not ~0.03 as PAPER-14BA estimated",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Cross-parity sarn transfer in multi-source runs, breaking the +6 model",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Fractional deposits are stochastically rounded to integer sarn per station and repeat, traversal time uses that integer via tau=f(s)/<f>, and kivs hop sarn units +6 stations at about 0.05 per passage with rates depending on neighbouring sarn."
+  },
+  "tokens": [
+   [
+    3724,
+    1162
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_farrokhzad_backward-hops-use-the-same-mid-cell-6-be",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00789,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn per repeat in expectation"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "<f> over all stations ... updating <f> at removal and at drop"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "drop 6 beats after mid-cell passage to the cell then occupied, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "dense-cluster rate 0.0406 below 0.03/tau prediction",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "clean low-tau rate 0.047 above constant 0.03, below uncapped 0.060",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-passage sarn hop probability is min(0.05, 0.03/tau_i) with tau_i = f(s_i)/<f>, the hop deposited 6 beats after mid-cell passage in either direction."
+  },
+  "tokens": [
+   [
+    4030,
+    842
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_verran_clean-smalln-replication-confirms-the-0",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00717,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}, <f> over all stations, as established in PAPER-C53E"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i = f(s_i)/<f>, <f> over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a hop moves approximately 5-6 cells; drop at mid-cell +5.75 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Hop rate at tau~0.85 exceeds min(0.05,0.03/tau) prediction",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Long twenty runs yield anomalously low apparent rates",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv picks up a unit with a plateau probability of about 0.047 per passage for normalized station sizes below about 0.89, and drops it about 5.75 beats after mid-cell entry."
+  },
+  "tokens": [
+   [
+    3838,
+    757
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_the-drop-is-exit-5-5-beats-not-mid-cell",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00854,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps $\\tau_i=f(s_i)/\\langle f\\rangle$, $f(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $\\langle f\\rangle$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removal at passage with drop in the cell occupied at exit $+5.5$ beats; a dropped unit is carried"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop rate unchanged when tau raised from 0.84 to 0.93, contradicting tau-based rate laws",
+     "response": "patch"
+    },
+    {
+     "anomaly": "mid-cell drop delay constants ruled out by inconsistent a across configurations",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up a unit of sarn at a station with probability 0.045 for s>=3 (0.03/tau below) and drop it in the cell occupied 5.5 beats after cell exit, with tau_i=f(s_i)/<f>."
+  },
+  "tokens": [
+   [
+    4306,
+    918
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_clean-far-filler-smalln-runs-s-5-at-tau",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00735,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn in reality; s=5, s=8, s=20 whole-unit sources"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9, \u27e8f\u27e9 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "unit is dropped in the cell occupied 5.5 beats after exit of the pickup cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u03c4-step / 0.03/\u03c4_i law fails at high \u03c4 and s=5",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-F8CB s=20 twenty result supporting 0.03/\u03c4_i",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "weak 0.014 fall with \u03c4 at s=8",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per passage, a station with s units loses one unit with probability p=0.047 for s>=4 and p=min(0.047,0.03/\u03c4_i) below, with \u03c4_i=f(s_i)/\u27e8f\u27e9, f(s)=(1+0.03s)^(-0.7), the unit carried suppressed and dropped 5.5 beats after pickup."
+  },
+  "tokens": [
+   [
+    4393,
+    604
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P11_kowalczyk_s-4-5-and-6-are-indistinguishable-at-0-0",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0073,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}, <f> over all stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f>, <f> over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removed amount is scheduled to the cell occupied 5.5 beats after exit of the pickup cell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 threshold vs PAPER-14BA 0.047 plateau conflict at s=4-6",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "1.8-sigma filler excess at fixed s=5 above no-filler mate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-passage sarn removal rate is p_i = min(0.047, 0.036/tau_i) with tau_i = f(s_i)/<f>, f(s)=(1+0.03s)^{-0.7}, drops landing 5.5 beats after exit."
+  },
+  "tokens": [
+   [
+    4229,
+    645
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_verran_s-5-is-near-the-plateau-at-tau-0-91-in-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00733,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn per repeat in reality"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f> ... <f> over all stations of the circuit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the unit drops in the cell occupied 5.5 beats after exit of the pickup cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=5 rate exceeds 0.03/tau_i prediction of PAPER-8490's f=0.9 step",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "run_8b180a3bbd0d's low s=5 value fails to replicate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-passage removal rate is 0.045 for s_i>=4 and min(0.045, 0.03/tau_i) below, with tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^-0.7, and dropped units landing 5.5 beats after pickup exit."
+  },
+  "tokens": [
+   [
+    3942,
+    743
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_achterberg_s-4-and-s-5-are-on-the-hop-plateau-in-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00683,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn in reality"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9, ... \u27e8f\u27e9 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the removed amount is dropped in the cell occupied 5.5 beats after exit of the pickup cell, in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=5 and s=4 rates above base law, rejecting f=0.9/s>=6 threshold",
+     "response": "patch"
+    },
+    {
+     "anomaly": "weak \u03c4 fall at s=8 reported in PAPER-14BA not seen",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "low mixed s=2/5 point (0.0318) below new s=5 values",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-passage sarn removal probability is 0.043 for stations with s>=4 and min(0.05, 0.03/\u03c4_i) below, with \u03c4_i=f(s_i)/\u27e8f\u27e9 and removed units dropped 5.5 beats after exit."
+  },
+  "tokens": [
+   [
+    3928,
+    634
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_kowalczyk_the-0-90-step-is-in-f-s-not-in-tau-s-6-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00821,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$f(s)=(1+0.03s)^{-0.7}$, $\\tau_i=f(s_i)/\\langle f\\rangle$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $\\langle f\\rangle$ over all stations, updated at removal and at drop"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv leaving a station sometimes picks up one unit... scheduled to the cell occupied 5.5 beats after exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fixed-s runs show hop rate does not follow 0.03/tau or a tau-step at tau>0.90",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-8490's twenty runs appearing to support min(0.05,0.03/tau)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Per-passage sarn removal probability is 0.045 when f(s_i)<0.9 and min(0.05,0.03/tau_i) otherwise, with carried units dropped 5.5 beats after pickup."
+  },
+  "tokens": [
+   [
+    4386,
+    819
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_kowalczyk_the-drop-is-exit-5-5-beats-not-mid-cell",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00907,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "per passage expected removal $p_i\\min(1,s_i)$ ... a kiv carrying a unit cannot pick up another"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$f(s)=(1+0.03s)^{-0.7}$, $\\tau_i=f(s_i)/\\langle f\\rangle$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "$\\tau_i=f(s_i)/\\langle f\\rangle$, $\\langle f\\rangle$ over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the removed amount is scheduled to the cell the kiv occupies $5.5$ beats after exit of the pickup cell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "high s=7-10 pickup rate above 0.03/tau",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "conflicting drop timing among prior papers",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "dense-cluster rate deficit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv picks up one unit at a station with probability min(0.05, 0.03/tau_i) with tau_i=f(s_i)/<f>, cannot pick up while carrying, and deposits the unit 5.5 beats after exiting the pickup station."
+  },
+  "tokens": [
+   [
+    4222,
+    1050
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_larsen_no-cap-at-60-hops-push-a-full-destinatio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00564,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn with stochastic rounding of fractional deposits; observed 1.011\u00b10.025 matching the integer-rounding prediction 1.00, rejecting continuous value"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=E[f(S_i)]/<E[f]> with f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "with three s=60 cells, <f>=(97+3f(60))/100 gives empty-cell time \u03c4_e=1.016 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop probability p(s)=0.050 s/(s+1) per passage... drop in the cell occupied at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "full s=60 destination reads 61, apparently exceeding the deposit limit",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fractional deposit s=1.5 does not follow continuous mean-field rate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Integer sarn with stochastic rounding, hop rate p(s)=0.050 s/(s+1), normalised f(s)=(1+0.03s)^{-0.7} crossing times, drop at exit +5.5 beats, unchanged from prior papers."
+  },
+  "tokens": [
+   [
+    3588,
+    471
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_larsen_large-s-multiplex-on-smalln-fixes-the-pl",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00697,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer depletion chain (s\u2192s\u22121 with probability p(s) per passage); fractional-s behaviour beyond stochastic rounding of the integer law"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9 with f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a lap is exactly N beats for any sarn, Claim/established law \u03c4_i=f(s_i)/\u27e8f\u27e9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "full carrying suppression, drop in the cell occupied 5.5 beats after exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "large-s rates exceed PAPER-14BA's 0.048/0.042 plateau predictions",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-passage sarn pickup probability follows a Hill law p(s)=0.050 s/(s+1.2) with integer unit depletion."
+  },
+  "tokens": [
+   [
+    4047,
+    628
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_larsen_k-1-0-not-1-2-multiplexed-s-1-2-3-at-0-0",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00731,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each deposit is stochastically rounded to 0 or 1 (PAPER-C53E)... hop rate at fractional deposits is the mixture over realised integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i = E[f(S_i)]/<E[f]> with f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a lap is exactly N beats for any sarn; tau_i = E[f(S_i)]/<E[f]>"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Drops land approximately 6 stations ahead... drop in the cell occupied at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fractional s=0.5 remaining 0.294 conflicts with continuous mean-field p(0.5) prediction 0.369",
+     "response": "patch"
+    },
+    {
+     "anomaly": "New precise s=1,2,3 points conflict with earlier K=1.2 fit of PAPER-8490",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-passage hop probability is p(s)=0.050 s/(s+1) evaluated on integer sarn after stochastic rounding of fractional deposits."
+  },
+  "tokens": [
+   [
+    3972,
+    729
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_farrokhzad_carrying-suppression-is-full-within-erro",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00701,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn in reality (mean-field here)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9 ... a lap is exactly N beats for any sarn"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kiv that hops at a cluster station carries that unit through the target station... drop in the cell occupied 5.5 beats after exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E's 0.76 suppression ratio, below full suppression",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up sarn units with probability p(s)=0.050 s/(s+1.2) per passage, drop them 5.5 beats later, and a kiv already carrying a unit cannot pick up another."
+  },
+  "tokens": [
+   [
+    3573,
+    804
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_larsen_the-drop-delay-is-exit-5-50-beats-within",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00779,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "factorised integer sarn distributions seeded by stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^(-0.7), tau_e=100/sum_j f(s_j)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_e=100/sum_j f(s_j); fillers lower <f> through the circuit-wide mean of PAPER-C53E"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hop probability p(s)=0.050 s/(s+1) per passage with full carrying suppression, and drop in the cell occupied at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "anomalously empty sub-runs (5 hops, 1 hop) in two designs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picking up sarn at a station exit drops it in the cell occupied at exit plus b beats, with b = 5.50 \u00b1 0.011 beats, in a ring where station sizes follow the normalized f-law and hop probability is p(s)=0.050 s/(s+1)."
+  },
+  "tokens": [
+   [
+    4018,
+    823
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P12_farrokhzad_the-hop-rate-rises-smoothly-with-sarn-at",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00966,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn in reality (mean-field here)... Because a source that hops drops to the next integer s, I fitted the integer Markov chain"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "keeps tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "keeps tau_i=f(s_i)/<f> ... <f> over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "drop in the cell occupied 5.5 beats after exit of the pickup cell in either direction... full carrying suppression"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "filler condition does not change rate, contradicting 0.03/tau_i sub-rise law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "rate at s=2-4 smooth rather than step to 0.045 plateau",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv passing a station with sarn s picks up one unit with per-passage probability p(s)=0.048(1-e^{-0.5s}) and deposits it 5.5 beats later, with crossing times set by tau_i=f(s_i)/<f> and f(s)=(1+0.03s)^(-0.7)."
+  },
+  "tokens": [
+   [
+    4558,
+    1094
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_farrokhzad_hop-attempts-are-per-kiv-not-per-station",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00762,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "factorised integer sarn distributions seeded by stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a lap is exactly N beats for any sarn; tau_i=E[f(S_i)]/<E[f]>"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Gate 0 times for the two synchronized kivs agree to 0.003\u00b10.004 beats, excluding any appreciable kiv\u2013kiv traversal interference"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a hop drops \u22485\u20136 stations ahead (exit +5.5 beats), per-kiv hop probability p(s)=0.050 s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv makes an independent Bernoulli hop attempt at every station passage with probability p(s)=0.050 s/(s+1), the picked-up unit being dropped 5.5 beats ahead with per-kiv carrying suppression."
+  },
+  "tokens": [
+   [
+    4260,
+    708
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P13_achterberg_s-1-6-and-10-on-twenty-the-smooth-s-only",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00887,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn in reality (mean-field here)... the integer depletion chain s to s-1"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "keeps tau_i = f(s_i)/<f>, f(s) = (1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "<f> over all stations, tau_i = f(s_i)/<f>"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "drop in the cell occupied 5.5 beats after exit of the pickup cell in either direction"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "tau-law (c/tau_i) predictions rejected by filler experiments",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "s=6 and s=10 rates misfit by PAPER-14BA exponential",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-passage probability that a kiv picks up one unit of sarn at a station is a smooth function of that station's sarn alone, p(s)=0.048 s/(s+1), with the unit dropped 5.5 beats after exit."
+  },
+  "tokens": [
+   [
+    4437,
+    953
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_farrokhzad_traversal-time-continues-through-s-60-wi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00699,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "factorised integer sarn with stochastic rounding; gauged readings rounded to unambiguous integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7} ... now validated for realised s up to 62"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "adjusting each repeat for its gauged source and destination sarn through <f> (the PAPER-C53E circuit mean)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "per-kiv hop ... drop at exit +5.5 beats ... every unit above 60 at the destination is a unit lost by the source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "possible cap or break in traversal law at s=60",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Traversal time follows f(s)=(1+0.03s)^(-0.7) normalised by the circuit mean, with no cap at s=60, while sarn moves by per-kiv hops deposited at exit+5.5 beats."
+  },
+  "tokens": [
+   [
+    3787,
+    732
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_eriksen_a-mid-cell-drop-in-rescales-the-remainin",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00701,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "classified each repeat as 0 or 1 by rounding; sarn moves in whole units, s=0->1"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=E[f(S_i)]/<E[f]>, tau_new uses the post-drop E[f] and circuit mean; any common <f> change cancels"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "p(s)=0.050s/(s+1), a kiv's own drop lands ~5.5 beats after its exit; drop at exit+5.5"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 predict froze cell traversal time at entry, omitting mid-cell drop-in speed-up",
+     "response": "patch"
+    },
+    {
+     "anomaly": "observed shift neither frozen nor full reset",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A mid-cell sarn drop-in rescales the remaining traversal of the cell by the fraction of the cell not yet covered, with coefficient alpha=0.975\u00b10.070."
+  },
+  "tokens": [
+   [
+    3662,
+    760
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_eriksen_a-mid-cell-drop-in-raises-that-passage-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00624,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn with stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4_i=E[f(S_i)]/\u27e8E[f]\u27e9"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) per kiv at cell exit using the sarn then present"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn... drop at exit+5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "entry- or mid-cell-rate theory predicts zero collector hops, but 27 destination events observed",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's hop probability is evaluated at cell exit using the sarn present then, so a mid-cell sarn drop-in raises that same passage's probability from p(s) to p(s+k)."
+  },
+  "tokens": [
+   [
+    3394,
+    669
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_ferreira_mid-cell-drop-ins-rescale-the-remaining",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00708,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fine-gauge readings deviate from integers by at most 0.33 in 1400 readings, so rounding is unambiguous."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Theoretical \u03c4 values use f(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A source hop at exit raises \u03a3f by f(59)-f(60), lowering each of the five following empty-cell times... updated <f> thereafter."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The cell's own \u03c4, and the global <f> update are therefore ordered: traversal at the pre-hop s."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "full carrying suppression and drop at exit +5.5 beats... moves the hop attempt to cell exit"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA mid-cell drop-in shift (-0.00163 beats) contradicting frozen-at-entry theory",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Hop-out does not affect its own cell, contradicting entry-time extraction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Mid-cell sarn drops rescale a kiv's remaining traversal distance in its current cell (per-drop effect proportional to remaining fraction), and hop extraction occurs at cell exit, with the circuit mean updating thereafter."
+  },
+  "tokens": [
+   [
+    3262,
+    903
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_eriksen_fifty-synchronized-kivs-cannot-double-ho",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00572,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "attempts deplete the integer sarn sequentially, so the first hop makes every later attempt at that passage have p=0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(s_i)/<f>, f(s)=(1+0.03s)^(-0.7) (PAPER-C53E, via PAPER-D755)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Gate-0 times show no kiv-kiv traversal interference among 50 co-located kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "source hops drop at exit +5.5 beats into station 6"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Snapshot model predicts double hops at s=1 (178 expected, 0 observed)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Synchronized kivs attempt hops sequentially against the currently depleted integer sarn, each with p(s) on the sarn then present, so a single unit cannot be picked up twice."
+  },
+  "tokens": [
+   [
+    3249,
+    597
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_haddad_the-traversal-law-continues-above-60-cla",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00898,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "classify each repeat's realised collector sarn (58\u201362) by a fine gauge"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7} ... matching the f-increments ... The f law therefore continues unchanged to at least 62"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=E[f(S_i)]/\u27e8E[f]\u27e9, f(s)=(1+0.03s)^{-0.7} ... changes \u03a3f by only +0.0001"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Accumulation by five kivs follows the per-kiv independent-attempt chain at s=60"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hops push a full destination to 61 ... drop at exit +5.5 beats; p(s)=0.050s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "possible cap of traversal law at s=60 (open question from PAPER-14BA)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "first-lap shift for classified-61 repeats not predicted by frozen-at-entry predict",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The traversal law tau_i = E[f(S_i)]/<E[f]> with f(s)=(1+0.03s)^(-0.7) and the hop law continue unchanged above the deposit maximum 60, and a mid-cell drop-in speeds the current cell's remaining traversal."
+  },
+  "tokens": [
+   [
+    3625,
+    1219
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_ferreira_cross-cell-mid-cell-rescaling-a-distant",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00726,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "k is obtained by rounding the t=1.5 fine gauge of station 0; each drop 0->1"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^(-0.7); tau_i=E[f(S_i)]/<f>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a station's tau is E[f(S_i)]/<E[f]>, recomputed whenever any hop or drop changes <f>"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=E[f(S_i)]/<E[f]> depends only on the station's sarn, same for every kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "carrier source exits... their hops drop at 6.1545 beats into station 2"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "group means offset by +0.0006 to +0.0010 beats from sequential prediction",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "observed slope 0.00294 vs predicted 0.00267",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is E[f(s)]/(ring mean of E[f]) with f(s)=(1+0.03s)^(-0.7), recomputed and remaining traversals rescaled for every kiv whenever any hop or drop changes the sums."
+  },
+  "tokens": [
+   [
+    3638,
+    840
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_petrov_opposite-direction-kivs-make-independent",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00935,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the destination cell's own traversal time is 0.759 beats, not the empty-cell 1.562 beats"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a lap being exactly N beats for any sarn, PAPER-C53E via PAPER-F8CB"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv arriving from the opposite side therefore does not share, block, or replace the attempt of the forward kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a hop drops \u22486 stations in the carrier's direction... predict (which includes those returns) matches the data"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "exploratory run_98423d87266d miscalculated drop destination at s=61",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv makes an independent pick-up-and-drop hop attempt when passing a station, including opposite-direction co-arrivals and s=1 sources."
+  },
+  "tokens": [
+   [
+    3426,
+    1383
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_eriksen_backward-mid-cell-drop-ins-rescale-the-r",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00728,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the source gauge gives k=60-s_0 in every repeat, maximum deviation from an integer 0.40, so rounding is unambiguous"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^(-0.7), tau_i=E[f(S_i)]/<E[f]> \u2014 sarn changes an effective size rescaling traversal"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "progress-preserving rescaling of every kiv in a cell when its E[f] or <f> changes; source hops raising <f> lower tau_e for the collector"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hops drop at source-exit+5.5 ... p(s)=0.050s/(s+1) \u2014 kivs pick up sarn and deposit it a fixed amount further along"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "collector hops total 29 vs 19.8 expected, 2.2 sigma high",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "When sarn is dropped mid-cell (backward or forward), each kiv's covered fraction is preserved and its remaining traversal rescales with the post-drop station sizes and updated ring average."
+  },
+  "tokens": [
+   [
+    3468,
+    883
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_eriksen_two-drops-at-different-fractions-in-one",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0081,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A deterministic sequential simulator using f(s)=(1+0.03s)^{-0.7}, \u03c4_i=E[f(S_i)]/<E[f]>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=E[f(S_i)]/<E[f]> ... <f> updated at every hop and drop ... on tiny10 a drop 0\u21921 changes \u03a3f, i.e. <f> by -0.30%"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "schedules each drop at its source exit +5.5, preserves the distance fraction covered at each drop; p(s)=0.050s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Crossing times follow \u03c4_i = E[f(s_i)]/\u27e8E[f]\u27e9 with f(s)=(1+0.03s)^{-0.7}, and mid-traversal sarn drops rescale the remaining distance sequentially while \u27e8f\u27e9 updates at every hop and drop, with exit-time hop probability p(s)=0.050s/(s+1)."
+  },
+  "tokens": [
+   [
+    3785,
+    968
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_cross-cell-hop-outs-rescale-a-distant-pr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00669,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i = E[f(S_i)]/<E[f]>; one hop-out raises \u03a3f, i.e. \u27e8f\u27e9 by 0.41% on N=4, lowering the probe's full \u03c4_e"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "carriers hop at source (p(s)=0.050s/(s+1)); the carriers' drops land at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's crossing time at a station is its normalized size f(s)/mean(f), recomputed and remaining-distance rescaled at every hop or drop."
+  },
+  "tokens": [
+   [
+    3585,
+    727
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_reverse-order-in-one-cell-a-drop-in-befo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0052,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn, ... fine gauges deviate from integers by at most 0.33"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_3=1.26834, tau_60=0.65527 ... s=3->4, tau:1.26834->1.2461"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "with <f> updated at each event; the small entry slope in d is the pre-entry <f> effect"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sequential, progress-preserving rescaling of every traversing kiv at every hop-out and drop-in"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "source hops drop into the collector ... backward kivs traversing the collector hop out of it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Rescaling of a station's crossing time is sequential and progress-preserving at each hop-out and drop-in event, with the ring-wide mean f updated at each event."
+  },
+  "tokens": [
+   [
+    3540,
+    404
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_eriksen_fifty-kivs-deplete-a-drop-filled-collect",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00807,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn... sequential integer chain... s6=k-l holds in all 400 repeats"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A deterministic simulator with f(s)=(1+0.03s)^-0.7, tau_i=f(s_i)/<f>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "source hop-outs act on later cells through <f>... remaining-distance rescaling on every hop/drop"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "tau_i=E[f(S_i)]/<E[f]> \u2014 crossing time depends only on station sarn; kiv interaction not directly asserted"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "per-kiv attempts at p(s)=0.050s/(s+1) on the sarn then present... drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490's low alpha=0.82\u00b10.16 for collector hops",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs attempt hops at exit time at rate p(s)=0.050s/(s+1) on the sarn then present, depleting it sequentially, with drops at exit +5.5 beats and crossing times tau_i=E[f(S_i)]/<E[f]> under remaining-distance rescaling."
+  },
+  "tokens": [
+   [
+    4081,
+    867
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_dubois_a-co-located-kiv-s-hop-out-mid-cell-resc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00938,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=E[f(S_i)]/<E[f]> with f(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=E[f(S_i)]/<E[f]>; after a 3\u21922 hop, <f> rises to 0.9893 and \u03c4 rises from 0.9518 to 0.9704"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "remaining-distance rescaling whenever E[f] or <f> changes mid-cell, whatever the cause; the only mid-cell event for kiv 1 is kiv 0's hop-out"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exit-time hop attempt with p(s)=0.050s/(s+1) on the sarn at exit ... drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop-out mid-cell case listed as open in PAPER-14BA; frozen and full-reset rules predict conflicting delays",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is its normalised size E[f(s)]/<E[f]> with f(s)=(1+0.03s)^(-0.7), rescaled by remaining distance when sarn changes mid-cell, with kivs picking up sarn at exit with p(s)=0.050s/(s+1) and dropping it 5.5 beats later."
+  },
+  "tokens": [
+   [
+    3694,
+    1305
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_farrokhzad_a-co-located-kiv-s-hop-out-rescales-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00856,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn with stochastic rounding, p(s)=0.050s/(s+1)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i = E[f(S_i)]/<E[f]>, including the circuit-mean change"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "remaining-distance rescaling of every kiv in a cell whenever a hop or drop changes that cell's E[f] or the circuit mean"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at cell exit ... drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time is the circuit-normalised f(s)=(1+0.03s)^(-0.7), and any mid-traversal change in a station's sarn rescales the remaining traversal of every kiv currently in that cell at the remaining-distance rate."
+  },
+  "tokens": [
+   [
+    3316,
+    1239
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_eriksen_a-drop-in-before-a-hop-out-in-the-same-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00637,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "progress preserved and <f> updated at each event... sequential, progress-preserving rescaling"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "rescaling of every traversing kiv... crossing times depend only on station sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "p(s)=0.050s/(s+1) at exit... drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A drop-in followed by a hop-out in the same cell rescales crossing times sequentially in event order with progress preserved and the ring-average size updated at each event."
+  },
+  "tokens": [
+   [
+    3434,
+    703
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_mwangi_a-hop-out-and-a-drop-in-in-the-same-cell",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00723,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn; hop-out at \u03c6_h taking s=3\u21922, \u03c4:1.2427\u21921.2660"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sequential predictions from f(s)=(1+0.03s)^{-0.7}, \u03c4_i=f(s_i)/\u27e8f\u27e9"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=f(s_i)/\u27e8f\u27e9 with \u27e8f\u27e9 updated at each event; \u27e8f\u27e9=0.7576"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's interval is the piecewise traversal at the three successive \u03c4 values"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at exit, full carrying suppression and drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Hop-outs and drop-ins in the same cell rescale crossing sequentially and progress-preservingly, each event updating \u27e8f\u27e9, so the joint interval equals the piecewise traversal at successive \u03c4 values."
+  },
+  "tokens": [
+   [
+    3657,
+    828
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_mwangi_reverse-order-in-the-same-cell-a-drop-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00759,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integer sarn, ... Fine gauges deviate from integers by at most 0.34, so rounding is unambiguous"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with f(s)=(1+0.03s)^(-0.7), tau_i=f(s_i)/<f>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(s_i)/<f>, <f> updated at each event"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "sequential, progress-preserving rescaling of every traversing kiv ... with <f> updated at each event"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at exit ... drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "(1,1) joint group disagrees with pooled/net-zero rule by 9.1 sigma",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "joint group disagrees with frozen-drop (25 sigma) and frozen-hop (15 sigma) rules",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing times rescale sequentially and progress-preservingly at each sarn-changing event, with crossing time f(s_i)/<f> using f(s)=(1+0.03s)^(-0.7) and ring-average <f>."
+  },
+  "tokens": [
+   [
+    3923,
+    809
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_joint-cross-cell-and-same-cell-events-re",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0082,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn 3 at collector station 0, 3 at local source station 2, 60 at cross source station 5; sarn in integer units, hops counted"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Predictions use f(s)=(1+0.03s)^(-0.7), tau_i=E[f(S_i)]/<E[f]>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a cross-cell drop ... changes only the circuit mean <f> for a probe in a different cell; tau normalized by <f>"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "Constant-tau timing, confirmed by the data; crossing time depends on station sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at exit, drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "pooled-at-first-event (1,1) interval 1.00683, 7sigma from observed 1.01492",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "common -0.0027 offset across all groups",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Hop/drop events rescale station crossing times sequentially and progress-preservingly, updating the ring mean at each event in event order."
+  },
+  "tokens": [
+   [
+    4115,
+    885
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_mwangi_three-events-in-one-passage-rescale-sequ",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00734,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn, p(s)=0.050s/(s+1) per carrier with sequential depletion"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}: tau_60=0.5022, tau_3=0.9721 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i = E[f(S_i)]/<E[f]>, updates <f> at every hop/drop; ring-wide compensation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at exit, drop at exit +5.5 beats, carrying suppression"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Multiple sarn events in one cell affect a traversing kiv by sequential, progress-preserving rescaling of the normalized station sizes at each hop or drop, rather than by pooled or frozen-event rules."
+  },
+  "tokens": [
+   [
+    4018,
+    722
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_eriksen_joint-own-cell-and-cross-cell-drops-in-o",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00854,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "with <f> updated per event, integer sarn, p(s)=0.050s/(s+1) at exit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with f(s)=(1+0.03s)^(-0.7): tau_60=0.5051"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Initially <f>=0.9630... sequential progress-preserving rescaling... with <f> updated at each event"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sequential progress-preserving rescaling of every traversing kiv at every hop/drop"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "p(s)=0.050s/(s+1) at exit... drop at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Observed cross slope -0.00024 vs sequential prediction -0.00035 (within ~1.5 sigma)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Events compose sequentially in event order, each hop or drop applying progress-preserving rescaling of every traversing kiv with the ring-average <f> of f(s)=(1+0.03s)^(-0.7) updated at each event."
+  },
+  "tokens": [
+   [
+    3492,
+    1162
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_kowalczyk_joint-cross-cell-hop-out-and-own-cell-dr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00689,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn; gauges deviate from integers by at most 0.38"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i = E[f(S_i)]/<E[f]>; updating <f> at each event rescales all stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "measuring kivs' intervals depend only on station sarn, not kiv identity"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "p(s)=0.050s/(s+1) at exit, drop at exit +5.5 beats; sarn hops carried and dropped further along"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "joint cross-hop + own-drop case not covered by pooled or frozen-cross rescaling",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn slows stations via f(s)=(1+0.03s)^(-0.7) normalized over the ring, sarn is integer and moved by kivs picking it up at station exit and dropping it 5.5 beats later, and events compose by sequential progress-preserving rescaling."
+  },
+  "tokens": [
+   [
+    3523,
+    776
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_achterberg_two-cross-cell-drops-in-one-passage-resc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00854,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fine gauges give integer hop counts d1, d2 with 'maximum deviation from an integer of 0.32'"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(s)=(1+0.03s)^(-0.7) used for all predictions"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i = E[f(S_i)]/<E[f]>, normalized by the ring mean; 'each drop lowers \u03a3f by f(0)-f(1)'"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit-time hop attempts with p(s)=0.050s/(s+1), 'drops at exit +5.5 beats'"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Pooled rescaling of two cross-cell drops rejected at 4.3 sigma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Hops and drops rescale every kiv's progress sequentially in event order through the ring mean of f, with f(s)=(1+0.03s)^(-0.7)."
+  },
+  "tokens": [
+   [
+    3910,
+    1029
+   ]
+  ]
+ }
+]

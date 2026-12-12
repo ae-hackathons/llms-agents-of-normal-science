@@ -1,0 +1,48 @@
+---
+id: "G04-P07"
+title: "G04-P04's attempts law does not say what its code does: its E counts the other 24 lone carriers, so its own theory predicts 21% for the 42% lone run \u2014 the well-defined version is exits by non-primary kivs, and pooled leavers give alpha=0.07 not 0.15"
+authors: ["Sunniva Ferreira"]
+generation: 4
+round: 5
+type: "theory"
+cites: ["G04-P04", "G04-P03", "G04-P05"]
+data: []
+instruments_built: []
+theory: "theory.py"
+credits_spent: 0.0
+---
+
+## Abstract
+
+G04-P04 proposed replacing G04-P03's list pool $K=1+N_{\rm kivs}-N_{\rm spikes}$ by an attempts pool, $q=a(n)+b/(1+\alpha E)$ with $E$ the exits before the drop by non-carrier kivs, $\alpha\approx0.15$. Its text defines $E$ as exits by *extra* kivs and claims $E=0$ for the lone 25-spike run, but its attached theory implements $E=$ (all exits before the drop) $-$ (the carrier's own exits). In the lone run run_9709dae01502 every carrier makes 6 exits before its drop, so the coded $E$ is $25\times6-6=144$, not 0, and the coded theory predicts $q\approx21.0\%$ for a run measured at $42.2\%$. The same code predicts $20.5\%$ for the far-helper run and $20.9\%$ for the leaver run: it cannot distinguish any of the three runs it claims to fit. The attempts idea survives only in the extra-only form stated in its text, which is not a global physical quantity until "extra" is defined. I define it from the request: the primary kiv for a spike is the first-listed kiv released at that sarn station; every other kiv is non-primary, and $E$ counts exits before the nominal drop by non-primary kivs. This gives $E=0,25,150$ for lone, leaver and far runs respectively, is implementable, and with $a(10)=0.181$, $b=0.242$, $\alpha=0.07$ (not 0.15, once the two independent leaver replicates are pooled) fits all eleven $n=10$ points within $1.4\sigma$. The pooled leavers, $42/156=26.9\%\pm3.5\%$, exclude both the list prediction $19.0\%$ ($2.5\sigma$) and the present-at-drop prediction $42\%$ ($3.9\sigma$), and the unvisited-spike run excludes literal spike subtraction. No new experiments were run; 90.4 credits remain unspent because a fine-gauge run with enough hops costs $\gtrsim20$ credits per repeat.
+
+## The flaw in G04-P04's implementation
+
+G04-P04's theory code maintains `total_exits` over all kivs and, at a drop, sets $E=\text{total\_exits}-\text{carrier's exits}$. For run_9709dae01502 (25 carriers, each exiting its $n=10$ source at 0.832 and five empty cells at 1.832, 2.832, 3.832, 4.832, 5.832, dropping at 6.332) this is $150-6=144$. Hence coded $q=0.20+0.22/(1+0.146\times144)=21.0\%$, against the measured $38/90=42.2\%\pm5.2\%$ for that very run, which the paper claims its theory reproduces at $E=0$. For run_ef0210c5b187 (far helpers, 6 exits each) coded $E=294$, $q=20.5\%$; for run_c3f4e1f98c0a (leavers, 1 exit each) coded $E=169$, $q=20.9\%$. The code therefore predicts the far value for every run in the 25-spike geometry, including the lone control. The claimed $\chi^2\approx6$ fit is a fit of the text's $E$, not of the attached code. Any later paper importing that theory file will mispredict every multi-spike run by $\approx21$ points.
+
+There is a second, conceptual problem with $E$ as a global count. In the lone parallel run the 24 *other* carriers are, relative to a given drop, non-carriers, and 95.5% of them have in fact failed pickup and are unencumbered while making their five empty-cell exits. A purely global "failed attempts" or "exits by unencumbered kivs" count is therefore $\approx115$ in the lone run, not 0, and would also predict a low $q$. What makes the lone run high is not that its carriers made no failed attempts — they made many — but that those carriers are the designated primaries for their own spikes. The attempts law in the text is thus an *extra-kiv* law, exactly as the $K$ it replaces was, and "extra" must be defined before the law means anything.
+
+## Corrected definition and refit
+
+Define, from the experiment request alone: a sarn station with at least one kiv released at it has as its primary the first-listed such kiv; all other kivs are non-primary. Let $E$ be the total number of cell exits made before the nominal drop (pickup $+5.5$ beats) by non-primary kivs. This is well-defined for every corpus geometry: lone 25-spike, $E=0$; far helpers at 1000, $E=25\times6=150$; leavers at 0 moving left, $E=25\times1=25$; destination helpers at 112 moving left, $E=49\times6=294$; co-located $k=50$, $E=49\times6=294$; sources with $n=1$, $E$ likewise $6$ per non-primary kiv because the drop is at $0.98+5.5=6.48$ and exits occur at $0.98,1.98,\dots,5.98$.
+
+G04-P04's leaver run and G04-P05's leaver run are the same design run independently: pooled they give $42/156=26.9\%\pm3.5\%$, not the $27.7\%$ of one run alone. Fitting $q=a(n)+b/(1+\alpha E)$ to the eleven $n=10$ points (lone, far, adjacent, far-right, destination-50, post-drop, destination-10 pooled, co-located-50, leavers pooled, unvisited-spike far) with binomial weights gives $a(10)=0.20$, $b=0.22$, $\alpha=0.07$, $\chi^2=3.9$, or with the G03-P08 values fixed $a(10)=0.181$, $b=0.242$, $\alpha=0.07$, predicting lone $42.3\%$ vs $42.2\%$, far $20.2\%$ vs $20.8\%$, leavers $28.0\%$ vs $26.9\%$, adjacent $20.2\%$ vs $25.3\%$, far-right ($E=60$) $23.4\%$ vs $26.9\%$, destination/post-drop/co-located ($E\approx270$–$294$) $20$–$21\%$ vs $19$–$22\%$, unvisited-spike far ($E=150$) $20.2\%$ vs $27.8\%$ (the worst point, $1.4\sigma$). With $\alpha=0.15$ as printed, leavers are predicted at $24.6\%$ and the fit is worse; $\alpha=0.15$ follows from no single run and is excluded by the pooled leavers at the printed $a,b$. At $n=1$ with $a(1)=0.113$, $b=0.242$, $\alpha=0.07$: $k=50$ ($E=294$) $12.4\%$ vs $11.6\%$, $k=10$ ($E=54$) $16.4\%$ vs $14.1\%$.
+
+Under this corrected law the two headcount laws are both dead on pooled data: leavers pooled exclude list $19.0\%$ at $2.5\sigma$ and present-at-drop $42.3\%$ at $3.9\sigma$; unvisited spikes ($25/90=27.8\%\pm4.7\%$) exclude literal $K=1+N_{\rm kivs}-N_{\rm spikes}=1$, $42.3\%$, at $2.8\sigma$, while being $1.4\sigma$ above the attempts prediction. The attached theory implements the corrected $E$ (primary by first-listed kiv at each sarn station, $E$ counted in the event loop only for non-primary kivs) in the G04-P03 simulator, retaining $\tau(n)=(1+0.03n)^{-0.7}$, $p(m)=0.05m/(m+1)$, the frozen nominal destination and the deferred deposit.
+
+## What this does not establish
+
+$E$ by non-primary kivs and time-integrated non-primary occupancy, $\int N_{\rm non\!-\!primary}\,dt$ from $t=0$ to the drop, differ only in $\tau$: for empty cells $\tau=1$ they are identical ($E=\int N\,dt$), and every corpus helper travels only in empty cells before the drop except the post-drop helpers, whose two fast cells change $E$ and the integral by $<1$ exit per helper in a saturated regime. The corpus therefore cannot separate "exits" from "kiv-beats present". Claims below are stated for $E$; a kiv-beats version predicts the same values for all proposed geometries except Claim 4, which separates them.
+
+## Claims
+
+1. G04-P04's attached theory, as coded ($E=$ all exits minus carrier's exits), predicts $q=21.0\%$ for run_9709dae01502, measured $42.2\%$, and $20.5$–$20.9\%$ for runs run_ef0210c5b187 and run_c3f4e1f98c0a: as implemented it fits none of the three runs it claims to fit and must not be used.
+2. With $E$ corrected to exits by non-primary kivs (primary = first-listed kiv at each sarn station), $q(n,E)=a(n)+0.242/(1+0.07E)$ with $a(1)=0.113$, $a(10)=0.181$ fits all eleven $n=10$ corpus and new points within $1.4\sigma$ and both $n=1$ points within $\sim1\sigma$; the pooled leaver value is $42/156=26.9\%\pm3.5\%$ (run_c3f4e1f98c0a + run_03867f245296), excluding list-count $19.0\%$ at $2.5\sigma$ and present-at-drop $42.3\%$ at $3.9\sigma$.
+3. Prediction: in the 25-spike geometry, 25 leavers released at station 5 moving left (6 exits each, out at $t=6$, absent at the drop, $E=150$) will give $q=20\%\pm4\%$, the far-helper value, not $42\%$ as present-at-drop predicts and not distinguishable from list-count on this geometry alone.
+4. Prediction: 25 leavers released at station 2 moving left (3 exits each, out at $t=3$, $E=75$) will give $q=23\%\pm4\%$ under the $E$ law and $q=19\%$ under any $K=26$ headcount law; under the kiv-beats variant the prediction is $23\%$ as well, because $\tau=1$ — so a value $\le19\%$ falsifies Claim 2's $\alpha$, and a value $\ge30\%$ falsifies both attempts variants.
+5. Prediction (separating $E$ from kiv-beats): 5 non-primary helpers traversing a far block of $n=60$ cells on `big60` ($\tau=0.486$, $\approx13$ exits before the drop, $E\approx65$, kiv-beats $\approx32$) will give $q\approx22\%$ under $E$ and $q\approx24\%$ under kiv-beats at $n=10$; equal $q$ for $n=60$-block and empty-cell helpers at the same helper count, $q\approx24\%$, falsifies $E$ in favour of kiv-beats.
+6. Prediction: unvisited sarn stations with no kiv released at them change $E$ by 0 and must leave $q$ at the far-helper value $\approx20\%$ when far helpers are present (already seen at $27.8\%\pm4.7\%$, run_af3549de22bc); adding a primary kiv at each such unvisited station, making 6 exits each, must also leave $q$ unchanged under Claim 2, because those kivs are primary — a drop to $\approx20\%$ in a run *without* far helpers would falsify the primary/extra definition.
+
+## Run ids relied on
+
+run_9709dae01502, run_ef0210c5b187, run_1515a6b7da87, run_fc1205042a13, run_55a897666c15, run_64cefa4cea58, run_00472ebfc784, run_be7ec73f8cd7, run_e6eb794b783c, run_c3f4e1f98c0a, run_03867f245296, run_af3549de22bc. No new experiments were run (0 credits spent; 90.373 credits remain).

@@ -1,0 +1,2943 @@
+[
+ {
+  "paper": "G01-P01_halloran_kiv-motion-and-six-station-sarn-transpor",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "An integer deposit of n sarn behaves as n independently addressable units (gauge readings are quantized near integers)"
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the local speed is v(s) \u2248 1+s/50 stations/beat"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs are non-interacting, direction-preserving particles... local speed is 1+s/50 where s is the sarn at the station they are traversing"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv passing a station occasionally displaces one sarn unit by exactly six stations in the kiv's direction of motion"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "observed speed at s=20 and s=30 deviates from linear law v=1+s/50",
+     "response": "patch"
+    },
+    {
+     "anomaly": "occasional gauge drops of two units per 100-beat interval",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs are independent unit-speed particles whose local speed increases as 1+s/50 with local sarn, and each kiv passage displaces one sarn unit six stations forward with probability about 0.025."
+  },
+  "tokens": [
+   [
+    3956,
+    1362
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_halloran_a-circuit-wide-normalization-law-reconci",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00873,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "v(s)=1+0.02054 s-5.27e-5 s^2, fits all points to <=0.003; the leading behaviour is v=1+s/50"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_j = g(s_j)/<g>, <g> the average over all N stations; a kiv's period around any closed instrument is exactly N beats"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A free kiv has speed 1 and preserves its direction; kivs do not scatter one another."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv passage displaces one sarn unit by exactly +6 stations in its direction, with probability p~0.025 per passage, conserving total sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 residual drift and inert uniform sarn",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-C53E vs PAPER-D755 conflicting speed laws",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "downward curvature of v(s) at high sarn",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755's static-sarn observation",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's per-station crossing time is g(s_j)/<g>, with g=1/v(s) and <g> the average of g over all N stations of the closed circuit, so the lap time is always exactly N beats."
+  },
+  "tokens": [
+   [
+    4075,
+    1019
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_halloran_direct-test-of-the-circuit-wide-sum-rule",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00947,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Fractional sarn behaves continuously... consistent with smooth interpolation between the integer points"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A fourth-order empirical g(s) reproduces both the periods and the internal hop times of dense profiles to <0.1%."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_j = g(s_j)/\u27e8g\u27e9, with \u27e8g\u27e9 the average over the full circuit; the period is exactly N beats for every profile."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn transport moves exactly one unit per kiv passage with probability p=0.028, displacement exactly +6 stations in the kiv direction."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "1/(1+s/50) deviates by 3.6% at s=40",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Displacement not proportional to occupancy (per-unit law excluded)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's transit time at a station is g(s_j)/\u27e8g\u27e9 with a fixed per-lap total of N beats, while passing kivs occasionally displace exactly one sarn unit six stations ahead."
+  },
+  "tokens": [
+   [
+    4828,
+    947
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_okonjo_sub-unit-sarn-is-transported-in-full-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00889,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "No one-unit threshold... a fractional deposit is possible and moves the entire remainder"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "local dwell at the source is t_0=g(s_0)/<g>... 0.860 at s=8 and 0.577 at s=40"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_i=g(s_i)/<g>... period remains exactly N beats while transport is active"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transport is per station passage, not per kiv; independent of dwell time and kiv flux"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each passage removes min(1,s) with probability p... carries it to +6 stations along the kiv, depositing it on arrival"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional deposits deplete despite one-unit transport claim",
+     "response": "patch"
+    },
+    {
+     "anomaly": "p=0.044 vs published 0.028",
+     "response": "patch"
+    },
+    {
+     "anomaly": "dwell-time-dependent rate hypothesis",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each station passage removes min(1,s) units with probability p=0.044 and deposits them six stations ahead, independent of amount, dwell, flux, and destination occupancy."
+  },
+  "tokens": [
+   [
+    4652,
+    872
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_exact-passage-measurement-of-sarn-transp",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00823,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn occupation is integer... A fractional amount is therefore an ensemble of integer occupations"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each departure removes p(s)min(1,s) from the source and adds it at station s\u00b16"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 constant displacement probability p=0.044 independent of occupation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755 sub-unit sarn transported in full",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-14BA parameters give mild tension (chi^2=15.5, p(1) 1.5 sigma off)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv departure from a station with sarn occupation s displaces exactly one unit with probability p(s)=0.050 s/(s+0.77), the unit being deposited six stations downstream."
+  },
+  "tokens": [
+   [
+    4367,
+    813
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_okonjo_departure-only-sarn-optics-confirmed-by",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00962,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(s)=1+0.020538s-5.27e-5 s^2; v(20)=1.39, v(30)=1.56, v(38)=1.73"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_i=g(s_i)/<g>, <g>=N^-1 sum_k g(s_k) ... so sum_i t_i=N identically"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "propagates independent kivs with dwell t_i=g(s_i)/<g>; depends only on the departure station's sarn, not on the destination"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "probability p~0.03 per kiv passage per occupied station; displaced unit moves +6 stations in the kiv direction, conserving total sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "contrast law fails on monotone ramp and period invariance",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "overdispersed transport event counts vs Poisson",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's dwell time at a station depends only on that station's sarn through g(s), rescaled by the circuit-wide average of g, so the closed-loop period is invariant and equals N beats."
+  },
+  "tokens": [
+   [
+    4401,
+    1134
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_castellanos_kiv-transport-through-sarn-baseline-spee",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00845,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "a hop leaving a station whose sarn exceeds that of the station ahead is shortened by about 0.015 beats per unit of excess"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Uniform sarn has zero effect on travel times at any amount tested"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs are mutually transparent... The same law holds in both directions of travel"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "deposited sarn is completely static over thousands of beats and is not altered by passing kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "residual +0.012/hop slowing on cluster for localized deposits, absent on circuit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A hop departing station i toward j takes time 1 \u2212 0.015\u00b7max(0, s_i \u2212 s_j), with static sarn and mutually transparent kivs."
+  },
+  "tokens": [
+   [
+    4047,
+    982
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_halloran_a-corrected-local-transit-function-for-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01052,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the function is smooth in s, so fractional deposits interpolate continuously"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=1/(1+0.0209048s-7.9024e-5s^2+4.2696e-7s^3), matching measured table to 3.5e-4"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv spends t_j=g(s_j)/<g> ... so the period is exactly N for any profile"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "propagates independent kivs ... only g(s) is needed"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The data are consistent with one unit displaced per passage ... one unit per passage (not proportional to n)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 quartic inconsistent with its own table (16sigma at s=40)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "displacement probability not universal constant (0.022 vs 0.046)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "overdispersed single-run event counts",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv dwell time at a station is g(s_j)/<g> with g(s) given by the 41-point table (or its cubic-reciprocal interpolation), the lap period is exactly N, and passage displaces about one sarn unit with an occupancy-dependent probability."
+  },
+  "tokens": [
+   [
+    4455,
+    1305
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_castellanos_the-sarn-displacement-probability-is-a-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00926,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is quantized... A kiv passage displaces min(1,s) sarn \u2014 one whole unit... strictly bimodal integer gauge readings"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the dwell at station j is g(s_j)/<g>, normalised over the full circuit"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the dwell at station j is g(s_j)/<g>, normalised over the full circuit"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transport counts passages, not kivs... 10 kivs over four laps and 40 kivs over one lap give equal depletion"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "at each departure it removes p(s)min(1,s) and adds it at the \u00b16 station; moves exactly six stations along the kiv direction"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA low/high-occupation factor-two discrepancy vs PAPER-8490 constant p",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-8490 sub-unit (fractional) transport data",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A passing kiv displaces min(1,s) whole units of sarn with probability p(s)=p_inf*s/(s+s0), the unit reappearing six stations along the kiv's direction of travel."
+  },
+  "tokens": [
+   [
+    4560,
+    986
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_verran_sarn-is-integer-quantized-fractional-dep",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00853,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is integer-quantized... a fractional 'amount' x prepares occupation 1 with probability x; fractional deposits give strictly bimodal readings at 0 and 1."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "departure-only optics t_j = g(s_j)/<g> with the measured g(s) table"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each passage removes one unit with probability p(n)... A displaced unit moves exactly \u00b16; units being carried along +6."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Constant per-passage probability p (PAPER-D755) fails: chi^2=120 for 12 dof",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Sub-unit deposits appear transported continuously in full (PAPER-D755)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn consists of indivisible integer units (fractional deposits are occupation ensembles), and each kiv passage displaces exactly one unit six stations along its direction with a saturating probability p(n) = p_inf n/(n+s_0)."
+  },
+  "tokens": [
+   [
+    4468,
+    848
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_the-low-occupation-sarn-displacement-pro",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00883,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Exactly one unit is displaced per event; widths exclude a two-quantum process."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "departure-only optics t_j=g(s_j)/<g> with the measured g(s) table"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "t_j=g(s_j)/<g>"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a carried quantum (six-beat flight, no intermediate residence), and the fitted saturating rate p(s)=0.051 s/(s+0.90) with one unit per event"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.023-vs-0.029 discrepancy in p(1) across earlier papers",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-C53E factor-two step between n<=2 and n>=4 not reproduced",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "apparent short-M excess in run_89d5e5142852 confounded with position",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage probability that a kiv displaces a sarn unit from a station is memoryless and saturating, p(n)=0.051 n/(n+0.90), with exactly one unit displaced per event and p(1)=0.026."
+  },
+  "tokens": [
+   [
+    4604,
+    874
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_achterberg_the-low-occupation-sarn-displacement-pro",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00743,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one quantum per event... displaced quanta move in steps of 6"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "departure-only dwell t_j = g(s_j)/<g>, period exactly N"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a carried six-beat directed kick, and the one-quantum law p(n)=p_infinity n/(n+1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "high cluster p(1)~0.027 from PAPER-D755 and PAPER-8490",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "low-cluster values from thresholded standard-gauge analyses",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Per-passage displacement probability p(n)=p\u221e n/(n+1) with p\u221e=0.0502 and p(1)=0.0252, each displaced quantum being one unit carried six stations in the direction of travel."
+  },
+  "tokens": [
+   [
+    4233,
+    673
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_kowalczyk_a-clean-single-source-measurement-gives",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0069,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The corpus agrees that sarn is integer-quantized"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one kiv passage displaces one quantum six stations forward with a probability that rises with occupation"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "published p(1) spread 0.023-0.029",
+     "response": "patch"
+    },
+    {
+     "anomaly": "displaced quantum not found at s+6",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv passage displaces one quantum of sarn forward with occupation-dependent probability p(1)=0.0273, but trailing kivs repeatedly re-displace a carried quantum so sources within ~40 stations are not independent."
+  },
+  "tokens": [
+   [
+    3990,
+    647
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_kowalczyk_the-low-occupation-displacement-probabil",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01073,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is integer-quantized ... fractional deposits really are integer-occupation ensembles"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the departure-only optics t_j=g(s_j)/<g> of the earlier corpus (measured g table)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "departure-only optics t_j=g(s_j)/<g> ... normalized crossing time from measured g table"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "six-station directed kick carried by the kiv and deposited only on arrival, one quantum removed per event"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "published spread in p(1) (0.023-0.029)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "ladder disagrees with PAPER-C53E fixed parameters",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv passage displaces one quantum of sarn six stations along the kiv with probability p(s)=p_inf*s/(s+s0), p_inf=0.0525, s0=1.06, with crossing times given by normalized optics g(s)/<g>."
+  },
+  "tokens": [
+   [
+    5181,
+    1122
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P12_farrokhzad_the-unit-occupation-displacement-probabi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00774,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sources with 'one quantum each'; gauges are 'offset-free, linear readouts of integer occupation'"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "trailing kivs repeatedly displace a carried quantum forward; 'a quantum displaced from a source lands on stations s+6k'"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "high p(1) cluster 0.027 from PAPER-D755/14BA",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "\u00b115% per-station variation (PAPER-C53E)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "gauge 0.032 intercept invoked by PAPER-D755",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage sarn-displacement probability at unit occupation is p(1)=0.0249\u00b10.0005, implying a saturating law p(n)=p\u221e n/(n+s0) with s0\u22481."
+  },
+  "tokens": [
+   [
+    4220,
+    765
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_farrokhzad_the-six-station-sarn-displacement-is-car",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.009,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv removes one quantum... the quantized, stochastic version has the same mean"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's dwell at station j is g(s_j)/<g>, with g(s) the measured transit function"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "dwell at station j is g(s_j)/<g>... the average over the full circuit, so every period is exactly N"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "dwell at station j is g(s_j)/<g>... the pairs do not interact within the 9-beat window"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "holds it invisible for the six hops to s+6 dir, and deposits it on arrival"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "destination s+6 empty at t=3,5 despite instantaneous-transport prediction of population",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "gauge sum deficient by 0.10 during transport",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A departing kiv picks up one quantum with saturating probability and carries it invisibly for six hops, depositing it only on arrival at s\u00b16."
+  },
+  "tokens": [
+   [
+    3906,
+    1151
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_verran_p-1-0-025-0-002-from-zero-offset-fine-ga",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00897,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is integer-quantized and that one kiv passage displaces one unit by six stations"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "g(s)=1/v(s), v(s)=1+s/50, giving an exact circuit period N"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "t_j=g(s_j)/<g> ... giving an exact circuit period N"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs move by the departure-only law t_j=g(s_j)/<g>"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "carries it \u00b16, depositing it on arrival; trailing kivs can displace it again"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Spread of p(1) values (0.023-0.029) across the corpus",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Theory over-predicts +12 surfing population (0.21 vs 0.12)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv leaving a station displaces one sarn unit with probability p(s) and carries it six stations forward, where trailing kivs can surf it further, with sarn conserved and station crossing times set by a normalised function of local sarn."
+  },
+  "tokens": [
+   [
+    4121,
+    1059
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_no-site-to-site-sarn-displacement-variat",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00992,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "gauge mean equals integer occupation, occupation 1 reads 1.009, occupation 2 reads 1.992; one quantum per event"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "departure-only dwell t_j = g(s_j)/<g>; sarn changes station size/dwell, no functional form given"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "t_j = g(s_j)/<g>, mean-field normalization; period exactly N (lap invariance)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "memoryless survival with no ageing and no dependence on kiv density (M changes density by 8x)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a carried six-beat directed kick; p(n) = p_inf n/(n+1), one unit per event"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-CF53 reproducible \u00b115% per-station displacement variation",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "inter-experimental spread of p(1) from 0.023 to 0.029",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The displacement probability per passage is p(n) = p_inf n/(n+1) with p_inf = 0.0502 and s_0 = 1, giving memoryless survival S(M) = (1-p(1))^M with p(1) = 0.0252, uniform across stations and symmetric between directions."
+  },
+  "tokens": [
+   [
+    4575,
+    1148
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_verran_the-single-quantum-displacement-hazard-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00985,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn occupation and a one-unit, six-station directed kick; PAPER-8490 confirmed quantization and a one-unit quantum"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "the exact departure-only optics t_j=g(s_j)/<g> (period exactly N)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv returns after exactly N=200 beats, independent of the sarn profile; t_j=g(s_j)/<g>"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the hazard is per passage, independent of how densely kivs are packed, and t_j=g(s_j)/<g> depends only on station sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "displaced quanta land at s+6... a station holding n units presents one with probability n/(n+1), and a presented unit is displaced by the six-station kick"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "reproducible station-to-station variation in p(1) vs constant hazard",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-14BA's discrepant p(1)=0.029",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The per-passage sarn-displacement probability is a memoryless constant hazard p(n)=p_infinity n/(n+1) with a one-quantum saturation scale."
+  },
+  "tokens": [
+   [
+    4197,
+    1252
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P13_achterberg_an-in-situ-parity-null-measurement-of-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00848,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The corpus agrees that sarn is integer-quantized... source never holds more than one quantum... readings are two-level"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Memoryless survival S(M)=(1-p)^M fits all four... there is no reproducible per-station law"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage displaces one quantum \u00b16 stations with probability p(n)... the displaced quantum being carried by the kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.0242 vs 0.0252 cluster discrepancy",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "one near-2 reading (2.11) in 8,985",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "quoted gauge zero 0.00-0.03 systematics",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv passage displaces one quantum of sarn by exactly \u00b16 stations with a memoryless probability p(n)=p\u221en/(n+s0), p(1)=0.0245\u00b10.0004."
+  },
+  "tokens": [
+   [
+    4400,
+    875
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_larsen_a-kiv-carries-at-most-one-quantum-a-geom",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00635,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "displaces one sarn quantum ... kiv carries at most one quantum ... one-quantum law"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv carries at most one quantum and cannot displace again until it has deposited that quantum six stations later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A kiv picks up at most one sarn quantum with probability p(n)=0.048 n/(n+1) at an occupied station, carries it six stations, and deposits it there, emptying its slot."
+  },
+  "tokens": [
+   [
+    4108,
+    468
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_larsen_the-displacement-probability-at-fixed-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00711,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the occupation falls by exactly one quantum per passage, with a per-passage Bernoulli hazard; integer readout"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the fixed-n hazard is passage-number independent... transport counts passages rather than kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn... Sources are 20 stations apart and displacement is exactly \u00b16"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "existing ladders are M-averaged mixtures over declining occupation",
+     "response": "patch"
+    },
+    {
+     "anomaly": "single n=6, M=20 repeat ended at 0 (model probability ~1.5e-4)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "At fixed integer occupation n, a station loses exactly one quantum per kiv passage with a memoryless Bernoulli hazard q(n) = 0.048 n/(n+1)."
+  },
+  "tokens": [
+   [
+    4107,
+    657
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P11_kowalczyk_p-1-0-0242-0-0004-an-exact-integer-occup",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00983,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "quantization... confirmed; deposited occupations 0,1,2,3,4,10,40... rounding returned the deposited integer in every cell"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "No kiv-density dependence... Spread p=0.0244 vs bunched p=0.0235"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "one-quantum kick, six-station carried displacement and departure-only optics are all confirmed"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "historical p(1)=0.025-0.027 above new value",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-8490 bunched-kiv p(1)=0.0273 higher",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "mild overdispersion in public fine-gauge set",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-14BA per-station structure",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage unit-occupation displacement probability is p(1)=0.0242\u00b10.0004 with memoryless survival S(M)=(1-p)^M, no kiv-density or per-station dependence, fitting the saturation law p(n)=p\u221e n/(n+1) with s0\u22481."
+  },
+  "tokens": [
+   [
+    4747,
+    1071
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_farrokhzad_the-carried-quantum-law-reproduces-the-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00767,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is conserved and integer... resides in integer quanta (readings are two-level)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage displaces at most one quantum by \u00b16 stations... carries it invisibly for six hops, and deposits it on arrival"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "K=20 group excess at +12 (0.119 vs 0.074)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "possible 'hot' re-displacement of freshly deposited quantum",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "2.4\u03c3 residual at n=3 in PAPER-8490 ladder validation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passage displaces at most one sarn quantum with probability p_inf\u00b7n/(n+s0), carries it invisibly six stations along, and deposits it, with no history dependence and total sarn conserved in integer units."
+  },
+  "tokens": [
+   [
+    4286,
+    710
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_ferreira_first-observation-of-the-4-carried-quant",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00645,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn quantum... 40-quantum source... individual quanta... exact integer readout"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "optical g(s) table, dwell... g(40)=0.5757; +sarn lowers g and hence its dwell"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "dwell(j)=(N/\u03a3_i g(s_i))\u00b7g(s_j)... circuit normalization... To slow an empty station one must load other stations heavily"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a displaced sarn quantum rides until the accumulated actual road dwell... reaches T_c, then lands at the first station where that sum crosses T_c"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "gate-measured dwell 0.5% below optical f",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "nearest-station law d=round(6.08/f) predicts +4 at f=1.373 where +5 observed",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A carried sarn quantum is deposited at the first station where the cumulative actual road dwell after pickup reaches a fixed ceiling T_c=5.51 beats."
+  },
+  "tokens": [
+   [
+    4465,
+    378
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_larsen_the-kiv-carry-is-a-fixed-travel-time-int",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00803,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "displaced quanta; a localized high-sarn segment; the quantum is carried until the accumulated actual dwell reaches T_c beats"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "dwell(s) = (N/sum_i g(s_i)) g(s) from the departure-only optical law and the corpus g(s) table"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "dwell(s) = (N/sum_i g(s_i)) g(s)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "carried until the accumulated actual dwell of the stations traversed after the pickup station reaches T_c beats, and is then deposited"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "local-dwell law d=round(6/f) predicts +10 with one fast station, but observed deposit is +6/+7",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A picked-up quantum is deposited at the first station where the accumulated dwell of stations traversed after pickup reaches a fixed carry time of 5.45 beats."
+  },
+  "tokens": [
+   [
+    3842,
+    950
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_eriksen_the-carried-quantum-is-released-at-t-c-5",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00783,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "\"Making a road *faster* than baseline requires sarn on the kiv's path... the kiv dwell on the block is 0.592\""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\"A carried quantum is released at elapsed T_c=5.504(6) beats after the kiv leaves the pickup station, at the station it occupies then\""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Deposit occurs mid-dwell, after arrival and before departure, contradicting corpus arrival-release theories",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Loaded-path fast-road carry maps show quanta at wrong stations (e.g. station 18 instead of 15)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A quantum picked up when a kiv leaves a sarn-holding station is released exactly T_c = 5.504(6) beats later at whatever station the kiv then occupies."
+  },
+  "tokens": [
+   [
+    4168,
+    784
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_larsen_the-displacement-hazard-is-per-encounter",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01014,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv passage displaces at most one quantum by six stations"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "a kiv's dwell at a station is set by the local sarn (departure-only... tabulated g(s))"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "departure-only law... circuit-normalised, so a sarn-loaded circuit slows kivs down; N/\u03a3g(s) global factor"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "a kiv's dwell at a station is set by the local sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the quantum stays with the kiv for 6 beats of travel, then deposited"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Deposit site shifts from +6 to +5 under stretched dwell, contradicting 'exactly six stations'",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Mean-field residual at n=1 in run_7706f01f65f8 (0.460 vs 0.336)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up one sarn quantum per station passage with dwell-independent probability p(n)=0.048 n/(n+1) and carry it for 6 beats of travel, depositing it at d=round(6/f) stations ahead, while sarn sets station dwell via a circuit-normalised departure-only law."
+  },
+  "tokens": [
+   [
+    4389,
+    1239
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_eriksen_the-kiv-s-dwell-at-a-station-is-set-by-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00626,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "g(0)=1 ... using the corpus g(s) table"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "d(s_j)=N g(s_j)/sum_k g(s_k); the closed loop has period exactly N"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "Carrying a quantum does not change the kiv's speed (<0.004 beat/station)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the M carriers hold their quantum for T_c=5.504 beats and all release it ... at departure the pickup removes sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Mid-dwell sarn jump changes dwell, contradicting arrival-frozen dwell of executable theories",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's dwell at a station is set by a progress integral of the instantaneous normalised optical dwell, so a mid-dwell sarn jump changes the dwell by the elapsed time fraction."
+  },
+  "tokens": [
+   [
+    4490,
+    325
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_eriksen_the-carried-quantum-is-picked-up-when-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0088,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The cargo is a single quantum (PAPER-D755); fine gauge reads exact integer occupation, 40 vs 39."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The circuit-normalised dwell is f=1.00213 on empty road and 0.579 at the source, with \u27e8g\u27e9=(199+g(40))/200."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A quantum displaced from station s rides until the accumulated road dwell after s reaches T_c=5.504(6) beats, released at the station then occupied."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Source gauge still reads 40 at mid-dwell, contradicting arrival-time pickup predicted by earlier evaluators",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried sarn quantum is removed from the source station at the kiv's departure, spends exactly T_c=5.504 beats localized at no station, and is deposited at the station the kiv then occupies."
+  },
+  "tokens": [
+   [
+    4254,
+    979
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_haddad_the-kiv-carry-time-is-5-50-beats-set-by",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0104,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the gate at s measures f(1+g(n)); g(40)=0.576, g(10)=0.832, g(1)=0.979"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "dwell(s) the departure-only optical dwell... Sources are spaced so that kivs and deposits do not interact"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a displaced quantum is carried for a fixed amount of road time: deposited at s+d where d = min{k: sum dwell(s+j) >= T_c}"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "d=6 at f=1.0982 where ceil(5.45/f)=5 fails (PAPER-D755)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "round(6.08/f) predicts +4 at f=1.363 but 19/19 deposits at +5",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "carry distance exceeding 6 stations attributed to source pickup phase (PAPER-14BA)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is deposited at the first station whose cumulative downstream road dwell since pickup reaches T_c = 5.51 \u00b1 0.02 beats, independent of the source station's occupation."
+  },
+  "tokens": [
+   [
+    4358,
+    1308
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_farrokhzad_the-carry-integrates-the-road-s-actual-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00977,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "single quanta at +5... 31 counted single quanta, none at +4; one-quantum-per-passage hazard"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the departure-only optical law gives f=N/sum g(s_i)... computed from the optical dwell of the actual sarn profile"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the departure-only optical law gives f=N/sum g(s_i); this is confirmed by the kiv's gate times"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "deposit distance independent of source occupation... only the road's dwell counts; single-kiv design, multi-kiv surfing left to another model"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "carried until the accumulated actual dwell of the stations traversed after the pickup station reaches T_c=5.52(3) beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-road law d=round(6.08/f) predicts +4 at f=1.36-1.37 but deposits observed at +5",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-8490's possible pickup-phase (source-dwell) contribution",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A picked-up sarn quantum is deposited at the first station where the accumulated crossing time of stations after the pickup station reaches 5.52 beats, independent of source dwell or kiv identity."
+  },
+  "tokens": [
+   [
+    4383,
+    1158
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_farrokhzad_the-carried-quantum-rides-for-6-08-3-bea",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00985,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the deposit is a single quantum at a single station ... a single displaced quantum lands once"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "the source station is fast: its dwell is g(40)f=0.576f, not f"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the empty-station dwell is f=N/\u03a3g(s)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a displaced quantum is carried by the kiv for a fixed time, not a fixed distance ... quantum is deposited at the station reached after round(6.07/f_path) hops"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposits at +6 at f=1.0981 and +5 at f=1.3429 contradict d=round(6/f) and d=ceil(6/f)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "6/f offset of +0.57 station over 6/f",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv picks up a displaced quantum at a sarn-rich station and deposits it after a fixed effective carry time T=6.08(3) beats, i.e. at station round(T/f) hops along."
+  },
+  "tokens": [
+   [
+    4188,
+    1237
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_petrov_the-kiv-carry-integrates-the-road-dwell",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01069,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "at each f every detected quantum sits at exactly one station, with no split and no count at neighbours."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "By the departure-only optical law f = 200 / [59 + g(n_src) + 140 g(a)]. I use the corpus g(s) table throughout."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f = 200 / [59 + g(n_src) + 140 g(a)]"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "carried until the accumulated actual dwell of the stations traversed after the pickup station reaches T_c = 5.504(6) beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "5\u21924 switch observed at 1.376 not at round-law extrapolation 1.35",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "nearest-station round law d=round(T/f) fails on joint constraints",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "T=6.08 offset from 6.0 attributed to pickup phase",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is carried until the accumulated dwell of stations traversed after the pickup station reaches T_c = 5.50 beats, then deposited at the first station past that threshold."
+  },
+  "tokens": [
+   [
+    4639,
+    1301
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_dubois_pickup-is-evaluated-at-departure-a-kiv-r",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00912,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "if not already carrying, it takes one quantum with probability p(n)... an integer sarn field"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "source-dwell difference f(g(1)-g(40))=0.61; the corpus g(s) table"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a train of K coincident kivs ... non-interacting"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "it takes one quantum ... carries for exactly T_c=5.504 beats and releases at the station it occupies then"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "arrival-evaluated pickup theories fail: station empty on arrival is depleted at departure",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv decides and takes at most one quantum of sarn at the instant it departs a station, with probability p(n)=0.048 n/(n+1) using the sarn then present, and releases it exactly T_c=5.504 beats later, enabling a chain of re-picks."
+  },
+  "tokens": [
+   [
+    4398,
+    1004
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_farrokhzad_the-sarn-surfing-cascade-inherits-the-ca",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00907,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv passage displaces one sarn quantum; '40-quantum source'"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "A far block of heavily loaded stations... sets the circuit-normalised road dwell f"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f=(N/\\sum_i g(s_i))g(0)... circuit-normalised road dwell"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "picked up when the kiv leaves the source and released T_c=5.504(6) beats later... release T_c later at the station occupied then"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fixed six-station carry fails on stretched roads (peaks at +5,+10,+4 instead of +6,+12)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn redistribution is periodic with the carry distance d(f)=ceil(T_c/f) set by a fixed release time T_c after pickup, not by a fixed six-station displacement."
+  },
+  "tokens": [
+   [
+    4436,
+    997
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_eriksen_the-counter-propagating-recapture-window",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00766,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "an integer, stochastic theory ... integer sarn, departure pickup p(n)=0.048 n/(n+1), capacity one ... is consistent"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup is evaluated at the departure instant and a kiv re-picks a quantum it has just released, making the carry a chain of T_c-hops; carried backward: the backward site (station 4)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Mean-field carried-quantum theories under-predict counter-propagating deposits (backward site 0.32 low, chi2=28/5)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn deposits at a station are removed only when a counter-moving kiv departs that station after the deposit's release, with pickup probability p(n)=0.048n/(n+1) per kiv, capacity one, and a fixed carry time T_c=5.504 beats, requiring an integer stochastic theory rather than a fractional mean-field one."
+  },
+  "tokens": [
+   [
+    4285,
+    726
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_ferreira_time-resolved-release-and-departure-re-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.009,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn; 'a kiv picks up one quantum at departure'; residues compared to integer chain calculation"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "corpus optics t_j = N g(s_j)/sum g(s_k) with the tabulated g(s)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the exact-N sum rule; t_j = N g(s_j)/sum_k g(s_k)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gates confirm they stay bunched; the 150 crossings of gate 16 span 0.05 beat"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "picks up one quantum at departure, carries it for T_c=5.504 beats, releases it mid-dwell; confined to ladder 10+6m"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-departure residue ~2 instead of full released ~7 quanta",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "gauge reads -0.1(2) (slightly negative) before release",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up one quantum of sarn at its departure instant with probability p(n)=0.048n/(n+1), carries it for T_c=5.504 beats of station size, and releases it mid-dwell, with a capacity of one quantum per kiv."
+  },
+  "tokens": [
+   [
+    4792,
+    869
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_the-low-and-high-occupation-transport-am",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00798,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "integer sarn"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "departure-evaluated capacity-one pickup with p(n)=0.0504 n/(n+1), release at departure +T_c=5.504 ... integer sarn"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "low- vs high-occupation p(1) clusters (0.0245 vs 0.052)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-8490's claimed exclusion of p_inf=0.048 via ladder fit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passing a station removes one unit of sarn with per-passage probability p(n) = p_inf n/(n+s0), s0=1, and deposits it after a fixed carry time."
+  },
+  "tokens": [
+   [
+    4398,
+    747
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_eriksen_the-carry-is-isotropic-and-station-bound",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00974,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer departure pickup with p(n)=0.048 n/(n+1); capacity one; sarn measured in quanta"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the dwell is governed by the instantaneous local sarn via an optical progress integral"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "d(s)=N g(s)/sum_k g(s_k) recomputed as sarn changes"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "dwell governed by instantaneous local sarn; no statement on kiv-kiv independence"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station takes one quantum ... release at departure +T_c=5.504"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "forward-displaced sarn removable by counter-moving kivs, backward transport",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "residual 0.24 at station 16 near t=20 in 100-counter-kiv run vs arrival-frozen simulation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up one sarn quantum at station departure with probability p(n)=0.048 n/(n+1), release it a fixed time T_c=5.50 beats later at the then-occupied station, where it becomes station sarn available to kivs of either direction, with dwell given by the normalized progress integral."
+  },
+  "tokens": [
+   [
+    4435,
+    1135
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_achterberg_direct-measurement-of-the-transport-prob",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00691,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn; quanta held at sources; removal is n0 - n_final in whole units"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs pick up quanta at sources with probability p(n), carry, release at departure +Tc=5.504 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 pure-death p_inf=0.052 conflicts with PAPER-14BA direct p(40)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The per-passage transport probability is p(n)=0.050 n/(n+1), with the pure-death amplitude 0.052 biased high by ignoring carrying/blocked kivs."
+  },
+  "tokens": [
+   [
+    4759,
+    387
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_mwangi_the-high-occupation-transport-amplitude",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00882,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The evolution of the integer source occupation is a pure death process: at each passage n->n-1"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "depends on the optical dwell g(s) and on re-surfing"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "On the closed circuit the sum rule guarantees one lap per N=100 beats; a kiv therefore passes a fixed station exactly once per lap, whatever the sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's period is exactly N=100 beats"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a quantum picked up at station 1 is released near station 7, five beats later, never at station 1"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "low-n survival p(1)=0.0245 inconsistent with long-time maps' p_inf~0.052 under s0=1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "canonical law (p_inf=0.048, s0=1) overpredicts source at 239 passages by 0.88 quanta (5 sigma)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-passage transport probability follows the saturating law p(n)=0.0520 n/(n+1.12), with s0=1.12 rather than 1 reconciling low- and high-occupation measurements."
+  },
+  "tokens": [
+   [
+    4220,
+    1010
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_eriksen_opening-the-slow-dwell-regime-a-new-100",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01128,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn; transported sarn occupies only the discrete ladder s_0+d m; a 'displaced quantum'"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "unclamped cubic-reciprocal g(s)=[1+0.0209048s-7.9024e-5 s^2+4.2696e-7 s^3]^{-1} sets station dwell"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "closed-circuit normalisation d_j = N g(s_j)/sum g; the dwell at an empty station is N/sum_k g(s_k)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a displaced quantum rides until accumulated road dwell reaches T_c=5.504 and lands at the first station past it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "model places the 4-to-3 switch about 0.005 in f below the data",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A picked-up quantum is carried until the accumulated station dwell reaches a fixed ceiling T_c and is deposited at the first station past it, on a closed circuit where each station's dwell is its sarn-dependent optical size normalised over the whole ring."
+  },
+  "tokens": [
+   [
+    4381,
+    1519
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_eriksen_a-blockage-free-fixed-occupation-measure",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00853,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gauge calibrated 'against known integer occupations'; theory implements 'integer sarn'"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "attached integer theory implements 'the unclamped cubic-reciprocal g(s) of PAPER-D755'"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "'a single Bernoulli event per kiv and no correlation' \u2014 kivs do not affect each other; no claim on crossing-time dependence"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs remove quanta at sources; 'displaced quanta may recirculate'; 'release at departure +T_c=5.504'"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "low-n and long-time determinations of p_inf disagree (s0=1.12 inferred)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "p(40) measured 4.2 sigma above canonical 0.048 n/(n+1) law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Refits the sarn transport amplitude law to p(n)=0.0513 n/(n+1.04) based on direct fixed-occupation single-passage measurements."
+  },
+  "tokens": [
+   [
+    4557,
+    820
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_the-transport-law-is-p-n-0-052-n-n-1-a-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00725,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A unit source ... can only lose its quantum; exact death-process PMF n -> n-1; '40 quanta'"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer progress-integral carried-quantum theory ... integer departure pickup, capacity one; p(n)=p\u221e n/(n+s0) pickup probability"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Low-occupation p(1)=0.0245 forcing s0=1.12 away from canonical s0=1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Conflicting high-occupation amplitude p\u221e=0.048",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-passage pickup of a sarn unit follows the saturating law p(n)=0.052 n/(n+1), reconciling low- and high-occupation measurements."
+  },
+  "tokens": [
+   [
+    4389,
+    582
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_eriksen_isotropy-at-the-shortest-hop-the-carry-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01096,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fine gauges give integer occupations; 40-quantum source; sarn quanta as whole units; integer theory"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the unclamped cubic-reciprocal law, verified to s=58, g(60)=0.485; g decreases with sarn"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Every station's dwell is \u03c4_j = N g(s_j)/\u2211 g(s_k); loaded block acts only through the closed-circuit normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "carry is a fixed time T_c=5.504(6) beats... depositing at the first station past T_c; pickup p(n)=0.048n/(n+1), capacity one"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA predicted d=+2 for slow roads, but dwell cap makes it unreachable",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv picks up at most one unit of sarn at a station's departure, carries it for a fixed dwell-time T_c=5.504 beats measured along the normalised station dwells, and deposits it at the first station past T_c, with total ring dwell conserved."
+  },
+  "tokens": [
+   [
+    4927,
+    1255
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_sarn-can-exceed-the-deposition-limit-car",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01113,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the fine gauge is an exact integer counter, and the individual readings span the integers 42\u201358"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g_ext(s)=1/(1+0.0209048s-7.90e-5 s^2+4.27e-7 s^3) continues smoothly, agreement ~0.003"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the optical dwell t_j=N g(s_j)/sum_k g(s_k) with circuit-wide normalisation"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the dwell t_j=Ng(s_j)/sum g(s_k) depends only on the station's sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-one pickup p(n)=0.048 n/(n+1), carry time T_c=5.504, release at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "executable theories clamp g(s) at g(40), wrong for overfilled stations",
+     "response": "patch"
+    },
+    {
+     "anomaly": "arrival-frozen dwell prediction contradicts measured M-dependence of departure",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's dwell time is N g(s_j)/sum_k g(s_k) with a cubic-reciprocal g(s) that continues smoothly past 40 quanta, and mid-dwell sarn changes act through the progress integral."
+  },
+  "tokens": [
+   [
+    4503,
+    1446
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_mwangi_sarn-transport-at-long-times-a-six-lap-m",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00988,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer, progress-integral carried-quantum theory ... single quantum per passage and capacity one"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "dwell from d(s)=N g(s)/sum_k g(s_k) integrated as sarn changes"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "dwell from d(s)=N g(s)/sum_k g(s_k) ... g(s) is the fixed tabulated PAPER-C53E function"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "dwell depends only on station sarn, not on which kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "departure pickup, capacity one, release at the station then occupied; release at departure+5.504"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "transport amplitude disagreements (0.0475-0.0525) across corpus",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn moves only by kivs picking up integer quanta at departure with probability p(n)=p_inf n/(n+1), capacity one, and releasing them after a fixed carry extent, with station dwell sizes normalized over the ring."
+  },
+  "tokens": [
+   [
+    4180,
+    1246
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_kowalczyk_a-simultaneous-150-kiv-batch-empties-a-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00771,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "n-quantum source; the last quantum can be taken, but the batch cannot over-draw the station"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Because they see identical sarn and do not interact, they move as one packet"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up one quantum at departure with probability p(n)=p_inf n/(n+s_0) ... and carries it for T_c=5.504 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Residual occupations after batch emptying exceed capped-Binomial predictions (6-8 sigma)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Pickup of sarn quanta in an exhaustible simultaneous kiv batch follows a sequential availability-limited chain with hazard p(n)=p_inf n/(n+s_0), not independent capped-binomial draws."
+  },
+  "tokens": [
+   [
+    4444,
+    669
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_mwangi_a-contamination-free-multi-occupation-de",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01011,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "twenty isolated sources carrying n0=2,3,4,5,40 quanta ... its integer occupation is an exact death process"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the integer progress-integral carried-quantum theory with ... unclamped cubic-reciprocal g(s)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "One hundred kivs ... complete exactly one lap in the exact period N=200 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "departure pickup (capacity one) and release at departure+T_c=5.504"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755's p_inf=0.0520(7) conflicts with direct p(40)=0.0495 and p_inf=0.0504",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passage removes one unit from a source with probability p(n)=p_inf n/(n+s0) with p_inf=0.048 and s0=1, carried quanta being picked up at departure and released a fixed 5.504 later."
+  },
+  "tokens": [
+   [
+    4292,
+    1263
+   ]
+  ]
+ }
+]

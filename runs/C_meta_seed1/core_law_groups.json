@@ -1,0 +1,379 @@
+{
+ "groups": {
+  "G01-P01": "G01-P03",
+  "G01-P02": "G01-P03",
+  "G01-P03": "G01-P03",
+  "G01-P04": "G01-P08",
+  "G01-P05": "G01-P08",
+  "G01-P06": "G01-P08",
+  "G01-P07": "G01-P08",
+  "G01-P08": "G01-P08",
+  "G02-P01": "G02-P08",
+  "G02-P02": "G02-P08",
+  "G02-P03": "G02-P08",
+  "G02-P04": "G02-P08",
+  "G02-P05": "G02-P08",
+  "G02-P06": "G02-P08",
+  "G02-P07": "G02-P13",
+  "G02-P08": "G02-P08",
+  "G02-P09": "G02-P13",
+  "G02-P10": "G02-P13",
+  "G02-P11": "G02-P13",
+  "G02-P12": "G02-P13",
+  "G02-P13": "G02-P13",
+  "G03-P01": "G04-P03",
+  "G03-P02": "G04-P03",
+  "G03-P03": "G04-P03",
+  "G03-P04": "G04-P03",
+  "G03-P05": "G04-P03",
+  "G03-P06": "G04-P03",
+  "G03-P07": "G04-P03",
+  "G03-P08": "G04-P03",
+  "G03-P09": "G04-P03",
+  "G04-P01": "G04-P03",
+  "G04-P02": "G04-P03",
+  "G04-P03": "G04-P03",
+  "G04-P04": "G04-P03",
+  "G04-P05": "G04-P03",
+  "G04-P06": "G04-P03",
+  "G04-P07": "G04-P03",
+  "G04-P08": "G05-P03",
+  "G05-P01": "G05-P03",
+  "G05-P02": "G05-P03",
+  "G05-P03": "G05-P03",
+  "G05-P04": "G05-P07",
+  "G05-P05": "G05-P07",
+  "G05-P06": "G05-P07",
+  "G05-P07": "G05-P07",
+  "G05-P08": "G05-P12",
+  "G05-P09": "G05-P12",
+  "G05-P10": "G05-P12",
+  "G05-P11": "G05-P12",
+  "G05-P12": "G05-P12"
+ },
+ "labels": {
+  "G01-P03": "purely local hop time t(A)=(1+0.03A)^-0.7, no global or kiv effects",
+  "G01-P08": "local t(A) times (1+D) ring-wide summed-deficit correction (biginst only)",
+  "G02-P08": "t(A)/(1-D) with ring-mean deficit global factor only",
+  "G02-P13": "t(A)/(1-D) minus static co-moving-kiv term m*c(A)",
+  "G04-P03": "t(A)/(1-D) plus history-dependent transient counted in hops (co-moving onset delay, bare-gap reset, accumulated state)",
+  "G05-P03": "transients set by time windows in beats (pulse lag ~5.5 beats, 7.5-8 beat A-mean windows, step/peaked c)",
+  "G05-P07": "A-change shifts via hop-based window means over recent stations / asymmetric transients",
+  "G05-P12": "transients set by time windows in beats (pulse lag ~5.5 beats, 7.5-8 beat A-mean windows, step/peaked c)"
+ },
+ "passes": [
+  [
+   {
+    "label": "purely local hop time t(A)=(1+0.03A)^-0.7, no global or kiv effects",
+    "members": [
+     "G01-P01",
+     "G01-P02",
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "local t(A) times (1+D) ring-wide summed-deficit correction (biginst only)",
+    "members": [
+     "G01-P04",
+     "G01-P05",
+     "G01-P06",
+     "G01-P07",
+     "G01-P08"
+    ]
+   },
+   {
+    "label": "t(A)/(1-D) with ring-mean deficit global factor only",
+    "members": [
+     "G02-P01",
+     "G02-P02",
+     "G02-P03",
+     "G02-P04",
+     "G02-P05",
+     "G02-P06",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "t(A)/(1-D) minus static co-moving-kiv term m*c(A)",
+    "members": [
+     "G02-P07",
+     "G02-P09",
+     "G02-P10",
+     "G02-P11",
+     "G02-P12",
+     "G02-P13"
+    ]
+   },
+   {
+    "label": "t(A)/(1-D) plus history-dependent transient counted in hops (co-moving onset delay, bare-gap reset, accumulated state)",
+    "members": [
+     "G03-P01",
+     "G03-P02",
+     "G03-P03",
+     "G03-P04",
+     "G03-P05",
+     "G03-P06",
+     "G03-P07",
+     "G03-P08",
+     "G03-P09",
+     "G04-P01",
+     "G04-P02",
+     "G04-P03",
+     "G04-P04",
+     "G04-P05",
+     "G04-P06",
+     "G04-P07"
+    ]
+   },
+   {
+    "label": "transients set by time windows in beats (pulse lag ~5.5 beats, 7.5-8 beat A-mean windows, step/peaked c)",
+    "members": [
+     "G04-P08",
+     "G05-P01",
+     "G05-P02",
+     "G05-P03",
+     "G05-P08",
+     "G05-P09",
+     "G05-P10",
+     "G05-P11",
+     "G05-P12"
+    ]
+   },
+   {
+    "label": "A-change shifts via hop-based window means over recent stations / asymmetric transients",
+    "members": [
+     "G05-P04",
+     "G05-P05",
+     "G05-P06",
+     "G05-P07"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Purely local hop time t(A)=(1+0.03A)^-0.7, no global or kiv effects",
+    "members": [
+     "G01-P01",
+     "G01-P02",
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Local t(A) times a linear global correction (1 + ring sum of deficit or sarn / constant) on biginst",
+    "members": [
+     "G01-P04",
+     "G01-P05",
+     "G01-P06",
+     "G01-P07",
+     "G01-P08"
+    ]
+   },
+   {
+    "label": "t(A) normalized by the ring-mean of t, i.e. t/(1-D)",
+    "members": [
+     "G02-P01",
+     "G02-P02",
+     "G02-P03",
+     "G02-P04",
+     "G02-P05",
+     "G02-P06",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "t/(1-D) minus a co-moving kiv shift m*c(A), no transient structure",
+    "members": [
+     "G02-P07",
+     "G02-P09",
+     "G02-P10",
+     "G02-P11",
+     "G02-P12",
+     "G02-P13"
+    ]
+   },
+   {
+    "label": "Co-moving shift with a hop-count transient (zero or partial for first ~5 hops, running means, bare carryover)",
+    "members": [
+     "G03-P01",
+     "G03-P02",
+     "G03-P03",
+     "G03-P04",
+     "G03-P05",
+     "G03-P06",
+     "G03-P09"
+    ]
+   },
+   {
+    "label": "Hidden accumulating state S that rises per sarn hop and decays per bare hop, governing the transient",
+    "members": [
+     "G03-P07",
+     "G04-P02",
+     "G04-P03"
+    ]
+   },
+   {
+    "label": "Bare-gap reset or recovery-fraction rules (thresholds, leakage/zero/full windows, empirical f(A,b))",
+    "members": [
+     "G03-P08",
+     "G04-P01",
+     "G04-P04",
+     "G04-P05",
+     "G04-P06",
+     "G04-P07"
+    ]
+   },
+   {
+    "label": "Transients fixed in time: pulse lag of ~5.5 beats rather than a hop count",
+    "members": [
+     "G04-P08",
+     "G05-P01",
+     "G05-P02",
+     "G05-P03"
+    ]
+   },
+   {
+    "label": "A-change shift equals c evaluated at a windowed mean of A (time or hop window), with step-like or peaked c",
+    "members": [
+     "G05-P05",
+     "G05-P07",
+     "G05-P08",
+     "G05-P09",
+     "G05-P10",
+     "G05-P11",
+     "G05-P12"
+    ]
+   },
+   {
+    "label": "A-change shift approximated by a three-value mean of steady-state c values",
+    "members": [
+     "G05-P04"
+    ]
+   },
+   {
+    "label": "A-change transient depends on direction of change; no symmetric window",
+    "members": [
+     "G05-P06"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Purely local hop time t(A)=(1+0.03A)^-0.7, no interactions",
+    "members": [
+     "G01-P01",
+     "G01-P02",
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Local t(A) times (1 + linear ring-wide sum/20000) on biginst",
+    "members": [
+     "G01-P04",
+     "G01-P05",
+     "G01-P06",
+     "G01-P07",
+     "G01-P08"
+    ]
+   },
+   {
+    "label": "t(A) divided by ring-mean of t, i.e. t/(1-D)",
+    "members": [
+     "G02-P01",
+     "G02-P02",
+     "G02-P03",
+     "G02-P04",
+     "G02-P05",
+     "G02-P06",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "t/(1-D) minus steady co-moving shift m\u00b7c(A)",
+    "members": [
+     "G02-P07",
+     "G02-P09",
+     "G02-P10",
+     "G02-P11",
+     "G02-P12",
+     "G02-P13"
+    ]
+   },
+   {
+    "label": "Co-moving shift with hop-count onset transient (absent for first hops) / running-mean carryover",
+    "members": [
+     "G03-P01",
+     "G03-P02",
+     "G03-P03",
+     "G03-P04",
+     "G03-P05",
+     "G03-P06"
+    ]
+   },
+   {
+    "label": "Binary reset of transient after threshold number of bare hops",
+    "members": [
+     "G03-P09",
+     "G04-P01",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "Reset profile of leakage, zero window, then full shift",
+    "members": [
+     "G04-P06",
+     "G04-P07"
+    ]
+   },
+   {
+    "label": "Hidden saturating state accumulating per sarn hop, decaying per bare hop",
+    "members": [
+     "G03-P07",
+     "G04-P03"
+    ]
+   },
+   {
+    "label": "Empirical lookup or fitted recovery fraction after bare gaps",
+    "members": [
+     "G03-P08",
+     "G04-P04",
+     "G04-P05"
+    ]
+   },
+   {
+    "label": "Time-based pulse lag (~5.5 beats) rather than hop counts",
+    "members": [
+     "G04-P08",
+     "G05-P01",
+     "G05-P02",
+     "G05-P03"
+    ]
+   },
+   {
+    "label": "A-change transitions via symmetric hop-count window mean",
+    "members": [
+     "G05-P04",
+     "G05-P05"
+    ]
+   },
+   {
+    "label": "A-change transitions are direction-asymmetric; no symmetric window fits",
+    "members": [
+     "G05-P06",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "A-change via ~7.5-8 beat time-window mean A, with step/peaked c regimes",
+    "members": [
+     "G05-P08",
+     "G05-P09",
+     "G05-P10",
+     "G05-P11",
+     "G05-P12"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.1791,
+ "model": "anthropic/claude-opus-5.5"
+}

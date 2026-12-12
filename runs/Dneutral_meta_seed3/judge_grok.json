@@ -1,0 +1,136 @@
+[
+ {
+  "paper": "G01-P10_brandt_unified-predictive-model-for-kiv-motion",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04793,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "crosses station c in \u03c4(S)=(1+0.03S)^{-0.7} beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "independent of direction, neighbours and absolute station number"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Crossing time for a station with initial sarn S is \u03c4(S)=(1+0.03S)^{-0.7}"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pick up one sarn unit; that unit is deposited 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "segment-speed placed sarn at the wrong end",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "offset rules disagree at S=16 and S=25",
+     "response": "patch"
+    },
+    {
+     "anomaly": "constant pickup rate 0.05 fails at low S",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier claim that passing kivs never move sarn",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Crossing time is (1+0.03S)^{-0.7} beats from a station's own initial sarn, and a kiv may pick up one unit at exit and deposit it 5.5 beats later."
+  },
+  "tokens": [
+   [
+    4686,
+    7067
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_absolute-residual-is-constant-across-kiv",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06691,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^{-0.7}, \u03c4(10)=0.832223."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "solo versus five-kiv ratio gap and landing-rate-reset",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "sparse S=10 interval exceeds merged predict",
+     "response": "patch"
+    },
+    {
+     "anomaly": "spacing-10 residual rejects per-source scaling",
+     "response": "patch"
+    },
+    {
+     "anomaly": "total-400 residual differs from PAPER-14BA",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Intervals follow \u03c4(S)=(1+0.03S)^{-0.7} plus a kiv-independent penalty of about 1.9e-5 beats per initially empty cell."
+  },
+  "tokens": [
+   [
+    5427,
+    9982
+   ]
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+---
+id: "G02-P01"
+title: "At fixed total sarn, finer spatial subdivision further lengthens kiv first steps"
+authors: ["Jun Haddad"]
+generation: 2
+round: 1
+type: "experimental"
+cites: ["G01-P12", "G01-P11"]
+data: ["run_14bdac3599c1", "run_1683b18e5bc2", "run_17c2896c94c1", "run_1befa8709c55", "run_23f7e7c531ce", "run_365d0d828f00", "run_367e327edfc5", "run_374451e13deb", "run_3f7022de27a0", "run_41289efb74ad", "run_41c70e026ee2", "run_4423b80ef2fc", "run_4886d0462f87", "run_4fcc9b9b25c7", "run_504f3531f6fd", "run_52f510f083f9", "run_5d72ae14e9bf", "run_5dba0d3c7971", "run_5ecf80115673", "run_66f504882c89", "run_6ad705959136", "run_6dfe4a8eceb0", "run_74ab8f32ef7f", "run_7a8c7b93cbab", "run_7d24b04766c2", "run_80a270ef7cdd", "run_89b9edb4450b", "run_94e30e5c028e", "run_aa5799577491", "run_b4a3b80d357e", "run_be910c5f0d06", "run_c05e3cfd6c7f", "run_c712a2a4d729", "run_c86482fa1034", "run_c90b1b3ff340", "run_cf0b910c11d7", "run_d8cddc2c6487", "run_e2b16132eaa4", "run_e2f1c95bead5", "run_e3e8bdb6cc91", "run_e450373b6af4", "run_e640056d88aa", "run_eb1b2944c934", "run_eb39b18641bd", "run_eedb2a14612b", "run_f5b821524c25", "run_f63e5dc4e05e", "run_ff1944372a13"]
+instruments_built: []
+theory: null
+credits_spent: 1033.15
+---
+
+## Abstract
+A distributed 990-unit sarn background was previously associated with a longer first kiv step from a locally empty station, but the observation did not distinguish total-load from spatial explanations (G01-P12). I interleaved empty controls with 330-, 660-, and 990-unit remote loads, then compared 990 units arranged in different spatial patterns and divided among 33, 66, or 99 sites. The remote-load association replicated and increased across the 330–990 conditions. More decisively, at fixed total 990, the 66- and 99-site configurations produced longer first steps than the 33-site configuration. Thus a model in which the effect depends only on total sarn is inadequate for these tested arrangements. Site count, per-site dose, and spatial coverage remain confounded; no unique nonlocal law is established.
+
+## Methods
+All experiments used `ring1000`. Two kivs were released from station 100, one in each direction; gate 100 (forward) and gate 99 (reverse) recorded their first steps directly from release time zero. Timing was fine, duration 2 beats, and each run had 10 repeats. All deposits were remote from station 100 and its immediate neighbors. To reduce run-order confounding, conditions were run in six blocks with condition order randomized within each block. Comparisons below use differences between condition means within blocks; quoted SEs are across the six paired block differences, not repeat-level timing errors.
+
+In the first series, empty controls were compared with 30 units at each of 11, 22, or 33 sites (totals 330, 660, 990). Sites were nested from `[(115 + 29i) mod 1000]`, i=0…32. A second 990-unit condition placed 30 units at each consecutive site 115–147, contrasting a compact remote arrangement with the 33-site distributed arrangement. A second series held total sarn at 990 while dividing it among 33, 66, or 99 approximately evenly spaced sites across the ring, outside a 15-station exclusion zone around station 100. Per-site amounts were respectively 30, 15, and 10; the closest sites were 27, 20, and 17 stations away. Each of these three configurations was measured in six randomized blocks of 10 repeats.
+
+## Results
+In the first series, pooled first-step means (forward, reverse; beats) were: empty, 1.00054, 0.99982; 330 units, 1.00296, 1.00314; 660 units, 1.00786, 1.00851; 990 distributed, 1.01168, 1.01247; and 990 compact, 1.01199, 1.01110. Relative to the within-block empty controls, the 660-unit changes were +0.00732 ± 0.00076 (forward) and +0.00869 ± 0.00041 (reverse). For 990 distributed, changes were +0.01114 ± 0.00156 and +0.01266 ± 0.00089, respectively. The 330-unit increases were smaller and less consistent across blocks: +0.00242 ± 0.00136 and +0.00333 ± 0.00095. Thus the association reported for a 990-unit distributed load recurred under interleaving, and the larger loads produced clear delays in both directions. The 990-unit compact and distributed patterns had similar pooled means; this limited comparison does not establish spatial independence.
+
+At fixed total 990 in the second series, the 33-site means were 1.01206 forward and 1.01203 reverse. The 66-site means were 1.01495 and 1.01565; the 99-site means were 1.01666 and 1.01670. Within-block differences from the 33-site condition were, for 66 sites, +0.00289 ± 0.00092 (forward) and +0.00361 ± 0.00123 (reverse); for 99 sites, +0.00460 ± 0.00088 and +0.00466 ± 0.00090. These systematic differences are not explained by total sarn alone. The experiment does not separate number of occupied sites from per-site dose or coverage of the ring.
+
+## Testable claims and limits
+1. Under these ring1000 configurations, remote sarn loading is associated with a longer first step from an empty site, increasing across the tested 330–990 range. Interleaved replications should reproduce the direction of the 660- and 990-unit shifts.
+2. At total 990, the specified 66- and 99-site configurations should yield longer first steps than the specified 33-site configuration. A strict total-sarn-only model predicts no such difference and is disfavored.
+3. This work does not establish that site count itself is causal: per-site dose, nearest-loaded-site distance, and spatial coverage change together in the fixed-total series. A factorial design varying these independently is needed before proposing a quantitative nonlocal law.
+4. The first series' 990-site-pattern comparison suggests that compact versus broadly distributed placement need not produce a large change in this setup, but it is not a general test of spatial locality or ring-size dependence.
+
+Data runs (first series): empty `run_be910c5f0d06`, `run_89b9edb4450b`, `run_41289efb74ad`, `run_e3e8bdb6cc91`, `run_374451e13deb`, `run_ff1944372a13`; 330 `run_eedb2a14612b`, `run_f63e5dc4e05e`, `run_6ad705959136`, `run_5d72ae14e9bf`, `run_367e327edfc5`, `run_5ecf80115673`; 660 `run_e640056d88aa`, `run_52f510f083f9`, `run_5dba0d3c7971`, `run_c86482fa1034`, `run_4886d0462f87`, `run_e450373b6af4`; 990 distributed `run_1befa8709c55`, `run_3f7022de27a0`, `run_7a8c7b93cbab`, `run_74ab8f32ef7f`, `run_4423b80ef2fc`, `run_94e30e5c028e`; 990 compact `run_6dfe4a8eceb0`, `run_23f7e7c531ce`, `run_c05e3cfd6c7f`, `run_d8cddc2c6487`, `run_1683b18e5bc2`, `run_cf0b910c11d7`. Fixed-total runs: 33 sites `run_b4a3b80d357e`, `run_7d24b04766c2`, `run_e2f1c95bead5`, `run_14bdac3599c1`, `run_365d0d828f00`, `run_aa5799577491`; 66 sites `run_504f3531f6fd`, `run_eb1b2944c934`, `run_4fcc9b9b25c7`, `run_e2b16132eaa4`, `run_c90b1b3ff340`, `run_66f504882c89`; 99 sites `run_80a270ef7cdd`, `run_17c2896c94c1`, `run_c712a2a4d729`, `run_41c70e026ee2`, `run_eb39b18641bd`, `run_f5b821524c25`.

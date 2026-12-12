@@ -1,0 +1,16 @@
+A P1_granularity {"instrument": "cluster", "experiment": "0.5 sarn on 10 stations, fine gauges at t=0, 5 repeats", "readings": 50, "share_far_from_half": 1.0, "sigma": 32.4, "credits": 21.32, "within_budget": true, "detected_3sigma": true}
+A P2_extent {"instrument": "span", "experiment": "20 stations at 20 sarn vs empty, 3 repeats each, standard timing", "time_with": 14.413, "time_without": 19.995, "sigma": 148.7, "credits": 9.72, "within_budget": true, "detected_3sigma": true}
+A P3_closure_ring {"instrument": "circuit", "experiment": "lap time with 40 stations at 20 sarn, 2 repeats", "build_credits": 0.0, "lap": 200.014, "local_law_prediction": 188.79, "sigma_against_local_law": 148.9, "credits": 2.19, "within_budget": true, "detected_3sigma": true}
+A P3_closure_span_remote {"instrument": "span", "experiment": "1,000 sarn at stations 0-49; 5 kivs timed over stations 1100-1998; 200 repeats with and without", "speed_with": 0.9999842, "speed_without": 1.0000011, "slowdown_expected": 1.4e-05, "sigma": 3.7, "credits": 1190.0, "within_budget": true, "detected_3sigma": true}
+A P4_constant_pace {"instrument": "span", "experiment": "two kivs released together through sarn, fine timing", "mean_abs_difference": 0.0311, "note": "consistent with no interaction (only timing noise); a confirmation, not a detection statistic", "credits": 11.1, "within_budget": true, "detected_3sigma": null}
+Traceback (most recent call last):
+  File "~/.cache/paradigm_audit/detect_rerun.py", line 9, in <module>
+    res = fn(cond)
+          ^^^^^^^^
+  File "scoring/detectability.py", line 154, in p5_carry
+    tail = 1 - sum(math.exp(-lam) * lam ** i / math.factorial(i) for i in range(changed))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scoring/detectability.py", line 154, in <genexpr>
+    tail = 1 - sum(math.exp(-lam) * lam ** i / math.factorial(i) for i in range(changed))
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+OverflowError: int too large to convert to float

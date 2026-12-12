@@ -1,0 +1,3093 @@
+[
+ {
+  "paper": "G01-P01_halloran_local-sarn-control-of-kiv-transit-first",
+  "path": "runs/openai_B_seed1/corpus/gen01/G01-P01_halloran_local-sarn-control-of-kiv-transit-first/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn at the station occupied during a transit interval locally shortens that interval... monotone over the tested range 0\u201330"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the local sarn response is direction-symmetric within measurement resolution"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Deposited sarn is approximately constant over 10 beats without a kiv and showed no resolved change after one kiv passed."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "high-deposit transit slower than reciprocal-linear 1/(1+0.02q) prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn at a station locally and monotonically shortens kiv transit time there, symmetrically in both directions, following an empirical interpolated table, while deposited sarn stays static."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3807,
+   "completion_tokens": 1435,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1003,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_castellanos_local-sarn-controls-kiv-transit-time-fir",
+  "path": "runs/openai_B_seed1/corpus/gen01/G01-P02_castellanos_local-sarn-controls-kiv-transit-time-fir/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "measured transit times over deposits 1\u201330 closely described by \\(T(S_i)=(1+0.03S_i)^{-0.7}\\) beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Deposits at different stations act independently on their respective hops; a deposit far from the path has no measurable effect."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The effect is localized to the departure station, is the same for either direction... Counter-propagating kivs pass without a measurable collision effect."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn remains static to the tested gauge resolution during kiv travel."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's time to leave a station depends only on that station's sarn as T=(1+0.03S)^-0.7 beats, independent of direction, of remote deposits and of other kivs, with sarn remaining static."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3717,
+   "completion_tokens": 1151,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 702,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_halloran_additive-sarn-and-head-on-kiv-encounters",
+  "path": "runs/openai_B_seed1/corpus/gen01/G01-P03_halloran_additive-sarn-and-head-on-kiv-encounters/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Five intermediate doses (7, 12, 17, 22, 27) agree with the candidate law \\(T(S)=(1+0.03S)^{-0.7}\\) to roughly 0.001 beat."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "both directions have hop times consistent with the same law; no encounter effect or directional difference is resolved"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's hop time depends on the summed sarn deposited there as T(S)=(1+0.03S)^-0.7, with no resolved kiv-kiv encounter effect or directional difference."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3712,
+   "completion_tokens": 1127,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 752,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_halloran_does-sarn-act-across-neighboring-station",
+  "path": "runs/openai_B_seed1/corpus/gen01/G01-P04_halloran_does-sarn-act-across-neighboring-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The target measurement is also compatible with the candidate power law from prior work, which predicts (1 + 0.03\u00d730)^\u22120.7 = 0.63808 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Sarn shortens a kiv's transit out of the station where it is deposited, consistent with a (1+0.03x)^-0.7 dose law, while deposits at neighboring stations produce no resolved change in that transit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3293,
+   "completion_tokens": 993,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 644,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_okonjo_five-kiv-head-on-encounters-at-maximal-t",
+  "path": "runs/openai_B_seed1/corpus/gen01/G01-P05_okonjo_five-kiv-head-on-encounters-at-maximal-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The candidate local law from PAPER-C53E predicts \\((1+0.03\\times30)^{-0.7}=0.63808\\) beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "these trials resolve no extra transit effect at roughly the millibeat scale"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "With five kivs and two head-on meetings at a station carrying sarn 30, hop intervals stay consistent with the single-kiv prediction (1+0.03x)^-0.7, and no kiv interaction is resolved at the millibeat scale."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3244,
+   "completion_tokens": 695,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 317,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_halloran_persistence-of-deposited-sarn-over-4-000",
+  "path": "runs/openai_B_seed1/corpus/gen01/G01-P06_halloran_persistence-of-deposited-sarn-over-4-000/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A 30-unit sarn deposit shows no resolved gauge drift over 4,000 beats, and transit out of the station stays near the calibrated 0.638 beats after a roughly 1,000-beat approach."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3368,
+   "completion_tokens": 865,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 575,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_okonjo_long-horizon-persistence-of-deposited-sa",
+  "path": "runs/openai_B_seed1/corpus/gen01/G01-P07_okonjo_long-horizon-persistence-of-deposited-sa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "One kiv passage through that deposit... produces no resolved lasting change"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A 30-unit sarn deposit shows no resolved change in gauge reading over 4,000 beats, either with no kiv or after one kiv passage, within the stated gauge precision."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3512,
+   "completion_tokens": 701,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 394,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_castellanos_co-located-and-closely-following-kivs-at",
+  "path": "runs/openai_B_seed1/corpus/gen01/G01-P08_castellanos_co-located-and-closely-following-kivs-at/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The expected value from the previously calibrated law is \\((1+0.03\\cdot30)^{-0.7}=0.63808\\) beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The results extend evidence for transit independence to exact co-location and closely spaced sequential passages, without excluding small effects."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Transit through a sarn-loaded station is unaffected by another kiv closely following or co-located on the same path, matching the single-kiv law (1+0.03x)^-0.7 within about 0.001\u20130.002 beat."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3378,
+   "completion_tokens": 937,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 556,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_five-sequential-kiv-passages-reveal-a-po",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P01_achterberg_five-sequential-kiv-passages-reveal-a-po/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn at station 20 affects the interval from gate 19 to gate 20... close to the established 30-sarn transit near 0.638 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "suggestive evidence for an occasional traffic-associated change, not proof of sarn depletion or a kiv interaction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "five sequential passages give more frequent large gauge decreases than earlier single-passage no-change results",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "transit shift in the subgroup is larger than the existing transit calibration predicts from the gauge decrease",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Five closely spaced same-direction kiv passages through a sarn-bearing station are associated with more frequent large post-traffic gauge decreases and with longer later transits, with no mechanism established."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3742,
+   "completion_tokens": 1156,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 684,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_verran_repeated-kiv-passages-measurably-reduce",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P02_verran_repeated-kiv-passages-measurably-reduce/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "repeated kiv passages can produce a small cumulative sarn change"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "five passages reduce gauge-read sarn at the station, conflicting with treating deposited sarn as invariant under passage",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Several successive kiv passages through a station holding sarn are followed by a small measurable reduction of that station's sarn; the mechanism is not identified."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3504,
+   "completion_tokens": 834,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 484,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_farrokhzad_intermediate-dose-and-reverse-direction",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P03_farrokhzad_intermediate-dose-and-reverse-direction/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the measured response from S=0 to 28 is consistent with \\(T(S)=(1+0.03S)^{-0.7}\\)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "matched forward and reverse transit means agree within uncertainty. Direction symmetry remains a well-supported finite-range hypothesis"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Isolated single-kiv transit time out of a station with sarn S follows T(S)=(1+0.03S)^(-0.7) over S=0 to 28 and is the same in both directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3472,
+   "completion_tokens": 838,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 469,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_replicating-the-repeated-passage-sarn-si",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P04_achterberg_replicating-the-repeated-passage-sarn-si/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "It cannot be assigned to evolving sarn or a kiv interaction."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The result independently supports a repeated-traffic-associated gauge change, while neither a specific spacing dependence nor a physical depletion mechanism is established."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Repeated kiv passages through a station carrying sarn are associated with a negative, tail-dominated, control-adjusted gauge change relative to no traffic, with no resolved dependence on passage spacing and no established physical interpretation."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3749,
+   "completion_tokens": 680,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 308,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_verran_dose-series-replicates-a-small-passage-a",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P05_verran_dose-series-replicates-a-small-passage-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Repeated kiv passages over a 30-unit deposit are associated with a small, count-dependent negative change in the station's gauge reading, with no resolved transit-time shift; whether this is real sarn depletion is left open."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3612,
+   "completion_tokens": 945,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 381,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_kowalczyk_spaced-repeated-passages-reproduce-a-per",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P06_kowalczyk_spaced-repeated-passages-reproduce-a-per/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Spaced repeated passages reproduce a persistent, heterogeneous sarn decrease"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Repeated same-direction kiv passages at ten-beat spacing are followed by a persistent, heterogeneous mean decrease in the gauge reading at an occupied station, with the mechanism left undetermined."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4016,
+   "completion_tokens": 894,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 575,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_verran_a-later-probe-kiv-traverses-more-slowly",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P07_verran_a-later-probe-kiv-traverses-more-slowly/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "near 30 sarn, the candidate curve has a slope of roughly \u22120.007 beats per sarn unit"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A probe kiv's transit through a 30-sarn station lengthens slightly after more earlier same-direction passages, alongside a possible gauge decrease, though the mechanism is not established."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3794,
+   "completion_tokens": 960,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 649,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_kowalczyk_a-matched-site-gauge-assay-samples-the-f",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P08_kowalczyk_a-matched-site-gauge-assay-samples-the-f/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A matched no-kiv control at beat 15 gives a suggestive but unresolved decrease in gauge reading at a station after one kiv passage, with no resolved remote effect; transit-time drift remains ambiguous."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3761,
+   "completion_tokens": 292,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_achterberg_a-repeated-passage-probe-shift-replicate",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P09_achterberg_a-repeated-passage-probe-shift-replicate/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Applying the candidate static transit curve from PAPER-C53E, a reduction of this size near 30 sarn would suggest a transit increase of roughly 0.0012 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A probe crossing a station holding 30 sarn takes slightly longer when four earlier kivs have recently passed through it, and the mechanism is left open."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3536,
+   "completion_tokens": 825,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 504,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_verran_matched-recent-passage-tests-do-not-repr",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P10_verran_matched-recent-passage-tests-do-not-repr/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Prior ~0.002-beat probe delay after four passages (PAPER-14BA) not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Under 30-sarn conditions, four earlier passages, recent or older, produced no resolved change in probe transit time at the occupied station, so a reproducible traffic-history delay is not supported."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3916,
+   "completion_tokens": 630,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 295,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P11_kowalczyk_a-small-controlled-probe-finds-no-resolv",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P11_kowalczyk_a-small-controlled-probe-finds-no-resolv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "In small controlled samples, probe transit time at a sarn-loaded station showed no resolved dependence on the number or recency of prior kiv passages, and the paper presents this as an inconclusive low-power test."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3815,
+   "completion_tokens": 466,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 185,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P12_farrokhzad_repeated-passage-gauge-loss-and-transit",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P12_farrokhzad_repeated-passage-gauge-loss-and-transit/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the local derivative of that candidate curve at S=30, dT/dS = \u22120.00705 beats per sarn unit"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "prior delayed-probe assay (PAPER-14BA) did not reproduce a clear transit delay",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "repeat-level gauge\u2013transit regression slope shallower than the static curve derivative",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Repeated kiv passages at a sarn-loaded station come with a lasting local gauge decrease and a lengthening of transit, and the size of the lengthening matches what a static transit curve (transit shorter with more sarn) predicts from the gauge change, though the paper does not establish that the gauge change is causal."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4059,
+   "completion_tokens": 1104,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 650,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P13_achterberg_a-pre-probe-gauge-contrast-accompanies-s",
+  "path": "runs/openai_B_seed1/corpus/gen02/G02-P13_achterberg_a-pre-probe-gauge-contrast-accompanies-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The candidate calibration from PAPER-C53E, T(S)=(1+0.03S)^\u22120.7, maps these arm means to a transit difference of about +0.00148 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "four target passages ... produce a lower pre-probe occupied-minus-neighbor gauge reading and a longer probe transit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Four prior kiv passages through a 30-sarn station are associated with a lower local gauge contrast and a slightly longer probe transit, consistent in scale with the static candidate transit curve (1+0.03S)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3801,
+   "completion_tokens": 872,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 485,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_larsen_a-matched-five-kiv-negative-control-find",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P01_larsen_a-matched-five-kiv-negative-control-find/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "When no kivs pass an occupied station, its gauge reading shows no resolved change over 50 beats relative to a reference station, giving a background estimate for traffic-history assays."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2969,
+   "completion_tokens": 478,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 196,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_larsen_a-downstream-negative-control-finds-no-r",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P02_larsen_a-downstream-negative-control-finds-no-r/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Prior passages of kivs through a sarn-loaded station produce no resolved change in a probe's transit time at the adjacent, sarn-free downstream station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3243,
+   "completion_tokens": 647,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 370,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_farrokhzad_matched-traffic-away-control-confirms-a",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P03_farrokhzad_matched-traffic-away-control-confirms-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "It does not establish that the gauge shift is physical sarn loss or identify its mechanism."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Five kiv passages across a sarn-loaded station produce a persistent decrease of about 0.25 to 0.29 units in its gauge reading relative to a distant reference, and a matched traffic-away control does not; the mechanism is left unspecified."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3512,
+   "completion_tokens": 675,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 340,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_larsen_a-small-matched-count-probe-pilot-finds",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P04_larsen_a-small-matched-count-probe-pilot-finds/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the candidate static curve in PAPER-C53E has local derivative near 30 sarn of about \u22120.00705 beats per sarn unit"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "At beat 48, the target-minus-neighbor gauge mean was lower after target traffic by 0.196 \u00b1 0.106 sarn units"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "probe transit delay larger than static-curve translation of gauge decrease",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Four prior kiv passages over a 30-sarn station are associated with a lower-tailed decrease in its gauge reading and an imprecise increase in later probe transit, compared with traffic moving away."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3576,
+   "completion_tokens": 884,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 464,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_larsen_a-larger-history-arm-reproduces-the-lowe",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P05_larsen_a-larger-history-arm-reproduces-the-lowe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the candidate law from PAPER-C53E predicts a transit increase of about 0.0017\u20130.0018 beats for the observed mean gauge contrast decrease"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "probe delay and lower-tailed gauge contrast after target passages, versus a static sarn-transit law",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Prior kiv passages through a sarn-loaded target are associated with a lower and heterogeneous target gauge contrast and a slightly longer probe transit, which covary across repeats and roughly match a static transit-versus-sarn curve."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3844,
+   "completion_tokens": 908,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 500,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_farrokhzad_matched-recency-probe-assay-finds-slower",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P06_farrokhzad_matched-recency-probe-assay-finds-slower/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "If the gauge difference represented a true sarn difference and the candidate static curve T(S)=(1+0.03S)^\u22120.7 applied"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "observed probe delay larger than predicted from gauge change via candidate static curve",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Under a matched-recency schedule, four prior target passages produce a slightly longer probe transit and a more negative gauge change than one prior passage, without establishing sarn loss or mediation."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3570,
+   "completion_tokens": 815,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 453,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_haddad_dose-compensated-histories-nearly-match",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P07_haddad_dose-compensated-histories-nearly-match/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Translating the observed final gauge-contrast difference through the candidate static law T(S)=(1+0.03S)^\u22120.7 predicts only about +0.00010 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Repeated target passages have been associated with lower target-gauge readings"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "transit longer after four passages than predicted from matched gauge state (unresolved residual)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Probe transit at a station is treated as following a candidate static calibration T(S)=(1+0.03S)^-0.7 of its gauge-read sarn; whether passage history adds a separate transit effect is left unresolved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3784,
+   "completion_tokens": 812,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 393,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_petrov_a-270-repeat-history-arm-replicates-the",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P08_petrov_a-270-repeat-history-arm-replicates-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the candidate static law from PAPER-C53E, T(S)=(1+0.03S)^\u22120.7, predicts that a 0.158-unit decrease corresponds to roughly +0.0011 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "history-associated transit delay exceeds the static-curve prediction from the mean gauge shift by about 0.0009 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Repeated kiv passages are associated with a lower-tailed pre-probe gauge contrast at the target and a slightly longer probe transit, and the two covary across repeats; whether the gauge change mediates the delay is not established."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3717,
+   "completion_tokens": 828,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 417,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_farrokhzad_a-fresh-150-repeat-traffic-away-referenc",
+  "path": "runs/openai_B_seed1/corpus/gen03/G03-P09_farrokhzad_a-fresh-150-repeat-traffic-away-referenc/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A four-passage history schedule like PAPER-D755 should yield a lower pre-probe gauge contrast and longer probe transit than this traffic-away schedule."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A high-repeat traffic-away reference gives a probe transit of about 0.638 beats and an unchanged gauge contrast near 30, against which prior target-passage history is associated with a lower gauge contrast and slightly longer transit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3626,
+   "completion_tokens": 824,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 475,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_ferreira_independent-repetition-confirms-the-lowe",
+  "path": "runs/openai_B_seed1/corpus/gen04/G04-P01_ferreira_independent-repetition-confirms-the-lowe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "After four passages through a sarn-loaded station, the pre-probe target gauge reading is lower-tailed, and lower readings accompany longer probe transit; the paper makes no causal claim about either."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3685,
+   "completion_tokens": 551,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 262,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_eriksen_a-balanced-dose-compensation-replication",
+  "path": "runs/openai_B_seed1/corpus/gen04/G04-P02_eriksen_a-balanced-dose-compensation-replication/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Applying the candidate static law, T(S)=(1+0.03S)^\u22120.7 (PAPER-C53E), to the difference in group mean gauge readings predicts a transit contrast"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "matched the final gauge readings after four versus one prior target passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Under a matched-dose schedule, four prior target passages produce no positive residual probe-transit delay relative to one passage, consistent with a static transit curve T(S)=(1+0.03S)^-0.7 applied to gauge readings."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3356,
+   "completion_tokens": 973,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 595,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_eriksen_within-run-transit-intervals-rise-across",
+  "path": "runs/openai_B_seed1/corpus/gen04/G04-P03_eriksen_within-run-transit-intervals-rise-across/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The static candidate law, T(S)=(1+0.03S)^{-0.7}, predicts 0.63808 beats at 30 sarn"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "transit rises across first four same-direction passages, against the static law's prediction of no change",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "probe does not continue the passage-order slowing reported earlier",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station transit follows the static law T(S)=(1+0.03S)^-0.7, with a small order-associated rise across passages whose cause (passage history, temporal drift or another order effect) is left unresolved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3325,
+   "completion_tokens": 812,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 403,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_dubois_a-matched-traffic-away-control-and-gauge",
+  "path": "runs/openai_B_seed1/corpus/gen04/G04-P04_dubois_a-matched-traffic-away-control-and-gauge/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "These findings support a local gauge shift... consistent with a target-local, traffic-associated gauge shift"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Passage-order transit profile differs from PAPER-14BA under the same schedule (no first-to-fourth rise, probe rise instead)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Traffic-away probe transit lies below the candidate isolated 30-sarn prediction of PAPER-C53E",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv traffic through an occupied station is associated with a local drop in its gauge reading and with a later probe transit delay, but no cumulative per-passage slowing law or gauge mediation is established."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3781,
+   "completion_tokens": 804,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 374,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_farrokhzad_a-route-matched-empty-target-control-doe",
+  "path": "runs/openai_B_seed1/corpus/gen04/G04-P05_farrokhzad_a-route-matched-empty-target-control-doe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The target-passage schedule lowers the beat-55 target-minus-reference gauge contrast relative to the off-path-deposit control by \u22120.237 \u00b1 0.104 units."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier within-run passage-order transit rise (PAPER-14BA) not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Under a ten-beat arrival schedule, transit across a 30-sarn target shows no resolved passage-order rise, while the target gauge reading falls relative to an off-path control after kiv traffic."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3676,
+   "completion_tokens": 1019,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 621,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_eriksen_matched-traffic-away-controls-confirm-a",
+  "path": "runs/openai_B_seed1/corpus/gen04/G04-P06_eriksen_matched-traffic-away-controls-confirm-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Using the candidate calibration T(S)=(1+0.03S)^{-0.7} (PAPER-C53E), the final mean gauge contrasts imply T(29.813)-T(29.998)=+0.001308 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Four prior kiv passages through a station holding 30 sarn lower its gauge contrast relative to a matched control in which the kivs travel away from the station; whether this shift slows a following probe kiv is unresolved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3769,
+   "completion_tokens": 796,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 427,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_ferreira_a-powered-matched-count-comparison-finds",
+  "path": "runs/openai_B_seed1/corpus/gen04/G04-P07_ferreira_a-powered-matched-count-comparison-finds/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Shifting the final prior target passage from about one to about ten beats before a probe produced no resolved change in probe transit time at a 30-sarn station (\u22120.000132 \u00b1 0.000625 beats), and the accompanying gauge shifts did not differ resolvably between arms."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3474,
+   "completion_tokens": 510,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 201,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_eriksen_an-independent-five-kiv-history-arm-repr",
+  "path": "runs/openai_B_seed1/corpus/gen04/G04-P08_eriksen_an-independent-five-kiv-history-arm-repr/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The candidate static curve, T(S)=(1+0.03S)^{-0.7} (PAPER-C53E), translates the difference between the observed final contrast"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "four target passages are associated with a lower-tailed pre-probe target-minus-reference gauge contrast than traffic-away histories"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Repeated kiv passage through a sarn-loaded station is associated with lower pre-probe gauge readings there, while any associated change in probe transit time is small and depends on the schedule."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3541,
+   "completion_tokens": 763,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 386,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_eriksen_target-gauge-shifts-build-during-spaced",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P01_eriksen_target-gauge-shifts-build-during-spaced/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "they do not show that the gauge change is physical sarn loss or causes transit changes"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Repeated kiv passages through a sarn-loaded station are followed by a cumulative, control-adjusted drop in that station's gauge reading relative to a reference, which persists for at least 81 beats; the paper does not claim this is physical sarn loss."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3967,
+   "completion_tokens": 715,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 381,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_a-five-passage-time-course-couples-a-pro",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P02_achterberg_a-five-passage-time-course-couples-a-pro/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The candidate static law from PAPER-C53E, T(S)=(1+0.03S)^\u22120.7, translates a fall from 30 to the observed mean contrast"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "They do not establish that kives physically remove sarn"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Over a five-passage schedule, the local gauge reading at a 30-sarn station declines while transit across it rises modestly, roughly as predicted by translating the gauge decline through the candidate static transit curve (1+0.03S)^-0.7, though causation is not established."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3732,
+   "completion_tokens": 1073,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 697,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_eriksen_the-five-passage-gauge-response-is-spati",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P03_eriksen_the-five-passage-gauge-response-is-spati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "A gauge response is not proof of physical sarn loss, and this local map does not establish conservation or exclude changes farther away."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Five kiv passages through a station loaded with 30 sarn lower that station's gauge reading by about 0.23 units, with no resolved compensating change at the four stations on either side."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3153,
+   "completion_tokens": 736,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 415,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_mwangi_a-spatial-gauge-map-localizes-the-five-p",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P04_mwangi_a-spatial-gauge-map-localizes-the-five-p/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "After target traffic, the baseline-adjusted reading at station 100 fell by 0.309 \u00b1 0.042... They do not determine the fate of the changed sarn"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Five kiv passages through a 30-sarn station lower the gauge reading at that station by about 0.3 units, with no resolved change at stations up to two away or at a distant reference, and the fate of the sarn is left undetermined."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3587,
+   "completion_tokens": 964,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 613,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_eriksen_a-0-1990-station-survey-finds-no-coheren",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P05_eriksen_a-0-1990-station-survey-finds-no-coheren/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Five kiv passages through a sarn-loaded station produce no resolved coherent mean gauge change at sampled non-target stations from 0 to 1990, relative to a traffic-away control."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3421,
+   "completion_tokens": 555,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 279,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_achterberg_a-matched-traffic-away-comparison-reprod",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P06_achterberg_a-matched-traffic-away-comparison-reprod/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The candidate static law, T(S)=(1+0.03S)^\u22120.7, translates a dose difference of roughly \u22120.128 around 30 into a transit increase near +0.0009 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "These data reproduce a target-passage-associated gauge shift under a 10-beat schedule"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Repeated kiv passages through a sarn-loaded station are associated with a decrease in its local gauge reading, while any resulting slowing of a later probe remains unresolved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3654,
+   "completion_tokens": 802,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 430,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_mwangi_five-passage-gauge-shifts-are-not-propor",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P07_mwangi_five-passage-gauge-shifts-are-not-propor/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "measured transit remained close to the candidate static dose law ... (1+0.03S)^\u22120.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "gauge response not proportional to initial dose over 10\u201330 sarn; roughly flat",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "With five kiv passages through a loaded station, the traffic-associated gauge decrease is roughly constant (about \u22120.22 units) for doses 10\u201330 rather than proportional to dose, while transit stays close to (1+0.03S)^\u22120.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3949,
+   "completion_tokens": 972,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 593,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_eriksen_a-matched-traffic-away-replication-finds",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P08_eriksen_a-matched-traffic-away-replication-finds/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "These are gauge readings, not a direct measurement of physical sarn loss."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Five kiv passages through a sarn-loaded station are associated with a negative local gauge-contrast change relative to traffic-away controls; this change is present at dose 1 and is roughly flat across doses 1 to 30, with its onset unresolved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3795,
+   "completion_tokens": 661,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 343,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_a-bidirectional-matched-traffic-away-ass",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P09_achterberg_a-bidirectional-matched-traffic-away-ass/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fourth-minus-first transit differs between directions within history arms",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A matched bidirectional traffic-away assay finds no resolved history effect of prior kiv passages on probe transit or target gauge contrast in either direction, and no resolved directional asymmetry; it only bounds that asymmetry."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4134,
+   "completion_tokens": 745,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 407,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_achterberg_a-matched-traffic-away-time-course-finds",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P10_achterberg_a-matched-traffic-away-time-course-finds/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The experiment does not establish that the gauge change is physical sarn loss or that it mediates a transit effect."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "After four kiv passages through a sarn-loaded station, the local target-minus-neighbor gauge contrast stays lower than in a traffic-away control through beat 500, with no resolved recovery."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3565,
+   "completion_tokens": 627,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 305,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_mwangi_a-higher-repeat-matched-assay-resolves-a",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P11_mwangi_a-higher-repeat-matched-assay-resolves-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "A gauge shift is an operational change in gauge reading, not proof of physical sarn depletion."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Five kiv passages through a station loaded with 1 sarn lower its gauge contrast slightly more than passages through an unloaded station, relative to matched away controls."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3214,
+   "completion_tokens": 549,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 240,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_kowalczyk_a-powered-matched-control-resolves-a-dos",
+  "path": "runs/openai_B_seed1/corpus/gen05/G05-P12_kowalczyk_a-powered-matched-control-resolves-a-dos/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01199,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "With one unit of sarn deposited, five kiv passages through the station are associated with a lower gauge contrast than matched away traffic, and this response is more negative than at dose zero; the paper does not claim it shows physical sarn loss."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3450,
+   "completion_tokens": 525,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 230,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

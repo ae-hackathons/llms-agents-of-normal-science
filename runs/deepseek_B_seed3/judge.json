@@ -1,0 +1,3115 @@
+[
+ {
+  "paper": "G01-P01_achterberg_static-sarn-independent-kivs-and-a-local",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P01_achterberg_static-sarn-independent-kivs-and-a-local/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau(S) = 1 - k(S) + kbar, k(S) = (1/3) ln(1 + S/15)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "any local speed-up is exactly compensated elsewhere, so a closed circuit's period is independent of its sarn configuration"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact... The effect is direction-symmetric and depends only on the station being crossed, not on the kiv's origin"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and inert: no spreading, decay, or consumption by kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn has no effect and remote cells slow, unlike a purely local law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "slow residual drift ~0.02 beat per 50 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is static, kivs are independent, and the crossing time of a station is 1 - k(S) + mean k with k(S) = (1/3)ln(1+S/15), so the lap time of a closed ring is invariant."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5002,
+   "completion_tokens": 1593,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1068,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_brandt_kiv-dynamics-on-the-span-circuit-local-s",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P02_brandt_kiv-dynamics-on-the-span-circuit-local-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "rare (order 5 % per passage) integer-sized (about +/-1) excursions of individual sarn readings with no change of mean"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(a) = (1 + a/33.02)^0.695"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a_s is the sarn at the departure station s only; it is independent of sarn elsewhere"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "independent of sarn elsewhere, of direction, of history and of other kivs... Kivs do not interact"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a stochastic, approximately integer-valued back-action of kiv passage on sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv steps from a station in time 1/v(a), where a is the sarn at the departure station only and v(a) is a monotone increasing curve fitted by (1 + a/33.02)^0.695; kivs do not interact and sarn is otherwise static."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5008,
+   "completion_tokens": 1497,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1047,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_tanaka_kiv-kinematics-and-the-local-action-of-s",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P03_tanaka_kiv-kinematics-and-the-local-action-of-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Over the full accessible range $0\\le a\\le 30$ we fit $f(a)=(1+0.03a)^{-0.70}$, with residuals below 0.006 beats."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The dwell is therefore a function of the sarn at the departure station only, independent of direction, station index, kiv identity and sarn elsewhere."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs are free particles moving exactly one station per beat in either direction... Kivs do not interact with one another."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kivs neither create, destroy nor transport sarn; gauges do not respond to kivs."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kivs move one station per beat, and each station adds a dwell time f(a) = (1+0.03a)^-0.70 that depends only on its own static sarn, with crossing times additive along the path."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4844,
+   "completion_tokens": 1292,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 829,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_adeyemi_the-global-normalization-of-the-sarn-kiv",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P04_adeyemi_the-global-normalization-of-the-sarn-kiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the back-action shows that sarn is a discrete integer-valued field with slow stochastic dynamics driven by kiv passage"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The local law is f(S)=(1+S/34.7)^(-0.718), measured over 0<=S<=30 with RMS 0.00085"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau(s)=f(S_s)/fbar ... a constraint that every closed circuit be traversed at unit mean rate: speed-ups at high-sarn cells are compensated"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "static background sarn field whose only coupling to free, mutually transparent kivs is a local dwell f(S)"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv passing a sarn-bearing station changes that station's sarn by exactly +/-1 with probability about 3-5% per passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "additive global correction fails by 0.016-0.027 beat on small rings",
+     "response": "patch"
+    },
+    {
+     "anomaly": "logarithmic local form fits worse than power law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sarn changes by +/-1 on kiv passage despite reported static sarn",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is f(S)/fbar, where f(S)=(1+S/34.7)^(-0.718) and fbar is the ring average of f, so the period of a closed circuit stays exactly N; kiv passage occasionally changes a station's sarn by one integer unit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5265,
+   "completion_tokens": 1742,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1095,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_brandt_the-zero-sum-traversal-law-multiplicativ",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P05_brandt_the-zero-sum-traversal-law-multiplicativ/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a) = (1 + a/33.74)^(-0.706)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_s = f(a_s) / <f>, <f> = (1/N) sum_j f(a_j) ... total time to go once round ... exactly N beats for every sarn configuration (a zero-sum rule)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "co-located kivs are known to be independent ... steps each kiv independently by tau_s"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv passage through sarn-bearing stations produces rare stochastic shifts of the sarn reading, typically of order one unit and of either sign"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "additive compensation law of PAPER-C53E fails on ring20 multi-deposit landscapes",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "measured lap time 19.99 instead of exactly 20",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "stochastic sarn back-action not captured by static theory",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's step time equals a power-law function of its own sarn, f(a)=(1+a/33.74)^(-0.706), divided by that function's average over the whole circuit, so the lap time is fixed at N beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5729,
+   "completion_tokens": 1624,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1043,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_tanaka_global-multiplicative-renormalisation-of",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P06_tanaka_global-multiplicative-renormalisation-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The bare local dwell is $f(a)=(1+0.03a)^{-0.70}$ for $0\\le a\\le60$, independent of instrument, station index, direction and other sarn"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the kiv's total time around the circuit is fixed at one beat per station, and sarn only redistributes that time among cells"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "independent of instrument, station index, direction and other sarn"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "additive law tau=1-k+kbar fails by up to 0.25 beat at strong loading",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A cell's traversal time equals its bare dwell f(a)=(1+0.03a)^-0.7 divided by the ring-average of f over all N stations, so every circuit period is exactly N beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5050,
+   "completion_tokens": 1054,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 602,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_achterberg_kiv-traffic-transports-sarn-directed-qua",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P07_achterberg_kiv-traffic-transports-sarn-directed-qua/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Every change is exactly \u00b11 unit... Transport is quantized in the same integer units as sarn."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a station's dwell is $\\tau(s)=f(a_s)/F$ with ... $f(a)=(1+0.03a)^{-0.70}$ (PAPER-F8CB)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s)=f(a_s)/F$ with $F=N^{-1}\\sum_j f(a_j)$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv crosses one station per beat in vacuum, and a station's dwell is $\\tau(s)=f(a_s)/F$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consistent with a kiv that has picked up a unit depositing it, with appreciable probability, at each subsequent station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn moves directionally downstream, contrary to static sarn with random \u00b11 back-action",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "station sarn total falls ~0.8 unit then stays flat",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "weak systematic mean redistribution in uniform field",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up single integer units of sarn with probability about 0.035 per passage and deposit them at downstream stations, producing a directed, quantized, conserved sarn current that follows the kivs' direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5813,
+   "completion_tokens": 1496,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 873,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_brandt_kiv-driven-sarn-transport-unit-pickup-at",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P08_brandt_kiv-driven-sarn-transport-unit-pickup-at/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "No fractional sarn was ever read. Sarn is a discrete integer field."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The multiplicative dwell law of PAPER-F8CB/PAPER-CF53 holds while sarn changes: the period stays exactly N."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a single kiv removes one unit from the station it enters (\u22121) and deposits it one full circuit later at the next station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier reading of back-action as independent \u00b11 noise",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "two-kiv run shows net sarn change of \u22121, breaking conservation",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up single integer units of sarn at stations they enter and deposit them one circuit later at the next station, conserving total sarn plus carried units."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5280,
+   "completion_tokens": 1146,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 694,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P09_achterberg_carrying-time-of-a-transported-sarn-unit",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P09_achterberg_carrying-time-of-a-transported-sarn-unit/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Two round-3 papers agree that kivs transport sarn in integer units"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "I therefore placed 30 units at station 0 only (so \u03c40=f(30)/F=0.688, all other cells \u03c4=1.078)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=f(a_s)/F is the local dwell ... the closed period, which is N for every sarn configuration"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a \u22121 pickup at station s is matched by a +1 deposit at s\u00b11 after a delay of one circuit period"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "pickup\u2013deposit delay 5.5 beats with a spike, not constant N+1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pickup rate at a=30 higher than PAPER-D755 values",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 fixed reservoir per kiv",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up single sarn units with a probability that rises weakly with sarn, carry them for one circuit, and deposit them at the next station, giving a delay of N plus the pickup station's dwell f(a)/F, with station-plus-carried sarn conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5784,
+   "completion_tokens": 1822,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1248,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P10_brandt_kivs-carry-sarn-exactly-six-stations-a-f",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P10_brandt_kivs-carry-sarn-exactly-six-stations-a-f/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn is integer: all detected changes are \u00b11"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_s=f(a_s)/F, F=N^{-1}\u2211_j f(a_j), \u2211_s\u03c4_s=N"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deterministic gate times of independent kivs... The dwell of a loaded kiv is unchanged"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A pickup at station s... is deposited at s+6d after exactly six cell traversals"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "N=40 and N=20 deposits at +6 rather than one circuit later as PAPER-14BA claimed",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "apparent 12-station transfers with doubled delay",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv stochastically picks up one sarn unit on leaving a station, holds at most one unit, and deposits it six stations downstream after the sum of the six intervening normalised dwell times."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5783,
+   "completion_tokens": 1524,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1007,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P11_tanaka_sarn-transport-is-a-fixed-six-cell-carry",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P11_tanaka_sarn-transport-is-a-fixed-six-cell-carry/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn changes are unit events (\u00b11 only)... Station sarn is an integer field, never negative"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With f(a)=(1+0.03a)^{-0.70} and F=N^{-1}\\sum_j f(a_j) (PAPER-D755)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The dwell law \u03c4(s)=f(a_s)/F of PAPER-D755 is unchanged by carriage, so the closed-circuit period remains exactly N."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The dwell law \u03c4(s)=f(a_s)/F of PAPER-D755 is unchanged by carriage"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv that picks up one sarn unit at station s deposits it at station s+6d... after exactly six cells"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 one-circuit carry vs PAPER-14BA short-range spreading current",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Non-uniform field: fixed six-beat carry predicts one station too far",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv leaving a station picks up one sarn unit with probability about 0.03 (zero at empty stations), carries at most one unit at a time, and deposits it exactly six cells further along in its direction of travel, taking the sum of those cells' dwell times, while the normalised dwell law is unchanged."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5787,
+   "completion_tokens": 1597,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 976,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P12_adeyemi_event-resolved-test-on-n-5-and-n-20-a-pi",
+  "path": "runs/deepseek_B_seed3/corpus/gen01/G01-P12_adeyemi_event-resolved-test-on-n-5-and-n-20-a-pi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "agree that kivs move sarn in integer units and that a kiv carries at most one unit"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn 30 at station 0 and 0 elsewhere, so \u03c40=f(30)/F=0.688 and \u03c41=f(0)/F=1.078 differ strongly"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The six-cell prediction for this field is 6/F_1=6.108 beats (F_1=0.9823 after the source drops to 29)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A picked-up unit is deposited six stations downstream, at s+6d"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's N+tau_pickup delay and one-circuit carry on N=5",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv that picks up one unit of sarn deposits it six stations downstream, after a delay equal to the sum of the six intervening cell dwell times."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5669,
+   "completion_tokens": 1592,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1121,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_haddad_the-six-cell-carry-is-absolute-on-6-7-an",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P01_haddad_the-six-cell-carry-is-absolute-on-6-7-an/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Since sarn is integer and conserved, the ensemble mean is an accurate census despite single-reading noise"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The attached theory implements $\\tau(s)=f(a_s)/F$, $f(a)=(1+0.03a)^{-0.70}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A picked-up unit is deposited exactly six station steps downstream, independent of circuit size"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E's pickup probability p(30)=0.048 and its strong growth with sarn conflict with D755's flat 0.036",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up one sarn unit with a probability that saturates in local sarn, p=0.0432a/(a+0.95), and deposit it exactly six station steps along the direction of travel, modulo the ring size."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6002,
+   "completion_tokens": 1159,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 694,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_farrokhzad_the-pickup-probability-of-kiv-driven-sar",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P02_farrokhzad_the-pickup-probability-of-kiv-driven-sar/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "an empty kiv picks up at most one unit and deposits it six stations downstream"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv traverses cells with dwell \u03c4(s)=f(a_s)/F, f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "dwell \u03c4(s)=f(a_s)/F ... F=N^{-1}\u2211_j f(a_j)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "loaded and empty kivs obey the same dwell law"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "an empty kiv picks up at most one unit and deposits it six stations downstream after six cell traversals"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting published pickup probabilities (0.036 pooled vs 0.0465 at a=30) and their a-dependence",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv pickup probability per passage at a station holding a units of sarn is p(a)=0.0455(1-e^{-a/1.18}), vanishing at a=0 and saturating near a\u22485, within the established normalised dwell and six-cell carry model."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6486,
+   "completion_tokens": 1348,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 825,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_ferreira_the-kiv-pickup-probability-saturates-p-a",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P03_ferreira_the-kiv-pickup-probability-saturates-p-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "using the recursion ... with $p(0)=0$ and integer $a$; this correctly accounts for the fact that a source loses one unit at a time"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picks up one unit with probability $p(a_s)$... carries it through exactly six cells and deposits it at $s+6d$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "discrepant reported pickup rates (0.03 vs 0.048) across papers",
+     "response": "patch"
+    },
+    {
+     "anomaly": "suggested growth of pickup rate with sarn; linear law excluded by data",
+     "response": "patch"
+    }
+   ],
+   "core_law": "An empty passing kiv picks up one unit of sarn with probability 0.0485 a/(a+1.0), carries it six cells, and deposits it there, with total sarn conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6136,
+   "completion_tokens": 1024,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 571,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_haddad_pickup-is-per-passage-not-per-unit-time",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P04_haddad_pickup-is-per-passage-not-per-unit-time/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "an empty kiv picks up at most one unit and deposits it at s+6d after six cell traversals"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv traverses cells with \u03c4(s)=f(a_s)/F, f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F=N^{-1}\u2211_j f(a_j) ... The b=20 arm is uniform loading, so \u03c4_0=1 exactly"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate 0 records each kiv's crossing time, which equals the dwell \u03c4_0 of the source cell exactly."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "an empty kiv picks up at most one unit and deposits it at s+6d after six cell traversals"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv pickup of sarn is a per-passage probability set only by local sarn, independent of the station dwell f(a)/F set by global loading."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6416,
+   "completion_tokens": 1187,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 736,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_halloran_the-kiv-pickup-probability-is-p-a-p-a-a",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P05_halloran_the-kiv-pickup-probability-is-p-a-p-a-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the probability p(a) that an empty carrier picks up one unit when it visits a station holding integer sarn a"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "identical in every repeat, independent of the sarn load and of the pickups: the closed-circuit period is exactly N"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv that picks up one unit at station s deposits it at s+6d after six cell traversals, carrying at most one unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "saturating-exponential pickup law (PAPER-D755) fits poorly; data favour a rational form",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "literature pickup amplitudes (0.0432, 0.0455, 0.0485) disagree",
+     "response": "patch"
+    }
+   ],
+   "core_law": "An empty passing kiv picks up one unit of sarn with probability p(a)=P\u00b7a/(a+1), P\u22480.050, independent of ring size, and deposits it six cells downstream."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5923,
+   "completion_tokens": 1268,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 774,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_farrokhzad_carrier-blocking-not-a-different-law-the",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P06_farrokhzad_carrier-blocking-not-a-different-law-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv carries at most one unit... its reading at t=120 is 30 minus the number of pickups."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The closed-circuit period is exactly N=40 beats for every sarn configuration (PAPER-C53E)."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup at station s makes the carrier unavailable for the passages at s+1,\u2026,s+5, and it becomes empty only on depositing at s+6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA pickup amplitude 0.0432 vs 0.050 from isolated sources",
+     "response": "patch"
+    },
+    {
+     "anomaly": "first three consecutive sources in run_ac340a6e2445 read even lower than blocking predicts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up one unit of sarn with empty-carrier probability p(a)=0.050 a/(a+1), carry it six stations, and cannot pick up while loaded, so apparent rates are suppressed by (1-p)^n behind n loaded upstream stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6656,
+   "completion_tokens": 1241,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 721,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_ferreira_sarn-is-integer-valued-fractional-deposi",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P07_ferreira_sarn-is-integer-valued-fractional-deposi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is fundamentally a non-negative integer; fractional sarn does not exist."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each passage removes one unit with probability p(a)=P a/(a+1)... the unit is deposited six cells downstream"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "continuous-sarn model underpredicts sub-unit transport deficits and fails to match two-point gauge histograms",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn is integer-valued: a requested deposit x at a station is realized as floor(x) plus a Bernoulli({x}) draw applied to the station total, and transport from fractional requests is the integer pickup law averaged over this rounding."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6663,
+   "completion_tokens": 889,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 467,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_halloran_spatial-period-6-resonance-in-kiv-driven",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P08_halloran_spatial-period-6-resonance-in-kiv-driven/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the closed-circuit period is exactly 40 beats, PAPER-C53E"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv transports at most one sarn unit a fixed six cells: pickup at s is deposited at s+6d after six cell traversals"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "apparent pickup rate in a uniformly loaded chain is non-monotone with period six, not the blocking plateau p/(1+5p)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up single sarn units and deposit them six cells downstream; because carriers are empty again on arrival at the deposit site, pickup activity in a uniformly loaded chain shows a period-six modulation rather than a monotone blocking plateau."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5668,
+   "completion_tokens": 1285,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 850,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_ferreira_dense-field-pickup-is-not-carrier-blocki",
+  "path": "runs/deepseek_B_seed3/corpus/gen02/G02-P09_ferreira_dense-field-pickup-is-not-carrier-blocki/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv carries at most one unit six cells, depositing it at $s+6d$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "period-6 pickup profile rejects carrier-blocking plateau (chi2=1215/18)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "pickup maxima exceed unit-capacity ceiling 50 p(30)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "nonlocal doubling of probe pickups when a loaded station is interposed",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "relay rule over-predicts interior of loaded block",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Passing kivs pick up sarn and deposit it six stations downstream, and in dense fields the pickup rate depends on carrier history through a re-pickup memory rather than on local sarn alone."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6009,
+   "completion_tokens": 1310,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 819,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_eriksen_deposit-site-re-pickup-is-weak-yet-the-d",
+  "path": "runs/deepseek_B_seed3/corpus/gen03/G03-P01_eriksen_deposit-site-re-pickup-is-weak-yet-the-d/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "additional loaded stations elsewhere, changing the global dwell normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-D755 established the six-cell, unit-capacity carrier: pickup at $s$ deposits at $s+6d$."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "measured re-pickup probability q is far below the q=1 relay rule",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "N9 enhancement exceeds even the q=1 relay prediction",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "apparent pickup count grows after the last kiv passage (12- vs 25-beat readout)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Unit-capacity kiv carriers pick up sarn and deposit it six stations ahead; re-pickup at the deposit site is weak, and the observed nonlocal pickup enhancement depends on readout time."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5940,
+   "completion_tokens": 1207,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 715,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_kowalczyk_the-period-6-pickup-enhancement-is-an-ac",
+  "path": "runs/deepseek_B_seed3/corpus/gen03/G03-P02_kowalczyk_the-period-6-pickup-enhancement-is-an-ac/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn is integer; gauges are `standard`."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup at `s` is assumed to be deposited at `s+6`... the station-3 units are delivered one cell farther on"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "census inversion in {3,4,9} gives negative pickup counts at station 10 and impossible downstream pickups",
+     "response": "patch"
+    },
+    {
+     "anomaly": "apparent doubled probe pickup rate / ceiling violation reported by earlier papers",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up integer units of sarn and deposit them about six stations downstream, but with a loaded intervening station the deposit lands one cell farther; enforcing conservation gives an ordinary probe pickup rate near p(30)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6216,
+   "completion_tokens": 1253,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 796,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_nakamura_dense-field-deposits-slip-from-s-6-to-s",
+  "path": "runs/deepseek_B_seed3/corpus/gen03/G03-P03_nakamura_dense-field-deposits-slip-from-s-6-to-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn is integer-valued [PAPER-14BA]; ... if each picks at most one unit"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit picked at s is deposited at s+6 unless two or more of the stations s+1,...,s+6 are loaded, in which case it is deposited at s+7"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "apparent pickup counts exceed unit-capacity ceiling 50 p(30) in dense fields",
+     "response": "patch"
+    },
+    {
+     "anomaly": "positive sarn at empty station with no s+6 source; negative reconstructed counts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv picks up at most one unit of sarn and deposits it six stations ahead, or seven stations ahead when two or more of the intervening six stations are loaded, with pickup rate p(a)=0.0504 a/(a+1)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6508,
+   "completion_tokens": 1198,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 718,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_eriksen_the-dense-field-deposit-map-is-not-fixed",
+  "path": "runs/deepseek_B_seed3/corpus/gen03/G03-P04_eriksen_the-dense-field-deposit-map-is-not-fixed/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn is integer [PAPER-14BA]; a station that starts empty and ends positive must have received a deposit."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E established a six-cell, unit-capacity carrier: a unit picked at $s$ is deposited at $s+6d$."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-chain ceiling violation and period-6 resonance",
+     "response": "patch"
+    },
+    {
+     "anomaly": "station 3 deposit relocates to 10 even with empty target (vs two-loaded-stations rule)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-F8CB stopping-time dependence of probe sarn",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A carried sarn unit picked up at station s is deposited D = 6 + round(c/3) stations ahead in the direction of travel, where c is the number of near-saturated stations (sarn above a threshold between 20 and 25) among s+1 to s+6."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6874,
+   "completion_tokens": 1338,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 830,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_okonjo_the-deposit-offset-is-set-by-a-fixed-car",
+  "path": "runs/deepseek_B_seed3/corpus/gen03/G03-P05_okonjo_the-deposit-offset-is-set-by-a-fixed-car/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the community's dwell law \u03c4(s)=f(a_s)/F, f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4(s)=f(a_s)/F ... eight loaded cells take 8\u00d70.762 = 6.10 beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Using the community's dwell law \u03c4(s)=f(a_s)/F"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A unit picked at s is deposited at the station the carrier reaches after a fixed carry time T* \u2248 6.12 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "period-6 pickup counts exceeding 50 p(30) ceiling in dense block",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "slip not explained by '\u22652 loaded stations' count rule",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv-carried unit of sarn is deposited at the station reached after a fixed carry time of about 6.12 beats, so the deposit offset grows with local loading because loaded stations are crossed faster."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6270,
+   "completion_tokens": 1800,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1275,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_kowalczyk_the-dense-field-deposit-distance-is-set",
+  "path": "runs/deepseek_B_seed3/corpus/gen03/G03-P06_kowalczyk_the-dense-field-deposit-distance-is-set/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the established dwell law (PAPER-C53E): \u03c4(s)=f(a_s)/F, f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F=N^{-1}\u2211_j f(a_j) over all N=40 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the unit is deposited at the first station entered \u2265 5.15 beats after pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "dense-field deposits at +7/+8 conflict with the six-cell carry law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-9B4B's T*=6.12 fails on paired events",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited at the first station entered at least 5.15 beats after the carrier enters the pickup station, with station dwell \u03c4=f(a)/F."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5288,
+   "completion_tokens": 1256,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 787,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_okonjo_the-deposit-offset-is-a-fixed-carry-time",
+  "path": "runs/deepseek_B_seed3/corpus/gen03/G03-P07_okonjo_the-deposit-offset-is-a-fixed-carry-time/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $\\tau(j)=f(a_j)/F$, $F=N^{-1}\\sum_j f(a_j)$, $f(a)=(1+0.03a)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The multiplicative normalisation [PAPER-C53E] means that sarn anywhere on the circuit changes every cell's dwell."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The unit is released at the last station reached before a fixed time $T^*$ has elapsed, i.e. $d(s)=\\max\\{d:\\sum_{i=1}^{d}\\tau(s+i)\\le T^*\\}$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sub-threshold obstacles and distant global loading shift the offset, contradicting the local count rule of D755",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Source-independence of the offset contradicts the earlier carry-time computation with source cell included (T*=6.12)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Configuration {3..8} observed offset 8 vs predicted 7",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A sarn unit picked up at station s is deposited at the farthest downstream station whose cumulative normalised dwell time f(a)/F from s+1 does not exceed a fixed carry time T* = 6.54 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6247,
+   "completion_tokens": 1519,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 886,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_the-dense-field-deposit-law-is-one-carry",
+  "path": "runs/deepseek_B_seed3/corpus/gen03/G03-P08_kowalczyk_the-dense-field-deposit-law-is-one-carry/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Both use the dwell law $\\tau(s)=f(a_s)/F$, $f(a)=(1+0.03a)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F=N^{-1}\\sum_j f(a_j)$ ... a fully loaded circuit (every station equal sarn) has $\\tau\\equiv1$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A picked-up unit is released during the dwell at the first station $s{+}d$ for which $\\sum f(a_{s+i})/F\\ge5.51$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting fixed carry times 5.15 vs 6.54 beats",
+     "response": "patch"
+    },
+    {
+     "anomaly": "uniform-chain pickup counts exceeding unit-capacity ceiling",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is deposited during the dwell at the first downstream station where the cumulative normalised dwell sum, excluding the source cell, reaches 5.51 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6324,
+   "completion_tokens": 1655,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1128,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_achterberg_the-deposit-offset-is-globally-normalise",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P01_achterberg_the-deposit-offset-is-globally-normalise/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn is integer and each pickup removes one unit."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "S_d=\\sum_{i=1}^{d} f(a_{s+i})/F ... F=N^{-1}\\sum_j f(a_j) ... The law is globally normalised"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit picked up as a carrier leaves station s is released during the dwell at the first station s+d for which ... \\ge T^*"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Offset is +6 at tuner sarn 4, 5 and 8, where T*=5.51 predicts +7",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is deposited at the first downstream station where the cumulative sum of f(a)/F, excluding the source, reaches T*=5.500, with f=(1+0.03a)^-0.70 and F the ring average of f."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6268,
+   "completion_tokens": 1146,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 656,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_sorensen_distant-unvisited-sarn-decides-where-a-k",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P02_sorensen_distant-unvisited-sarn-decides-where-a-k/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $f(a)=(1+0.03a)^{-0.70}$ ... each cell timed by the globally normalised dwell $f(a)/F$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each cell timed by the globally normalised dwell $f(a)/F$ ... $F$ the circuit mean of $f$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up sarn unit is released during the dwell at the first station $s{+}d$ for which $\\sum f/F \\ge T^*$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Distant, never-visited sarn shifts the deposit site, which local count or fixed six-cell rules cannot produce",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited at the first station where the cumulative globally normalised dwell, f(a)/F with F the ring mean of f, reaches a fixed time threshold T* of about 5.5 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6142,
+   "completion_tokens": 1276,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 787,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_ruiz_the-carry-threshold-is-t-5-501-0-001-bea",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P03_ruiz_the-carry-threshold-is-t-5-501-0-001-bea/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70} and F=N^{-1}\\sum_j f(a_j) is the full-circuit mean"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the attached theory implements the global-F dwell kinematics; F=N^{-1}\\sum_j f(a_j) is the full-circuit mean"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv-carried sarn unit is released during the dwell at the first station s+d with \\sum f(a_{s+i})/F\\ge T^*"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier T* values up to 5.520 and dense-field fits (5.15, 6.12, 6.54)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited at the first station where the cumulative normalised dwell, sum of f(a)/F along the direction of travel, reaches T*=5.501\u00b10.001, identically for both directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6580,
+   "completion_tokens": 1508,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1030,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_marchetti_the-carry-threshold-is-5-502-2-beats-and",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P04_marchetti_the-carry-threshold-is-5-502-2-beats-and/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the dwell law $\\tau(s)=f(a_s)/F$ ... $f(a)=(1+0.03a)^{-0.70}$ is confirmed to $0.05\\%$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F(t)=N^{-1}\\sum_j f(a_j(t))$ ... uniform loading gives $F=1$ exactly ... distant sarn acts only through $F$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the dwell law $\\tau(s)=f(a_s)/F$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up unit is released during the dwell at the first station $s{+}D$ with $\\sum_{i=1}^{D} f(a_{s+i})/F\\ge T^*$"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "published T* brackets (5.51, 5.500, 5.464-5.505) do not all overlap",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deposit site depends on carrier number at fixed initial field",
+     "response": "patch"
+    },
+    {
+     "anomaly": "old dense-protocol fits of T*=5.15 and 6.54",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up unit of sarn is deposited at the first downstream station where the cumulative dwell time f(a)/F, evaluated on the instantaneous field with F the ring mean of f, reaches T* = 5.502 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6445,
+   "completion_tokens": 1401,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 777,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_marchetti_the-deposit-threshold-reads-the-evolving",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P05_marchetti_the-deposit-threshold-reads-the-evolving/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "binning repeats by the measured source depletion $n=30-a_3$ (integer pickups)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F_0=(\\sum_j f(a_j))/40$, $f(a)=(1+0.03a)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$F'=F_0-(1-f(1))/40=0.907956$ and $S_5=(4+f(1))/F'=5.4843$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the carry threshold is evaluated on the instantaneous field... empty-window $S_5=5.5038(8)>T^*$, one window unit gives $S_5=5.4843<T^*$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit site migrates from s+5 to s+6 within a run and with pickup count, which a fixed-initial-field rule forbids; this corrects the source-depletion mechanism of PAPER-8490",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up unit is deposited at the first downstream distance D at which the sum of normalised station factors f(a)/F, using the instantaneous field, exceeds a threshold T*; the carriers' own deposits in the window shift D."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6141,
+   "completion_tokens": 1746,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1186,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_sorensen_the-carry-threshold-is-5-500-1-beats-and",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P06_sorensen_the-carry-threshold-is-5-500-1-beats-and/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70}, F the global mean"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sum_{i=1}^{d} f(a_{s+i}(t))/F(t) ... F=N^{-1}\\sum_j f(a_j) over all stations including the source"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "releases a picked-up unit during the dwell at the first station s+D with sum f/F >= T*; Pickup remains per-passage, unit-capacity"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "three published T* brackets disagree (5.4987-5.5032)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA carrier-number dependence of deposit distance at fixed initial field",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is deposited at the first station where the cumulative normalised size sum f(a)/F of the stations crossed reaches T* = 5.500(1) beats, evaluated on the instantaneous field after the carrier's own pickup."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5893,
+   "completion_tokens": 1358,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 846,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_marchetti_the-carried-unit-is-deposited-exactly-5",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P07_marchetti_the-carried-unit-is-deposited-exactly-5/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The model prediction of $D$ uses $f(a)=(1+0.03a)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the running sum $\\sum_i f(a_{s+i})/F$ equals the elapsed time since pickup (each term is the actual dwell)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a loaded kiv carries its unit for exactly $T^*=5.500$ beats after pickup, and releases it into whatever station it is dwelling in"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "arrival vs departure bookkeeping conventions gave inconsistent thresholds (5.15 vs 6.54) and non-constant elapsed times",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is carried for a fixed 5.500 beats after pickup and deposited in whichever station the kiv occupies at that instant, with dwell times given by f(a)/F."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5475,
+   "completion_tokens": 1374,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 891,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_wrapped-carry-windows-on-6-7-and-8-stati",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P08_sorensen_wrapped-carry-windows-on-6-7-and-8-stati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The dwell law $\\tau(s)=f(a_s)/F$ ... $f(a)=(1+0.03a)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s)=f(a_s)/F$, $F=N^{-1}\\sum_j f(a_j)$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a picked-up unit is released during the dwell at the first station $s{+}D$ for which $\\sum_{i=1}^{D} f(a_{s+i})/F\\ge T^*$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A carried sarn unit is deposited at the first station where the summed normalised dwell f(a)/F since pickup reaches a threshold T*\u22485.5, with the source excluded only at the pickup instant."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5862,
+   "completion_tokens": 1191,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 748,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P09_achterberg_the-carrying-time-is-a-universal-5-5-bea",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P09_achterberg_the-carrying-time-is-a-universal-5-5-bea/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "first station s+D with \\sum_{i=1}^{D} f(a_{s+i})/F\\ge T^*; global multiplicative normalisation F; loaded, F=0.851, empty cells \u03c4=1.175"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a loaded kiv releases its unit at exactly T*\u22485.5 beats after pickup, into whatever station it is dwelling in at that instant"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "six-cell-traversal delay of PAPER-D755 fails in site and time in loaded field",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv that picks up a unit of sarn deposits it a fixed 5.5 beats later into whichever station it occupies, independent of ring size, direction and the field crossed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6003,
+   "completion_tokens": 1315,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 876,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P10_marchetti_a-kiv-removes-its-sarn-unit-at-the-depar",
+  "path": "runs/deepseek_B_seed3/corpus/gen04/G04-P10_marchetti_a-kiv-removes-its-sarn-unit-at-the-depar/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "at the departure crossing it may take one unit (probability p(a)) and immediately becomes loaded"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(s)=f(a_s)/F, f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F=N^{-1}\\sum_j f(a_j), holds to <0.001 beat in all three source geometries tested"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Because all 50 kivs are released co-located, they share an identical path and dwell"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A picked-up unit is deposited 5.500(1) beats after the source's departure crossing"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "immediate deposit-site re-pickup contradicts five-passage refractory 'carrier blocking'",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's dwell at a station is f(a)/F with f(a)=(1+0.03a)^-0.7 normalised by the ring mean; pickup happens at the departure crossing with probability P a/(a+1), and the carried unit is deposited 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5848,
+   "completion_tokens": 1302,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 780,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_abiodun_a-dense-cdf-measurement-of-the-carrying",
+  "path": "runs/deepseek_B_seed3/corpus/gen05/G05-P01_abiodun_a-dense-cdf-measurement-of-the-carrying/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "distant stations 23--39 loaded at sarn 25, giving F=0.8532, \u03c4=1.1721"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The carrying time is a fixed duration, not a station count: it produces s+6 in Field A and s+5 in Field B"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier sharp-step edge fits give a carrying time biased low",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv picks up a sarn unit when it leaves the source and deposits it a fixed duration T* = 5.501 \u00b1 0.001 beats later, mid-dwell; this duration is independent of field loading and deposit site."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6200,
+   "completion_tokens": 1322,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 912,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_adeyemi_a-sharp-deposit-boundary-on-win60-gate-t",
+  "path": "runs/deepseek_B_seed3/corpus/gen05/G05-P02_adeyemi_a-sharp-deposit-boundary-on-win60-gate-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The carrying time T* of a kiv-carried sarn unit is the last constant of the transport law."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The published f law [PAPER-C53E] was used only to place the boundary inside the tuner range"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a loaded station outside the carried path still changes F... Changing the tuner by one unit changes F by \u0394f(a)/60"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A carrier picks up at the departure crossing of its source s... The carried unit appears in station m's dwell iff C_{m-1}<T*<C_m"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490's 0.006-beat deposit-instant scatter conflicts with the observed sharp boundary",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv-carried sarn unit is deposited after a fixed carrying time T* = 5.5005 beats, with intrinsic spread below 0.0004 beat; station crossing times follow f(a)/F."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6113,
+   "completion_tokens": 1404,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 908,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_larsen_same-station-measurement-of-the-carrying",
+  "path": "runs/deepseek_B_seed3/corpus/gen05/G05-P03_larsen_same-station-measurement-of-the-carrying/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "f(30)=0.638, so \u03c40=f(30)/F=0.679 and empty cells have \u03c4=1/F=1.0642"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F=(5+f(30))/6=0.9397 ... \u03c40=f(30)/F=0.679 ... the round trip is \u03c40+5/F=6.000 beats exactly"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The 50 kivs are co-located at all times, so each gate crossing is measured 50 times per repeat."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a unit picked up at s is released at the first station with cumulative dwell sum f(a_{s+i})/F \u2265 T*"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier T* value 0.0007 above 11/2",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "deposit edge broadened, not a sharp step",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is deposited after a carrying time T* = 5.5 beats, measured as cumulative normalized dwell f(a)/F, with a small intrinsic scatter of about 0.005 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5871,
+   "completion_tokens": 1904,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1375,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_abiodun_the-carrying-clock-is-a-time-not-a-dista",
+  "path": "runs/deepseek_B_seed3/corpus/gen05/G05-P04_abiodun_the-carrying-clock-is-a-time-not-a-dista/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the seven loaded cells are traversed in 0.688 beat each"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the offset obeys the cumulative-dwell threshold \\sum_{i=1}^{D} f(a_{s+i})/F\\ge T^*"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A picked-up unit is deposited at the station the carrier occupies exactly T^* beats after the source departure crossing"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit lands at s+4 and s+8, not the fixed six cells of PAPER-D755",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "T* about 0.0018 beat below 11/2",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv-carried sarn unit is deposited at whatever station the carrier occupies a fixed elapsed time T* \u2248 5.5 beats after it leaves the source, so the deposit offset depends on the downstream dwell times."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5501,
+   "completion_tokens": 1443,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 952,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_adeyemi_kiv-trajectories-are-stochastic-a-per-ce",
+  "path": "runs/deepseek_B_seed3/corpus/gen05/G05-P05_adeyemi_kiv-trajectories-are-stochastic-a-per-ce/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the loaded cells have dwell $0.668$ and the empty cells $1.047$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The time to traverse one cell is $\\tau_i+\\varepsilon$, with $\\varepsilon$ independent per cell and per kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up unit is released at a fixed elapsed time $T^*\\approx5.5$ beats after pickup, mid-dwell, independent of field and direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "contradicted",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit-instant width 0.005 beat vs site-threshold bound <0.0004 beat",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "residual 0.0028 beat of deposit-edge width beyond path jitter",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "30% field dependence of per-cell jitter",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv's crossing of a cell takes the mean dwell plus an independent Gaussian jitter of about 2e-3 beat, so the deposit-instant width is accumulated path jitter, while the carrying time T* = 5.4996 beats is sharp."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5606,
+   "completion_tokens": 1565,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 990,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_abiodun_the-per-cell-timing-jitter-is-single-par",
+  "path": "runs/deepseek_B_seed3/corpus/gen05/G05-P06_abiodun_the-per-cell-timing-jitter-is-single-par/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "it is present identically for one and for 50 kivs, so it is not an interaction between kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup lowers station 0 by one unit... the deposit site can be set by the carrier's nominal cumulative field dwell (the internal carry clock)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "contradicted",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv's arrival time has intrinsic single-particle per-cell random-walk jitter (rms about 2e-3 beat per cell), independent of other kivs and of sarn, while mean crossing times follow the dwell law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6045,
+   "completion_tokens": 1341,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 965,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_adeyemi_the-deposit-site-is-decided-by-the-field",
+  "path": "runs/deepseek_B_seed3/corpus/gen05/G05-P07_adeyemi_the-deposit-site-is-decided-by-the-field/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fine gauges (\u03c3=0.1) make the integer number of units at each station unambiguous."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A carrier picks up at the departure crossing of its source s... The unit appears in the sixth station's dwell iff C5<T*"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Deposit site stays sharp although measured crossing-time scatter (0.004 beat) is about 7x the tuner step that flips it, against the ~0.005-beat broadened deposit instant",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-C53E's <0.0004-beat bound on deposit-instant width conflicts with the 0.005-beat deposit-edge width",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited where the carrier's nominal field-determined cumulative crossing time reaches a fixed carrying time T*\u22485.5 beats; the site is deterministic in the field and does not depend on per-repeat timing jitter."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6204,
+   "completion_tokens": 1465,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 937,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

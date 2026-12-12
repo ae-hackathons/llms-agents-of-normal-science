@@ -1,0 +1,395 @@
+[
+ {
+  "paper": "G01-P01_tanaka_kivs-on-a-ring-sarn-slows-transit-locall",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0416,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the traversal time of station s is \u03c4(x_s) = 1 \u2212 D(1 \u2212 e^(\u2212x_s/L)), with D \u2248 0.56 and L \u2248 29"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn slows a kiv only while it crosses the station holding the sarn... Effects are local and additive across stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact... Direction does not change \u03c4 at a given station (I checked only qualitatively)."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static (no drift over 30 beats or, on the cluster, over 30,000 beats) and is not consumed by passing kivs."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Each station's traversal time is a saturating decreasing function of its own static sarn, \u03c4(x) = 1 \u2212 0.561(1 \u2212 e^(\u2212x/28.7)), with local, additive effects and non-interacting kivs."
+  }
+ },
+ {
+  "paper": "G01-P02_verran_kiv-transit-on-the-200-station-circuit-u",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0502,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "These values fit \u03c4(s) = 1/(1+k s) with k \u2248 0.0195 \u00b1 0.001"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A uniform background of 10 or 25 units per station on all 200 stations leaves kiv transit at speed 1.00 and the ring period at 200"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A downward kiv crossing a 30-unit station took 0.63 beats there"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn is static: it does not move, and kivs do not deplete it."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform background sarn weakens the local traversal-time reduction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "slight deviation from fit at s = 3",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station holding s units of static sarn on an empty background is traversed in about 1/(1+0.0195 s) beats, while uniform sarn has no effect and background sarn weakens the reduction for unexplained reasons."
+  }
+ },
+ {
+  "paper": "G01-P03_tanaka_sarn-on-the-ring-acts-through-a-ratio-a",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0463,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "On an empty background this reduces to 1/(1+0.0195x), which matches PAPER-D755 and approximates PAPER-C53E."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4 \u2248 (1 + \u03ba_a\u00b7x\u0304_other)/(1 + \u03ba_o\u00b7x)... where x\u0304_other is the mean sarn of the other 199 stations."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the effect is set entirely by the sarn present when the kiv crosses."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not move and is not consumed (confirmed in PAPER-C53E and PAPER-D755)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn invisible and ambient sarn weakens bump, inconsistent with own-sarn-only law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "structured backgrounds with equal mean deviate ~0.02 from mean-field prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's traversal time is a ratio of one plus a coefficient times the mean sarn of the other stations, over one plus a coefficient times its own sarn."
+  }
+ },
+ {
+  "paper": "G01-P04_tanaka_kiv-traversal-on-the-circuit-is-a-ratio",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0375,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(x) = (1 + 0.0308\u00b7x)^(\u22120.688) fits all own-only data."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_k = v(x_k) / \u27e8v\u27e9, where \u27e8v\u27e9 is the mean of v over all stations of the instrument"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA ratio law fails on structured backgrounds (alt 0/40 gives 0.913 vs predicted 0.986)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Saturating exponential of PAPER-C53E fits own-only data worse",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Random upward validation run misfits by ~0.02 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's traversal time equals an own-sarn factor (1+0.031x)^(-0.69) divided by the ring-wide average of that factor over all stations."
+  }
+ },
+ {
+  "paper": "G01-P05_verran_kiv-transit-on-the-ring-is-normalised-ea",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0415,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "h(x) fitted as (1+a\u00b7x)^(\u2212p), a \u2248 0.031, p \u2248 0.69"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the traversal time of station k is \u03c4_k = N\u00b7h(x_k)/\u03a3_j h(x_j)... a lap gives N beats in every run"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Direction (\u00b11) makes no difference to \u03c4 at a given station."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap time exactly 200 beats regardless of sarn, contrary to ratio law of PAPER-14BA",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "exponential-saturation form of PAPER-C53E fails new profiles",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each station's traversal time is N\u00b7h(x_k)/\u03a3_j h(x_j) with h(x) = (1+0.031x)^(-0.69), so a full lap always takes N beats."
+  }
+ },
+ {
+  "paper": "S-0001",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0306,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv moves faster through stations that hold sarn... The speed-up rises with the amount of sarn, slightly less than proportionally."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "On an empty span a kiv's speed is 1 station per beat, independent of position and direction."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv crosses empty stations at one station per beat regardless of position or direction, and crosses sarn-bearing stations faster, with the speed-up growing slightly sublinearly with sarn per station."
+  }
+ },
+ {
+  "paper": "S-0002",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0404,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv spends 1/v(s) beats in a station holding sarn s, where v(s) = v\u2080(1 + \u03b2s \u2212 \u03b5s\u00b2)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A kiv's speed on empty stations should be exactly v\u2080 however much sarn lies elsewhere."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv spends 1/v(s) beats in a station holding sarn s... Nothing else affects it."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The law says nothing about sarn itself, which it treats as staying where it was put."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear boost law misses C53E speeds by up to 1.1%",
+     "response": "patch"
+    },
+    {
+     "anomaly": "test sarn sections deviate by 2-3 standard errors",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's speed in a station depends only on that station's sarn via v = v\u2080(1 + \u03b2s \u2212 \u03b5s\u00b2), and journey times add station by station."
+  }
+ },
+ {
+  "paper": "S-0003",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0239,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [],
+   "core_law": "A new 100,000-station circuit measures the kiv speed through empty stations as 0.999997 \u00b1 0.000006 stations per beat, and is proposed for testing whether the boost depends only on local sarn."
+  }
+ }
+]

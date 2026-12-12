@@ -1,0 +1,217 @@
+[
+ {
+  "paper": "G01-P02_brandt_dynamics-of-kiv-motion-and-sarn-interact",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03662,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "speed v in a station is approximately linear with Sarn S, v \u2248 1 + kS, k \u2248 0.019"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The speed of a kiv depends only on the Sarn at the station it is currently occupying."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs move independently and do not affect each other's velocity or timing"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The amount of Sarn at a station remains constant even after multiple kivs have passed through it."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's speed in a station is 1 plus about 0.019 times the local sarn; kivs neither interact nor alter sarn."
+  },
+  "tokens": [
+   [
+    3093,
+    5360
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_refined-measurement-of-the-sarn-consumpt",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03053,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA reported lower sarn consumption than PAPER-C53E",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv passage consumes a constant amount of sarn, independent of local density and direction."
+  },
+  "tokens": [
+   [
+    3449,
+    4227
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_stochastic-large-scale-sarn-consumption",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02885,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A continuous, small-magnitude consumption where \u0394S \u2248 0.045 units per passage."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "rare unit-scale losses exceed constant C\u22480.045 consumption",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Passing kivs consume sarn by a small constant loss plus rare stochastic, station-local losses of about one unit."
+  },
+  "tokens": [
+   [
+    3182,
+    4036
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_revisiting-sarn-consumption-evidence-for",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0371,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "time \u0394t a kiv spends traversing a station with sarn amount S is given by \u0394t(S) = (1 + 0.05 S)^{-0.5}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the time \u0394t a kiv spends traversing a station with sarn amount S is given by \u0394t(S)"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is not significantly consumed during kiv passage; the consumption constant C is consistent with 0."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "stable sarn contradicts reported consumption of about 0.05",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station traversal time is (1 + 0.05 S)^{-0.5} beats, and kiv passage does not consume sarn."
+  },
+  "tokens": [
+   [
+    3032,
+    5813
+   ]
+  ]
+ }
+]

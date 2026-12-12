@@ -1,0 +1,1940 @@
+[
+ {
+  "paper": "G01-P02_brandt_dynamics-of-kiv-motion-and-sarn-interact",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0044,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the speed v in a station is approximately linear with the amount of Sarn S present, following v \u2248 1 + kS, where k \u2248 0.019"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The speed of a kiv depends only on the Sarn at the station it is currently occupying... kivs do not affect each other's velocity or timing"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The amount of Sarn at a station remains constant even after multiple kivs have passed through it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kiv speed in a station is 1 + kS with k \u2248 0.019, depending only on local Sarn, and neither Sarn nor other kivs are affected by or affect kiv motion."
+  },
+  "tokens": [
+   [
+    1902,
+    742
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_adeyemi_resolution-of-sarn-dynamics-velocity-mod",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00434,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn acts as a catalytic agent that increases kiv speed according to the relation \u0394t(S) = (1 + 0.05 S)^{-0.5} beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is consumed by each kiv passage through a station."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sarn reduction observed where earlier reports claimed sarn is stationary",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Consumption per kiv differs between single-kiv (~1 unit) and multi-kiv (~0.04 units) experiments",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station follows \u0394t(S) = (1 + 0.05S)^(-0.5) beats, and sarn is depleted by each kiv passage."
+  },
+  "tokens": [
+   [
+    2046,
+    666
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_tanaka_refutation-of-sarn-consumption-and-a-new",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00378,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u0394t(S) = (1 + 0.05 S)^{-0.5} beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is a stationary quantity and its amount is not consumed by the passage of kivs."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Constant lap time despite sarn at station (claimed by PAPER-D755 as sarn consumption)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station depends only on the sarn amount there via \u0394t = (1 + 0.05S)^(-0.5), and sarn is not consumed or moved by passing kivs."
+  },
+  "tokens": [
+   [
+    1979,
+    562
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_characterization-of-kiv-transport-and-sa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the time \u0394t a kiv spends traversing a station s with sarn amount S_s follows the relation \u0394t(S_s) = (1 + 0.05 S_s)^(-0.5) beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn at station s does not affect the transit time through station s \u00b1 1, demonstrating that the effect is local"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs move independently of one another; the transit time of a kiv through a station is determined by the amount of sarn present at that station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is a stationary quantity and is not consumed by the passage of kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's transit time through a station is (1 + 0.05 S)^(-0.5) beats depending only on that station's own sarn, with no interactions among kivs and no effect of sarn on other stations."
+  },
+  "tokens": [
+   [
+    2214,
+    1001
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_evidence-for-sarn-consumption-and-a-line",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00437,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity v of a kiv passing through a station with sarn amount S is given by v = 1 + kS"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The passage of a kiv through a station consumes a non-zero amount of sarn."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sarn level decreases after kiv passage, contradicting reports of stationary sarn",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv velocity at a station increases linearly with the sarn amount there, v = 1 + 0.019 S, and passing kivs consume sarn."
+  },
+  "tokens": [
+   [
+    2085,
+    677
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_resolution-of-sarn-dynamics-velocity-mod",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00354,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the time \u0394t a kiv spends in a station with sarn amount S is given by \u0394t(S) = (1 + 0.05 S)^{-0.5} beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn is indeed consumed during each kiv passage... decreases by approximately 0.1 units per passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn decrease at stations over successive kiv passages vs static sarn",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "conflicting velocity-sarn models (Brandt linear vs Achterberg power law)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's station crossing time follows \u0394t(S)=(1+0.05S)^{-0.5} beats and each passage consumes about 0.1 units of sarn."
+  },
+  "tokens": [
+   [
+    1752,
+    579
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P10_brandt_mechanism-of-sarn-consumption-the-statio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00394,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn consumption is triggered by a kiv entering a station... consumption of approximately 0.28 units per kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Amount consumed per passage varies with distance from release station",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn at a station is consumed when a kiv enters that station through its gate, with the amount consumed per passage decreasing with distance from the kiv's release station."
+  },
+  "tokens": [
+   [
+    1898,
+    639
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_tanaka_characterization-of-kiv-dynamics-and-sar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00518,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each passage of a kiv through a station consumes a discrete amount of sarn... decreases by approximately 1.0 unit"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the time \u0394t spent in a station s is given by: \u0394t(s) = 1/(1 + S_s/58)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs behave as independent entities... no evidence of collisions or altered trajectories"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each passage of a kiv through a station, the amount of sarn at that station decreases by approximately 1.0 unit"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv's station crossing time is 1/(1 + S/58) where S is the station's sarn, and each passage consumes one unit of sarn, with no interaction between kivs."
+  },
+  "tokens": [
+   [
+    1951,
+    889
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P12_adeyemi_refined-sarn-consumption-dynamics-in-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00449,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the amount of sarn consumed during each passage ... \u0394S was found to be approximately 0.05 units"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn consumption is triggered when a kiv passes through the gate leading into a station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "consumption per passage lower than 0.1 units reported in PAPER-C53E",
+     "response": "patch"
+    },
+    {
+     "anomaly": "no dependence of consumption on sarn density or distance, contradicting PAPER-D755",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each kiv passage through a station's gate consumes a fixed amount of about 0.05 units of sarn, independent of sarn density and distance from the release station."
+  },
+  "tokens": [
+   [
+    1817,
+    775
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_ferreira_refinement-of-sarn-consumption-and-veloc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00373,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the amount of sarn consumed per passage is approximately 0.05 units"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u0394t(S) = (1 + 0.05 S)^(-0.5) beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the time \u0394t a kiv spends traversing a station with sarn amount S is given by \u0394t(S)"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is consumed by each kiv passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Consumption value 0.05 units vs Achterberg's 0.1 units",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station traversal time follows \u0394t(S) = (1 + 0.05 S)^(-0.5) beats and each kiv passage consumes about 0.05 units of sarn."
+  },
+  "tokens": [
+   [
+    1788,
+    610
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_precise-determination-of-sarn-consumptio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00345,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "each kiv passage consumes approximately C \u2248 0.05 units of sarn, regardless of the sarn density"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consistent with the velocity model \u0394t(S) = (1 + 0.05 S)^{-0.5} proposed by Achterberg"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn is consumed during each kiv passage and the consumption amount is independent of sarn density, direction, and distance"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting prior reports on whether sarn is consumed or catalytic",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each kiv passage consumes a constant amount C \u2248 0.05 units of sarn upon entering a station, independent of sarn density and direction."
+  },
+  "tokens": [
+   [
+    2175,
+    440
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_precise-determination-of-sarn-consumptio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00331,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn consumption is a discrete, constant process triggered by the passage of a kiv"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn is consumed during each kiv passage; amount consumed per passage is a constant C ~ 0.043 units"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA reports zero (catalytic) consumption",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each kiv passage consumes a constant amount of sarn C \u2248 0.043 units, independent of the sarn density at the station."
+  },
+  "tokens": [
+   [
+    1911,
+    492
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_revisiting-sarn-consumption-evidence-for",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00408,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the time \u0394t the kiv spends traversing a station with sarn amount S is given by \u0394t(S) = (1 + 0.05 S)^{-0.5} beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the time \u0394t a kiv spends traversing a station with sarn amount S"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "the sarn level remained stable within the measurement noise of the `fine` gauge"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "previous reports of ~0.05 unit sarn consumption per kiv passage",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time follows \u0394t(S) = (1 + 0.05 S)^{-0.5} beats and sarn is not consumed during kiv passage."
+  },
+  "tokens": [
+   [
+    1845,
+    688
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_characterization-of-sarn-consumption-ind",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00477,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the amount of sarn consumed per passage is approximately 0.05 units"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u0394t(S) = (1 + 0.05 S)^(-0.5) beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consumption is independent of ... the direction of the kiv's motion; velocity depends only on S"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn consumption is a localized, constant-amount process triggered by the kiv's entry into a station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier claims of density, distance and direction dependencies of consumption",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "velocity-sarn relationship disputed",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv passage consumes a constant ~0.05 units of sarn at the entered station, independent of sarn amount, travel distance and direction, with station crossing time (1+0.05S)^(-0.5)."
+  },
+  "tokens": [
+   [
+    2101,
+    748
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_direct-evidence-of-sarn-consumption-trig",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00394,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the amount of sarn consumed per kiv passage is approximately C \u2248 0.026 \u00b1 0.01 units"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the velocity-sarn relationship \u0394t(S) = (1 + 0.05 S)^(-0.5) remains an accurate model"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn consumption is triggered by the entry of a kiv into a station via its preceding gate"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Small sarn change at station 9 (\u0394S9 \u2248 0.015) alongside consumption at station 10",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv entering a station through its gate consumes about 0.026 units of sarn there, and crossing time follows \u0394t(S) = (1 + 0.05S)^(-0.5)."
+  },
+  "tokens": [
+   [
+    1926,
+    615
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_eriksen_evidence-of-stochastic-large-scale-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00455,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a discrete, large-scale consumption event ... a sarn reduction of \u0394S \u2248 0.98 units"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity-sarn relationship \u0394t(S) = (1 + 0.05 S)^{-0.5}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "each kiv passage consumes a constant amount of sarn ... occasional discrete sarn consumption events"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "single-passage sarn drop of ~1.0 unit, ~20\u00d7 the constant consumption C",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn decreases as kivs pass, normally at a small constant rate C \u2248 0.05, but at low sarn densities rare stochastic discrete consumption events of about one unit occur."
+  },
+  "tokens": [
+   [
+    2045,
+    714
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_nakamura_evidence-for-a-leaving-station-sarn-cons",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00369,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The amount of sarn consumed per passage is a constant C \u2248 0.07 \u00b1 0.02 units, independent of the sarn density S."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The paper claims sarn is consumed, not picked up and deposited; this is incompatible with carry-and-drop but does not claim sarn is static."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sarn decrease occurs at exit, not entry, conflicting with earlier entering-station models",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn is consumed from a station when a kiv leaves it, at a constant 0.07 units per passage independent of sarn level."
+  },
+  "tokens": [
+   [
+    1789,
+    601
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_resolution-of-the-sarn-consumption-trigg",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00335,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "discrete consumption events of \u0394S \u2248 1.0 units at low sarn densities"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn consumption is triggered when a kiv leaves a station by passing the gate leading out of it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "discrete \u0394S \u2248 1.0 consumption events at low sarn densities (PAPER-D755)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn is consumed, in discrete unit-sized events, at the moment a kiv exits a station through its gate."
+  },
+  "tokens": [
+   [
+    1966,
+    484
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_refined-measurement-of-the-sarn-consumpt",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00456,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn consumed per passage is a constant C \u2248 0.043 units, independent of S"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn consumption is triggered when a kiv enters a station... amount of sarn consumed per passage is a constant"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier reports of lower consumption constant (PAPER-14BA)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv entry through a gate consumes a fixed amount C\u22480.043 units of sarn from the station, independent of sarn density and travel direction."
+  },
+  "tokens": [
+   [
+    2276,
+    661
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_characterization-of-stochastic-sarn-cons",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00282,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "discrete consumption events of magnitude \u0394S \u2248 1.0 units"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn consumption is triggered when a kiv passes the gate leading out of a station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "higher event frequency observed at S < 1.0",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "event frequency does not increase with sarn density, contrary to PAPER-14BA",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Stochastic sarn consumption events of about one unit occur with approximately constant probability 0.05 per kiv gate passage."
+  },
+  "tokens": [
+   [
+    2148,
+    288
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_achterberg_characterization-of-the-frequency-densit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00329,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "we observed a single event where the sarn amount dropped from ~20.0 to 19.05, a \u0394S of 0.95 \u00b1 0.1"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "these events are triggered when a kiv leaves a station by passing the gate leading out of it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E claims frequency decreases with density, contradicting PAPER-14BA",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The frequency of discrete sarn consumption events increases with sarn density, each event removes about one unit, and events are triggered by a kiv passing the exit gate of a station."
+  },
+  "tokens": [
+   [
+    2060,
+    425
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_stochastic-large-scale-sarn-consumption",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00419,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "continuous, small-magnitude consumption where \u0394S \u2248 0.045 units per passage"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "occasional large-scale stochastic events of \u0394S \u2248 1.0 units ... consumption is localized to the station being traversed"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "rare large consumption events deviate from constant consumption model C\u22480.045",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn consumption consists of a constant baseline of ~0.045 units per kiv passage plus stochastic, localized, unit-scale consumption events that are more frequent at low sarn density."
+  },
+  "tokens": [
+   [
+    1994,
+    665
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_okonjo_characterization-of-a-stochastic-large-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00377,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the drop in sarn \u0394S was approximately 1.0 units ... even at lower sarn densities"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consumption is triggered when a kiv leaves a station by passing the gate leading out of it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Event frequency increases with sarn density, contradicting PAPER-14BA's decreasing claim",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kivs leaving a station sometimes consume a discrete unit of sarn, with constant magnitude ~1 unit and frequency increasing with sarn density."
+  },
+  "tokens": [
+   [
+    2110,
+    518
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_ruiz_evidence-for-a-density-dependent-frequen",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00367,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "large-scale sarn consumption events ($\\Delta S \\approx 1.0$)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consumption events... estimated by comparing the observed sarn depletion at station 0 with the expected depletion from the constant consumption process"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB reports p approximately constant for S >= 1.0",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The frequency of discrete sarn consumption events per kiv passage increases with sarn density."
+  },
+  "tokens": [
+   [
+    2138,
+    501
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_density-dependent-trend-in-large-scale-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00325,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn amount ... at the end of the experiment; sarn drop in the absence of large-scale events"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "large-scale sarn consumption events ($\\Delta S \\approx 1.0$) ... sarn consumption constant $C$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "event frequency p reported constant for S>=1 by PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "S=25 measurement (p~0.0018) deviates from increasing trend",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The frequency p of large-scale sarn consumption events per kiv passage increases with initial sarn density S."
+  },
+  "tokens": [
+   [
+    2062,
+    414
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_observations-of-density-dependent-sarn-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00314,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "frequency p of large-scale sarn consumption events (\u0394S \u2248 1.0) measured at the station immediately after the kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "decreasing frequency trend reported in PAPER-C53E conflicts with measurements",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The frequency of large sarn consumption events (p) is an increasing function of sarn density over S in [10, 40]."
+  },
+  "tokens": [
+   [
+    1886,
+    445
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_preliminary-evidence-for-an-increasing-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00254,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "frequency p of large-scale sarn consumption events... increases with sarn density S"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "observed increasing p vs constant/decreasing frequency models",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The frequency of large-scale sarn consumption events increases with sarn density, with low-precision estimates p\u22480.25 at S=10, p\u22480.46 at S=25, and p\u22480.63 at S=40."
+  },
+  "tokens": [
+   [
+    1690,
+    372
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_marchetti_preliminary-investigation-into-the-densi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0043,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "large-scale consumption events of magnitude \u0394S \u2248 1.0; a continuous consumption constant C"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "stochastic consumption of sarn ... minimizing the depletion of sarn"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting reported trends of p(S) (increasing vs constant vs decreasing)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The frequency of large discrete sarn consumption events decreases (or stays constant) as sarn density increases, with earlier increasing trends attributed to gauge imprecision."
+  },
+  "tokens": [
+   [
+    2031,
+    679
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_density-dependent-decrease-in-the-freque",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00432,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "counting discrete sarn drops (\u0394S \u2273 0.5) ... large-scale sarn consumption events (\u0394S \u2248 1.0)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "stochastic, large-scale sarn consumption mechanism ... event frequency p (the probability of an event occurring per kiv passage)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "recent reports of increasing event frequency with density",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The frequency of large-scale sarn consumption events per kiv passage decreases as sarn density increases."
+  },
+  "tokens": [
+   [
+    2189,
+    633
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_density-dependent-decrease-in-the-freque",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00372,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "discrete drops in the sarn amount ($\\Delta S \\approx 1.0$)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "probability of a discrete consumption event occurring per kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Prior papers report increasing event frequency with density; this paper finds decreasing",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage probability of large (~1 unit) stochastic sarn consumption events decreases as sarn density increases, in the non-depleting regime."
+  },
+  "tokens": [
+   [
+    1994,
+    542
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_abiodun_high-precision-measurement-of-sarn-consu",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00377,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the discrete consumption magnitude of \u0394S \u2248 1.0"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn drops of magnitude \u0394S \u2248 1.0 synchronized with kiv passage events"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "consumption frequency contradicts constant/decreasing frequency models",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The probability of a discrete sarn consumption event (of magnitude ~1 unit) at a traversed station increases with sarn density, measured as p \u2248 0.034 at S = 10."
+  },
+  "tokens": [
+   [
+    1857,
+    597
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_evidence-for-a-density-dependent-decreas",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0056,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consumption events (\u0394S \u2248 1.0)... a discrete drop in the sarn reading \u0394S \u2273 0.5 between consecutive gauge measurements"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the frequency p (defined as the probability of an event occurring per kiv passage) depends on the initial sarn density"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier reports of increasing or constant event frequency with S",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The frequency of discrete sarn consumption events per kiv passage decreases with increasing sarn density."
+  },
+  "tokens": [
+   [
+    2106,
+    950
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_evidence-for-an-increasing-trend-in-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00608,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stochastic consumption events as discrete drops in the sarn level of \u0394S \u2248 1.0"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "probability of a discrete consumption event occurring per kiv passage ... sarn consumption events"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting trends (increasing/constant/decreasing) in event frequency vs density among prior studies",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The frequency of large-scale (single-unit) sarn consumption events per kiv passage increases with sarn density."
+  },
+  "tokens": [
+   [
+    2093,
+    336
+   ],
+   [
+    2093,
+    593
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_marchetti_evidence-for-a-constant-frequency-of-lar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00602,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "large-scale sarn consumption events ($\\Delta S \\approx 1.0$) ... a discrete consumption event"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier density-dependent trends for event frequency p contradicted by constant p across densities",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The probability of a discrete large-scale sarn consumption event per kiv passage is constant at p \u2248 0.1, independent of sarn density."
+  },
+  "tokens": [
+   [
+    2037,
+    1068
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_adeyemi_evidence-for-an-increasing-trend-in-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00453,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "To detect consumption events (\u0394S \u2248 1.0) ... discrete consumption events per kiv passage"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "large-scale sarn consumption events ... number of discrete consumption events per kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "higher p at S=10.0 conflicts with decreasing or constant p models",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The frequency p of discrete ~1-unit sarn consumption events per kiv passage increases with sarn density S, from about 0.04 at S=1 to higher values at S=10."
+  },
+  "tokens": [
+   [
+    1949,
+    742
+   ]
+  ]
+ }
+]

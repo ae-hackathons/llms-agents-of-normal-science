@@ -1,0 +1,3036 @@
+[
+ {
+  "paper": "G01-P03_nakamura_transit-on-compact20-depends-on-the-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00466,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "increasing sarn at the departure station should decrease first-step time over amounts 0\u201330"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "adding 10 sarn at station 0, without changing station 10, raised this to 0.8468; uniform profile gives approximately the empty-condition one-beat time"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "point vs extended-profile measurement discrepancy (PAPER-C53E)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's first-step transit time depends on the sarn at its departure station relative to a background summary of sarn elsewhere on the circuit, with remote sarn slowing and local excess accelerating."
+  },
+  "tokens": [
+   [
+    2609,
+    561
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_vasquez_sarn-induced-kiv-acceleration-and-spatia",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00351,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn consistently accelerates (reduces the transit time of) kivs at the station where it is deposited"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Concentrated vs distributed sarn gives different total transit times, conflicting with simple local rule",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Transit time through a station with sarn A follows t(A)=1/sqrt(1+kA+qA^2) with k\u22480.042, q\u22480.0002, and total traversal time depends on the spatial distribution of a fixed total sarn."
+  },
+  "tokens": [
+   [
+    1890,
+    528
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_nakamura_equal-remote-sarn-load-gives-a-larger-on",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00405,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the single-deposit effect does not double when the deposit amount doubles"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "These controls confirm a remote-load delay"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Equal total remote load gives different first-step times depending on partitioning",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Single-deposit remote delay does not scale linearly with amount",
+     "response": "patch"
+    }
+   ],
+   "core_law": "First-step transit time with zero local sarn depends not only on total remote sarn but also on how that sarn is partitioned among stations, with a nonlinear response to deposit amount."
+  },
+  "tokens": [
+   [
+    2675,
+    402
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_ruiz_per-station-kiv-slowdown-on-span-a-local",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00623,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D = (1+kA)^(\u2212p): k = 0.03027, p = 0.6954. Max residual 4\u00d710\u207b\u2074."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The per-station delay depends only on the sarn at the station the kiv is traversing; co-moving and counter-moving kivs do not measurably affect each other's transit times."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Low-A residuals ~3\u00d710\u207b\u2074 of best-fit form",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Alternating profile contradicts neighbourhood-mean-sarn rule",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's per-station crossing time depends only on the sarn at that station, is the same in both directions and for all kivs, and is best fit by d(A)=(1+kA)^(-p) with k\u22480.0303, p\u22480.695."
+  },
+  "tokens": [
+   [
+    2968,
+    803
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_nakamura_station-local-acceleration-by-sarn-kiv-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00588,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Positive sarn on a kiv's departure station shortens its first traversal time; the effect ... is not yet described by a validated universal formula."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Opposing kivs traverse one another without an observed reflection or delay; effect follows the occupied/departure station, rather than merely the gate being crossed."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Gauge readings show no measurable sarn transport or depletion during the tested runs; sarn remains at its deposited stations within gauge resolution, including after a kiv passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "Extended sarn profiles gave slower traversal than identical localized point deposits",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Positive sarn at a kiv's departure station shortens its local traversal time in either direction, with no validated universal formula; sarn appears stationary and opposing kivs pass through each other."
+  },
+  "tokens": [
+   [
+    2849,
+    778
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_abiodun_kiv-step-time-is-the-local-factor-d-a-di",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00654,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A)=(1+kA)^{-p} with k=0.03016, p=0.6973"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_i=d(A_i)/\\bar d, \\bar d mean of d(A_j) over all N stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "steps for different kivs add independently; in either direction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "no sarn movement was re-tested"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span looks local but compact20 depends on whole ring",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's step time at a station equals d(A)=(1+kA)^-p evaluated at that station's sarn, divided by the mean of d over all stations of the circuit."
+  },
+  "tokens": [
+   [
+    4072,
+    540
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_greenberg_systematic-full-lap-transit-time-residua",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00354,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the total transit time for one full lap should be ... d(A_i)/\\bar{d}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the mean-normalized kiv step law predicts that for a ring of N stations ... the total transit time for one full lap should be ... N"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "full-lap times on compact20 consistently below N beats, even for empty rings",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The mean-normalized kiv step law T_i = d(A_i)/\\bar{d} holds at single-step level, but full-lap times on small rings fall slightly short of N due to a systematic instrumental effect."
+  },
+  "tokens": [
+   [
+    2137,
+    472
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_repeated-full-circuit-tests-of-the-mean",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00566,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A)=(1+0.0301643 A)^(-0.69733574) and T_i=d(A_i)/mean_j(d(A_j))"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Under the same law, the complete-lap time must be 20 beats and each five-site segment time 5 beats, at every lap and in either direction."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The observations in PAPER-C53E that sarn was not measurably transported or depleted motivate treating this as a transit-time test"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Loaded-ring lap time 19.9930 beats vs predicted 20 (empty control 19.99925)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Reverse-direction five-step segments 4.99891 beats vs predicted 5",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is d(A_i) normalized by the mean of d over the ring, d(A)=(1+0.0301643 A)^(-0.69733574), giving an exactly invariant full-lap time."
+  },
+  "tokens": [
+   [
+    2572,
+    799
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_eriksen_the-removed-sarn-unit-is-carried-by-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00595,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv picks up exactly 1 unit of sarn with probability about 0.045; discrete pickup events"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "static law T_i=d(A_i)/\\bar d with d(A)=(1+0.03016A)^{-0.6973}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T_i=d(A_i)/\\bar d ... changes amounts (and hence later step times and \\bar d)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposited at the first station it arrives at at least 5 beats after the start of the pickup step"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Drop offset is 6 stations in empty rings but not a fixed station count across profiles",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Lap time 19.9944 vs static prediction 20",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv leaving a station picks up one unit of sarn with probability about 0.045 and deposits it at the first station it arrives at at least 5 beats after pickup, in its direction of travel."
+  },
+  "tokens": [
+   [
+    3929,
+    434
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_ruiz_on-compact20-a-kiv-s-first-step-time-dep",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00783,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "at the same local amount, T changes by up to 40% depending on the background; local amounts 0-30 give T from 0.9999 to 0.6519"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "when A equals the background b, T = 1 beat within 0.001; Remote load slows the step, by roughly 0.014 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not move during a kiv passage (gauge check, 10 beats); no sarn movement: the deposit stays put"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Local-only law of PAPER-C53E fails: background changes T at fixed local amount",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Empty-ring T is 1-2% slower than PAPER-8490 span-law fit",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Log-additive and mean-only models miss observed pattern dependence by 1-3%",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's first-step transit time depends on the whole ring's sarn pattern: uniform backgrounds cancel, remote sarn slows the step independent of distance, and no function of the total alone suffices."
+  },
+  "tokens": [
+   [
+    3576,
+    991
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_a-nominal-0-5-unit-deposit-gives-persist",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00455,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "does not establish whether the cause is the physical deposit state or gauge response; proposes stochastic rounding of fractional deposits to adjacent integer states"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "nominal 0.5-unit deposit yields near-0/near-1 gauge readings rather than ~0.5",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A nominal 0.5-unit deposit on compact20 produces persistent bimodal fine-gauge readings near 0 and 1, attributable to stochastic rounding of the deposit to integer states or to a quantized gauge response, and no resolved one-kiv effect at time 5."
+  },
+  "tokens": [
+   [
+    2379,
+    608
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_ruiz_kiv-transit-on-the-span-instrument-sarn",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00774,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d = 1/sqrt(1+kA+qA\u00b2): k\u22480.0423, q\u22480.00021 ... per-station transit time ... depends only on the local sarn amount"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Two kivs ... pass each other with no visible interaction; The per-station transit time depends only on the sarn at that station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not diffuse or move during the experiments and is not consumed by a passing kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "simple linear form 1/(1+kA) excluded by the amount scan",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's per-station transit time depends only on the local sarn amount, decreasing sub-linearly, best fit by 1/sqrt(1+kA+qA\u00b2) with k\u22480.042, q\u22480.0002."
+  },
+  "tokens": [
+   [
+    2738,
+    1235
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_greenberg_refinement-of-the-carried-sarn-drop-dela",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00258,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn removal from a source station occurs as a discrete 1-unit event upon kiv departure."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv passage from a 30-unit sarn source results in a one-unit discrete loss of sarn, which is subsequently carried and redeposited at a downstream station."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "carrying speedup hypothesis (PAPER-D755) predicts faster arrival for carrying kivs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is carried by kivs as discrete units and redeposited about 5.0 beats after pickup, with no change to the kiv's speed while carrying."
+  },
+  "tokens": [
+   [
+    1953,
+    297
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_greenberg_dynamical-sarn-redistribution-and-the-or",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00447,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the cumulative lap time... does not equal the number of stations N, but instead exhibits a persistent lap-time deficit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv passage removes a unit of sarn and deposits it elsewhere after a 5-beat delay"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap-time deficit: observed lap time persistently below N beats",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv step time is the mean-normalized local factor d(A_i)/mean d(A), which holds only for the first step because kiv passages actively redistribute sarn, causing a persistent lap-time deficit."
+  },
+  "tokens": [
+   [
+    2189,
+    650
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_eriksen_kiv-passages-remove-sarn-in-discrete-1-u",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00914,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the distribution is bimodal at 0 and 1 unit... signature of a discrete event with probability about 0.05 per passage, removing 1 unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T_i=d(A_i)/\\bar d with d(A)=(1+0.03016A)^{-0.6973}... removing sarn raises d most where d is steepest"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "static mean-normalised step law... \\bar d the mean of d over all stations; total gauged sarn was 319.94... change +0.05\u00b10.33, while individual stations changed"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each departure from a station with at least 1 unit of sarn removes exactly 1 unit... The removed unit is redeposited at other station(s), conserving total sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Lap times fall short of the static law's exact N-beat prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Visited stations lose integer units of sarn despite static-sarn assumption",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv departure removes one unit of sarn with probability about 0.045 (capped by the amount present) and the unit is redeposited elsewhere, with crossing times given by the mean-normalised law d(A_i)/mean d using current amounts."
+  },
+  "tokens": [
+   [
+    4439,
+    1014
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_dubois_the-compact20-lap-deficit-grows-as-a-loa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00739,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the mean-normalised step law of PAPER-C53E gives exactly N for any profile, because the step times sum to N by construction"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Doubling the kiv count on a uniform ring left each kiv's period unchanged within error"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A patch spreads forward as the kiv circulates... consistent with the carry-and-drop behaviour of PAPER-14BA (sarn is carried ahead of the kiv)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "contradicted"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap deficit exists despite static step law summing to exactly N",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "patch direction asymmetry contradicts earlier direction symmetry",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The lap-period deficit on compact20 is governed by the number and pattern of sarn-occupied stations rather than total sarn, is not additive over kivs, and grows as a loaded patch spreads during circulation."
+  },
+  "tokens": [
+   [
+    3649,
+    850
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_dubois_an-850-repeat-loaded-patch-replication-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00411,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The test conditions on detected source loss; it does not identify all microscopic details of pickup or carrying."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's source-loss interval shortening (\u22120.00294) fell short of the \u22120.00386 mean-normalized prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Observed shift 3.2 SE less negative than PAPER-D755's uniform carry-speedup prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On a loaded patch, the gate-0-to-6 interval change after source loss matches the mean-normalized depletion prediction alone, with no resolved additional uniform carry-speedup term."
+  },
+  "tokens": [
+   [
+    2318,
+    529
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_dubois_lap-period-residuals-on-compact20-are-am",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00774,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one unit was lost in about 3% of single departures; station amounts in whole units"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "uniform rings give a period 20 + \u03b4(A) with \u03b4 negative"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the period is direction-symmetric and does not drift over 200 laps"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn is redistributed during circulation... It was either carried by the kiv or deposited farther away."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u03b4 \u2260 0 on uniform rings contradicts the static mean-normalised law (PAPER-C53E)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "\u03b4(A) saturates and drops at A = 30, not fit by \u2212a\u00b7A/(A+b)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "single-departure 3.3% unit loss compatible with PAPER-8490 q \u2248 0.045 but does not explain the plateau",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The circulation period on compact20 deviates from 20 beats in a sarn-dependent, saturating, direction-symmetric way, while total sarn is conserved but redistributed among stations during circulation."
+  },
+  "tokens": [
+   [
+    3245,
+    1058
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_kowalczyk_the-drop-deposit-acts-before-the-drop-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00717,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "conditioning each lap on a one-unit loss at the source station; removing 1 unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A)=(1+0.03016A)^\u22120.6973"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "shortened only by the whole-ring denominator change predicted by PAPER-C53E's law, d\u0304 over all 20 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn... carried 5.0 beats; deposited at the first arrival at or after that time"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755's carrying speedup on intermediate steps",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "lap deficit residual factor of two in uniform rings",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The deposit acts before the drop station's own step, intermediate carried steps change only via the ring-wide denominator, and there is no carrying speedup."
+  },
+  "tokens": [
+   [
+    3952,
+    721
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_achterberg_sarn-pickup-is-not-present-at-kiv-releas",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00783,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Fractional deposits were avoided because PAPER-14BA found near-integer repeat-to-repeat states"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consistent with the established approximately 0.045 event rate... This result does not challenge the carried-unit or delayed-drop findings"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "No detectable sarn loss at 0.2 beats vs PAPER-8490 model's pickup-at-start-of-step",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs do not remove a sarn unit at release; the roughly 0.045-probability one-unit pickup becomes detectable only after 0.2 and by 1.2 beats, consistent with pickup at or after the first completed traversal of the station."
+  },
+  "tokens": [
+   [
+    2619,
+    511
+   ],
+   [
+    2619,
+    613
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_dubois_carried-sarn-does-not-speed-the-kiv-and",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00814,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickups were attributed by a one-unit loss at the source... Each gain was 0.8\u20131.2 units against gauge noise 0.1."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the published law, PAPER-C53E (T_i = d(A_i)/d\u0304, d(A) = (1+0.03016A)^\u22120.6973)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "T_i = d(A_i)/d\u0304 (crossing time set by own sarn relative to a ring-average, a mean-field normalisation)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv carrying a unit... Every pickup from station 0 dropped its unit at station 6 (22/22)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "rejection of PAPER-14BA's 0.0033 beats/step carrying speedup",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-14BA's drop-delay window (5.27, 5.57] excluded",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv that picks up a sarn unit is not sped, and drops the unit at the first station arrival at least 5.0 beats (window 4.81\u20135.20) after pickup."
+  },
+  "tokens": [
+   [
+    3388,
+    1104
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_sorensen_a-1-200-repeat-replication-finds-similar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00406,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "I measured station 0 once at 1.5 beats... classified a pickup as a reading below the initial amount... after the source's first departure"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier apparent lower 1-unit pickup rate",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Pooled rate 3.25% below nominal q=0.045",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's first departure from a sarn-loaded source picks up one unit with a probability of roughly 0.02-0.045, without resolved dependence on the source amount."
+  },
+  "tokens": [
+   [
+    2515,
+    455
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_dubois_drop-timing-is-set-from-the-pickup-step",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00664,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Using d(A)=(1+0.03016A)^\u22120.6973 and the mean-normalised step law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the mean-normalised step law (PAPER-C53E, with dbar set by the ring's amounts)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A unit picked up at station 0 is deposited at the first arrival at least about 4.0 beats after the end of the pickup step"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB: carried unit from a 10-unit source not observed at stations 5-9 on loaded rings",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Start-based 5.0-beat drop rule cannot fit both source-30 and source-10 cases",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited at the first arrival at least about 4.0 beats after the end of the pickup step, not 5.0 beats from its start."
+  },
+  "tokens": [
+   [
+    3789,
+    636
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_dubois_a-loaded-patch-test-finds-little-additio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00785,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "conditioning on a one-unit loss at the source detected by a gauge"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the changed source affects their times through the denominator... denominator recomputed over all 20 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "carrying a removed sarn unit speeds a kiv on intermediate steps; the stochastic pickup process; the drop is beyond station 6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "loaded-patch interval shortening (\u22120.002944) far less than alpha=0.06 carry model predicts beyond the normalization shift",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The paper tests whether a carried sarn unit produces extra speedup on intermediate stations beyond the mean-normalized static law, finding the alpha=0.06 carry term unsupported on already-loaded stations."
+  },
+  "tokens": [
+   [
+    2675,
+    1265
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_eriksen_a-carrying-kiv-is-sped-up-by-about-0-003",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01067,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup occurs by \"removing exactly 1 unit when it occurs\"; sarn handled in whole units."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Step times use d(A)=(1+0.03016A)^{-0.6973}; sarn sets station size, refined to d(A_i+\u03b1 c_i)."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_i = d(A_i+\u03b1 c_i)/d\u0304, d\u0304 the mean of d over all 20 stations."
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A carrying kiv's \"intermediate step times shortened by about 0.003 beats per step... relative to a non-carrying kiv at the same stations\"."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs pick up one unit and \"carried about 5 beats and dropped\"; delay narrowed to (5.27,5.57] beats."
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Observed lap deficits exceed PAPER-14BA static-law predictions",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Drop at station 7 instead of station 6 under a 5.0-beat delay",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Pickup rate from 1-unit station (0.018) below constant q\u22480.045",
+     "response": "patch"
+    },
+    {
+     "anomaly": "\u03b1=0.06 fits laps but direct empty-station measurement implies \u03b1\u22480.13",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv carrying a picked-up unit is sped up by about 0.003 beats per intermediate step, the unit is deposited after a delay of about 5.5 beats, and step times follow d(A_i+\u03b1 c_i)/d\u0304 with pickup probability q(A) that is lower at one unit."
+  },
+  "tokens": [
+   [
+    4394,
+    1375
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_greenberg_reconciliation-of-the-sarn-drop-mechanis",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00684,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "picking up one unit of sarn; discrete 5.0-beat delay between pickup and redeposition"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The transit time is governed by the mean-normalized law T_i = d(A_i)/d\u0304"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "There is no observable decrease in transit time for a kiv carrying a unit of sarn compared to an unburdened kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "probability q \u2248 0.045 of picking up one unit of sarn ... dropped at the first station it reaches at or after 5.0 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "carrying speedup reports",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "persistent lap-time deficit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up unit sarn with probability q\u22480.045 and drop it at the first station reached at or after 5 beats, with transit times given by the mean-normalized law and no carrying speedup."
+  },
+  "tokens": [
+   [
+    2049,
+    1251
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_drop-eligibility-is-strict-amount-compar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00858,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a carried sarn unit drops... a one-unit loss at station 0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A)=(1+0.03016A)^{-0.6973} (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step/arrival times use $T_i=d(A_i)/\\bar d$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "q=0.045 pickup removing 1 unit at departure, 5.0-beat timer from pickup-step start, first-timed-arrival drop"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "drop at exact equality occurs about half the time, not deterministically",
+     "response": "patch"
+    },
+    {
+     "anomaly": "station 0 not restored on next lap after ineligible timed arrival (PAPER-14BA claim 5)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried sarn unit is dropped at the first station reached after a 5.0-beat timer if and only if its sarn is strictly less than the pickup station's amount before removal, with probability one-half at equality and discard on ineligible arrival."
+  },
+  "tokens": [
+   [
+    4027,
+    1018
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_castellanos_a-loaded-compact20-ring-drops-the-carrie",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00618,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The step-to-step timing on this loaded ring is unchanged by the pickup within 0.02 beats."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup from station 0 is seen as a one-unit loss... In all 14 the unit appears at station 6."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Drop skips station 5 despite arrival at 4.87\u20135.01 beats, contradicting simple 5.0-beat and end-of-step rules",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is deposited at the first station whose arrival exceeds a drop threshold lying above about 5.01 beats on a loaded compact20 ring."
+  },
+  "tokens": [
+   [
+    3092,
+    769
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_castellanos_drop-deposit-on-compact20-is-at-an-absol",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0052,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn ... deposited to the station the kiv occupies at the deposit time"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "30-unit station receives unit, contradicting PAPER-D755 strict amount eligibility",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "landing station inconsistent with pickup-end-relative deposit clock",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited to the station the kiv then occupies at an absolute clock time of about 6.3 beats after release, with no amount eligibility."
+  },
+  "tokens": [
+   [
+    3283,
+    468
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_fine-gauge-first-passage-measurements-fi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00307,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a small low-reading component consistent with discrete one-unit losses"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a one-unit source loss was scored when... pickup probability is compatible with a common value near 0.034 per passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "pickup rate lower than earlier 0.045 estimate",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's first passage at a sarn source picks up one sarn unit with a probability of about 0.034, with no resolved dependence on the source amount."
+  },
+  "tokens": [
+   [
+    2297,
+    298
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_synthesis-of-the-sarn-redistribution-mec",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0037,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn pickup is a stochastic 1-unit discrete event occurring after the first traversal"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The carried sarn unit does not measurably increase the kiv's transit speed during intermediate steps"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn pickup and redeposition occur as discrete 1-unit events per passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "other",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap-time deficits previously attributed to carrying speedup",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn moves only by kivs picking up single discrete units and redepositing them at eligible stations, with no intrinsic speed change to the carrying kiv."
+  },
+  "tokens": [
+   [
+    1856,
+    598
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_lindqvist_the-carried-sarn-unit-is-deposited-5-5-b",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00825,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup probability 0.045 removing one unit at the end of the pickup step"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "d(A)=(1+0.03016A)^{-0.6973} (PAPER-C53E); Step and arrival times use d(A_i)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the attached theory (mean-normalised step law of PAPER-C53E)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposited ... 5.5 beats after the pickup step ends, to whichever station the kiv occupies at that moment, irrespective of that station's amount"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB eligibility/equality/discard rules conflict with PAPER-CF53 timing",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "earlier no-drop and half-drop results on loaded rings",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "deposit delay measured as 4.0 beats in PAPER-CF53",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited, with no amount eligibility, to the station occupied by the kiv at a clock time 5.5 beats after the pickup step ends."
+  },
+  "tokens": [
+   [
+    3566,
+    1089
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_lindqvist_a-profile-separating-the-4-first-arrival",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0072,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "step law with discrete levels; \"6 repeats showed a one-unit loss at station 0 ... the unit appeared at station 7\""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "d(A)=(1+0.03016A)^(-0.6973), predicted absolute gate times ... measured means 0.885, 5.469, 6.144, 7.209"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Using T_i = d(A_i)/d\u0304, d(A)=(1+0.03016A)^(-0.6973)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv leaving a station picks up one unit ... the unit is deposited in full, at empty station 7 ... conserved between source and station 7"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "+4 first-arrival rule predicts station 6, but no deposit occurs there",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "D755 amount-eligibility predicts discard at ineligible station 6, but full deposit occurs at station 7",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Deposited sarn reappears at the station the kiv occupies at a fixed clock of pickup-end plus 5.5 beats, not at the first arrival after pickup-end plus 4 beats."
+  },
+  "tokens": [
+   [
+    3260,
+    948
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_sorensen_a-delayed-receiver-test-rejects-the-firs",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00476,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "18 showed a one-unit source loss... consistent with a one-unit loss"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The profile and interpretation use the mean-normalized step law reported in PAPER-C53E to locate arrivals."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "mean-normalized step law reported in PAPER-C53E"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn... deposit at station 7; 18 showed a one-unit source loss"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "station 7 shows no gain despite first-arrival +4 rule predicting a deposit",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv sometimes picks up one sarn unit and later deposits it, and the deposit timing rule of first arrival after pickup-end +4 beats is rejected on this profile."
+  },
+  "tokens": [
+   [
+    2290,
+    701
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_kowalczyk_pickup-removal-is-at-the-end-of-the-pick",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": null,
+  "cost_usd": 0.01104,
+  "codes": null,
+  "tokens": [
+   [
+    3657,
+    809
+   ],
+   [
+    3657,
+    667
+   ]
+  ],
+  "error": "invalid JSON"
+ },
+ {
+  "paper": "G04-P09_brandt_verification-of-the-discrete-5-5-beat-sa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00473,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consensus emerging on a discrete 1-unit sarn transport process"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the carried sarn unit is deposited 5.5 beats after the pickup step ends, specifically at the station occupied by the kiv at that moment"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Amount-eligibility models predicted deposit depends on station amount",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Claimed carrying speedup of kivs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up a whole sarn unit and drops it at the station it occupies 5.5 beats after the pickup step ends, independent of amounts and without speed effects."
+  },
+  "tokens": [
+   [
+    2177,
+    713
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_a-measured-gate-discriminator-rejects-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00744,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "all 13 pickup events deposited a full unit at station 7 (+1.04 \u00b1 0.03) and none at station 6"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step law d(A)=(1+0.03016A)^-0.6973, PAPER-C53E"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Recomputed with T_i=d(A_i)/d\u0304 (PAPER-C53E)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "crossing times given solely by station sarn via the step law; one forward kiv, no interaction claims"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn... deposit at pickup-end + 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's E5 run appeared to fit only the absolute 6.3-beat deposit clock",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv picks up one sarn unit at a station and deposits it at the station occupied at pickup-end plus 5.5 beats, with crossing times given by the normalized step law."
+  },
+  "tokens": [
+   [
+    3815,
+    826
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P12_brandt_anomalous-downstream-sarn-gains-in-a-loa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00356,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The sarn redistribution mechanism ... is a highly predictable, discrete process; discrete 1-unit sarn redistribution model"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a removed sarn unit is carried by a kiv and redeposited 5.5 beats after the end of the pickup step"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "+1 unit gain at station 7 without source-station loss in ~5% of repeats",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn units are picked up by kivs and redeposited 5.5 beats after pickup, with occasional unexplained downstream unit gains."
+  },
+  "tokens": [
+   [
+    1880,
+    559
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_kowalczyk_independent-sarn-pickup-across-multiple",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00262,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn pickup events are independent between different kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a 1-unit pickup and a subsequent drop 5.5 beats later at the occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 reported no double pickups",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn pickup by a kiv is an independent Bernoulli event per kiv, with no global experimental suppression of simultaneous pickups by multiple kivs."
+  },
+  "tokens": [
+   [
+    1778,
+    377
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P11_castellanos_a-5-unit-source-on-a-30-unit-compact20-r",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00702,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "9 repeats showed a one-unit loss at station 0. In all 9, the unit appeared at station 6"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A) = (1+0.03016A)^(\u22120.6973)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_i = d(A_i)/mean(d), with d(A) = (1+0.03016A)^(\u22120.6973)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the picked-up unit is deposited at station 6 in 9/9 pickup repeats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "absolute 6.3-beat deposit clock predicts wrong receiver station",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "station 7 gains +1 unit with no source loss",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is deposited at the station occupied at a pickup-relative time of about 5.5 beats after pickup, with pickup frequency ~4.5% per departure."
+  },
+  "tokens": [
+   [
+    3132,
+    931
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_capacity-one-is-decisive-no-double-picku",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00691,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup of exactly one unit at the end of a departure step with probability q=0.04, only if the kiv is not already carrying (capacity one)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "mean-normalised step law T_i=d(A_i)/d\u0304, d(A)=(1+0.03016A)^(-0.6973)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "mean-normalised step law T_i=d(A_i)/d\u0304 (PAPER-C53E)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup... deposit at pickup-end + 5.5 beats to the station then occupied, with no amount eligibility"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "zero double losses among five stations vs independent pickup expectation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-8490's 7/71 missing drops in loaded ring",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv not carrying sarn picks up exactly one unit at a departure step with probability about 0.04, carries it for 5.5 beats, and deposits it at the then-occupied station; a carrying kiv cannot pick up again (capacity one)."
+  },
+  "tokens": [
+   [
+    3653,
+    740
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P13_lindqvist_secondary-pickups-explain-the-g04-p11-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.009,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a one-unit loss at station 1 (15 to 14) is accompanied by a one-unit gain at station 7 (30 to 31)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the mean-normalised step law of PAPER-C53E, d(A) = (1 + 0.03016A)^-0.6973"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the attached theory implements the mean-normalised step law of PAPER-C53E"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup probability 0.034 removing one unit at the end of a pickup step, deposit at pickup-end + 5.5 beats to the occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA gain-at-7 with no loss at station 0",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "zero double pickups among stations 0-2 despite independence predicting 3.36",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "7 of 71 losses with no gain at the predicted drop station",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv can pick up one unit of sarn at any station it departs and deposits that unit 5.5 beats later at the station then occupied."
+  },
+  "tokens": [
+   [
+    3884,
+    1141
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P14_castellanos_a-pickup-relative-deposit-clock-on-compa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0061,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A) = (1+0.03016A)^\u22120.6973 and d\u0304 the mean of d over all 20 stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_i = d(A_i)/d\u0304 with d\u0304 the mean of d over all 20 stations (PAPER-C53E)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the carried unit is deposited at a time that moves with the pickup-step duration p(A0)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "A0=2 and A0=30 landings incompatible with any single absolute deposit time",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried unit of sarn is deposited at the station the kiv occupies at pickup-step end plus a fixed offset between 5.492 and 5.510 beats."
+  },
+  "tokens": [
+   [
+    2764,
+    839
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_achterberg_pickup-eligibility-returns-after-the-dep",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0059,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A) = (1+0.03016A)^\u22120.6973 normalised by the ring mean"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "normalised by the ring mean (PAPER-C53E)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposits follow the same +5.5-beat occupied-station rule; eligibility returns after the deposit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "18 repeats with losses in both windows vs 0 predicted by permanent suppression after first pickup",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755's ~0.137 per-kiv rate presented as evidence of independent pickups by five kivs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup eligibility is a carry-state rule: a kiv can pick up at most one unit per carry, capacity one recurs after the deposit at the marginal per-departure rate q \u2248 0.041, and deposits occur +5.5 beats later at the occupied station."
+  },
+  "tokens": [
+   [
+    3239,
+    641
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_kowalczyk_spontaneous-downstream-sarn-gains-anomal",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00383,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn transport is a stochastic 1-unit discrete event... +1 sarn gains at downstream stations"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up sarn at a source station and deposits it 5.5 beats after the pickup step ends"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "+1 sarn gains at downstream stations without source depletion",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "earlier dismissal of spontaneous gains as noise or unaccounted pickups",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn transport is a stochastic 1-unit discrete pickup-and-deposit process by kivs, but rare spontaneous +1 gains can appear at downstream stations without measurable source depletion."
+  },
+  "tokens": [
+   [
+    1898,
+    598
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_kowalczyk_resolving-spontaneous-downstream-sarn-ga",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00353,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit picked up at an intermediate station ... deposited at a distance determined by the established pickup-relative clock"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "spontaneous downstream sarn gains without source depletion",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn gains previously thought spontaneous are ordinary pickups at intermediate stations, with deposit 5.5 beats after pickup-end and a universal capacity-one rule per kiv."
+  },
+  "tokens": [
+   [
+    2030,
+    504
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_the-ring50-spontaneous-gain-signal-is-la",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00532,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Station 6 is the expected receiver of a station-0 pickup; five of six station-6 gains accompany source declines >0.5."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Reported station-10 spontaneous sarn gain (PAPER-D755 broad-screen candidates)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The claimed spontaneous sarn gains in the ring50 run are attributable to the known station-0 pickup-and-deposit process plus screen artifacts, not to sarn creation."
+  },
+  "tokens": [
+   [
+    2788,
+    654
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_halloran_a-one-unit-source-suppresses-apparent-fi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00406,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn... carried unit can return"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=1 effective pickup rate (~0.028) lower than amount-10/30 rate (~0.046)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Prior PAPER-C53E found no resolved amount dependence",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv departing a station has a roughly constant per-departure probability of picking up a sarn unit, with apparent rates reduced at a one-unit source under a finite-inventory model."
+  },
+  "tokens": [
+   [
+    2490,
+    461
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_farrokhzad_pickup-occurs-at-every-station-a-kiv-lea",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0077,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the step law T_i = d(A_i)/mean(d) with d(A)=(1+0.03016A)^\u22120.6973"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T_i = d(A_i)/mean(d) ... The landing station therefore moves with the local step times"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "one-unit losses occur at every station the kiv departs ... reappears at the station the kiv occupies 5.5 beats after the pickup step ends"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "landing stations vary with source, conflicting with PAPER-8490's absolute 6.3-beat deposit clock",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deposits go to higher- and equal-amount stations, conflicting with PAPER-D755 strict amount eligibility",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "7-12% of lap-1 losses show no gain at the predicted station",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Every departing kiv can pick up one sarn unit, which is deposited at the station occupied 5.5 beats after the pickup step ends, with step times given by the mean-normalised law d(A)=(1+0.03016A)^-0.6973, independent of the target station's amount."
+  },
+  "tokens": [
+   [
+    3009,
+    1140
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_farrokhzad_pickup-probability-rises-with-source-amo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00548,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup removes its unit at the end of the departure step; loss rate rises with amount at source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "flat pickup probability q from earlier papers vs rising loss rate with source amount",
+     "response": "patch"
+    },
+    {
+     "anomaly": "mixed-run vs isolated-run 30-unit rates differ (0.075 vs 0.038)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Per-departure pickup probability of a kiv rises with the source station's sarn amount, approximately q \u2248 0.025\u00b7A^0.23 over 1\u201330 units."
+  },
+  "tokens": [
+   [
+    3202,
+    558
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_achterberg_pickup-probability-depends-on-source-amo",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00708,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a 0.4-noise gauge plus a Bernoulli 1-unit loss at that rate"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the first step from a loaded station is 0.985 beats at A=1 and 0.970 beats at A=2"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "keeps the PAPER-D755 structure \u2014 mean-normalised step law of PAPER-C53E"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "independent pickups by different kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity one per kiv with pickup eligibility returning after the deposit, deposit at pickup-step end +5.5 beats to the occupied station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "q(1) and q(2) about half the 30-unit pickup rate, rejecting constant Q",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-departure pickup probability depends on the source amount as the saturating form q(A)=0.045A/(A+1) rather than a constant, within the existing pickup-deposit framework."
+  },
+  "tokens": [
+   [
+    3741,
+    768
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_attribution-safe-test-of-kiv-to-kiv-pick",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "0, 1 and 2 units lost in 397, 92 and 11 repeats, with clean reading clusters at 30.00, 29.00 and 28.01"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step times use d(A) = (1+0.03016A)^\u22120.6973"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "normalised by the ring mean (PAPER-C53E)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Simultaneous pickups are independent per kiv with the single-kiv rate"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the number of pickups among five simultaneous departures ... before any deposit (earliest \u22486.15 beats)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755's 0.137 per-kiv pickup figure",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "at-most-one-pickup-per-station/step/run rules vs observed 2-unit losses",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each kiv independently picks up at most one unit of sarn per departure with probability q \u2248 0.046 at 30 units, with capacity one per kiv rather than per station or step."
+  },
+  "tokens": [
+   [
+    3444,
+    1559
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_farrokhzad_pickup-relative-deposit-clock-on-a-50-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00813,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "Using the step law of PAPER-C53E to compute arrival times, pickup-end = d(A0)/d\u0304"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup-end = d(A0)/d\u0304, d\u0304 = mean over all 50 stations; 'the 20-station ring, whose step normaliser is strongly affected by the whole circuit'"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn... lands at the station occupied at T = pickup-end + \u03b4"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Absolute 6.3-beat landing rule (PAPER-8490) predicts station 5, never observed",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "4% of repeats show +1 at station 7 with no loss at station 0",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Residual losses at station 0 with no landing at gauged stations 5-7",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A carried sarn unit lands at the station the kiv occupies at pickup-end plus about 5.5 beats, with pickup times computed from the C53E step law normalized over all 50 stations."
+  },
+  "tokens": [
+   [
+    3286,
+    1151
+   ]
+  ]
+ }
+]

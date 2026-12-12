@@ -1,0 +1,3036 @@
+[
+ {
+  "paper": "G01-P01_achterberg_fractional-sarn-stacked-deposits-and-a-r",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P01_achterberg_fractional-sarn-stacked-deposits-and-a-r/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "including fractional $s$; there is no integer rounding, threshold, or discontinuity in $s$."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s)=(1+0.03019s)^{-0.69721}$ beats per one-station step, for $0\\le s\\le30$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Mean gate times give steps of $1.000$ except the step between gates 109 and 110... Neighbouring steps are unaffected."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the step leaving a station depends only on the (total) sarn at that station... same leftward and rightward at fractional $s$."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "PAPER-D755 and PAPER-14BA agree that on `span` sarn is static"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "corpus s=0.2,0.5 points deviate 0.002-0.003 from smooth law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The step time leaving a station depends only on the total, continuously variable static sarn there as tau=(1+0.03019s)^-0.69721, with no effect on other stations and no dependence on direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4564,
+   "completion_tokens": 1118,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 589,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_brandt_local-sarn-law-for-kiv-travel-on-the-spa",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P02_brandt_local-sarn-law-for-kiv-travel-on-the-spa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "its step time from station $x$ is $1/v(s_x)$ where $s_x$ is the sarn at the origin station $x$ alone, with $v$ given by the table"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "there is no position dependence beyond $s_x$"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "not on the destination station, its history, the direction of travel, other kivs, or position"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn is a static field, unchanged by kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear speed law v=1+0.02s misses large-s data",
+     "response": "patch"
+    }
+   ],
+   "core_law": "On a static sarn field, a kiv's step time depends only on the sarn at the origin station via a measured, monotonically increasing speed function (cubic in sarn); kivs are independent and exit at the instrument ends."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5073,
+   "completion_tokens": 1444,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 995,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_tanaka_station-to-station-kiv-motion-step-time",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P03_tanaka_station-to-station-kiv-motion-step-time/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The duration of the step leaving station $i$ is $\\tau(s_i)=(1+0.0306s_i)^{-0.69}$ beats, where $s_i$ is the sarn at the *source* station"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a step from a zero-sarn station takes 1 beat regardless of neighbouring sarn"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "depends only on the sarn deposited at that source station, not on the destination station, a sarn gradient, other kivs, or the instrument's history"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn itself is static in time, is read unchanged by a gauge, and is not altered by a passing kiv."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A kiv steps station to station, and each step's duration is set only by the sarn at the source station via \u03c4(s)=(1+0.0306s)^-0.69 beats; sarn is static and unaffected by kivs, and kivs do not interact."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4469,
+   "completion_tokens": 1206,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 726,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_adeyemi_beyond-s-30-the-power-law-extrapolates-t",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P04_adeyemi_beyond-s-30-the-power-law-extrapolates-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "on `span60`, $\\tau(s)=(1+0.02984s)^{-0.6963}$ (RMS $1.7\\times10^{-4}$ beats)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the step leaving station $x$ taking $\\tau(s_x)=(1+as_x)^{-b}$ beats with $s_x$ the sarn at $x$"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span-fitted power law over-predicts kiv speed on span60 at every s>=5, by up to ~20 standard errors",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time leaving a station follows a power law (1+as)^(-b) in that station's sarn up to s=60, with b about 0.697 on both instruments and a coefficient a that differs between instruments (0.03019 on span, 0.02984 on span60)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5102,
+   "completion_tokens": 1285,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 818,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_brandt_beyond-s-30-and-across-instruments-power",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P05_brandt_beyond-s-30-and-across-instruments-power/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fits of $\\tau=(1+as)^{-b}$: `span60` $a=0.02994$, $b=0.69445$... `highsarnx` $a=0.03012$, $b=0.69545$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a single-station spike of 50 speeds only the step leaving that station"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's step time $\\tau$ depends only on sarn $s$ at the station left... leftward $\\tau(50)$ equals rightward $\\tau(50)$"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "static gauges equal to deposited sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "tau at fixed s differs between instruments beyond standard errors",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time leaving a station follows a power law (1+as)^-b in that station's own sarn up to s=60, with instrument-specific parameters a and b."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5109,
+   "completion_tokens": 1312,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 837,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_tanaka_beyond-s-30-and-beyond-span-the-power-la",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P06_tanaka_beyond-s-30-and-beyond-span-the-power-la/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On `span`, $\\tau(s)=(1+0.0300s)^{-0.7}$ for $0\\le s\\le30$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "coefficient a differs between instruments by many standard errors under identical requests",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Brandt's cubic and the PAPER-C53E parameters mispredict tau at s=60",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time at a station with sarn s follows tau=(1+a s)^-0.7 up to s=60, with exponent 0.7 universal and coefficient a (about 0.030) recalibrated per instrument."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4853,
+   "completion_tokens": 969,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 546,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_achterberg_a-fifth-instrument-breaks-spec-based-exp",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P07_achterberg_a-fifth-instrument-breaks-spec-based-exp/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "described by $\\tau(s)=(1+a_{\\rm inst}s)^{-0.7}$ with $a=0.03002$ (`span`), $0.02962$ (`span60`)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span5k a=0.0302 matches no instrument sharing its specs; a not set by any listed specification",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time at a station with s units of sarn is (1 + a s)^(-0.7), with a universal exponent and an instrument-specific coefficient a near 0.03 that must be calibrated for each instrument."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5303,
+   "completion_tokens": 1091,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 689,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_brandt_station-count-sets-the-power-law-coeffic",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P08_brandt_station-count-sets-the-power-law-coeffic/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On `span5k`... $\\tau(s)=(1+0.02985s)^{-0.7}$ beats per step for $s=20,30,60$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "coefficient a differs between instruments (span60 vs 5,000-station instruments)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span's a=0.0300 at 2,000 stations not explained by station count",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time at a sarn-loaded station follows (1+as)^-0.7, with the coefficient a depending on instrument station count, tentatively a \u2248 0.0300 - 0.7/N."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4965,
+   "completion_tokens": 1068,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 655,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P09_achterberg_adjudicating-the-span5k-conflict-g01-p07",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P09_achterberg_adjudicating-the-span5k-conflict-g01-p07/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The joint clean-corpus fit is $\\tau(s)=(1+a_{inst}s)^{-0.7}$ with $a=0.03003$ (`span`), $0.029616$ (`span60`)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 span5k run gives a=0.0302, unlike other 5000-station instruments",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "a differs between station counts (2000 vs 5000)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span's a exceeds the N-scaling prediction",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time under uniform contiguous sarn s follows (1+a s)^(-0.7), with a near 0.03 varying slightly by instrument, approximately as 0.0300-0.75/N for per-60, window-null instruments."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5426,
+   "completion_tokens": 1286,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 800,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P10_brandt_the-span5k-contradiction-is-an-estimator",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P10_brandt_the-span5k-contradiction-is-an-estimator/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pooling all 18 `span5k` repeats ... gives the joint fit $\\tau(s)=(1+0.02987s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA span5k tau(60) disagreeing with PAPER-8490 grouping",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "instrument-dependent a differing by station count",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span instrument a=0.03002 anomalous under the station-count scaling",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The step time at a station carrying sarn s follows (1+a s)^-0.7, with a about 0.0299 for 5,000-station instruments, and a tentatively scales as a \u2248 0.0300 \u2212 0.7/N with station count N."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5854,
+   "completion_tokens": 1049,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 580,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P11_tanaka_span5k-adjudicated-g01-p07-s-single-shor",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P11_tanaka_span5k-adjudicated-g01-p07-s-single-shor/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Inverse-variance combining both s=60 runs gives \u03c4(60)=0.48756\u00b10.00008 and a=(\u03c4^{-1/0.7}-1)/60=0.02984"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755's low span5k \u03c4(60)=0.4848 conflicts with PAPER-14BA",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "coefficient a differs between N=2000 and N=5000 instruments",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span instrument a=0.0300 at N=2000 not fitting a=0.03-0.7/N",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-step crossing time at sarn level s follows \u03c4(s)=(1+a s)^(-0.7), with a\u22480.0300\u22120.7/N for null-window, per-station-60 instruments of N stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5405,
+   "completion_tokens": 1053,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 556,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P12_adeyemi_complete-through-origin-re-analysis-of-a",
+  "path": "runs/C_meta_seed3/corpus/gen01/G01-P12_adeyemi_complete-through-origin-re-analysis-of-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With b fixed at 0.7, \u03c4(s)=(1+as)^{-0.7} gives a=0.03002 (span, 48 runs)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "confirm \u03c4 depends on source-station sarn only, at the \u226410^{-3} level; no dependence on destination sarn, position, or direction"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no dependence on destination sarn, position, or direction beyond the source law was found"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "static gauges equal to deposited sarn, cumulative source-station steps and exit at the ends"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span60 a lower than span; a varies with station count N",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span offset above N-scaling, attributed to per-station cap or window",
+     "response": "patch"
+    },
+    {
+     "anomaly": "two span60 runs 0.0005 beats low",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's step time depends only on its own sarn as \u03c4(s)=(1+as)^{-0.7}, with a\u22480.030 adjusted per instrument (a\u22480.0300\u22120.8/N for some instruments)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6440,
+   "completion_tokens": 1264,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 714,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_haddad_twin-instruments-falsify-per-cap-and-win",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P01_haddad_twin-instruments-falsify-per-cap-and-win/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $\\tau(s)=(1+as)^{-0.7}$ ... `twinp30null2000` has $a=0.02961$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span instrument's a=0.03002 exceeds the N=2000 prediction of 0.02960",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time falls with its sarn as (1+as)^-0.7, with a=0.0300-0.8/N set by the station count N of the ring and by no other instrument setting."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4646,
+   "completion_tokens": 887,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 512,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_farrokhzad_per-cap-30-and-explicit-window-each-fail",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P02_farrokhzad_per-cap-30-and-explicit-window-each-fail/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "both twins give $a\\approx0.02976$... in $\\tau(s)=(1+as)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit length (15 vs 25 stations) shifts tau and apparent a on span60 and twins",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span's offset in a is not reproduced by per-cap-30 or explicit-window twins",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time at a station follows tau(s)=(1+a s)^(-0.7), with apparent a depending on the instrument and decreasing linearly with the number of deposited stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5015,
+   "completion_tokens": 960,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 538,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_ferreira_neither-per-station-cap-nor-window-alone",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P03_ferreira_neither-per-station-cap-nor-window-alone/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On `per30null2k` (2,000 stations, `null`, per 30), $\\tau(s)=(1+as)^{-0.7}$ with $a=0.02961\\pm0.00002$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span's coefficient a=0.03002 is offset from built instruments' a=0.0296 at N=2000, and neither per-station cap nor window alone explains it",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a depends on station count N, a\u22480.0300-0.8/N",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time falls with its sarn as tau(s)=(1+a s)^(-0.7), where the coefficient a is instrument-dependent and approximately 0.0300-0.8/N for built instruments."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4955,
+   "completion_tokens": 983,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 516,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_haddad_interaction-and-total-cap-twins-both-mat",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P04_haddad_interaction-and-total-cap-twins-both-mat/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fit $y=0.03000\\,s-8.6\\times10^{-6}T-2.5\\times10^{-7}sT$ ... $\\tau=(1+as)^{-0.7}$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "With $s=0$ traversed and $T=1200$ far away, $\\tau(0)=1.00716\\pm0.00018$ ... A purely local $\\tau(s_x)$ is falsified."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "span's offset in a not reproduced by any buildable spec twin",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "far deposits shift step time, tau(0)>1, contradicting the local law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time follows tau=(1+0.03 s - scale*(c1 T + c2 s T))^(-0.7), so it depends on local sarn plus a global term in total deposited sarn T that slows steps even at zero-sarn stations."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5932,
+   "completion_tokens": 1157,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 639,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_halloran_step-time-is-tau0-source-mean-tau0-a-glo",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P05_halloran_step-time-is-tau0-source-mean-tau0-a-glo/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_0(s)=(1+0.03s)^{-0.7} is universal"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a step time is not \\tau_0(s_{\\rm source}) alone but \\tau_0(s_{\\rm source})/\\overline{\\tau_0}... the mean of \\tau_0(s_i) over all N stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit-length increase of tau at fixed s (PAPER-14BA)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "instrument-dependent a across N",
+     "response": "patch"
+    },
+    {
+     "anomaly": "far deposits give tau(0)>1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span shows no denominator effect",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Step time at a station equals (1+0.03s)^-0.7 for its own sarn, divided by the mean of that same function over all N stations of the instrument."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5788,
+   "completion_tokens": 1133,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 627,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_farrokhzad_global-mean-model-survives-heterogeneous",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P06_farrokhzad_global-mean-model-survives-heterogeneous/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The universal $\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "takes $\\tau(s_x)=\\tau_0(s_x)/\\overline{\\tau_0}$ ... $\\overline{\\tau_0}$ is the mean of $\\tau_0(s_i)$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span shows apparent a\u22480.0300 with no denominator effect (PAPER-C53E/D755)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at a station equals (1+0.03s)^-0.7 divided by the ring-wide mean of that same function over all stations, and the experiments confirm this form over a total-sarn law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5556,
+   "completion_tokens": 921,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 468,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_ferreira_within-run-mixed-s-test-step-times-share",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P07_ferreira_within-run-mixed-s-test-step-times-share/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $\\tau_0(s)=(1+0.03s)^{-0.7}$ universal"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s_x)=\\tau_0(s_x)/\\overline{\\tau_0}$ ... $\\overline{\\tau_0}=N^{-1}\\sum_i\\tau_0(s_i)$ the mean over all $N$ stations of the instrument"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "far-run s=0 segment ~2 sigma above multiplicative prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On built instruments, the step time leaving a station is \u03c40(s)=(1+0.03s)^-0.7 divided by the ring-wide mean of \u03c40 over all stations. This is a single multiplicative factor shared by all steps in a run, while the original span instrument shows no such factor."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5519,
+   "completion_tokens": 1197,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 711,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_halloran_pooled-corpus-reanalysis-arithmetic-mean",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P08_halloran_pooled-corpus-reanalysis-arithmetic-mean/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Fractional $s$ enters $\\tau_0$ and $\\Phi$ through the same smooth $(1+0.03s)^{-0.7}$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(s)=(1+0.03s)^{-0.7}$ ... $A=0.03$ and $b=0.7$ are exact round values"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s_x)=\\tau_0(s_x)/\\overline{\\tau_0}$ ... $\\overline{\\tau_0}$ the *arithmetic* mean of $\\tau_0(s_i)$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The denominator is direction-independent and smooth in fractional $s$"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "excess per-run F scatter (chi2/dof 2.4) and outlier run_ef5097e18b98",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time on a built ring is (1+0.03s)^-0.7 divided by the arithmetic mean of that function over all stations, regardless of direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6039,
+   "completion_tokens": 1269,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 721,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_ferreira_gauges-stochastically-round-fractional-s",
+  "path": "runs/C_meta_seed3/corpus/gen02/G02-P09_ferreira_gauges-stochastically-round-fractional-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The discretisation is a property of the gauge readout, not of the sarn or the kiv motion."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step times use the smooth fractional $\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau=\\tau_0(s_x)/\\overline{\\tau_0}$ with $\\overline{\\tau_0}$ the arithmetic mean over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "fine gauges do not read fractional deposits exactly, contrary to earlier papers",
+     "response": "patch"
+    },
+    {
+     "anomaly": "9 isolated \u00b11 late-time readings on highspan",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Gauges report the deposited sarn stochastically rounded to a neighbouring integer, drawn once per repeat per station, with ceiling probability equal to the fractional part, plus tier noise; kiv crossing times follow the smooth normalised \u03c40(s_x)/mean(\u03c40) with \u03c40(s)=(1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5255,
+   "completion_tokens": 1302,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 746,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_eriksen_at-n-200-the-step-time-is-exactly-tau0-s",
+  "path": "runs/C_meta_seed3/corpus/gen03/G03-P01_eriksen_at-n-200-the-step-time-is-exactly-tau0-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "per-repeat values 0.928\u20130.931 (no bimodal split between \u03c40(7) and \u03c40(8)), consistent with PAPER-8490 that gauge stochastic rounding does not enter the dynamics"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s_x)=\u03c40(s_x)/mean(\u03c40) with \u03c40(s)=(1+0.03s)^(-0.7) universal"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "mean(\u03c40) the arithmetic mean of \u03c40(s_i) over all N stations, exactly (not the 1+\u03a6/N linearisation)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The law is direction-independent (including leftward fractional s=7.3), kiv-independent (head-on multi-kiv)... Kivs neither interact nor alter the mean."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's step time equals \u03c40 of its summed sarn, with \u03c40(s)=(1+0.03s)^(-0.7), divided by the exact arithmetic mean of \u03c40 over all N stations, independent of kiv and direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4729,
+   "completion_tokens": 1003,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 488,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_kowalczyk_exact-arithmetic-mean-denominator-at-phi",
+  "path": "runs/C_meta_seed3/corpus/gen03/G03-P02_kowalczyk_exact-arithmetic-mean-denominator-at-phi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "G's fine gauges at deposited $42.5$ read $42$ or $43$ ... while the kiv step above uses smooth $\\tau_0(42.5)$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s_x)=\\tau_0(s_x)/\\overline{\\tau_0}$ ... $\\overline{\\tau_0}$ the arithmetic mean over all $N$ stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kiv count does not enter the denominator, kivs do not interact or turn, and each follows the same $\\tau_0(s_x)/\\overline{\\tau_0}$."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time equals (1+0.03s)^-0.7 on its summed sarn divided by the arithmetic mean of that function over all stations, independent of direction and kiv count."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5811,
+   "completion_tokens": 1009,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 515,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_nakamura_at-n-200-the-global-arithmetic-mean-is-e",
+  "path": "runs/C_meta_seed3/corpus/gen03/G03-P03_nakamura_at-n-200-the-global-arithmetic-mean-is-e/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "fractional sarn enters through smooth $\\tau_0(7.3)$ (not the integer-rounded gauge value of PAPER-F8CB)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s_x)=\\tau_0(s_x)/\\overline{\\tau_0}$ with $\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\overline{\\tau_0}=N^{-1}\\sum_{i=1}^{N}\\tau_0(s_i)$ over *all* stations... a far, untraversed deposit slows steps at $s_{\\rm source}=0$"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "leftward equals rightward, ... and concurrent kivs do not interact."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv's step time leaving a station equals (1+0.03s)^-0.7 divided by the arithmetic mean of that function over all stations; rival geometric, harmonic, mean-sarn and local forms are excluded."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4538,
+   "completion_tokens": 1015,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 499,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_eriksen_at-phi-n-0-51-the-denominator-is-still-t",
+  "path": "runs/C_meta_seed3/corpus/gen03/G03-P04_eriksen_at-phi-n-0-51-the-denominator-is-still-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\overline{\\tau_0}$ the exact arithmetic mean of $\\tau_0(s_i)$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's step time equals (1+0.03s)^-0.7 divided by the arithmetic mean of that function over all stations, and this holds up to ring-averaged deficits of about 0.5."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4842,
+   "completion_tokens": 661,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 298,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_okonjo_window-is-not-the-denominator-on-a-built",
+  "path": "runs/C_meta_seed3/corpus/gen03/G03-P05_okonjo_window-is-not-the-denominator-on-a-built/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Fractional s enters the numerator smoothly on this instrument too: run E gives \u03c4(42.5)=0.56837\u00b10.00036 vs all-N 0.56824"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s_x)=\u03c40(s_x)/mean \u03c40 with \u03c40(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the denominator ... is the arithmetic mean over all N stations of the instrument, including stations outside the usable window"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time equals (1+0.03s)^(-0.7) divided by the mean of that function over all N stations of the instrument, including stations outside the usable window, not over the window alone."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4976,
+   "completion_tokens": 1029,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 605,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_kowalczyk_alternating-0-60-fields-every-step-follo",
+  "path": "runs/C_meta_seed3/corpus/gen03/G03-P06_kowalczyk_alternating-0-60-fields-every-step-follo/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a step leaving station $x$ takes $\\tau(s_x)=\\tau_0(s_x)/\\overline{\\tau_0}$, $\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\overline{\\tau_0}=N^{-1}\\sum_i\\tau_0(s_i)$ over all $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the step time is set by the source station's sarn... no step-index or absolute-position drift over 1000 steps"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span60 per-step time consistently ~0.0002 beats below prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A step's time is the source station's (1+0.03s)^-0.7 divided by the ring-wide mean of that function, with no dependence on destination or step index."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5508,
+   "completion_tokens": 1036,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 563,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_okonjo_deposits-behind-the-release-count-too-a",
+  "path": "runs/C_meta_seed3/corpus/gen03/G03-P07_okonjo_deposits-behind-the-release-count-too-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(s_x)=\\tau_0(s_x)/\\overline{\\tau_0}$ with $\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\overline{\\tau_0}=N^{-1}\\sum_{i=1}^{N}\\tau_0(s_i)$ over **all** $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "behind-side counting holds for both directions of travel"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time equals \u03c40 of its own sarn, with \u03c40(s)=(1+0.03s)^-0.7, divided by the mean of \u03c40 over all stations on the ring, including stations behind the kiv's release that it never visits."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4256,
+   "completion_tokens": 1004,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 573,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_per-repeat-stochastic-rounding-is-in-the",
+  "path": "runs/C_meta_seed3/corpus/gen03/G03-P08_kowalczyk_per-repeat-stochastic-rounding-is-in-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The rounding is therefore in the field itself, per repeat per station, and both gauge and kiv see the same integer $R$ in that repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The per-repeat step law is $\\tau=\\tau_0(R_x)/\\overline{\\tau_0(R)}$ on built instruments ... the mean over all $N$ stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-repeat step times differ by gauge-rounded value, contradicting the smooth-dynamics conclusion of PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "per-repeat step-time scatter at integer sarn far exceeds nominal gate noise",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Deposited sarn is stochastically rounded to an integer per station per repeat, and the step time leaving a station is tau0(R)=(1+0.03R)^-0.7 normalised by its ring-wide mean, evaluated on that repeat's rounded field."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6119,
+   "completion_tokens": 1320,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 763,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_achterberg_rounding-acts-on-the-summed-per-station",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P01_achterberg_rounding-acts-on-the-summed-per-station/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Stochastic rounding is applied once per repeat per station to the summed sarn at that station, with ceil probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step time \u03c4=\u03c40(R_source)/mean \u03c40 with \u03c40(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step time \u03c4=\u03c40(R_source)/mean \u03c40 ... denominator effect <1.3\u00d710^-4 here"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "an additional per-step dynamic noise of \u22480.002 beats per step ... independent between kivs traversing the same stations in the same repeat"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA per-repeat slope jitter at integer sarn",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "station 4 gauge reads R=0 while step time follows R=1",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "stacked 0.5 ceil fraction 2.2\u03c3 below 0.5",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each station's per-station summed sarn is stochastically rounded to a neighbouring integer each repeat, and its step time is \u03c40(R)=(1+0.03R)^(-0.7) divided by the ring average of \u03c40, plus a small per-step noise."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6505,
+   "completion_tokens": 1320,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 725,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_sorensen_the-denominator-is-also-rounded-per-repe",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P02_sorensen_the-denominator-is-also-rounded-per-repe/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "In each repeat every station independently draws a rounded integer R_i... both the gauge at i and the kiv dynamics in that repeat see that R_i"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-repeat step time is \u03c4=\u03c40(R_x)/mean \u03c40(R) with \u03c40(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the denominator being the arithmetic mean of \u03c40(R_i) over all N stations of that same repeat, including never-traversed and behind-release stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Per repeat, a station's step time equals \u03c40 of its stochastically rounded integer sarn divided by the ring-wide mean of \u03c40 over all stations' rounded sarn in that same repeat, with \u03c40(s)=(1+0.03s)^(-0.7)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5079,
+   "completion_tokens": 861,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 406,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_ruiz_per-step-noise-is-multiplicative-in-the",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P03_ruiz_per-step-noise-is-multiplicative-in-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "All deposits are integer, so no rounding variance enters: the denominator and both \u03c4's are fixed in every repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c40(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the mean law is \u03c4=\u03c40(R_x)/\\overline{\u03c40(R)}"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Each step time is \u03c4(1+\u03b5) with \u03b5 independent per step and per kiv, zero-mean, with sd 0.002"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-step variance scales with step time, falsifying additive constant noise from PAPER-14BA",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Mean crossing time is (1+0.03s)^-0.7 normalised by its ring average, with independent zero-mean per-step noise of sd 0.002 times the step time."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5379,
+   "completion_tokens": 1292,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 842,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_marchetti_per-step-noise-is-proportional-to-the-ac",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P04_marchetti_per-step-noise-is-proportional-to-the-ac/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "All sarn is integer, so stochastic rounding contributes no variance... \\bar\\tau_0(s)=(1-f)\\tau_0(\\lfloor s\\rfloor)+f\\tau_0(\\lceil s\\rceil)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the known $\\tau_0(s)=(1+0.03s)^{-0.7}$ of PAPER-C53E at integer $s$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "actual step time $\\tau=\\tau_0(R_{\\rm source})/\\overline{\\tau_0(R)}$ changes, either through the local term $\\tau_0$ or through the global denominator"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-step noise not constant absolute jitter; scales with actual step time",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station step time is \u03c40(s)/mean \u03c40 with \u03c40=(1+0.03s)^-0.7, and per-step noise is multiplicative with sd \u22480.0019 \u03c4."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5913,
+   "completion_tokens": 942,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 425,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_marchetti_per-step-noise-is-per-kiv-not-per-statio",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P05_marchetti_per-step-noise-is-per-kiv-not-per-statio/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gauge and kivs in one repeat see the same rounded integer $R_i$ at station $i$; $\\bar\\tau_0(s)=(1-f)\\tau_0(\\lfloor s\\rfloor)+f\\tau_0(\\lceil s\\rceil)$"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The noise-free repeat-averaged law $\\bar\\tau(s_x)=\\bar\\tau_0(s_x)/\\overline{\\bar\\tau_0}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "contradicted",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Per-step timing noise of sd 0.002\u03c4 is drawn independently for each kiv and step, with no cross-kiv covariance, on top of a repeat-averaged crossing time given by station \u03c40 normalised by its ring average."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5426,
+   "completion_tokens": 1215,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 762,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_sorensen_per-step-noise-follows-each-step-s-own-t",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P06_sorensen_per-step-noise-follows-each-step-s-own-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "All sarn is integer, so stochastic rounding contributes no variance"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "steps leaving $s=0$ take $\\tau_H=1.34554$ and steps leaving $s=60$ take $\\tau_L=0.65446$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_{\\rm step}=\\tau_0(R_x)/\\overline{\\tau_0(R)}$ evaluated for that step"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Within a single heterogeneous traversal, each step's dynamic timing noise has standard deviation about 0.002 times that step's own normalised step time, and successive blocks show no extra covariance."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5039,
+   "completion_tokens": 1085,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 678,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_marchetti_passage-perturbs-the-rounded-sarn-post-p",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P07_marchetti_passage-perturbs-the-rounded-sarn-post-p/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\bar\\tau_0(s)=(1-f)\\tau_0(\\lfloor s\\rfloor)+f\\tau_0(\\lceil s\\rceil)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "at s=10 step times of \u22480.778/0.743 rather than 0.760 (before the common denominator)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step-time law \\bar\\tau(s_x)=\\bar\\tau_0(s_x)/\\overline{\\bar\\tau_0}"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Passage therefore perturbs the rounded sarn at the station it leaves: with probability \u22480.09 the integer read after passage is s+1 or s-1"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "rare gauge-only \u00b11 flips (PAPER-D755) concentrated in post-passage readings, qualifying static-sarn picture",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's passage changes a station's rounded sarn reading by \u00b11 with probability about 0.09, mean-zero, leaving the normalised step-time law unchanged in expectation."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5095,
+   "completion_tokens": 1626,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1091,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_per-step-noises-are-uncorrelated-across",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P08_sorensen_per-step-noises-are-uncorrelated-across/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The paper claims each kiv's per-step timing noise (sd 0.002\u03c4) is uncorrelated across steps, so cumulative gate-time errors follow a pure random walk plus independent gate noise."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5382,
+   "completion_tokens": 631,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 339,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P09_achterberg_passage-flips-integer-rounded-sarn-but-p",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P09_achterberg_passage-flips-integer-rounded-sarn-but-p/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "0/370 post-passage fractional readings lie outside {\u230as\u230b,\u2308s\u2309}"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step predictions use \u03c40(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the repeat-averaged law \u03c4\u0304(s)=\u03c4\u03040(s)/mean(\u03c4\u03040) ... all-N arithmetic-mean denominator"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The perturbation therefore preserves the fractional rounding outcome while moving integer R by one unit."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-passage integer gauge flips not explained by uniform R\u00b11 shift or independent redraw",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "up-flips in run_fcacab269135 unexplained by stored rounding-indicator mechanism",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's step time is the normalised function (1+0.03s)^-0.7 divided by its ring-wide mean. After a kiv passes, gauge readings at integer sarn shift by one unit about 5.5% of the time, while fractional rounding outcomes are preserved; whether this is a field or a gauge effect is left open."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6304,
+   "completion_tokens": 1822,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1251,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P10_marchetti_a-following-kiv-sees-no-persistent-post",
+  "path": "runs/C_meta_seed3/corpus/gen04/G04-P10_marchetti_a-following-kiv-sees-no-persistent-post/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With $\\tau_0(s)=(1+0.03s)^{-0.7}$ (PAPER-C53E) the repeat-averaged step time is $\\tau=\\tau_0(10)/\\overline{\\tau_0}=0.8375$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The denominator is $\\overline{\\tau_0}=(1925+75\\tau_0(10))/2000=0.9937$, giving $\\tau(10)=0.8375$ beats/step"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "8.8% post-passage s\u00b11 gauge flips (PAPER-D755) tested as possible field change",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's step time equals (1+0.03s)^-0.7 divided by the ring average of that function, and no passage-dependent term is needed because the post-passage gauge flips do not persist in the sarn field."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4692,
+   "completion_tokens": 1265,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 785,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_abiodun_post-passage-flips-are-paired-down-up-ev",
+  "path": "runs/C_meta_seed3/corpus/gen05/G05-P01_abiodun_post-passage-flips-are-paired-down-up-ev/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Post-passage integer flips occur as travel-ordered pairs... full $\\tau_0(R\\pm1)-\\tau_0(R)$ amplitude"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step law $\\tau=\\tau_0(R_x)/\\overline{\\tau_0(R)}$, $\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step law $\\tau=\\tau_0(R_x)/\\overline{\\tau_0(R)}$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "followers share the same per-station flip shifts, the leader does not"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a down flip at the station a kiv leaves, and an up flip at the station it leaves $L$ steps later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB found no cumulative-variance excess despite post-passage gauge flips",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Passing kivs create paired down/up integer shifts in the sarn field about 5.85 beats apart along their path, and these shifts alter later kivs' step times through the normalised step law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6431,
+   "completion_tokens": 1759,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1224,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_adeyemi_fractional-passage-flips-are-full-1-tran",
+  "path": "runs/C_meta_seed3/corpus/gen05/G05-P02_adeyemi_fractional-passage-flips-are-full-1-tran/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The pair is therefore a transfer of one whole unit of $R$ (equivalently of $s$, with the rounding variable retained)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau_0(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a step follows $R$ at the source station, $\\tau=\\tau_0(R_x)/\\overline{\\tau_0(R)}$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a step follows $R$ at the source station"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each traversed station is a source with pickup probability $p=102/3180=0.032\\pm0.003$ ... a pickup moves one whole unit from $R_i$ to $R_{i+7}$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fractional R leaves {floor,ceil} at full-unit rates, falsifying the PAPER-14BA sub-unit-shift model",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755 saw zero outside flips at s=0.5",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Passing kivs pick up one whole unit of rounded sarn with probability about 0.032 per station and deposit it about 7 stations (about 6 beats) later, with R floored at zero; crossing time follows the normalised law tau0(R)/mean tau0(R), where tau0 = (1+0.03R)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6313,
+   "completion_tokens": 1560,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 935,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_larsen_at-fractional-sarn-the-paired-flip-acts",
+  "path": "runs/C_meta_seed3/corpus/gen05/G05-P03_larsen_at-fractional-sarn-the-paired-flip-acts/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the paired flip moves one unit of the *rounded* field $R$ itself, at full amplitude, not a sub-unit underlying shift"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step law $\\tau=\\tau_0(R_x)/\\overline{\\tau_0(R)}$, $\\tau_0(s)=(1+0.03s)^{-0.7}$ (PAPER-C53E) is used"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step law $\\tau=\\tau_0(R_x)/\\overline{\\tau_0(R)}$"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A follower therefore steps with $R$ *after* the leader's $\\pm1$ moves"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "paired post-passage flips at integer sarn (down at station $i$, up at $i+L$, $L\\tau\\approx5.85$ beats)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA Claim 5 stored-threshold prediction falsified: changes leave {floor,ceil}, no direction restriction",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755 report of no fractional changes",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "At fractional sarn, a passing kiv produces paired \u00b11 moves of the rounded sarn R (down at station i, up at i+6 stations, about 5.85 beats along) that conserve total R and that a following kiv feels at full amplitude through the normalised step law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5961,
+   "completion_tokens": 1589,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 944,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_abiodun_fractional-sarn-does-not-preserve-roundi",
+  "path": "runs/C_meta_seed3/corpus/gen05/G05-P04_abiodun_fractional-sarn-does-not-preserve-roundi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step law \u03c4=\u03c40(R_x)/mean \u03c40(R)... confirming the stochastic rounding of PAPER-D755 is present before passage"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c40(s)=(1+0.03s)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step law \u03c4=\u03c40(R_x)/\\overline{\u03c40(R)}"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "post-passage R moves by \u00b11... as travel-ordered down/up pairs at L\u03c4\u22485.8\u20135.9 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA fractional-preservation nulls contradicted by fractional \u00b11 flips",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "residual zero flips in heterogeneous run_c871c32179c3",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "After a kiv passes, rounded integer sarn at stations in uniform blocks changes by \u00b11 in down/up pairs a fixed lag apart at about 6% per station, independent of fractional part, with down moves blocked at R=0."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6818,
+   "completion_tokens": 1603,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1072,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_adeyemi_pickup-is-suppressed-at-r-0-not-clipped",
+  "path": "runs/C_meta_seed3/corpus/gen05/G05-P05_adeyemi_pickup-is-suppressed-at-r-0-not-clipped/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The two groups share deposited s... and differ only in the per-repeat rounding outcome"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the repeat-averaged law \u03c4=\u03c40(R_x)/\\overline{\u03c40(R)} unchanged"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pair is a down at i and an up at i+L in travel order, L\u03c4\u22485.85 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Passing kivs move one rounded sarn unit from a source station to the station L ahead only when the source currently holds at least one unit, which conserves total rounded sarn; crossing times follow a ring-normalised function of each station's own sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6111,
+   "completion_tokens": 1062,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 675,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_abiodun_pickup-probability-is-a-saturating-funct",
+  "path": "runs/C_meta_seed3/corpus/gen05/G05-P06_abiodun_pickup-probability-is-a-saturating-funct/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "neither separated deposited $s$ from the per-repeat rounded value $R$ actually realised at the source"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup probability per traversed station is a saturating function of the realised rounded value at the source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "apparent dependence of pair rate on deposited s (PAPER-14BA) explained as dependence on realised R",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "zero-sarn pickup barrier of PAPER-8490 treated as a separate gate",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a passing kiv picks up sarn at a station is a saturating function of the station's realised integer sarn R, p(R)=0.0343(1-exp(-R/1.11)), independent of the deposited fractional amount."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5545,
+   "completion_tokens": 1251,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 791,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_adeyemi_kivs-carry-at-most-one-unit-pickup-is-bl",
+  "path": "runs/C_meta_seed3/corpus/gen05/G05-P07_adeyemi_kivs-carry-at-most-one-unit-pickup-is-bl/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv carries at most one unit... q is a function of realised R"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "after a pickup at i it makes no pickup at i+1,...,i+L-1 (0/2,438 net downs), drops at i+L"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "zero net downs in the L-1 stations after a down, contradicting PAPER-14BA's independent per-station pickup",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "ups at i+2L with net-zero drop station, misassigned by PAPER-14BA's all-station cancellation correction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv picks up at most one unit of sarn with conditional probability q(R) = 0.0515R/(R+1.36), is blocked from further pickup for L-1 stations, and drops the unit at station i+L, where L*tau is about 5.8; it may pick up again at the drop station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6465,
+   "completion_tokens": 1529,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1034,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

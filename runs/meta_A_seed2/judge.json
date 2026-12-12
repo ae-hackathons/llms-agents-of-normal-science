@@ -1,0 +1,3651 @@
+[
+ {
+  "paper": "G01-P01_nakamura_kivs-move-at-unit-speed-are-slowed-or-sp",
+  "path": "runs/meta_A_seed2/corpus/gen01/G01-P01_nakamura_kivs-move-at-unit-speed-are-slowed-or-sp/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a station with above-average sarn is traversed quickly... v(s)=1+k(sarn(s)-mean sarn) with k\u22480.021 per unit sarn"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a full lap still takes N beats for any sarn distribution... a station with below-average sarn is traversed slowly"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs pass through one another without interaction... the speed through a station is v=1+k(sarn-mean sarn)"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A circulating kiv gradually redistributes sarn; total sarn is conserved."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn has no effect, unlike an absolute-sarn model",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "apparent reference mean on circuit \u22480.12 rather than 0.20",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs move at unit speed and do not interact; a station's traversal speed is 1 + k(sarn \u2212 mean sarn), so lap time is invariant; circulating kivs slowly redistribute sarn while conserving its total."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5871,
+   "completion_tokens": 1615,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1079,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_ruiz_kiv-traversal-time-is-a-ring-normalised",
+  "path": "runs/meta_A_seed2/corpus/gen01/G01-P02_ruiz_kiv-traversal-time-is-a-ring-normalised/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv crossing station $i$ takes $D_i=g(s_i)/\\langle g\\rangle$ beats with $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "adding, removing, or moving sarn redistributes traversal time between stations but does not change total lap time"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "identical for initial directions $+1$ and $-1$; kivs wrap around the ring indefinitely and do not interact with each other"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn itself is static in time and is not changed by kiv passage."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "other",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn gives D=1, excluding a purely local D(s) law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "asymmetric profiles reject a difference-from-mean law",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's traversal time at a station equals g(s_i) divided by the ring-wide mean of g, with g(s)=(1+0.03s)^-0.7, while sarn is static and unaffected by kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5035,
+   "completion_tokens": 1294,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 761,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_nakamura_sarn-hops-six-stations-in-the-kiv-s-dire",
+  "path": "runs/meta_A_seed2/corpus/gen01/G01-P03_nakamura_sarn-hops-six-stations-in-the-kiv-s-dire/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "D at the source must rise and D at the destination must fall on the timescale of the hop"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a circulating kiv causes sarn to hop six stations in the kiv's direction of travel (modulo N)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 static sarn vs PAPER-C53E kiv-driven transfer",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "antipodal transfer on cluster vs +6 destination on circuit",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A circulating kiv stochastically moves sarn in chunks of about one unit from a station to the station six ahead in the kiv's direction of travel, conserving total sarn, and sarn does not move without a kiv."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4596,
+   "completion_tokens": 1211,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 776,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_vasquez_sarn-is-transported-in-6-steps-in-the-ki",
+  "path": "runs/meta_A_seed2/corpus/gen01/G01-P04_vasquez_sarn-is-transported-in-6-steps-in-the-ki/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D_i=g(s_i)/\u27e8g\u27e9, g(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D_i=g(s_i)/\u27e8g\u27e9 ... \u27e8g\u27e9 averaged over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each kiv counts independently ... coincident passages do not saturate"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn leaves a station when a kiv traverses it, is absent from all stations for ~10\u201320 beats, and reappears 6 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 static-sarn claim fails under kiv traffic",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "linear speed law of PAPER-C53E vs nonlinear normalised law of PAPER-D755",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "antipodal transfer not seen on circuit; sarn appears at +6 instead",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "sarn missing from all stations for 10\u201320 beats after leaving origin",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time at a station is (1+0.03s)^-0.7 normalised by its ring average, and each kiv passage moves about 0.014 D(s) sqrt(s) of sarn six stations ahead in the kiv's direction after a transit delay, with total sarn conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5747,
+   "completion_tokens": 1518,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 882,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_ruiz_sarn-moves-in-6-station-jumps-in-the-kiv",
+  "path": "runs/meta_A_seed2/corpus/gen01/G01-P05_ruiz_sarn-moves-in-6-station-jumps-in-the-kiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Short-time gate times still follow PAPER-D755's D_i=g(s_i)/<g>, g(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D_i=g(s_i)/<g>... lap time on circuit remained 200.0 beats over 100 laps while sarn redistributed"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gate times still follow PAPER-D755's D_i=g(s_i)/<g>"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv passing a sarn station moves some of its sarn to the station 6 steps away in the kiv's direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 static sarn vs PAPER-C53E kiv-driven transport",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Transport on circuit goes to +6 stations, not the antipode",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Span deposit stays unchanged",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Identical repeats diverge strongly",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv pass through a sarn station moves on average about 0.05 units of sarn 6 stations onward in the kiv's direction, conserving total sarn, while crossing times follow g(s)/<g> with g(s)=(1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5548,
+   "completion_tokens": 1615,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 992,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_ruiz_sarn-is-integer-tokens-that-hop-6-after",
+  "path": "runs/meta_A_seed2/corpus/gen01/G01-P06_ruiz_sarn-is-integer-tokens-that-hop-6-after/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is quantised in 1-unit tokens \u2014 fine-gauge readings after a swarm are integers to within the 0.1 gauge noise"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D(s)=g(s)/\u27e8g\u27e9, g(s)=(1+0.03s)^{-0.7} (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "traversal time D_i=g(s_i)/\u27e8g\u27e9 follows the current token distribution, not the initial one"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token leaves the origin at the passage and reaches +6 after only \u22483\u20137 beats (not 10\u201320), i.e. at about kiv speed"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant 0.05/pass and fixed-fraction transport laws excluded by remaining-sarn data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "transit time 3\u20137 beats rather than 10\u201320",
+     "response": "patch"
+    },
+    {
+     "anomaly": "+12/+18/+24 after a single swarm explained by surfing rather than direct multi-hops",
+     "response": "patch"
+    },
+    {
+     "anomaly": "static-D theory excluded by drifting gate intervals",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn consists of integer tokens; each kiv passage moves at most one token +6 stations, with mean rate 0.016 D(s)\u221as and a transit time of about 6 beats, which allows tokens to surf; traversal time is D_i = g(s_i)/\u27e8g\u27e9, evaluated on the current sarn distribution."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5077,
+   "completion_tokens": 1359,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 685,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_nakamura_the-6-hop-is-a-6-beat-hop-the-landing-st",
+  "path": "runs/meta_A_seed2/corpus/gen01/G01-P07_nakamura_the-6-hop-is-a-6-beat-hop-the-landing-st/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "local traversal speed $1/D_i$, $D_i=g(s_i)/\\langle g\\rangle$, $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$D_i=g(s_i)/\\langle g\\rangle$ ... shifting $\\langle g\\rangle$ with deposits elsewhere to slow empty stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposited at the end of the first station $j$ for which $\\sum D \\ge 6$ beats from the end of station $i$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "landing station shifts from fixed +6 when D differs from 1 along the path",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pickup amount does not scale with normalised D under a ring-mean shift",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn picked up by a passing kiv travels station by station at local speed 1/D and is deposited at the end of the station where cumulative travel time reaches about 6 beats, with pickup per passage of about 0.016 g(s) sqrt(s)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5219,
+   "completion_tokens": 1121,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 574,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_abiodun_sarn-tokens-are-carried-by-the-kiv-for-5",
+  "path": "runs/meta_A_seed2/corpus/gen01/G01-P08_abiodun_sarn-tokens-are-carried-by-the-kiv-for-5/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is an integer token count from the start; fractional deposits realise as \u230ax\u230b or \u230ax\u230b+1 with probability equal to the fractional part."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(k)=(1+0.03k)^{-0.7}; confirm D_i=g(s_i)/\u27e8g\u27e9 of PAPER-C53E for kiv motion"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate intervals in the background confirm D_i=g(s_i)/\u27e8g\u27e9 of PAPER-C53E for kiv motion"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv traversal uses D_i=g(s_i)/\u27e8g\u27e9 with current sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A token picked up when a kiv exits a sarn station is invisible to gauges for \u22485.6 beats and is then deposited at the station the kiv is currently traversing."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "tokens land at 108-109 rather than fixed +6 with fast intermediates",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "tokens moved unchanged despite 27% higher ring-normalised D",
+     "response": "patch"
+    },
+    {
+     "anomaly": "D\u00b7sqrt(s) size law fails the low-s remaining-token data",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs exiting a station pick up one integer sarn token with probability 0.029 g(s) s^0.26 (local), carry it for about 5.6 beats and drop it at their current station, while traversal time follows D_i = g(s_i)/\u27e8g\u27e9."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 7159,
+   "completion_tokens": 1528,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 851,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_the-carry-time-is-5-50-beats-fixed-in-ti",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P01_achterberg_the-carry-time-is-5-50-beats-fixed-in-ti/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "theory combines ... local per-passage probability q(k)=0.029 g(k)k^{0.26} (at most one token per passage)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate intervals in these runs follow D_i=g(s_i)/<g>, g(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate intervals in these runs follow D_i=g(s_i)/<g>, g(s)=(1+0.03s)^{-0.7}"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The attached theory combines this current-sarn D"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a sarn token is carried in the kiv direction for a fixed time and dropped at the station the kiv has reached"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "token arrival at 5.50 beats rather than the 5.6-beat delay of PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "arrival time and station contradict the cumulative-6-beat deposition rule of PAPER-D755",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Passing kivs pick up sarn tokens with a sarn-dependent probability and deposit them a fixed 5.50 beats later at the station then being traversed, with traversal times given by D_i = g(s_i)/<g>."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5295,
+   "completion_tokens": 1606,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1021,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_greenberg_kiv-speed-updates-continuously-mid-trave",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P02_greenberg_kiv-speed-updates-continuously-mid-trave/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fitting the Bernoulli (at most one token per passage) Markov chain to the ten 100-passage remaining-token points"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "D_new=g(4.9)/<g>\u22480.913"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D_new=g(s_new)/<g> is computed from the sarn after landing"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv speed is a continuous, instantaneous function of the current sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up sarn token is deposited \u03c4=5.50 beats after the carrier kiv exits the origin, at the station then being traversed"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "landing-station exit gates 0.04-0.11 beats off frozen-per-station prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "g-weighted pickup law fits worse than power law in k",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's speed through a station is at every instant 1/D with D=g(s)/<g> from the current sarn, so mid-traversal sarn changes rescale only the remaining distance; tokens are picked up with probability 0.032 k^0.12 and deposited 5.50 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5501,
+   "completion_tokens": 1575,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1028,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_eriksen_a-carried-token-lands-where-its-kiv-actu",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P03_eriksen_a-carried-token-lands-where-its-kiv-actu/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "stations 101--102 are fast ($s=40$, $D\\approx0.766$ each) and 103--105 are slow empty stations ($D\\approx1.330$ each)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consistent with $D=g(s)/\\langle g\\rangle$ of PAPER-C53E"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "as determined by its actual (entry-sampled) traversal times"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token picked up at a station exit is deposited $5.50$ beats later at the station then being traversed"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "carrier tokens land at 106 rather than the frozen-profile prediction of 105 after a mid-carry change in D",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried token is deposited at the station its carrying kiv is actually traversing 5.50 beats after pickup, with traversal times set by the current sarn profile via D=g(s)/<g>."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5404,
+   "completion_tokens": 1234,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 752,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_the-per-passage-pickup-probability-is-th",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P04_achterberg_the-per-passage-pickup-probability-is-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "compared with the exact Markov chain for the integer token count (at most one token per passage, q(k) for k>=1, absorbing at 0)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "arrivals deposited at the carrier's actual station at exit +5.50 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "power-law q(k) over-predicts depletion at k=1 (q(1)=0.025 measured, not 0.032)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "plug-in mean-field pickup under-predicts remaining tokens at low sarn",
+     "response": "patch"
+    },
+    {
+     "anomaly": "k=12, P=60 residual at 2.4 sigma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv passage picks up one sarn token with probability q(k)=0.05k/(k+1), which depends on the station's integer token count, and the carried token lands 5.50 beats after the kiv exits."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6203,
+   "completion_tokens": 1128,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 634,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_eriksen_the-pickup-law-has-no-g-factor-q-k-0-032",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P05_eriksen_the-pickup-law-has-no-g-factor-q-k-0-032/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The exact integer Bernoulli Markov chain (at most one token per passage, $q$ evaluated at the current integer count)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token picked up upstream lands about 5 stations ahead, is re-picked during the same swarm's 50 passages of that landing station, hops again"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "k0=40 and k0=30 origin retention disagrees with g-weighted pickup law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "downstream multiplexed origins retain more than isolated-origin prediction",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "k0=1 residual larger than predicted under both laws",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage probability that a kiv picks up one sarn token at a station follows a weak power law of the local token count, q(k)=0.032 k^0.12, with no g(k) factor; picked-up tokens are carried about 5 stations ahead and deposited."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5674,
+   "completion_tokens": 1399,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 888,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_dubois_clean-single-deposit-law-the-traversal-f",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P06_dubois_clean-single-deposit-law-the-traversal-f/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a Bernoulli Markov model (each passage removes one token with probability $q(k)$ at current integer $k$)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The traversal law $D=g(s)/\\langle g\\rangle$, $g(s)=(1+0.03s)^{-0.7}$ ... is quantitatively exact for a clean single deposit."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$D=g(s)/\\langle g\\rangle$ ... $\\langle g\\rangle$ the mean over all 200 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tokens picked at station 100 land near station 106 ... actual-position landing at $\\tau=5.50$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "prior pickup fits (0.032k^0.12, 0.029g(k)k^0.26) misfit clean single-deposit token data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "multi-deposit gates drift from continuous theory and downstream D values sit below the single-deposit law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's traversal time is g(s)/<g>, with g(s)=(1+0.03s)^-0.7 averaged over the ring; passing kivs remove one token with probability 0.0265 g(k) k^0.31 and deposit it about 5.5 beats downstream."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6088,
+   "completion_tokens": 1508,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 909,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_dubois_beyond-40-tokens-the-pickup-law-saturate",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P07_dubois_beyond-40-tokens-the-pickup-law-saturate/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Remaining-token predictions use the exact integer Bernoulli Markov chain (at most one token per passage, $q(k)$ at the current integer count)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Its traversal-law result, $D_i=g(s_i)/\\langle g\\rangle$ with $g(s)=(1+0.03s)^{-0.7}$, is unaffected and is retained"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "traversal times obey $D=g(s)/\\langle g\\rangle$ ... and $\\langle g\\rangle$ over all 200 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "continuous-motion model with actual-position landing at $\\tau=5.50$ beats ... before any surfed token can loop back to the origin"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "k=60 depletion excludes author's earlier g-weighted pickup law (PAPER-8490) at 5.1 sigma",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "k=12, P=60 point 2.4 sigma above saturating-law prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fractional theory under-predicts remaining tokens at small k",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The probability that a passing kiv picks up a sarn token at a station holding k tokens saturates as q(k)=0.05k/(k+1); crossing times follow g(s)/<g> with g(s)=(1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6141,
+   "completion_tokens": 1443,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 785,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_achterberg_the-fractional-theory-fails-at-low-token",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P08_achterberg_the-fractional-theory-fails-at-low-token/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "simulates integer tokens, Bernoulli pickups, and stochastic rounding of fractional deposits in many replicas"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "continuous motion $D_i=g(s_i)/\\langle g\\rangle$, $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "continuous mid-traversal speed updates $D=g(s)/\\langle g\\rangle$ from the current integer sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "per-kiv gate means will be equal across kivs in a coincident swarm (random within-repeat ordering, identical means)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bernoulli pickup with $q(k)=0.05k/(k+1)$, at most one token per passage... landing at the carrier's actual station at exit +5.50 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional integer-expectation theory under-predicts remaining sarn at low k, long P (3.4-6.6 sigma)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Mean sarn remaining after repeated passages should be predicted by an integer-token stochastic ensemble with Bernoulli pickup q(k)=0.05k/(k+1), not by fractional mean-field iteration, while crossing times follow D=g(s)/<g> with g=(1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5196,
+   "completion_tokens": 1563,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 952,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_greenberg_the-k-12-anomaly-is-a-fluctuation-1300-n",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P09_greenberg_the-k-12-anomaly-is-a-fluctuation-1300-n/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is Bernoulli in integer tokens, not fractional."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$D=g(s)/\\langle g\\rangle$ with $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "confirming $D=g(50)/\\langle g\\rangle$ with the same $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "arrivals deposited at the carrier's actual station at exit $+5.50$ beats, and pickup move ... with $q(k)=0.05k/(k+1)$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "k=12, P=60 residual of 2.4 sigma from saturating pickup law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station traversal time scales as g(s)/<g> with g(s)=(1+0.03s)^-0.7, and passing kivs pick up integer sarn tokens with probability 0.05k/(k+1), depositing them 5.50 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5868,
+   "completion_tokens": 1049,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 541,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_eriksen_the-fractional-theory-is-biased-at-low-t",
+  "path": "runs/meta_A_seed2/corpus/gen02/G02-P10_eriksen_the-fractional-theory-is-biased-at-low-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer-token ensemble replica of the simulator itself: stochastic rounding of deposits, Bernoulli pickup q(k) removing exactly one token"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "continuous mid-traversal speed 1/D with D=g(s)/<g>, g(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D=g(s)/<g> ... g(s)=(1+0.03s)^{-0.7} holds at s=50 ... with the ring mean over all 200 stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "continuous mid-traversal speed 1/D with D=g(s)/<g>"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bernoulli pickup q(k) removing exactly one token at station exit, fixed carry tau=5.50 beats with landing at the carrier's actual station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional integer-expectation theory under-predicts origin remaining tokens at low k by 4-5 sigma",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "independent-arrival theories over-predict gauge at landing station 106",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn is modelled as integer tokens. A kiv leaving a station picks up one token with probability 0.05k/(k+1) and carries it for 5.5 beats. Each station's crossing time is set by g(s)/<g>, with g(s)=(1+0.03s)^-0.7 and <g> the mean of g over the ring."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5020,
+   "completion_tokens": 1606,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 949,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_dubois_fractional-deposits-are-stochastically-r",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P01_dubois_fractional-deposits-are-stochastically-r/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The width is therefore real token-count fluctuation from a per-repeat integer $K_0$, as stochastic rounding predicts, and is incompatible with any deterministic fractional state."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "continuous motion $D=g(s)/\\langle g\\rangle$, $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "continuous motion $D=g(s)/\\langle g\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bernoulli $q(k)$ ... actual-position landing at exit $+5.50$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional-iteration predictions fail for fractional deposits and westbound pickup",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Fractional sarn deposits are stochastically rounded to integer tokens per repeat, and passing kivs in either direction pick up single tokens with probability 0.05k/(k+1) and drop them about 5.5 beats downstream."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5335,
+   "completion_tokens": 1249,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 751,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_dubois_counter-propagating-swarms-split-picks-s",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P02_dubois_counter-propagating-swarms-split-picks-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deconvolved variance 0.042 vs 0.038 predicted (0.5 chance of one token, then Bernoulli survival)... supports per-repeat stochastic rounding"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each pick carried east or west with probability 1/2 ... giving a Binomial(T,1/2) count at each landing station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "ensemble theory predicted list-order landing asymmetry (0.776 vs 0.468), not seen in data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "station 106 second-hop residual -1.8 sigma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Integer sarn tokens are picked up by passing kivs with probability q(k)=0.05k/(k+1), independent of direction, and deposited six stations along the kiv's heading, with coincident passages processed in random order."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5498,
+   "completion_tokens": 1402,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 919,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_dubois_four-outstanding-predictions-tested-3-5",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P03_dubois_four-outstanding-predictions-tested-3-5/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A 0.5 deposit is present as an integer token in about half the repeats"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "continuous motion $D=g(s)/\\langle g\\rangle$, $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "continuous motion $D=g(s)/\\langle g\\rangle$, $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the 112 tokens arrived only via the 106 pickup's 5.50-beat carry, and the swarm exits 112 after that arrival, re-depleting them"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "mixed-direction landing split symmetric, contrary to list-order processing prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn exists as integer tokens assigned by stochastic rounding; passing kivs pick up tokens with probability 0.05k/(k+1) regardless of direction and set them down 5.50 beats further along; station speed follows g(s)/<g> with g=(1+0.03s)^-0.7; coincident mixed-direction exits are processed in random order."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6462,
+   "completion_tokens": 1190,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 635,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_greenberg_the-75-25-mixed-swarm-and-the-third-surf",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P04_greenberg_the-75-25-mixed-swarm-and-the-third-surf/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Comparisons use the exact integer Bernoulli Markov chain with q(k)=0.05k/(k+1)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The carriers exit 100 at t\u22481.9 and deposit at +5.50 beats, i.e. at t\u22487.4 in stations 106/94"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 rough 0.75/0.15 landing values rejected at west station",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pre-depletion split variance exceeds random-permutation prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "earlier station-106 residual in PAPER-D755",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up integer sarn tokens with probability q(k)=0.05k/(k+1), in a direction-symmetric random order, and deposit them after a 5.50-beat carry, as described by the integer-token ensemble."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6191,
+   "completion_tokens": 1206,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 695,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_kowalczyk_a-kiv-can-carry-only-one-token-at-a-time",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P05_kowalczyk_a-kiv-can-carry-only-one-token-at-a-time/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "against the exact integer Markov value 32.702 for $k_0=40$, $P=150$"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one kiv can carry several tokens at once, each scheduled to land 5.50 beats after its own pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "downstream deposit depleted less than independent per-station pickup predicts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv leaving a station picks up a sarn token with probability q(k)=0.05k/(k+1) only if it is not already carrying one, and deposits it 5.50 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4907,
+   "completion_tokens": 953,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 579,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_greenberg_g03-p05-predictions-1-3-tested-one-token",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P06_greenberg_g03-p05-predictions-1-3-tested-one-token/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exact 150-passage integer Bernoulli value for q(k)=0.05k/(k+1)... stratified integer-token ensemble"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "matching D_100\u22480.58 and empty-station traversal \u22481.0"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "No token picked at 100, 106 or 112 can land at 115 before t=18: they land at 106, 112 and 118 at exit+5.50 beats."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 downstream suppression exceeds one-carry theory by 0.27 tokens",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up integer sarn tokens with probability q(k)=0.05k/(k+1), carry them for 5.50 beats before setting them down, and cannot pick up a second token while carrying one, the same in either direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5260,
+   "completion_tokens": 1175,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 707,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_kowalczyk_compounding-one-token-carry-in-deposit-c",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P07_kowalczyk_compounding-one-token-carry-in-deposit-c/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exact integer Markov 32.702 for k=40, P=150 with q(k)=0.05k/(k+1)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tokens picked at 100 land at 106 before the swarm exits 106, about five of them are re-picked there"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "westbound spacing-3 downstream suppression weaker than one-token prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up single sarn tokens at station exits with probability q(k)=0.05k/(k+1), carry at most one token at a time, and deposit it 5.50 beats later; blocking is a per-kiv carrying state."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5125,
+   "completion_tokens": 1313,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 898,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_spacing-15-replication-splits-by-run-set",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P08_kowalczyk_spacing-15-replication-splits-by-run-set/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Comparisons are the exact integer Bernoulli value 32.702 for $k_0=40$, $P=150$ with $q(k)=0.05k/(k+1)$"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "theory has \u22485.2 tokens landed from station 106 and 1.00 retained, i.e. \u22484.2 re-picks; each re-picked kiv is a carrier at 115"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "standard-gauge spacing-15 runs read 0.24 tokens above one-token theory",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "discordant westbound spacing-3 results",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs passing a station pick up one sarn token at a time with probability q(k)=0.05k/(k+1), carry it for a fixed time and deposit it downstream, and a carrying kiv cannot pick up another token."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5274,
+   "completion_tokens": 1120,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 637,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_dubois_spacing-15-suppression-replicates-at-33",
+  "path": "runs/meta_A_seed2/corpus/gen03/G03-P09_dubois_spacing-15-suppression-replicates-at-33/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consistent with the exact 150-passage integer Bernoulli value 32.702"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tokens land at +6 stations at exit+5.50 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 and first-downstream suppression exceed one-carry theory and do not decay with spacing",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "spacing-4 chain suppression saturates from 108 to 112 instead of compounding",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up integer sarn tokens with a load-dependent probability and set them down about six stations downstream, but downstream deposits lose fewer tokens than the one-carry theory predicts, by a roughly spacing-independent amount."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5964,
+   "completion_tokens": 1303,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 864,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_sorensen_a-spacing-17-deposit-train-does-not-comp",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P01_sorensen_a-spacing-17-deposit-train-does-not-comp/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "against the exact 150-passage integer Bernoulli value 32.702 for k_0=40"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token surfed from any earlier deposit lands at +6 stations per hop"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "late-train stations show ~0.35-token excess suppression beyond the isolated one-carry expectation",
+     "response": "patch"
+    },
+    {
+     "anomaly": "first-downstream suppression at spacing 17 matches one-carry, not the spacing-invariant ~0.35 value of PAPER-8490",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up integer sarn tokens with probability 0.05k/(k+1), carry one token at a time and drop it 6 stations on; downstream suppression of pickup comes from recent surf re-pickers and saturates rather than compounding."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4978,
+   "completion_tokens": 1003,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 528,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_lindqvist_spacing-6-and-spacing-20-decisively-reje",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P02_lindqvist_spacing-6-and-spacing-20-decisively-reje/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Comparisons are the exact integer Bernoulli value 32.702 for $k_0=40$, $P=150$ with $q(k)=0.05k/(k+1)$"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the approximately 7.3 tokens picked at 100 that land at 106 before the swarm exits 106"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 retained sarn persists about 0.14 tokens above one-carry prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single sarn tokens with probability rising with the station's sarn, carry one token at a time and drop it downstream, with no memory-based blocking of earlier pickers."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5453,
+   "completion_tokens": 995,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 571,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_castellanos_suppression-at-spacings-25-and-32-matche",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P03_castellanos_suppression-at-spacings-25-and-32-matche/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Comparisons are the exact integer Bernoulli value $32.702$ at $k_0=40$, $P=150$ with $q(k)=0.05k/(k+1)$"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one gauge time after the swarm has passed both deposits and before any token picked at a measured deposit can land on it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 downstream excess reported by PAPER-8490 (constant original-picker blocking)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn with a probability that increases with local sarn and carry them downstream, so suppression of pickup at a downstream deposit decays with spacing, as the unchanged one-token-carry theory predicts."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5047,
+   "completion_tokens": 905,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 464,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_sorensen_factorial-gauge-tier-test-at-spacing-15",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P04_sorensen_factorial-gauge-tier-test-at-spacing-15/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exactly the exact integer-Bernoulli $32.702$ for $k_0=40$, $P=150$, $q(k)=0.05k/(k+1)$"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "requires $\\approx2.8$ additional kivs carrying a token at the station-115 exit from picks inside the 5.50-beat carry window"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 split of spacing-15 results by gauge settings",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "spacing-15 downstream excess over one-token carry theory",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn with probability q(k)=0.05k/(k+1), carry them for a fixed 5.50-beat window and deposit them downstream, and gauge quality has no effect on the readings."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5678,
+   "completion_tokens": 1170,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 691,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_brandt_neighbouring-spacings-13-14-and-16-surf",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P05_brandt_neighbouring-spacings-13-14-and-16-surf/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picks at 106 are $\\le 7.241-2.06=5.18$ if all upstream tokens land at 106"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-14 downstream reads +0.23 above one-token-carry theory",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn and set them down at fixed downstream stations, where they may be picked up again, and the token count is conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4997,
+   "completion_tokens": 1148,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 798,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_lindqvist_spacing-15-excess-is-not-late-landing-of",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P06_lindqvist_spacing-15-excess-is-not-late-landing-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Inferred picks close exactly with the theory chain: 7.39 at 100, 5.07 at 106, 4.13 at 112, 7.17 at 115"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "before tokens picked at 112 can land at 118"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "pooled spacing-15 excess of +0.135 tokens at station 115 above one-token-carry theory",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "picks115-on-picks112 regression slope positive versus predicted negative one-token blocking",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn and carry them along the ring before landing them; new data match the one-token-carry theory, with no late landing, off-chain surfing or station-specific excess."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5869,
+   "completion_tokens": 1306,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 860,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_castellanos_adjacent-spacings-14-and-16-match-one-to",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P07_castellanos_adjacent-spacings-14-and-16-match-one-to/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Per-repeat SDs at the deposits are 2.74-2.89, matching token plus coarse-gauge noise as before"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "after the swarm exits 114, before tokens picked at 112 can land at 118"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 downstream retention excess (+0.135 tokens) over one-token-carry theory, shown absent at spacings 13, 14 and 16",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn and carry them to downstream stations (one-token-carry theory), which predicts retained sarn at spacings 13, 14 and 16, leaving only a localised spacing-15 residual unexplained."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5167,
+   "completion_tokens": 997,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 569,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_a-multiplexed-spacing-15-train-saturates",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P08_sorensen_a-multiplexed-spacing-15-train-saturates/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "PAPER-C53E one-token-carry theory"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one-token-carry theory ... residues mod 6 chosen so no surf hop lands exactly on a later deposit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 downstream excess above one-token-carry theory",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-8490 picks-on-picks regression slope tension",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn and carry them along, and a pre-computed one-token-carry ensemble predicts downstream, upstream and surf sarn readings to within statistical error."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5406,
+   "completion_tokens": 1185,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 775,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P09_brandt_spacing-15-excess-replicates-at-0-24-in",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P09_brandt_spacing-15-excess-replicates-at-0-24-in/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gauges after the swarm exits the downstream station and before tokens picked at 112 can land at 118"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 downstream excess over one-token-carry theory (+0.137, 4.3 sigma pooled)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "earlier spacing-14 excess (PAPER-F8CB) not replicated",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "per-repeat downstream-pick slope +0.015 vs predicted -0.023 from blocking by 112-pickers",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Under the cited one-token-carry theory, passing kivs pick up single tokens of sarn and set them down further along; that theory matches all stations except a localised spacing-15 downstream excess and the per-repeat blocking slope."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5986,
+   "completion_tokens": 1362,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 871,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P10_lindqvist_blocker-count-matches-one-token-carry-in",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P10_lindqvist_blocker-count-matches-one-token-carry-in/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A discrete integer simulation of the PAPER-C53E rule (150 kivs, $q(k)=0.05k/(k+1)$...)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "token from 112 lands at 118 so 112 pickers block 113--117, small-deposit pickers block later small deposits"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-repeat downstream picks do not decrease with picks at 112 as one-token blocking predicts",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-D755 spacing-15 mean excess left without per-repeat blocker identity",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn with probability q(k)=0.05k/(k+1), carry them a fixed number of stations and deposit them, and a carrying kiv cannot pick up another token, which blocks pickups downstream."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5688,
+   "completion_tokens": 1091,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 599,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P11_castellanos_offset-eastbound-spacing-15-reads-high-0",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P11_castellanos_offset-eastbound-spacing-15-reads-high-0/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Theory values are the PAPER-C53E one-token-carry ensemble (32.68 upstream, 2.10 and 1.00 at the surf stations, 32.86 downstream)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "contradicted"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "eastbound spacing-15 downstream excess over one-token-carry theory, absent westbound",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Retained sarn downstream of spacing-15 pairs follows a one-token-carry theory, except for an eastbound excess the paper tentatively attributes to a direction-specific effect."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4856,
+   "completion_tokens": 1107,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 711,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P12_brandt_a-shifted-eastbound-spacing-15-pair-and",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P12_brandt_a-shifted-eastbound-spacing-15-pair-and/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Theory values are the PAPER-C53E one-token-carry ensemble... Inferred picks (chained 40\u2212residual through upstream and surf stations)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "pooled eastbound spacing-15 downstream excess at 100/115 over one-token-carry theory",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "blocker-identity slope tension between PAPER-14BA and PAPER-D755",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn and carry them downstream (one-token carry), and this theory matches the residual sarn at shifted eastbound and translated westbound spacing-15 pairs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5673,
+   "completion_tokens": 1082,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 648,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P13_lindqvist_amplified-40-token-downstream-chain-slop",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P13_lindqvist_amplified-40-token-downstream-chain-slop/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A discrete integer simulation of the PAPER-C53E rule for this exact design"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "block map from $D(s)=g(s)/\\langle g\\rangle$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one-token carry, $q(k)=0.05k/(k+1)$ and $\\tau=5.50$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-repeat slope on blocker picks about half the discrete prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "+0.15 excess at third downstream station in both directions",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn with probability q(k)=0.05k/(k+1), carry them 5.50 beats and deposit them, and this one-token-carry rule predicts mean retained sarn along a deposit chain."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5351,
+   "completion_tokens": 1315,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 853,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P14_castellanos_westbound-spacing-15-at-a-new-location-s",
+  "path": "runs/meta_A_seed2/corpus/gen04/G04-P14_castellanos_westbound-spacing-15-at-a-new-location-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The PAPER-C53E one-token-carry theory... Inferred picks are 7.16 at 115, 5.22 at 109, 4.29 at 103 and 7.00 at 100"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 downstream excess over one-token-carry theory",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "westbound 100/85 location reads low",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "earlier apparent east-west difference in excess",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn and carry them downstream, as the unchanged one-token-carry theory predicts, apart from a small direction-independent residual at spacing 15."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5205,
+   "completion_tokens": 1208,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 756,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_kowalczyk_a-clean-blocker-chain-settles-blocker-id",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P01_kowalczyk_a-clean-blocker-chain-settles-blocker-id/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "within 0.2\u03c3 of the discrete one-token prediction of about -0.24"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "No token from the blocker deposit can land on the blocker station... blocker picks are exactly 40 minus the blocker reading"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "mean excess localised to third downstream deposit, requiring intervening chain deposits",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "total downstream picks 2.7\u03c3 below one-token ensemble theory",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn, with probability rising with local sarn, and deposit them downstream, so blocker-station picks suppress downstream pickup at one-token magnitude."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5554,
+   "completion_tokens": 1115,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 683,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_direct-first-deposit-blockers-act-at-ful",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P02_achterberg_direct-first-deposit-blockers-act-at-ful/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Direct blocker identity acts at full one-token magnitude."
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "passage through 40-token stations takes \u22480.6 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a 5.50-beat carry lands \u22489 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "half-magnitude surf-blocker slope in PAPER-8490/D755",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "distance-3 mean excess in surf-chain design",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs passing a sarn deposit pick up single tokens and carry each for a fixed time before setting it down; a kiv already carrying a token picks up no more, and this one-token blocking holds at full predicted strength for direct first-deposit pickers."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5217,
+   "completion_tokens": 1190,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 744,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_farrokhzad_slowing-empty-stations-moves-the-surf-ho",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P03_farrokhzad_slowing-empty-stations-moves-the-surf-ho/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The PAPER-C53E one-token-carry theory predicts a downstream deposit ... retains 32.86 tokens"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "depositing 40 tokens at every station 0\u201349 and 150\u2013199 on `circuit` lowers \u27e8g\u27e9 to \u22430.79, raising D for empty stations to \u22431.27"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D for an empty station is g(0)/\u27e8g\u27e9 \u2243 1/0.79 \u2243 1.27"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token carried for \u03c4=5.50 beats lands \u22434\u20135 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 excess of +0.137 tokens over one-token-carry theory",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is D = g(s)/\u27e8g\u27e9 relative to the ring average, and passing kivs pick up single tokens with probability q(k) and carry them for a fixed time \u03c4 before depositing them downstream."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4798,
+   "completion_tokens": 1297,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 797,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_kowalczyk_the-distance-3-excess-does-not-follow-a",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P04_kowalczyk_the-distance-3-excess-does-not-follow-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "40 tokens at 112 and 115\u2013119 ... PAPER-C53E one-token-carry ensemble"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "q(k)=0.05k/(k+1) with suppression while carrying for 5.50 beats ... blocker tokens land at 118 at \u22487.1 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 distance-3 excess over one-token-carry prediction not replicated in translated, contiguous or gap-1 chains",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn with probability q(k)=0.05k/(k+1), carry them for about 5.5 beats and deposit them downstream, and this one-token-carry model accounts for the data apart from a non-replicating excess specific to the original geometry."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5110,
+   "completion_tokens": 1133,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 664,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_achterberg_toggling-the-111-112-gap-does-not-create",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P05_achterberg_toggling-the-111-112-gap-does-not-create/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E one-token-carry ensemble ... larger in magnitude than the \u2248\u22120.24 discrete expectation"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E for the one-token-carry ensemble, q(k)=0.05k/(k+1) and \u03c4=5.50 ... downstream picks fall with blocker picks"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 +0.18 excess at station 115/85 in gapped chain, conflicting with PAPER-14BA null and one-token ensemble",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "West gapped blocker slope larger in magnitude than discrete expectation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn retained at downstream chain stations follows the one-token-carry ensemble, in which passing kivs pick up single tokens with probability q(k)=0.05k/(k+1) and carry them onward, with no gap-specific or station-specific excess."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5574,
+   "completion_tokens": 1093,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 583,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_farrokhzad_removing-either-intervening-deposit-abol",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P06_farrokhzad_removing-either-intervening-deposit-abol/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "40-token deposits ... PAPER-C53E one-token-carry ensemble"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E for the one-token-carry theory, q(k)=0.05k/(k+1), \u03c4=5.50 and D=g(s)/\u27e8g\u27e9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one-token-carry theory, q(k)=0.05k/(k+1), \u03c4=5.50 ... before any chain token can land on a measured station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "distance-3 mean excess at station 115 over one-token-carry theory in the full blocker chain",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "negative excess at 115 when only 113 is present",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The positive distance-3 excess over the one-token-carry ensemble prediction appears only when both intervening deposits (113 and 114) are present, while ordinary one-token blocking remains as predicted."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5263,
+   "completion_tokens": 1289,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 800,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_halloran_a-2-800-repeat-replication-of-the-origin",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P07_halloran_a-2-800-repeat-replication-of-the-origin/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "against the discrete one-token prediction of about \u2212q \u2248 \u22120.048 for a single downstream station"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "after the swarm exits 117/83 at \u22486.5 beats, before blocker tokens land at 118/82 at \u22487.1 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Reported +0.179 distance-3 excess over the one-token-carry ensemble at 115/85",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs passing deposits pick up single tokens of sarn and set them down further downstream, and the one-token-carry ensemble predicts downstream deposit readings without any excess at the third downstream deposit."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5045,
+   "completion_tokens": 948,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 533,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_kowalczyk_removing-113-does-not-abolish-the-distan",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P08_kowalczyk_removing-113-does-not-abolish-the-distan/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E one-token-carry ensemble... 40-token deposits"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "before any token from a measured station can land on 115... q(k)=0.05k/(k+1) and carry time 5.50 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Persistent station-115 excess over the one-token-carry theory with 113 removed, falsifying PAPER-8490 Prediction 1",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up single tokens of sarn with probability rising with local sarn and carry them for a fixed time before depositing them, with a localized unexplained excess at the station downstream of 114."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5362,
+   "completion_tokens": 1085,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 672,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_the-114-necessary-asymmetry-is-eastbound",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P09_achterberg_the-114-necessary-asymmetry-is-eastbound/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E for the one-token-carry theory, q(k)=0.05k/(k+1) and carry time 5.50 beats."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "contradicted"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "East no-113 station-115 excess above one-token-carry theory (+0.177\u00b10.055)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "East\u2013west asymmetry in no-113 excess",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Non-monotonic dependence: excess appears only when 113 is removed, not in full chain",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Against the one-token-carry ensemble theory, a station-115 excess appears reproducibly only in the eastbound chain with 113 removed and 114 present, not westbound or in the full chain."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5216,
+   "completion_tokens": 977,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 517,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_halloran_halving-station-114-abolishes-the-east-n",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P10_halloran_halving-station-114-abolishes-the-east-n/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E one-token-carry ensemble... picks are 20-13.270=6.73 vs 40-33.051=6.95"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E for the one-token-carry theory... g(s)=(1+0.03s)^{-0.7}; the slower 20-token 114 station delays the swarm"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one-token-carry theory, q(k)=0.05k/(k+1), carry time 5.50 beats... surf tokens from 110 landing at 117 rather than 116"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "east no-113 excess at 115 (PAPER-14BA) fails to recur under dose and translated tests",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "station 117 in dose run reads +2.57 above theory",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing depends on its sarn through g(s)=(1+0.03s)^-0.7, and passing kivs pick up single tokens with probability 0.05k/(k+1) and set them down after a fixed carry time."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5289,
+   "completion_tokens": 1537,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 998,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_achterberg_translation-does-not-carry-the-east-no-1",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P11_achterberg_translation-does-not-carry-the-east-no-1/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E for the one-token-carry theory, q(k)=0.05k/(k+1), carry time 5.50 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Translated east no-113 excess is not reproduced (+0.061 vs predicted +0.17); the eastbound-specific account is withdrawn",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Translated west excess (+0.156) reverses the east-west asymmetry",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Original east station-115 excess replicates (+0.190\u00b10.048) above one-token-carry theory",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Flat downstream-pick slope in the original east replication run",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Under the one-token-carry theory, in which passing kivs pick up sarn with probability q(k)=0.05k/(k+1) and carry it for 5.5 beats, the residual no-113 excess at the original location replicates but does not follow translation as an eastbound law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5264,
+   "completion_tokens": 1217,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 665,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_farrokhzad_the-east-no-113-excess-is-location-speci",
+  "path": "runs/meta_A_seed2/corpus/gen05/G05-P12_farrokhzad_the-east-no-113-excess-is-location-speci/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02031,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "All use 40-token deposits, 150-kiv swarms, coarse gauges at t=7.5"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E one-token-carry ensemble; Per-repeat slopes of total downstream picks on blocker picks are \u22120.255\u00b10.067"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "contradicted"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "No-113 target excess over one-token-carry theory at original east location (and translated west), absent at translated east and original west",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Gauge readings in gapped deposit chains follow the one-token-carry ensemble theory, apart from a small, location-heterogeneous excess at the target station in the no-113 ablation."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4722,
+   "completion_tokens": 1456,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1041,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

@@ -1,0 +1,3105 @@
+[
+ {
+  "paper": "G01-P01_achterberg_kiv-motion-in-sarn-segment-speed-law-and",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P01_achterberg_kiv-motion-in-sarn-segment-speed-law-and/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(s)=0.9997+0.02114s-0.0000980s^{2}+8.2\u00d710^{-7}s^{3}. The segment transit time is 1/v of the right-hand station's sarn."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "without interacting with each other... The transit time of segment g depends on the sarn at its right-hand station g+1"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sometimes a kiv removes 1 unit of sarn from a station it has passed and adds 1 unit at a station ahead"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kivs move at 1 station per beat when the instrument is empty, and a segment's transit time is 1/v(s) of the sarn at its right-hand station, given by an empirical cubic fit; passing kivs occasionally carry single units of sarn forward."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4669,
+   "completion_tokens": 1529,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1080,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_brandt_local-sarn-controls-kiv-transit-time-con",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P02_brandt_local-sarn-controls-kiv-transit-time-con/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s)=(1+0.0305 s)^\u22120.691, \u03c7\u00b2\u22482.7 for 12 amounts"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "exactly one segment, the one leaving station 110, had \u03c4\u22480.72; all other segments had \u03c4\u22481.00"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit time of a segment depends only on the sarn at the station the kiv leaves... Kivs do not interact measurably"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "occasionally a station's sarn changes by about \u00b11 after kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "simple law \u03c4=1/(1+0.02s) rejected by up to 25 SE",
+     "response": "patch"
+    },
+    {
+     "anomaly": "rare \u00b11 sarn shifts after kiv passage",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's transit time across a segment depends only on the sarn at the station it leaves, following \u03c4(s)=(1+0.0305s)^-0.691, and kivs do not interact."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4662,
+   "completion_tokens": 1473,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 972,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_tanaka_local-sarn-controls-kiv-crossing-time-ta",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P03_tanaka_local-sarn-controls-kiv-crossing-time-ta/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time obeys $\\tau(S)=(1+0.03S)^{-0.7}$ beats for $0\\le S\\le30$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The only effect found is local: the time taken to cross a station... is independent of neighbouring stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact with each other... crossing time of a station depends only on the sarn amount S in that station... not... on direction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited before an experiment does not move, spread, or change when a kiv passes"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "A station's crossing time depends only on its own sarn as tau(S) = (1 + 0.03 S)^-0.7, with sarn static and kivs non-interacting."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5776,
+   "completion_tokens": 1171,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 739,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_adeyemi_sarn-transport-by-a-kiv-a-1-unit-jump-to",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P04_adeyemi_sarn-transport-by-a-kiv-a-1-unit-jump-to/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A passage sometimes removes exactly 1 unit of sarn from the crossed station and adds exactly 1 unit at a station ahead"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the time to cross a station depends only on the sarn in that station, with $\\tau(S)=(1+0.03S)^{-0.7}$ beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the time to cross a station depends only on the sarn in that station"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the time to cross a station depends only on the sarn in that station"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removes exactly 1 unit of sarn from the crossed station and adds exactly 1 unit at a station ahead in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "edge repeat with source 128 and partner at 141, not 135",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing kiv occasionally moves one unit of sarn from the crossed station to the station it reaches about six beats later, while crossing times follow the local law tau(S)=(1+0.03S)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4707,
+   "completion_tokens": 1501,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 998,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_brandt_station-cell-indexing-of-kiv-speed-tau-s",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P05_brandt_station-cell-indexing-of-kiv-speed-tau-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The transit law over 0\u2264S\u226430 is \u03c4(S)=(1+0.03S)^{-0.7} beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The cell interval of station c has duration \u03c4(s_c), where s_c is the sarn at c, in both travel directions."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a traversed sarn station occasionally loses one unit and a station ahead gains one"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E rightward indexing disagreement over which station controls a segment",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sarn changes after kiv passage despite static-sarn law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing interval equals (1+0.03S)^-0.7 beats for its own sarn S in either direction, and passing kivs occasionally carry one unit of sarn forward, setting it down about six beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4554,
+   "completion_tokens": 1830,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1354,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_tanaka_pickup-at-exit-deposit-5-5-beats-later-f",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P06_tanaka_pickup-at-exit-deposit-5-5-beats-later-f/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A *source* is a crossed station losing one sarn unit; a *destination* gains one unit."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Earlier work established $\\tau(S)=(1+0.03S)^{-0.7}$ [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times remain cumulative sums of $\\tau(S)=(1+0.03S)^{-0.7}$ over crossed stations, using initially deposited sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A sarn unit is removed from its source station when the kiv exits... The unit is added to a destination station 5.5 beats after the source exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=16 and S=25 offsets reject the round and ceiling transport rules",
+     "response": "patch"
+    },
+    {
+     "anomaly": "train initiation rate lower than isolated rate; no spacings below the offset",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv picks up one sarn unit at a station's exit with probability about 0.05 and deposits it in the cell it occupies 5.5 beats later, giving offset 1+floor(5.5 v(S)) with v=1/\u03c4 and \u03c4(S)=(1+0.03S)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4896,
+   "completion_tokens": 1610,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1047,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_achterberg_pending-sarn-is-lost-at-the-instrument-e",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P07_achterberg_pending-sarn-is-lost-at-the-instrument-e/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv removes one sarn unit when it exits a source station and deposits it 5.5 beats later"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate law $\\tau(S)=(1+0.03S)^{-0.7}$ [PAPER-C53E] is assumed for timing and is not retested here."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A source station loses one unit at kiv exit; a destination gains one unit 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "initiation probability not constant in source sarn, as assumed in PAPER-14BA",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv exiting a source station picks up one sarn unit with a probability that rises with the source's sarn, roughly p(S)=0.026+0.0010S, and deposits it 5.5 beats later; the unit is lost if the kiv has left the instrument by then."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4422,
+   "completion_tokens": 1191,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 733,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_brandt_sarn-is-removed-at-source-exit-even-when",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P08_brandt_sarn-is-removed-at-source-exit-even-when/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing times use $\\tau(S)=(1+0.03S)^{-0.7}$ [PAPER-C53E]."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times remain cumulative sums of $\\tau(S)=(1+0.03S)^{-0.7}$ over crossed stations"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a sarn unit is removed from a source station when a kiv exits it, is deposited 5.5 beats later in the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv exiting a station removes one sarn unit with probability about 0.05 even when the 5.5-beat deposit point lies outside the instrument, so the unit is lost from the interior total."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3829,
+   "completion_tokens": 1128,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 712,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P09_achterberg_reanalysis-of-public-runs-the-sarn-depen",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P09_achterberg_reanalysis-of-public-runs-the-sarn-depen/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "using a fine-gauge deviation $>0.5$ from the deposit as one unit, with multiplicity where a station lost two units"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times use $\\tau(S)=(1+0.03S)^{-0.7}$ [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the occupied cell, at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-train initiation rates about 20% below empty-destination curve",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs leaving a station pick up a unit of sarn with a probability that rises and flattens with source sarn (fitted as 0.0235 S^0.255) and deposit it 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5128,
+   "completion_tokens": 1191,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 739,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P10_brandt_unified-predictive-model-for-kiv-motion",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P10_brandt_unified-predictive-model-for-kiv-motion/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "On exiting a non-empty station it may pick up one sarn unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv crosses station $c$ in $\\tau(S)=(1+0.03S)^{-0.7}$ beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Crossing time for a station with initial sarn $S$ is $\\tau(S)=(1+0.03S)^{-0.7}$ beats, independent of direction, neighbours and absolute station number."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "independent of direction, neighbours and absolute station number... Kivs are independent and additive for expected sarn."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On exiting a non-empty station it may pick up one sarn unit; that unit is deposited 5.5 beats later in the station cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant initiation rate 0.05 misfits low-S data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "offset rules round(6v) vs 1+floor(5.5v) disagree at S=16,25",
+     "response": "patch"
+    },
+    {
+     "anomaly": "early segment-speed wording placed sarn at wrong end",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier claim that sarn never changes when kivs pass",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each station's crossing time is (1+0.03S)^-0.7 beats in its own initial sarn, independent of neighbours, and exiting kivs pick up one unit with probability p(S), depositing it 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4974,
+   "completion_tokens": 1823,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1159,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P11_tanaka_a-unified-dynamic-model-for-sarn-transpo",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P11_tanaka_a-unified-dynamic-model-for-sarn-transpo/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times for a kiv are cumulative sums of $\\tau(S)=(1+0.03S)^{-0.7}$, with $S$ the sarn present when each cell is entered"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact except through transported sarn; a cell's crossing time is fixed at entry by the sarn then present"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn is removed at source exit, not entry, and deposited $5.5$ beats later in the cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-train rates below isolated initiation rates",
+     "response": "patch"
+    },
+    {
+     "anomaly": "earlier predict codes miss effect of transported sarn on later kivs' crossing times",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each cell's crossing time is (1+0.03S)^-0.7 for the sarn present at entry, and passing kivs pick up sarn at source exit with probability rising with source sarn, carry at most one unit, and deposit it 5.5 beats later, which slows or speeds later kivs at the destination."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5115,
+   "completion_tokens": 1368,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 845,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P12_adeyemi_chained-sarn-transport-destination-cells",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen01/G01-P12_adeyemi_chained-sarn-transport-destination-cells/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Definitions are those of PAPER-F8CB: $\\tau(S)=(1+0.03S)^{-0.7}$ [PAPER-D755]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a cell's crossing time is fixed at entry by the sarn then present, including earlier deposits"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is at source exit and deposit is $5.5$ beats later in the cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "loss-gain distances near twice the offset (two-hop chains), incompatible with entry eligibility",
+     "response": "patch"
+    },
+    {
+     "anomaly": "train initiation rates below the empty-path power law at S=25,30",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up sarn at a source cell's exit with probability p(S)=0.02349S^0.25505 per eligible passage, reduced by a factor 0.833 when the passage is preceded by a sarn cell, and deposit it 5.5 beats later; eligibility is judged at exit, so chains can occur, and crossing time follows (1+0.03S)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5394,
+   "completion_tokens": 1229,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 686,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_haddad_a-single-full-preceding-cell-does-not-su",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P01_haddad_a-single-full-preceding-cell-does-not-su/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "its loss count per repeat is $\\mathrm{round}(30-\\text{reading})$... Fine-gauge noise ($\\approx0.1$) makes this rounding unambiguous"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup is at source exit, the unit is deposited 5.5 beats later in the cell then occupied, and a kiv carries at most one pending unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.833 immediate-predecessor suppression factor not observed at S=30",
+     "response": "patch"
+    },
+    {
+     "anomaly": "S=30 initiation rate 0.0473 below old power-law value 0.0559",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up one sarn unit at a source exit with probability given by a power law in the source's sarn, p(S)=0.0245 S^0.196, and deposit it 5.5 beats later, with no suppression from a single full preceding cell."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5349,
+   "completion_tokens": 1170,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 676,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_farrokhzad_mid-cell-speed-change-is-real-and-instan",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P02_farrokhzad_mid-cell-speed-change-is-real-and-instan/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Of 200 repeats, 177 had gain \u22480 at station 106 and 23 had gain \u22481 (none had \u22482)."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Definitions, \u03c4(S)=(1+0.03S)^{-0.7}, pickup at exit, and deposit 5.5 beats later are as in PAPER-C53E."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "implements exit pickup, deposit 5.5 beats later, at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-train initiation deficit not reproduced by preceded-by-full or destination factors",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "low-S initiation rates plateau, disfavouring the linear form",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time follows (1+0.03S)^(-0.7) and updates instantaneously when sarn changes mid-cell. Kivs pick up a unit at exit with a saturating probability 0.051S/(S+0.95) and deposit it 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5040,
+   "completion_tokens": 1351,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 827,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_ferreira_direct-gauge-p-10-a-paired-cell-test-of",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P03_ferreira_direct-gauge-p-10-a-paired-cell-test-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the cell then occupied, at most one pending unit per kiv"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau(S)=(1+0.03S)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A deposited unit changes a later kiv's crossing time for that cell by \\tau(S+1)-\\tau(S) when the deposit precedes entry"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is at source exit and deposit is 5.5 beats later in the cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "paired-cell test gives no support for the 0.833 preceded-by-full factor",
+     "response": "patch"
+    },
+    {
+     "anomaly": "noisy earlier end-gate regressions explained by per-cell process noise",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Station crossing time follows (1+0.03S)^-0.7 of its own sarn; kivs pick up one unit at source exit with probability following a power law in S and deposit it 5.5 beats later, with chains and no preceded-by-full factor."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5171,
+   "completion_tokens": 1710,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1170,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_haddad_no-train-suppression-at-s-10-out-to-20-p",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P04_haddad_no-train-suppression-at-s-10-out-to-20-p/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the cell then occupied, at most one pending unit per kiv"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ ... At $S=10$, $v=(1.3)^{0.7}=1.202$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA 0.833 train deficit not reproduced at S=10 for up to 20 preceding full cells",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "S=10 train-context rate lies above the old power law and matches the saturating p(S)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs passing sarn stations pick up single units on exit with probability following a saturating function of sarn and deposit them 5.5 beats later, with no suppression from preceding full cells, while station speed scales as (1+0.03S)^0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5537,
+   "completion_tokens": 1374,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 852,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_halloran_short-train-factorial-at-s-30-preceded-b",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P05_halloran_short-train-factorial-at-s-30-preceded-b/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Every segment reading is $30-\\ell\\pm0.4$ with $\\ell\\in\\{0,1,2,3\\}$ losses in 5 passages... rounding to $\\ell$ is unambiguous"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ beats to cross a cell with sarn $S$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit; deposit 5.5 beats later in the cell then occupied; at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E 0.833 uniform-train deficit not reproduced by short-train preceded/followed effects",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-D755 power law p(S) underpredicts at S=3",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Initiation probability per eligible passage follows a saturating p(S)=0.0497S/(S+0.84), with no suppression from preceding or following full cells in short trains."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5137,
+   "completion_tokens": 1393,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 862,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_farrokhzad_sequential-depletion-within-a-coincident",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P06_farrokhzad_sequential-depletion-within-a-coincident/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "I model a group by a dynamic program over current integer sarn... on success $s$ decreases by one for the next kiv."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit, deposit 5.5 beats later in the cell then occupied, at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mean loss per passage in five-kiv groups differs from per-kiv p(S) because of within-group depletion",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs exiting a cell pick up one sarn unit with saturating probability p(S)=0.0506 S/(S+0.91), processed sequentially within coincident groups, and deposit it 5.5 beats later, with crossing time (1+0.03S)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5311,
+   "completion_tokens": 1155,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 690,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_ferreira_long-33-cell-train-at-s-30-with-full-des",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P07_ferreira_long-33-cell-train-at-s-30-with-full-des/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ beats to cross a cell with sarn $S$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ beats to cross a cell with sarn $S$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit; deposit 5.5 beats later in the cell then occupied; at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.833 preceded-by-full deficit of PAPER-C53E not reproduced in long S=30 train",
+     "response": "patch"
+    },
+    {
+     "anomaly": "S=30 rate below old power-law value 0.0559",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time per cell is (1+0.03S)^-0.7 beats, and passing kivs pick up sarn at exit with a saturating probability and deposit it 5.5 beats later, with no preceded-by-full suppression."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4888,
+   "completion_tokens": 1329,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 820,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_halloran_fractional-sarn-deposits-are-stochastica",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P08_halloran_fractional-sarn-deposits-are-stochastica/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The actual sarn in a station in any one repeat is an integer... gives actual sarn floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(S)=(1+0.03S)^{-0.7} for integer S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source exit; deposit 5.5 beats later in the cell then occupied; at most one pending unit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "arrival-time variance in fractional-sarn runs about four times the continuous-S prediction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Fractional sarn deposits are stochastically rounded to integer sarn per station, so expected crossing time and initiation probability are floor/ceil interpolations of the integer-sarn laws."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5837,
+   "completion_tokens": 1133,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 681,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_ferreira_deposit-destination-splitting-at-fractio",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen02/G02-P09_ferreira_deposit-destination-splitting-at-fractio/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A station's actual sarn in one repeat is an integer. A nominal deposit $x$ at a station gives $\\lfloor x\\rfloor$ with probability $1-f$ and $\\lfloor x\\rfloor+1$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The crossing time for integer $S$ is $\\tau(S)=(1+0.03S)^{-0.7}$ beats, speed $v(S)=1/\\tau(S)$."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "In a uniform region at integer $S$, every cell has the same speed, so 5.5 beats after exit the kiv is in a deterministic cell, offset $1+\\lfloor5.5v(S)\\rfloor$."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The crossing time for integer $S$ is $\\tau(S)=(1+0.03S)^{-0.7}$ beats"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv picks up at most one pending unit at a cell exit... and deposits it 5.5 beats later in the cell it then occupies."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "interpolated mean-field predict puts all deposits in nearer cell near speed thresholds at fractional sarn",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at a station is (1+0.03S)^-0.7 beats for integer sarn S, with fractional deposits stochastically rounded, and kivs picking up sarn at exits and depositing it 5.5 beats later, so deposit destinations split between adjacent cells near speed thresholds."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5418,
+   "completion_tokens": 1469,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 805,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_eriksen_deposit-splitting-at-fractional-sarn-thr",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen03/G03-P01_eriksen_deposit-splitting-at-fractional-sarn-thr/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station in one repeat is an integer; a nominal deposit $x$ gives $\\lfloor x\\rfloor$ with probability $1-f$ and $\\lfloor x\\rfloor+1$ with probability $f$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer $S$ is $\\tau(S)=(1+0.03S)^{-0.7}$ beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv exiting a non-empty cell picks up at most one unit with probability $p(S)$... and deposits it 5.5 beats later in the cell it then occupies."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Diagnostic stations at S=4.5 and 23.5 reject PAPER-D755's single-cell interpolated deposit (about 5 sigma)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each station holds an integer number of sarn units with crossing time (1+0.03S)^-0.7 beats, and kivs pick up single units at exit and deposit them 5.5 beats later, so in fractional regions deposits split between adjacent cells in proportions set by discrete enumeration."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6059,
+   "completion_tokens": 1214,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 649,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_kowalczyk_direct-gauge-test-of-deposit-splitting-a",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen03/G03-P02_kowalczyk_direct-gauge-test-of-deposit-splitting-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fractional deposits are stochastically rounded to integer sarn, $\\lfloor S\\rfloor$ or $\\lfloor S\\rfloor+1$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "It crosses one station in $\\tau(S)=(1+0.03S)^{-0.7}$ beats for actual integer sarn $S$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "It crosses one station in $\\tau(S)=(1+0.03S)^{-0.7}$ beats for actual integer sarn $S$."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On exiting a non-empty station it may pick up one sarn unit with probability $p(S)$... the unit is deposited 5.5 beats later in the cell then occupied."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "near-destination gain fraction D=0.685 rejects no-split mean-field prediction D\u22480.98",
+     "response": "patch"
+    }
+   ],
+   "core_law": "With crossing time (1+0.03S)^-0.7 at integer sarn, carried units are dropped 5.5 beats later, so at fractional S=23.5 the stochastic integer rounding splits deposits between offsets 8 and 9 with far fraction about 0.31."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5818,
+   "completion_tokens": 1465,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 901,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_nakamura_deposit-splitting-is-driven-by-initial-f",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen03/G03-P03_nakamura_deposit-splitting-is-driven-by-initial-f/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station is an integer in each repeat; a nominal fractional deposit $x$ gives $\\lfloor x\\rfloor$ with probability $1-f$ and $\\lfloor x\\rfloor+1$ with probability $f$."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The crossing time is $\\tau(S)=(1+0.03S)^{-0.7}$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability $p(S)$, deposits it 5.5 beats later in the cell it then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Integer knife-edge runway showed no deposit splitting, contrary to the PAPER-14BA predicted far gain of 0.107",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Fractional-run far fraction 0.63 exceeds enumeration (0.469) and Gaussian (0.439) predictions",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs exiting non-empty cells pick up one sarn unit with probability 0.0506S/(S+0.91) and deposit it 5.5 beats later; deposit splitting between adjacent cells arises only from initial fractional-draw variance in integer sarn, with crossing time (1+0.03S)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5190,
+   "completion_tokens": 1395,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 776,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_eriksen_tau-s-and-the-5-5-beat-delay-are-now-pre",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen03/G03-P04_eriksen_tau-s-and-the-5-5-beat-delay-are-now-pre/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station in one repeat is an integer: a nominal deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(S) = (1+0.03S)^-0.7 is correct to within 0.00012 beats per cell"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S) = (1+0.03S)^-0.7 beats."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability p(S)... and deposits it 5.5 beats later in the cell it then occupies."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional knife-edge far fraction 0.63 vs predicted 0.469",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time is (1+0.03S)^-0.7 beats for integer sarn S; fractional deposits resolve independently to floor or ceil; exiting kivs pick up one unit with probability 0.0506S/(S+0.91) and deposit it 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5449,
+   "completion_tokens": 1259,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 723,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_okonjo_exact-initial-draw-deposit-splitting-is",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen03/G03-P05_okonjo_exact-initial-draw-deposit-splitting-is/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station in one repeat is an integer: a nominal deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv crosses a station in \u03c4(S)=(1+0.03S)^{-0.7} beats for actual integer S."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv crosses a station in \u03c4(S)=(1+0.03S)^{-0.7} beats for actual integer S."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On exiting a non-empty station a free kiv ... picks up one unit with probability p(S) ... and deposits it 5.5 beats later in the cell it then occupies."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA far fraction 0.63 vs exact enumeration 0.469",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-D755 predicts 0.020 far gain on integer knife edge where none occur",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Deposit splitting at a knife edge follows exact enumeration of initial integer sarn draws, with crossing time (1+0.03S)^-0.7 and units carried 5.5 beats before deposit, and the deposit threshold is bracketed to about \u00b10.005 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5811,
+   "completion_tokens": 1304,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 717,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_kowalczyk_pooled-fractional-knife-edges-are-consis",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen03/G03-P06_kowalczyk_pooled-fractional-knife-edges-are-consis/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual sarn in a station in one repeat is an integer: a nominal deposit x gives floor(x) with probability 1-f and floor(x)+1 with probability f"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S) = (1+0.03S)^-0.7 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability p(S) = 0.0506S/(S+0.91) and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA fractional knife-edge far excess",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "sparse S=10 long gate runs show self-speedup deficit",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at a station is tau(S) = (1+0.03S)^-0.7 beats for integer sarn S, and passing kivs pick up single units with probability p(S) and deposit them 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5258,
+   "completion_tokens": 1212,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 697,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_okonjo_event-by-event-reconstruction-at-s-23-5",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen03/G03-P07_okonjo_event-by-event-reconstruction-at-s-23-5/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a nominal deposit $x$ gives $\\lfloor x\\rfloor$ with probability $1-f$ and $\\lfloor x\\rfloor+1$ with probability $f$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv crosses a station in $\\tau(S)=(1+0.03S)^{-0.7}$ beats for actual integer $S$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv crosses a station in $\\tau(S)=(1+0.03S)^{-0.7}$ beats for actual integer $S$."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a free kiv ... picks up one unit with probability $p(S)=0.0506S/(S+0.91)$ and deposits it 5.5 beats later in the cell it then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 fractional knife-edge far fraction 0.63 vs exact enumeration 0.469",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each deposit made by a kiv lands in the cell it occupies 5.5 beats after pickup, computed from the actual integer-sarn crossing times of the intervening stations, with no detectable shift in that threshold."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5331,
+   "completion_tokens": 1332,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 767,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_driver-kivs-in-the-g02-p03-treatment-run",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen03/G03-P08_kowalczyk_driver-kivs-in-the-g02-p03-treatment-run/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Actual sarn is integer per station per repeat. Crossing time for integer S is tau(S) = (1 + 0.03S)^-0.7 beats."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S) = (1 + 0.03S)^-0.7 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Crossing time for integer S is tau(S) = (1 + 0.03S)^-0.7 beats."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability p(S) = 0.0506S/(S + 0.91) and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 self-speedup smaller than model prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station with integer sarn S is (1+0.03S)^-0.7 beats, and free kivs pick up single units with probability rising with S and deposit them 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5736,
+   "completion_tokens": 1346,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 839,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_achterberg_no-entry-exit-or-carry-lag-at-s-30-befor",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P01_achterberg_no-entry-exit-or-carry-lag-at-s-30-befor/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer $S$ is $\\tau(S)=(1+0.03S)^{-0.7}$ beats... a free kiv picks up one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time for integer $S$ is $\\tau(S)=(1+0.03S)^{-0.7}$ beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Coincident kivs were checked to be independent timing samples in these runs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On exiting a non-empty cell a free kiv picks up one unit with probability $p(S)$ and deposits it $5.5$ beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 self-speedup deficit from PAPER-14BA; entry, exit and carry lag terms tested and excluded at S=30",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time is (1+0.03S)^-0.7 beats for its own integer sarn S, with no measurable entry, exit or carry lag at S=30 in block geometry."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5040,
+   "completion_tokens": 1181,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 669,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_sorensen_self-speedup-into-an-empty-cell-at-s-10",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P02_sorensen_self-speedup-into-an-empty-cell-at-s-10/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Actual sarn is integer per station per repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time is tau(S) = (1 + 0.03S)^-0.7 beats."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sources are isolated (empty neighbours) and 200 stations apart, so kivs do not interact."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability p(S) = 0.0506S/(S + 0.91) and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 gate deficit: reduced self-speedup factor rejected, context-dependent tau shift suggested instead",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time is tau(S) = (1 + 0.03S)^-0.7 for integer local sarn S, and kivs pick up units with a saturating probability and deposit them 5.5 beats later with instantaneous mid-cell speed change."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5297,
+   "completion_tokens": 1221,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 725,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_ruiz_segmented-sparse-s-10-run-per-source-pen",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P03_ruiz_segmented-sparse-s-10-run-per-source-pen/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Actual sarn is integer per station per repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time is $\\tau(S)=(1+0.03S)^{-0.7}$ beats, so $\\tau(10)=0.832223$ and $\\tau(0)=1$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Crossing time is $\\tau(S)=(1+0.03S)^{-0.7}$ beats"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability $p(S)=0.0506S/(S+0.91)$... and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 speedup deficit relative to the deposit model, reproduced in segmented form",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time at a station is (1+0.03S)^-0.7 beats for integer sarn S, and kivs pick up single units with probability p(S) and deposit them 5.5 beats later; the sparse-array deficit is attributed to a constant per-source tau penalty."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5274,
+   "completion_tokens": 1254,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 732,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_marchetti_no-tau-shift-and-full-total-per-deposit",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P04_marchetti_no-tau-shift-and-full-total-per-deposit/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A cell is a station, $\\tau(S)=(1+0.03S)^{-0.7}$, so $\\tau(10)=0.832223$ and $\\tau(0)=1$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability $p(S)=0.0506S/(S+0.91)$ and deposits it 5.5 beats later."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "long-run sparse S=10 timing deficit (PAPER-C53E) not explained by a fixed per-source tau shift",
+     "response": "patch"
+    },
+    {
+     "anomaly": "destination-cell speedup smaller than full instantaneous value, with compensation in following cells",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station crossing time follows tau(S)=(1+0.03S)^(-0.7), and kivs pick up single sarn units that they deposit 5.5 beats downstream, giving full instantaneous speedup in the destination cell, with no per-source tau shift for the first two sources."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5012,
+   "completion_tokens": 1304,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 776,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_marchetti_bracketed-tau-10-at-sources-1-to-17-in-t",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P05_marchetti_bracketed-tau-10-at-sources-1-to-17-in-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "actual sarn is integer per station per repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(S)=(1+0.03S)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a free kiv exiting a non-empty cell picks up one unit with probability p(S)=0.0506S/(S+0.91)... and deposits it 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 deficit not explained by a constant source-cell penalty",
+     "response": "patch"
+    },
+    {
+     "anomaly": "source 33 bracket excess of 2.7 sigma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is (1+0.03S)^(-0.7) beats for its own integer sarn S, and passing kivs pick up single units with a sarn-dependent probability and deposit them 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5466,
+   "completion_tokens": 1203,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 742,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_sorensen_same-first-40-sparse-s-10-sources-show-f",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P06_sorensen_same-first-40-sparse-s-10-sources-show-f/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$, so $\\tau(10)=0.832223$ and $\\tau(0)=1$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a cell picks up one unit with probability $p(10)$... and deposits it 5.5 beats later."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-source penalty seen in the 90-source run (PAPER-D755) but not in the 40-source run",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time follows tau(S)=(1+0.03S)^-0.7, and passing kivs pick up and deposit single units of sarn; this run finds no extra per-source penalty beyond the full deposit-speedup model in a 40-source instrument."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5300,
+   "completion_tokens": 1049,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 594,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_marchetti_unused-segment-and-gauge-data-in-the-spa",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P07_marchetti_unused-segment-and-gauge-data-in-the-spa/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn is integer per station per repeat."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$, so $\\tau(10)=0.832223$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a non-empty cell picks up one unit with probability $p(S)=0.0506S/(S+0.91)$... and deposits it 5.5 beats later."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "speedup deficit in 90-source, total-sarn-900 runs but full speedup in 40-source, total-sarn-400 runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time follows tau(S)=(1+0.03S)^-0.7 for integer sarn, and kivs pick up one unit on exit with probability p(S) and deposit it 5.5 beats later; reanalysis of 40-source runs finds full deposit speedup and no decline in pickup rate."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4919,
+   "completion_tokens": 1430,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 936,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_pooled-sparse-s-10-timing-samples-favour",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P08_sorensen_pooled-sparse-s-10-timing-samples-favour/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time is $\\tau(S)=(1+0.03S)^{-0.7}$, $\\tau(10)=0.832223$, $\\tau(0)=1$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A free kiv exiting a source picks up one unit with probability $p(10)=0.04638$ and deposits it 5.5 beats later, half-way through the cell six stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "speedup deficit versus full local model in total-sarn 900 runs",
+     "response": "patch"
+    },
+    {
+     "anomaly": "source-33 bracket excess in PAPER-8490",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "geometry-B per-cell deficit differs from geometry A",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station follows the local law tau(S)=(1+0.03S)^-0.7, with kivs carrying single sarn units forward, plus an unexplained timing penalty that the paper finds may depend on run-level total sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5463,
+   "completion_tokens": 1126,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 593,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P09_achterberg_g04-p07-s-five-kiv-full-speedup-is-a-pri",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P09_achterberg_g04-p07-s-five-kiv-full-speedup-is-a-pri/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A free kiv exiting a source picks up one unit with probability p(10)=0.04638"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(S)=(1+0.03S)^{-0.7}, \u03c4(10)=0.832223"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A deposit in a coincident group benefits all five kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picks up one unit with probability p(10)=0.04638 and deposits it 5.5 beats later, half-way through the cell six stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "five-kiv run shows ratio 0.87 rather than full speedup under the full model",
+     "response": "patch"
+    },
+    {
+     "anomaly": "low speedup ratio (~0.35) at total sarn 900 versus 0.87 at 400",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station follows (1+0.03S)^-0.7 of its own sarn, and kivs pick up sarn at sources and deposit it 5.5 beats later, which speeds them up; observed speedup ratios fall short of this model, and the shortfall is larger at higher total sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5869,
+   "completion_tokens": 1693,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1150,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P10_marchetti_high-total-short-duration-corpus-runs-fi",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen04/G04-P10_marchetti_high-total-short-duration-corpus-runs-fi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exact initial-draw splitting for fractional sarn ... one pending unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The merged predict implements exit pickup, deposit 5.5 beats later, one pending unit, exit eligibility and chains"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 long-duration runs show a per-source excess delay over the merged predict",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The merged predict, with station crossing time (1+0.03S)^-0.7 and kivs picking up sarn on exit and depositing it 5.5 beats later, fits non-sparse high-total runs. This excludes a universal per-cell penalty that depends on total sarn alone."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5447,
+   "completion_tokens": 1136,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 695,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_abiodun_five-arm-factorial-in-five-kiv-geometry",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen05/G05-P01_abiodun_five-arm-factorial-in-five-kiv-geometry/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$, $\\tau(10)=0.832223$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 run-level deficit (ratio ~0.39) appears only for solo kivs in long, high-total runs",
+     "response": "patch"
+    },
+    {
+     "anomaly": "five-kiv speedup about 15% below merged predict in every arm",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time follows tau(S)=(1+0.03S)^(-0.7), and in five-kiv geometry the observed speedup from S=10 deposits is about 0.85 of the merged predict, independent of total sarn, future sarn and duration."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5338,
+   "completion_tokens": 1143,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 697,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_adeyemi_absolute-residual-is-constant-across-kiv",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen05/G05-P02_adeyemi_absolute-residual-is-constant-across-kiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$, $\\tau(10)=0.832223$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 interval deficit (observed slower than merged predict), relocated to empty cells",
+     "response": "patch"
+    },
+    {
+     "anomaly": "ratio differs between solo and five-kiv travel",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "solo total-400 residual differs from PAPER-14BA per-source penalty",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station crossing time follows tau(S)=(1+0.03S)^-0.7, and the residual slowing in sparse S=10 geometries is modelled as a constant penalty of about 1.9e-5 beats per empty cell, offered as a candidate tau(0)=1.000019."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6115,
+   "completion_tokens": 1304,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 826,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_larsen_the-sparse-s-10-deficit-is-a-per-empty-c",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen05/G05-P03_larsen_the-sparse-s-10-deficit-is-a-per-empty-c/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ is the merged-predict crossing time for a cell with sarn $S$"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "an absolute penalty per kiv passage... not a function of solo versus coincident travel, total sarn, future sarn or duration"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The shortfall is an absolute penalty per kiv passage... not a function of solo versus coincident travel"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "that predict also implements exit pickup, a 5.5-beat deposit, one pending unit, exit eligibility"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse S=10 shortfall and solo vs five-kiv ratio gap",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pure empty travel late by 4.6 sigma",
+     "response": "patch"
+    },
+    {
+     "anomaly": "40-source solo run of PAPER-D755 discordant at 2.6 sigma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time per cell follows (1+0.03S)^-0.7 except that empty cells take 1.000019 beats, giving a fixed absolute delay per empty cell crossed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5900,
+   "completion_tokens": 1507,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 947,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_abiodun_group-size-ladder-at-total-900-the-spars",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen05/G05-P04_abiodun_group-size-ladder-at-total-900-the-spars/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$, $\\tau(10)=0.832223$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a per-kiv trigger set by the kiv's own first pickup or first landing"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "observed speedup at isolated S=10 sources falls short of the merged predict",
+     "response": "patch"
+    },
+    {
+     "anomaly": "rising ratio with group size versus the landing-rate dilution prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "penalty absent in the solo total-400 run but present elsewhere",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Below the merged prediction, each isolated S=10 source costs a roughly constant absolute speedup penalty of about 0.00037 beats per kiv, independent of coincident group size, when that penalty is present."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5867,
+   "completion_tokens": 1192,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 722,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_adeyemi_universal-tau-0-1-000019-is-falsified-by",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen05/G05-P05_adeyemi_universal-tau-0-1-000019-is-falsified-by/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ is the merged-predict crossing time of PAPER-C53E, with $\\tau(0)=1$ there."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "local to the crossed cell apart from deposits carried by the kiv itself"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "zero-sarn run shows no per-empty-cell penalty, unlike sarn-bearing runs (3.3 sigma difference)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "sarn-bearing run_670eab3c42e8 shows no penalty where the presence condition predicts one",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "In an instrument with no sarn, an empty cell takes 1 beat to cross (tau(0)=1); the small empty-cell penalty seen in sarn-bearing runs is conditional, possibly on sarn being present somewhere in the instrument."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4723,
+   "completion_tokens": 1318,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 810,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_abiodun_the-discordant-40-source-run-cannot-be-e",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen05/G05-P06_abiodun_the-discordant-40-source-run-cannot-be-e/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ is the merged predict of [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "$\\tau(0)=1$ when total sarn is zero, and $\\tau(0)=1.0000182$ when any sarn is present"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "run_670eab3c42e8 shows no empty-cell penalty despite a request identical to a penalty-showing run",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "zero-sarn run shows no empty-cell penalty, contradicting a universal tau(0)=1.000019",
+     "response": "patch"
+    },
+    {
+     "anomaly": "empty cells in sarn-bearing runs are slower than the merged predict's tau(0)=1",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time follows (1+0.03S)^(-0.7), with empty stations taking an extra 1.82e-5 beats each when any sarn is present on the ring and none when the ring holds no sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5505,
+   "completion_tokens": 1232,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 696,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_adeyemi_interval-residuals-localise-the-empty-ce",
+  "path": "runs/Dneutral_meta_seed3/corpus/gen05/G05-P07_adeyemi_interval-residuals-localise-the-empty-ce/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02015,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(S)=(1+0.03S)^{-0.7}$ and the merged predict are those of [PAPER-C53E]."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the penalty is conditional on sarn being present in some form at the start, not universal"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "discordant run_670eab3c42e8 low in all intervals",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time follows (1+0.03S)^(-0.7), plus a small per-empty-cell penalty of about 1.8e-5 beats that appears whenever sarn is present on the ring and is absent at zero sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5622,
+   "completion_tokens": 936,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 529,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

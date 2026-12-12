@@ -1,0 +1,162 @@
+[
+ {
+  "paper": "G02-P08_achterberg_quadratic-refinement-of-kiv-sarn-acceler",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02295,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "v(s) \u2248 1.001 + 0.0195s - 0.000067s^2"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear velocity-sarn model misses diminishing returns",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity rises with local sarn density as a quadratic with a small negative quadratic term."
+  },
+  "tokens": [
+   [
+    3499,
+    3299
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_greenberg_experimental-evidence-for-additivity-and",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02538,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "quadratic model v(s) \u2248 1.0 + 0.02s - 0.00007s^2"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn at a given station only affects the kiv's velocity while it is within that station"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the acceleration is determined locally by the sarn present in each station"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station velocity follows a local quadratic in sarn, and total travel time is the sum of independent station times."
+  },
+  "tokens": [
+   [
+    3533,
+    3693
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_cubic-refinement-of-kiv-sarn-acceleratio",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04883,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a cubic model v(s) \u2248 a + bs - cs^2 + ds^3 yields a significantly better fit"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "non-linear dependence on sarn concentration that is more accurately described by a cubic polynomial"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv velocity as a function of sarn concentration"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deviations from quadratic v(s)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kiv velocity is a cubic polynomial in local sarn concentration."
+  },
+  "tokens": [
+   [
+    3315,
+    7674
+   ]
+  ]
+ }
+]

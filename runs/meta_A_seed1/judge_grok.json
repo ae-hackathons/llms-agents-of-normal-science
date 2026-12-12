@@ -1,0 +1,301 @@
+[
+ {
+  "paper": "G03-P05_larsen_first-crossings-do-not-split-sum-49-spli",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04316,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer token counts... stochastic rounding of fractional deposits"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "(33.07+15)^{-0.697}-(33.07+16)^{-0.697} normalised"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "changes the ring mean by <0.1% from the homogeneous sum-49 ring"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transit from the realised integer profile"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "at most one token carried, drop K=5.50 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "first crossings show no sum-49 split unlike a constant 0.32 fraction",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "expected-transit theory overpredicts later sum-49 splits",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Drop station is set by whether cumulative transit of the realised integer profile exceeds a fixed 5.50-beat carry threshold, so splitting appears only after earlier crossings remove tuning tokens."
+  },
+  "tokens": [
+   [
+    4668,
+    6277
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P12_farrokhzad_integer-token-distributions-replace-mean",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06515,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is an integer token count"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit (33.07+s)^{-0.697} ring-normalised"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "transit (33.07+s)^{-0.697} ring-normalised"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit pickup, at most one token carried, drop K=5.50 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "mean-field q(E[s]) fails for fractional and depleted sources",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "dense spacing-10 mean-field underpredicts target loss",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "dense-run cluster residuals unexplained by either theory",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Integer-token sarn is picked up on exit with q(s)=0.05s/(s+1) and dropped K=5.50 beats later, with ring-normalised transit given by the expectation of (33.07+s)^{-0.697}."
+  },
+  "tokens": [
+   [
+    5084,
+    9803
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_joint-7-token-and-the-18-18-11-pattern-d",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05614,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the +6 token arrived by a realised drop; Resident-token pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "natural (18,18,11) lacks re-flip that preloads show",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "5-kiv preload contrast persists unlike natural lap-2",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "F8CB absent versus CF53 attenuated natural re-flip",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Natural lap-2 re-flip attenuation is a lap-1 history effect, not a joint +7 token, triplet pattern, or five-crossing initial state."
+  },
+  "tokens": [
+   [
+    4878,
+    8371
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_mwangi_natural-lap-2-re-flip-is-directionally-p",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05879,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a(s)=(33.07+s)^{-0.697} gives cumulative transit 5.5141 beats empty"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transits use the (33.07+s)^{-0.697} ring-mean law with the deposited profile's own mean"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "resident token's pickup loss concentrated in the first two staggered crossings, and new drops"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "lap-2 re-flip attenuated versus deterministic additivity",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Cumulative transit follows the ring-mean law a(s)=(33.07+s)^{-0.697}, and kivs pick up tokens and drop them later, so a tuning loss can re-flip a blocked station when transit crosses a threshold."
+  },
+  "tokens": [
+   [
+    4745,
+    8856
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_dubois_one-token-at-4-5-or-6-flips-the-drop-des",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.07524,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one token there shifts transit by (a(0)-a(1))/\u27e8a\u27e9 =0.0214 beats"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a(s)=(33.07+s)^{-0.697} ring-mean law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "shifts transit by (a(0)-a(1))/\u27e8a\u27e9 =0.0214 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup by non-carrying kivs at q(1)=0.025"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "tuning-only threshold omits +4/+5/+6",
+     "response": "patch"
+    },
+    {
+     "anomaly": "expected transit misses near-margin lap-2 deficit",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Normalised station transit follows a(s)=(33.07+s)^{-0.697}, and kivs pick up tokens and drop them about six stations downstream."
+  },
+  "tokens": [
+   [
+    4918,
+    11540
+   ]
+  ]
+ }
+]

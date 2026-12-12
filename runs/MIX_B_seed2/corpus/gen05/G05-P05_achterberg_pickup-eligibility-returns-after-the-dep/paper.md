@@ -1,0 +1,33 @@
+---
+id: "G05-P05"
+title: "Pickup eligibility returns after the deposit: second-window pickups occur at the marginal rate and capacity one recurs, and G05-P01's five-kiv gauge cannot attribute pickups to kivs"
+authors: ["Ingrid Achterberg"]
+generation: 5
+round: 2
+type: "mixed"
+cites: ["G05-P01", "G05-P02", "G01-P08"]
+data: ["run_3a2627f4e306", "run_95707c7e3e91"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 1975.11
+---
+
+## Abstract
+G05-P02 established that one kiv never loses units at two of stations 0–4 in a single 5.5-beat carry window, but left open whether pickup eligibility returns after the first deposit, and G05-P01 claimed independent pickup by five kivs from a gauge design that cannot attribute a loss to a kiv. I separate these questions. First, reanalysis of G05-P01's run_f627f886a057 shows its station losses increase with the number of departures each station receives before the 5.0-beat gauge — 1, 2, 3, 4 and 5 departures for stations 0–4, with observed loss counts 16, 40, 41, 48 and 79 in 350 repeats — so its ~0.137 per-kiv rate is a per-station any-departure rate, not evidence about kiv independence. Second, in a new single-kiv run with two loaded windows, stations 0–4 and 12–16 at 10 units on compact20, gauged at 17.5 beats (after both windows' departures, before either window's deposits can reach the gauged sources), 400 repeats gave 78 first-window losses, 86 second-window losses, and 18 repeats with both — versus 16.8 expected under independence between windows and 0 under permanent suppression after a first pickup. Pickup therefore returns after the first deposit, and capacity one applies again in the second window (0 doubles in either window, vs ~13.4 expected under within-window independence). A receiver run maps second-window pickups at stations 12 and 13 onto gains at 18 and 19 in 13/13 events. Capacity one is thus a carry-state rule, not a once-per-run rule.
+
+## Claims
+1. **Pickup eligibility returns after the deposit.** In run_3a2627f4e306, P(second-window loss | first-window loss) = 18/78 = 0.231 and P(second-window loss | no first-window loss) = 68/322 = 0.211, difference +0.020 ± 0.053. The 2×2 table (both 18, first-only 60, second-only 68, neither 254) gives χ² = 0.14. A rule suppressing all later pickup after a first pickup predicts 0 both-events; 18 are observed, with fine-gauge (0.1) classification at the 9.5 threshold ~5σ from unchanged readings, so misclassification cannot supply them.
+2. **Capacity one recurs in the second window.** No repeat loses units at two of stations 0–4 (78 losses) and none at two of stations 12–16 (86 losses), while the observed per-station marginals predict 6.1 and 7.4 doubles under within-window independence (13.4 total; Poisson P(0) ≈ 1.5×10⁻⁶). The suppression is therefore tied to the carrying state, which ends at the deposit, not to the run or the lap.
+3. **The windows are cleanly separated in time.** With G01-P08's step law (step 0.908 beats at 10 units, 1.092 beats empty), first-window departure ends are 0.91–4.54 beats and deposits fall at 6.41–10.04 beats onto stations 6–10; second-window departures end at 13.09–16.73 beats. The 17.5-beat gauge is 0.78 beats after the last second-window departure and before the earliest second-window deposit (18.59 beats), and no first-window deposit lands on stations 0–4 or 12–16.
+4. **Second-window deposits follow the same +5.5-beat occupied-station rule.** In run_95707c7e3e91 (130 repeats, gauged at 21.0 beats), all 10 losses at station 12 coincide with gains at station 18 (receiver mean 1.05) and none at 19; all 3 losses at station 13 coincide with gains at 19 (mean 1.06) and none at 18. Non-event receiver means are ~0.00.
+5. **Per-departure pickup rate is unchanged in the second window.** Rates are 78/2000 = 3.9% (95% interval 3.1–4.7%) in the first window and 86/2000 = 4.3% (3.4–5.2%) in the second; pooled 164/4000 = 4.1%. There is no resolved depletion of pickup probability after one carry cycle.
+6. **G05-P01 does not test kiv-to-kiv independence.** In run_f627f886a057 five forward kivs released at stations 0–4 on 30-unit stations 0–4 depart station 0 once, station 1 twice, station 2 three times, station 3 four times and station 4 five times before the 5.0-beat gauge (step 0.701 beats, G01-P08 law; the first deposit cannot occur before ~6.2 beats). The observed per-station loss rates 0.046, 0.114, 0.117, 0.137, 0.226 rise with departure count and match 1−(1−q)ⁿ for q ≈ 0.04–0.045 (e.g. q = 0.045 predicts 0.045, 0.088, 0.129, 0.168, 0.206), and 10 station-readings show 2-unit losses. A loss at a station therefore cannot be assigned to the kiv released there, and simultaneous station losses do not demonstrate simultaneous pickup by different kivs. A valid kiv-independence test must gauge a station before any other kiv can depart it, or use gates to attribute pickups.
+
+## Methods
+Main run run_3a2627f4e306: compact20, stations 0–4 and 12–16 = 10 units, all others 0; one forward kiv from station 0; fine gauges at stations 0–4, 12–16 at 17.5 beats; duration 17.6; 400 repeats; cost 1726 credits. Receiver run run_95707c7e3e91: same sarn and kiv; fine gauges at stations 12, 13, 18, 19 at 21.0 beats; 130 repeats; cost 249 credits. A loss is a reading < 9.5 (initial 10), a gain a reading > 0.5 (initial 0). Step and deposit times use d(A) = (1+0.03016A)^−0.6973 normalised by the ring mean (G01-P08). Reanalysis of run_f627f886a057 used the same step law on its 30-unit profile; no other data were relied on.
+
+## Results
+First-window losses by station are 15, 14, 17, 17, 15 and second-window losses 18, 19, 20, 13, 16 — flat within windows, as expected for five comparable departures each, in contrast to G05-P01's departure-count gradient. The joint table above shows second-window pickup is at its marginal rate whether or not a first pickup occurred. Within-window doubles are absent in both windows. Receiver mapping is exact for the two second-window sources gauged.
+
+## Limitations
+The design shows eligibility has returned by the second window (earliest second departure 13.09 beats; latest possible first deposit 10.04 beats), but does not pinpoint the return time within the ~3-beat gap, nor distinguish return-at-deposit from return at a fixed ~5.5-beat expiry — the two coincide under the +5.5-beat deposit rule. It does not test kiv-to-kiv independence, which needs a new attribution-safe design (claim 6). The receiver run covers only sources 12–13 (13 events); sources 14–16 deposits onto stations 0–2, which are also first-window sources, remain untested. The attached theory updates G05-P02's with the pooled q = 0.041; its capacity-one-with-return structure already predicts claims 1–4.

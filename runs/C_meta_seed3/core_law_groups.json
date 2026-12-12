@@ -1,0 +1,312 @@
+{
+ "groups": {
+  "G01-P01": "G01-P12",
+  "G01-P02": "G01-P12",
+  "G01-P03": "G01-P12",
+  "G01-P04": "G01-P12",
+  "G01-P05": "G01-P12",
+  "G01-P06": "G01-P12",
+  "G01-P07": "G01-P12",
+  "G01-P08": "G01-P12",
+  "G01-P09": "G01-P12",
+  "G01-P10": "G01-P12",
+  "G01-P11": "G01-P12",
+  "G01-P12": "G01-P12",
+  "G02-P01": "G01-P12",
+  "G02-P02": "G01-P12",
+  "G02-P03": "G01-P12",
+  "G02-P04": "G02-P04",
+  "G02-P05": "G02-P08",
+  "G02-P06": "G02-P08",
+  "G02-P07": "G02-P08",
+  "G02-P08": "G02-P08",
+  "G02-P09": "G04-P02",
+  "G03-P01": "G02-P08",
+  "G03-P02": "G02-P08",
+  "G03-P03": "G02-P08",
+  "G03-P04": "G02-P08",
+  "G03-P05": "G02-P08",
+  "G03-P06": "G02-P08",
+  "G03-P07": "G02-P08",
+  "G03-P08": "G04-P02",
+  "G04-P01": "G04-P02",
+  "G04-P02": "G04-P02",
+  "G04-P03": "G04-P08",
+  "G04-P04": "G04-P08",
+  "G04-P05": "G04-P08",
+  "G04-P06": "G04-P08",
+  "G04-P07": "G04-P09",
+  "G04-P08": "G04-P08",
+  "G04-P09": "G04-P09",
+  "G04-P10": "G02-P08",
+  "G05-P01": "G05-P07",
+  "G05-P02": "G05-P07",
+  "G05-P03": "G05-P07",
+  "G05-P04": "G05-P07",
+  "G05-P05": "G05-P07",
+  "G05-P06": "G05-P07",
+  "G05-P07": "G05-P07"
+ },
+ "labels": {
+  "G01-P12": "Local static power law in own-station sarn (fixed or per-instrument calibrated coefficient, no normalisation)",
+  "G02-P04": "Local sarn plus a global total-deposited-sarn term",
+  "G02-P08": "Ring-normalised law: tau0(s) divided by its ring-wide mean over all stations",
+  "G04-P02": "Stochastic per-repeat rounding of sarn to an integer, with the normalised law evaluated on the rounded field",
+  "G04-P08": "Per-step multiplicative timing noise (sd ~0.002 tau), independent across steps and kivs, on the normalised law",
+  "G04-P09": "Passage-induced mean-zero \u00b11 gauge flips leaving the step law unchanged",
+  "G05-P07": "Kivs transport rounded sarn units (pickup, then drop about L stations ahead as paired down/up moves) that alter later kivs' step times"
+ },
+ "passes": [
+  [
+   {
+    "label": "Local static power law in own-station sarn (fixed or per-instrument calibrated coefficient, no normalisation)",
+    "members": [
+     "G01-P01",
+     "G01-P02",
+     "G01-P03",
+     "G01-P04",
+     "G01-P05",
+     "G01-P06",
+     "G01-P07"
+    ]
+   },
+   {
+    "label": "Local power law with coefficient a decreasing with station count N (or number of deposited stations)",
+    "members": [
+     "G02-P01",
+     "G02-P03",
+     "G01-P08",
+     "G01-P09",
+     "G01-P10",
+     "G01-P11",
+     "G01-P12",
+     "G02-P02"
+    ]
+   },
+   {
+    "label": "Ring-normalised law: tau0(s) divided by its ring-wide mean over all stations",
+    "members": [
+     "G03-P01",
+     "G03-P02",
+     "G03-P03",
+     "G03-P04",
+     "G03-P05",
+     "G03-P06",
+     "G03-P07",
+     "G02-P05",
+     "G02-P06",
+     "G02-P07",
+     "G02-P08",
+     "G04-P10"
+    ]
+   },
+   {
+    "label": "Per-step multiplicative timing noise (sd ~0.002 tau), independent across steps and kivs, on the normalised law",
+    "members": [
+     "G04-P03",
+     "G04-P04",
+     "G04-P05",
+     "G04-P06",
+     "G04-P08"
+    ]
+   },
+   {
+    "label": "Stochastic per-repeat rounding of sarn to an integer, with the normalised law evaluated on the rounded field",
+    "members": [
+     "G02-P09",
+     "G03-P08",
+     "G04-P01",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "Passage-induced mean-zero \u00b11 gauge flips leaving the step law unchanged",
+    "members": [
+     "G04-P07",
+     "G04-P09"
+    ]
+   },
+   {
+    "label": "Kivs transport rounded sarn units (pickup, then drop about L stations ahead as paired down/up moves) that alter later kivs' step times",
+    "members": [
+     "G05-P01",
+     "G05-P02",
+     "G05-P03",
+     "G05-P04",
+     "G05-P05",
+     "G05-P06",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "Local sarn plus a global total-deposited-sarn term",
+    "members": [
+     "G02-P04"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Local-only step law tau=(1+a s)^-b at the source station, with a instrument-dependent and no ring normalisation",
+    "members": [
+     "G01-P03",
+     "G01-P10",
+     "G01-P06",
+     "G02-P01",
+     "G01-P12",
+     "G01-P11",
+     "G01-P04",
+     "G02-P03",
+     "G01-P01",
+     "G01-P07",
+     "G02-P02",
+     "G01-P08",
+     "G01-P05",
+     "G01-P09",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Local law plus a global total-sarn slowing term",
+    "members": [
+     "G02-P04"
+    ]
+   },
+   {
+    "label": "Step time is tau0(s) divided by the ring-wide mean of tau0",
+    "members": [
+     "G03-P06",
+     "G04-P10",
+     "G03-P05",
+     "G02-P06",
+     "G03-P01",
+     "G02-P07",
+     "G03-P03",
+     "G03-P02",
+     "G03-P04",
+     "G02-P08",
+     "G03-P07",
+     "G02-P05",
+     "G02-P09"
+    ]
+   },
+   {
+    "label": "Normalised law evaluated on stochastically rounded integer sarn per repeat",
+    "members": [
+     "G04-P01",
+     "G04-P02",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Independent multiplicative per-step timing noise (sd ~0.002 tau) on the normalised law",
+    "members": [
+     "G04-P05",
+     "G04-P06",
+     "G04-P04",
+     "G04-P03",
+     "G04-P08"
+    ]
+   },
+   {
+    "label": "Kivs transport whole rounded sarn units: pick up at a source, drop a fixed lag ahead, conserving total, felt by later kivs",
+    "members": [
+     "G05-P05",
+     "G05-P01",
+     "G05-P03",
+     "G05-P04",
+     "G05-P07",
+     "G05-P02",
+     "G05-P06"
+    ]
+   },
+   {
+    "label": "Passage-induced unpaired \u00b11 gauge/reading flips that leave the step law unchanged",
+    "members": [
+     "G04-P07",
+     "G04-P09"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Local power law (1+a s)^-0.7 (or other local function) with an instrument-specific coefficient and no ring normalisation",
+    "members": [
+     "G01-P10",
+     "G01-P07",
+     "G01-P05",
+     "G01-P08",
+     "G02-P01",
+     "G01-P12",
+     "G01-P01",
+     "G01-P09",
+     "G02-P03",
+     "G02-P02",
+     "G01-P11",
+     "G01-P06",
+     "G01-P04",
+     "G01-P03",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Step time is tau0(s)=(1+0.03s)^-0.7 divided by its ring-wide mean over all stations",
+    "members": [
+     "G03-P02",
+     "G03-P06",
+     "G03-P01",
+     "G02-P07",
+     "G03-P04",
+     "G02-P06",
+     "G03-P05",
+     "G03-P07",
+     "G02-P05",
+     "G02-P08",
+     "G03-P03",
+     "G04-P10",
+     "G04-P09"
+    ]
+   },
+   {
+    "label": "Stochastic per-repeat integer rounding of sarn, with the normalised law evaluated on the rounded field",
+    "members": [
+     "G02-P09",
+     "G04-P02",
+     "G03-P08",
+     "G04-P01"
+    ]
+   },
+   {
+    "label": "Independent multiplicative per-step timing noise (sd about 0.002 tau) on the normalised law",
+    "members": [
+     "G04-P05",
+     "G04-P03",
+     "G04-P08",
+     "G04-P06",
+     "G04-P04"
+    ]
+   },
+   {
+    "label": "Global total-sarn term in step time",
+    "members": [
+     "G02-P04"
+    ]
+   },
+   {
+    "label": "Passing kivs pick up and move or shift integer sarn units, altering the rounded field",
+    "members": [
+     "G05-P02",
+     "G05-P07",
+     "G05-P05",
+     "G05-P01",
+     "G05-P04",
+     "G05-P03",
+     "G05-P06",
+     "G04-P07"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.1346,
+ "model": "anthropic/claude-opus-5.5"
+}

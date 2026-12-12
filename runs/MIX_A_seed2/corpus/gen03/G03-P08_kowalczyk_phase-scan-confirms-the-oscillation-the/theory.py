@@ -1,0 +1,86 @@
+import heapq
+K = 0.030132
+P = 0.69857
+R = 0.9
+QS = 0.85
+CYCLES = 6
+DELAY = 6.2
+
+def _q(a):
+    return QS * 0.056 * a / (a + 5.0) if a > 0 else 0.0
+
+def _phi(a):
+    return (1.0 + K * max(a, 0.0)) ** (-P)
+
+def predict(experiment):
+    n = int(experiment.get('stations', 200))
+    a = [0.0] * n
+    for dep in experiment.get('sarn', []) or []:
+        if 'station' in dep:
+            a[int(dep['station']) % n] += float(dep['amount'])
+        else:
+            lo, hi = int(dep['from']), int(dep['to'])
+            for s in range(lo, hi):
+                a[s % n] += float(dep['amount'])
+    mean0 = sum(_phi(x) for x in a) / n
+    gates = set(int(g) for g in (experiment.get('gates', []) or []))
+    duration = float(experiment.get('duration', 0) or 0)
+    kivs = experiment.get('kivs', []) or []
+    groups = {}
+    order = []
+    for ki, kiv in enumerate(kivs):
+        key = (int(kiv['station']) % n, int(kiv['direction']))
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(ki)
+    ent = []
+    for key in order:
+        s0, d = key
+        ent.append({'s': s0, 'd': d, 'm': len(groups[key]), 'members': groups[key], 'sched': []})
+    heap = []
+    for idx in range(len(ent)):
+        heapq.heappush(heap, (0.0, idx))
+    events = []
+    while heap:
+        t, idx = heapq.heappop(heap)
+        if t >= duration:
+            continue
+        e = ent[idx]
+        s = e['s']; d = e['d']; m = e['m']
+        a_before = a[s]
+        cap = m * _q(a_before)
+        if cap > 1e-9:
+            for j in range(CYCLES):
+                amt = cap * R * ((1.0 - R) ** j)
+                if amt > 1e-4:
+                    e['sched'].append((t + DELAY * (j + 1), amt, j))
+        tau_base = _phi(a_before) / mean0
+        dep_all = 0.0
+        dep_tau = 0.0
+        new_sched = []
+        for tm, amt, j in e['sched']:
+            if tm < t:
+                dep_all += amt
+                dep_tau += amt
+            elif tm <= t + tau_base:
+                dep_all += amt
+                frac = (tm - t) / tau_base if tau_base > 0 else 0.0
+                w = max(0.0, 1.0 - frac)
+                dep_tau += amt * w
+            else:
+                new_sched.append((tm, amt, j))
+        e['sched'] = new_sched
+        tau = _phi(a_before + dep_tau) / mean0 if dep_tau > 0 else tau_base
+        a[s] = a_before - cap + dep_all
+        t_new = t + tau
+        if t_new > duration:
+            continue
+        gate = s if d == 1 else (s - 1) % n
+        if gate in gates:
+            for ki in e['members']:
+                events.append([t_new, ki, gate, d])
+        e['s'] = (s + d) % n
+        heapq.heappush(heap, (t_new, idx))
+    events.sort(key=lambda ev: (ev[0], ev[1]))
+    return {'gate_events': events}

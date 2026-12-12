@@ -1,0 +1,2250 @@
+[
+ {
+  "paper": "G01-P01_achterberg_kivs-on-a-ring-sarn-slows-transit-at-its",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0474,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the dwell at that station is \u03c4(A) \u2248 1/(1+cA), with c \u2248 0.019 (fit over A=5\u201340)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a station's dwell depends only on its own sarn, with no measurable effect from neighbours"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact with each other at the measured precision; kivs moving down show the same dwell (symmetric in direction)"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static over at least 30 beats and is not consumed or transferred by kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=10 dwell about 3\u03c3 off the 1/(1+cA) fit",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "long-duration timing scatter exceeds nominal fine-tier noise",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's dwell at a station falls with that station's own sarn as roughly 1/(1+0.019A), independent of neighbours, direction and other kivs, with sarn static."
+  }
+ },
+ {
+  "paper": "G01-P02_brandt_kiv-transit-on-the-200-station-circuit-s",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0459,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each station s with sarn a_s delays a kiv by \u03c4(a_s)=(1+0.0249\u00b7a_s)^(-0.8)."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "it does not change a kiv's motion except locally... Neighbouring stations with no sarn stay at 1.00"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact with each other... Direction \u22121 behaves the same... Reverse traversal through a=40 takes 0.586"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "When a kiv crosses a station holding sarn, that station's sarn occasionally drops by about one unit and stays lower."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "rare stochastic sarn loss when kivs pass, despite sarn otherwise static",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station depends only on that station's own sarn, as \u03c4(a)=(1+0.0249a)^(-0.8), with no effect on other stations and no kiv\u2013kiv interaction."
+  }
+ },
+ {
+  "paper": "G01-P03_tanaka_kiv-transit-on-the-circuit-is-set-by-loc",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0424,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Dwell fits 1/(1+\u03b2a) with \u03b2 \u2248 0.0175\u20130.0182 per unit."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "dwell at s equals (1+0.018\u00b7m)/(1+0.018\u00b7a_s), with m the total sarn over 200."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv's dwell at a station is set by the sarn at that station... for both directions... kivs do not interact."
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static... Passing kivs do not remove or add sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "background sarn far away changes dwell at probe stations, beyond the purely local law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "~0.02 discrepancy in low-m intercept",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Dwell time at a station equals (1+\u03b1\u00b7m)/(1+\u03b2\u00b7a_s), where a_s is the local sarn, m is the ring-mean sarn, and \u03b1 \u2248 \u03b2 \u2248 0.018; sarn is static and kivs do not interact."
+  }
+ },
+ {
+  "paper": "G01-P04_adeyemi_sarn-slows-kivs-globally-through-a-ring",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0468,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(a)=(1+0.0292a)^(-0.73) has residual rms 0.0026 and max 0.003"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "dwell_s = \u03c4(a_s)/\u27e8\u03c4\u27e9, where ... \u27e8\u03c4\u27e9 is the mean of \u03c4 over the whole ring"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "far sarn slows kivs on empty stations, contradicting the purely local law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "\u03c4(40)/\u03c4(0) ratio differs between sparse and block configurations",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "systematic mean offset in the blind random-configuration prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's dwell time equals a decreasing power function of its own sarn divided by the ring-mean of that function, so the loop time is fixed at N beats and remote sarn slows kivs elsewhere."
+  }
+ },
+ {
+  "paper": "G01-P05_brandt_kiv-dwell-is-set-by-local-sarn-divided-b",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0478,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The single-station factor \u03c4(a) is approximately (1+0.0355a)^(-0.62) over a=1\u201340"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D_s = \u03c4(a_s)/\u27e8\u03c4\u27e9, where ... \u27e8\u03c4\u27e9 is the mean of \u03c4 over all 200 stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "None was detected in PAPER-C53E or PAPER-D755; I did not retest it here."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "far sarn slows empty stations, contradicting the local-only law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-14BA product form fails to reproduce distribution dependence",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "single-pass sarn loss from PAPER-D755 not reproduced, but drops seen in 10-loop runs",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "intermediate gate times deviate beyond nominal noise",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's dwell at a station equals a local transit factor \u03c4(a_s)\u2248(1+0.0355a)^(-0.62) divided by the ring mean of \u03c4, so the ring period is fixed at N beats."
+  }
+ },
+ {
+  "paper": "G01-P06_tanaka_kiv-dwell-on-the-circuit-a-global-sarn-t",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.043,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A station's own sarn divides dwell by 1+\u03b2\u00b7a_s with \u03b2 \u2248 0.0183."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn placed entirely outside the probe region ... slows dwell at stations 1\u201319. ... Uniform sarn on all stations gives dwell exactly 1"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "far sarn slows probe stations, contrary to local-only claim of PAPER-C53E",
+     "response": "patch"
+    },
+    {
+     "anomaly": "linear mean-sarn global form of PAPER-14BA overpredicts at high sarn and depends on spread",
+     "response": "patch"
+    },
+    {
+     "anomaly": "model overpredicts global slowdown in blind tests at total sarn \u22484000",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Dwell at a station equals a global factor 1+\u03b1\u00b7(ring-mean of a saturating function of sarn)^1.2, divided by 1+0.0185 times the station's own sarn."
+  }
+ },
+ {
+  "paper": "G01-P07_achterberg_kivs-carry-sarn-forward-the-sarn-loss-is",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0556,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "I have not confirmed whether the moved sarn is a whole unit or a fraction."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "inverted with \u03c4(a)=(1+0.0292a)^\u22120.73 from PAPER-14BA"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "~1.27 beats per empty station, although it has not yet reached any sarn. This matches the ring-mean normalisation \u27e8\u03c4\u27e9 \u2248 0.78, not a local law."
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "This suggests kiv\u2013kiv interaction, which contradicts the 'no interaction' claim in PAPER-D755"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "it occasionally takes one unit and leaves it about six stations further along its direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "unexplained sarn loss at crossed stations (PAPER-D755)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "many simultaneous kivs drain sarn faster per kiv-pass",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs crossing a station occasionally pick up one unit of sarn and deposit it about six stations further along their direction of travel, conserving total sarn."
+  }
+ },
+ {
+  "paper": "G01-P08_brandt_sarn-is-destroyed-one-unit-at-a-time-a-4",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0579,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Each pass of a kiv through a station holding a \u2265 1 units removes exactly one unit with probability p \u2248 0.045"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell at station s is \u03c4(a_s)/\u27e8\u03c4\u27e9 with \u03c4(a) = (1+0.0355a)^(\u22120.62), for a between 0 and 40"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the global effect is the normalisation \u27e8\u03c4\u27e9 of PAPER-D755 only"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Dwell at station s is \u03c4(a_s)/\u27e8\u03c4\u27e9"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Lost units are destroyed; neighbouring stations' sarn does not change."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "residual early-arrival drift in random configuration under \u03c4/\u27e8\u03c4\u27e9 law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 null result of no sarn drop in 60 passes",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station dwell equals (1+0.0355a)^(-0.62) divided by its ring mean, so the lap time stays fixed at 200 beats, and each kiv pass destroys one sarn unit with probability about 0.045."
+  }
+ },
+ {
+  "paper": "G01-P09_achterberg_sarn-is-conserved-and-hops-six-stations",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0485,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Each event moves one whole unit from the station being passed to the station six ahead"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the \u03c4/\u27e8\u03c4\u27e9 dwell law from PAPER-D755 is in the theory block"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each event moves one whole unit from the station being passed to the station six ahead in the kiv's direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sarn loss reported in PAPER-C53E, which PAPER-8490 read as destruction, is reinterpreted as a +6 transport",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Event rate rises with amount, unlike the amount-independent rate claimed by PAPER-8490",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Bursty, overdispersed event timing not reproduced by the expected-value transport model",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn is conserved and each kiv pass through a station holding sarn moves, with a per-pass probability that rises weakly with amount, one whole unit six stations ahead in the kiv's direction of travel."
+  }
+ },
+ {
+  "paper": "G01-P10_brandt_lost-sarn-is-carried-six-stations-ahead",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0433,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "applies the ring-mean dwell law (PAPER-C53E, \u03c4(a)=(1+0.0355a)^\u22120.62)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The attached theory applies the ring-mean dwell law"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each kiv pass through a station holding sarn moves one unit, with probability about 0.046, to the station six ahead in the kiv's travel direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "full-ring totals conserved, contradicting PAPER-14BA's claim that lost sarn is destroyed",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755's faster per-pass drain with many kivs not reproduced with 10 kivs",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "expected-value theory underestimates the pile-up at +6",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Ring sarn is conserved: each kiv pass moves one unit, with probability about 0.046, from the station to the one six stations ahead in the kiv's travel direction."
+  }
+ },
+ {
+  "paper": "G01-P11_tanaka_the-sarn-loss-is-a-hop-each-kiv-pass-mov",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0437,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "moves exactly one unit from that station to the station six places further along"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "I used \u03c4 = (1+0.0355a)^(\u22120.62) normalised by the ring mean"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "dwell \u03c4(a)/\u27e8\u03c4\u27e9 with \u03c4=(1+0.0355a)^(\u22120.62)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one unit leaves that station and is deposited six stations further along the kiv's direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB's claim that lost sarn is destroyed, not transferred",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each kiv pass over a station holding sarn moves one unit six stations along the kiv's direction with probability about 0.05, conserving total sarn."
+  }
+ },
+ {
+  "paper": "G01-P12_adeyemi_the-sarn-loss-is-a-six-station-hop-whose",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0409,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Units appear at station 56 in integer steps... the stations two-to-five steps past the sources receive whole units."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each event moves exactly one unit six stations ahead of the kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-pass probability fails 1- and 2-unit survival data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "full-ring sum conserved, contradicting the 'destroyed' reading of PAPER-D755",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "single kiv drains less than multi-kiv runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is conserved, and each kiv pass moves one whole unit six stations ahead with a probability that rises with the source amount, roughly p(a)=0.05\u00b7a/(a+2), independent of kiv count."
+  }
+ },
+ {
+  "paper": "G02-P01_haddad_sarn-leaves-a-station-one-unit-at-a-time",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0458,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each event moves exactly one integer unit from station s to s+6\u00b7d... Final readings at the source are close to integers, so units leave one at a time."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "ring-mean dwell tau=(1+0.0355a)^\u22120.62 normalised by its ring mean (PAPER-C53E form)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau=(1+0.0355a)^\u22120.62 normalised by its ring mean"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv pass through a station holding n\u22651 units removes exactly one unit... and deposits it six stations ahead in the kiv's travel direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant hop rate fits amount series worse than a saturating rate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "k=2 rate form of PAPER-F8CB fits worse than k=1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Monte Carlo theory about 3\u03c3 high at 40 units",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv pass through a station holding n units moves one unit six stations ahead in the travel direction with probability about 0.05\u00b7n/(n+1), independent of kiv count, direction and landing occupancy, and conserves total sarn."
+  }
+ },
+ {
+  "paper": "G02-P02_farrokhzad_kiv-dwell-is-f-a-s-f-with-f-a-1-0-030a-0",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0452,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Loss is a per-pass event that removes one unit... Events are discrete, one unit each."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "dwell_s = f(a_s)/\u27e8f\u27e9 with f(a) \u2248 (1+0.030a)^-0.70"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell at a station is f(a_s)/\u27e8f\u27e9 ... for any sarn layout; loop time is always 200 beats."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Dwell at a station is f(a_s)/\u27e8f\u27e9 with f(a) = (1+0.030a)^-0.70, for any sarn layout"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a single lost unit lands downstream... Units hop downstream"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn gives dwell 1, refuting local-only dwell law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "loss rate at low sarn inconsistent with K=2 of PAPER-F404",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station dwell equals f(a_s) divided by the ring mean of f, with f(a)=(1+0.030a)^-0.70, and sarn loss is a one-unit per-pass event with probability about 0.05\u00b7a/(a+K), K\u22480.5\u20131, that lands downstream."
+  }
+ },
+ {
+  "paper": "G02-P03_ferreira_kiv-count-independence-and-a-saturating",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0443,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each kiv pass moves one whole unit six stations ahead in its direction; all loss values sit at integers within gauge noise"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv pass through a station holding sarn moves one whole unit to the station six ahead in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant transfer rate rejected; low-amount stations transfer less often",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 claim that simultaneous kivs drain faster per pass not supported",
+     "response": "patch"
+    },
+    {
+     "anomaly": "mean-amount theory underestimates low-amount bunched losses",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv pass through a station with a units of sarn moves one whole unit six stations ahead in the kiv's direction with probability p(a) \u2248 0.05\u00b7a/(a+1), independent of how many kivs pass together and symmetric in direction."
+  }
+ },
+ {
+  "paper": "G02-P04_haddad_sarn-hop-probability-per-kiv-pass-is-wea",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0358,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Every source gave integer drops, with no sign of a drop of two or more units in a single pass."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the probability that one unit leaves the station per pass is p(a)... The data are consistent with the +6 transport described earlier"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant hop rate (PAPER-C53E) disfavoured at low amount",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each single kiv pass removes at most one unit of sarn from a station, with probability p(a) that rises weakly with amount, best fit by p(a) \u2248 0.051\u00b7a/(a+0.7); the removed unit is assumed, not re-tested, to land six stations further along."
+  }
+ },
+ {
+  "paper": "G02-P05_halloran_sarn-transfer-per-kiv-pass-is-p-a-0-05-a",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0449,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each pass removes at most one unit. Loss counts are integers in every run, and a deposit-minus-reading residual has no fractional part beyond gauge noise."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the ring-normalised dwell law of PAPER-14BA"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The removed unit reappears six stations ahead in the direction of travel, arriving with the kiv rather than instantly."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-pass transfer rate rejected by data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "theory overpredicts landed units at station 16 timing",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv pass removes at most one unit of sarn from a station with probability about 0.05\u00b7a/(a+1) and carries it six stations ahead, depositing it on arrival, independent of kiv count, landing occupancy, distant sarn and direction."
+  }
+ },
+ {
+  "paper": "G02-P06_farrokhzad_sarn-is-carried-not-hopped-a-bunched-kiv",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0426,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each trial with current amount n removes one unit with probability p(n) and the count falls by one"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The 40-kiv and 150-kiv datasets give the same p(1) within error... consistent with the independence claim of PAPER-C53E"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The units are carried by the kiv and reappear at +6 when it arrives."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "c\u00b7a/(a+1) per-pass law of PAPER-8490/14BA mispredicts p(2) and p(3)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "constant per-pass transfer rate rejected by \u0394NLL\u224850",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv picks up one unit of sarn with a probability that rises from about 0.025 at one unit to about 0.045 at three or more units, carries it, and drops it six stations ahead."
+  }
+ },
+ {
+  "paper": "G02-P07_ferreira_dose-response-of-the-per-pass-sarn-trans",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0357,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Single-source losses are integer-valued and at most one unit per pass."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Landing sites are at s+6 ... a unit from one source cannot land on another source within the reading window."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "a/(a+K) with K=1 overpredicts p(2) and p(3)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "constant per-pass transfer rate rejected",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each passing kiv removes one unit of sarn from a source with a probability that rises with the source amount, from about 0.025 at 1 unit to about 0.048 at 40 units, and the unit lands 6 stations downstream."
+  }
+ },
+ {
+  "paper": "G02-P08_halloran_sarn-transfer-per-kiv-pass-on-the-circui",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0396,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the per-pass probability that a kiv removes one unit from a station holding a units is smooth and saturating"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "free-bin p(3)=0.036 is below the 0.045 'three or more' step plateau of PAPER-14BA",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a passing kiv removes one unit of sarn from a station holding a units rises smoothly and saturates, p(a) \u2248 0.050\u00b7a/(a+1)."
+  }
+ },
+ {
+  "paper": "G02-P09_ferreira_sarn-transfer-on-the-circuit-the-a-a-1-p",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0371,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Loss per run = deposit \u2212 reading, which is integer within noise."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "So a lost unit is deposited exactly six stations ahead, at the beat its kiv arrives there."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "mild excess of free bin at a = 20 over the saturating law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv pass removes one sarn unit from a station with probability 0.050\u00b7a/(a+1), and the unit is deposited six stations ahead in the kiv's direction when that kiv arrives there."
+  }
+ },
+ {
+  "paper": "G03-P01_eriksen_sarn-is-carried-in-transit-the-per-pass",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0345,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A lost unit is carried by the kiv and deposited on arrival at s\u00b16, so it is in transit for about six beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "single-kiv span run gave 2\u03c3 low landing at station 16",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each passing kiv picks up one unit of sarn with probability 0.05\u00b7a/(a+1) and carries it six stations along its heading before depositing it; landed units can be picked up again by later kivs, in either direction and on both ring and open-line instruments."
+  }
+ },
+ {
+  "paper": "G03-P02_kowalczyk_the-ring-mean-slowdown-is-a-circuit-prop",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0454,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The loaded kiv is slower before the load and faster across it, but completes the loop in 200 beats."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The rule dwell_s = f(a_s)/\u27e8f\u27e9 over the 200-station ring... The load redistributes time around the ring; it does not change the period."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A loss of 0.27 \u00b1 0.06 units from station 10 over five passes is matched by a gain of 0.26 \u00b1 0.06 units at station 16"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "no global far-load dwell term on the open line span",
+     "response": "patch"
+    },
+    {
+     "anomaly": "observed circuit dwell 1.13\u20131.23 vs predicted 1.14 per empty station",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station dwell follows a ring-normalised rule dwell_s = f(a_s)/\u27e8f\u27e9 that keeps the circuit loop at 200 beats, the global term is absent on the open line, and sarn hops +6 stations at a per-pass rate of about 0.05 on both instruments."
+  }
+ },
+ {
+  "paper": "G03-P03_nakamura_kiv-dwell-on-the-circuit-is-a-ring-norma",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0397,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(a) = (1+k\u00b7a)^\u2212m with k \u2248 0.029 and m \u2248 0.72, over a = 1\u201340"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "changes a passing kiv's dwell to \u03c4(a)/\u27e8\u03c4\u27e9, where \u27e8\u03c4\u27e9 is the mean over all 200 stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv carrying a lost unit has the same dwell and transit timing as an empty-handed kiv, within 0.02 beats"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "mean-field expected pickups of p(a)=0.05\u00b7a/(a+1) landing six stations ahead at arrival"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "A station's dwell is \u03c4(a)/\u27e8\u03c4\u27e9 with \u03c4(a)=(1+0.029a)^\u22120.72 normalised by the ring mean, and carrying a picked-up unit does not change a kiv's timing."
+  }
+ },
+ {
+  "paper": "G03-P04_eriksen_the-sarn-hop-holds-on-a-12-station-ring",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0385,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn is integer, the gauge noise is 0.1"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the ring loop time stays at 12 beats under the normalisation of PAPER-C53E and PAPER-D755"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv pass through a station holding sarn removes at most one unit ... and deposits it six stations along the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv pass through a station holding a units removes one unit with probability about 0.05\u00b7a/(a+1), and that unit lands six stations ahead; this holds on the 12-station ring as on larger rings."
+  }
+ },
+ {
+  "paper": "G03-P05_okonjo_low-amount-sarn-pickup-on-the-circuit-a",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0341,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Counts of the gauge reading (rounded to integers) give the number of units left at station 10; rounding to integers assumes the true counts are integers"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "At amount a, a kiv picks up a unit with probability p(a); a unit picked up leaves the station (it is carried to station 16"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The per-pass probability that a kiv picks up a unit of sarn at a station holding a units follows a saturating form, fitted as p(a) = 0.05\u00b7a/(a+1), at low amounts (1\u20133 units)."
+  }
+ },
+ {
+  "paper": "G03-P06_kowalczyk_does-a-carried-unit-block-pickup-a-singl",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0395,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Readings at station 6 at t=8 give a 0 or 1 unit landing"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs which had picked up a unit keep the same dwell and transit time"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The kiv picks up at station 0 at t\u22481 with probability p(40), carries the unit for six beats, and drops it at station 6"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "amount-40 pickup rate (0.031-0.037) below earlier 0.048",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv pass is an independent pickup trial with an amount-dependent probability, and a carried unit is dropped six beats later; carrying a unit does not change the pickup probability at the next station."
+  }
+ },
+ {
+  "paper": "G03-P07_okonjo_full-drain-test-of-the-sarn-pickup-law-o",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0382,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv removing one unit with probability p(current amount)... The landed units at station 16 are not read here"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The per-pass probability that a passing kiv picks up a unit of sarn at a station holding a units follows a saturating law p(a)=0.052\u00b7a/(a+1.1), and this law is independent of position on the ring."
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_low-amount-full-drain-check-of-the-sarn",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0322,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The per-pass pickup law at a single station on `circuit` is P\u00b7a/(a+K) with P=0.052\u00b10.002 and K=1.1"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "The per-pass probability that a passing kiv picks up sarn from a station holding a units is P\u00b7a/(a+K), with P\u22480.052 and K\u22481.1."
+  }
+ },
+ {
+  "paper": "G04-P01_achterberg_pickup-does-not-follow-local-dwell-loadi",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0381,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv's dwell at a station is \u03c4(a_s)/\u27e8\u03c4\u27e9, normalised by the ring mean"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The same 10- or 5-unit source at station 10 was drained by a bunch of kivs"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "unloaded a=10 drain about 1.6\u03c3 smaller than the PAPER-8490 pickup law predicts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-pass probability that a kiv picks up sarn at a station depends on the local sarn amount and not on the kiv's dwell time there, which is set by the ring-mean normalisation."
+  }
+ },
+ {
+  "paper": "G04-P02_sorensen_pickup-on-the-circuit-depends-neither-on",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0313,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "pickup might depend on kiv speed, which is slowed by sarn elsewhere on the ring"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one Bernoulli pickup trial per kiv pass, p(a)\u22480.05\u00b7a/(a+1), with a lost unit dropped six stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv pass removes one unit of sarn from a station with probability 0.05\u00b7a/(a+1), depending only on that station's own amount a and not on neighbouring sarn or kiv speed, and the unit is dropped six stations ahead."
+  }
+ },
+ {
+  "paper": "G04-P03_ruiz_the-sarn-drop-is-set-by-time-not-by-stat",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0465,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The empty-station dwell d = 1/\u27e8\u03c4\u27e9 was computed with \u03c4(a) = (1+0.029a)^\u22120.72 including the source station."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the ring-mean dwell \u03c4(a_s)/\u27e8\u03c4\u27e9 (PAPER-14BA) are well established"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A unit is carried for a fixed time T after pickup and deposited at the station the kiv occupies at that moment."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "on a slowed ring the unit lands at station 15, not at the +6 station 16",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is carried for a fixed time of about six beats and deposited at whatever station the kiv occupies then, rather than a fixed six stations ahead."
+  }
+ },
+ {
+  "paper": "G04-P04_marchetti_two-direction-and-multi-loop-tests-of-th",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0374,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell is \u03c4(a)=(1+0.029a)^\u22120.72, normalised by the ring mean."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell is \u03c4(a)=(1+0.029a)^\u22120.72, normalised by the ring mean."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs interact only through sarn."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup happens on arrival with p(a)=P\u00b7a/(a+K). A carried unit is dropped six stations ahead in the travel direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv pass picks up one sarn unit with probability P\u00b7a/(a+K), with P\u22480.05 and K\u22481\u20131.5, and drops it six stations ahead; this single pair fits both two-direction and multi-loop runs."
+  }
+ },
+ {
+  "paper": "G04-P05_marchetti_the-sarn-drop-is-a-6-beat-carry-not-a-6",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.038,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Loading the far ring slows kivs (PAPER-8490, PAPER-14BA), which separates the two."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a lost unit is dropped at the kiv's position about 6 beats after the kiv picks it up, not 6 stations from the pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "loaded far ring moves landing from station 16 to 14/15, contradicting fixed six-station hop",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "transient 18.0-beat spike at station 15 that falls back",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A unit of sarn picked up by a kiv is carried for a fixed time of about six beats and dropped wherever the kiv then is, rather than a fixed six stations ahead."
+  }
+ },
+ {
+  "paper": "G04-P06_sorensen_sarn-drop-on-a-slowed-circuit-lands-wher",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0374,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell per station is \u03c4(a)/\u27e8\u03c4\u27e9 with \u03c4(a)=(1+0.029a)^\u22120.72 (PAPER-14BA)."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell per station is \u03c4(a)/\u27e8\u03c4\u27e9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On a slowed ring it lands at a site set by the kiv's position at a fixed time after pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "far-load runs land at 14-15, not pickup+6 as the fixed station hop predicts",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-8490 arrival-reference T\u22486 fails to fit all runs",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is dropped where the carrying kiv is a fixed time (about 5.5 beats) after it leaves the pickup station, not at a fixed station offset, and this holds in both directions."
+  }
+ },
+ {
+  "paper": "G04-P07_marchetti_sarn-is-dropped-5-5-beats-after-its-kiv",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0359,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A picked-up unit is carried for 5.5 beats after its kiv departs the pickup station and is dropped at the kiv's station at that moment."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "arrival+6 clock predicts landing before observed; landing at 14 vs earlier 15",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up sarn when departing a station and drop it at whatever station they occupy 5.5 beats later; dropped sarn can be re-picked at later departures."
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_the-sarn-drop-follows-kiv-timing-not-a-s",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0424,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the ring-normalised law \u03c4(a)/\u27e8\u03c4\u27e9 with \u03c4(a)=(1+0.029a)^\u22120.72"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The law \u03c4(a)/\u27e8\u03c4\u27e9 with \u03c4(a)=(1+0.029a)^\u22120.72 predicts both values to about 1%, with \u27e8\u03c4\u27e9 \u2248 0.70."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up unit is carried for a fixed time and dropped where its kiv is then"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "landing at 17 instead of fixed six-station hop prediction 16",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "arrival-referenced carry time fits none of six landing sites",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is dropped where its kiv is a fixed time (about 5.66 beats) after leaving the pickup station, with station dwell given by \u03c4(a)/\u27e8\u03c4\u27e9, \u03c4(a)=(1+0.029a)^\u22120.72."
+  }
+ },
+ {
+  "paper": "G04-P09_achterberg_a-single-time-based-simulator-reproduces",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0437,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kiv dwell at station s is N\u00b7\u03c4(a_s)/\u03a3\u03c4 with \u03c4(a)=(1+0.029a)^\u22120.72"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kiv dwell at station s is N\u00b7\u03c4(a_s)/\u03a3\u03c4"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact, and their dwell does not depend on whether they carry a unit"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up one unit at its departure... the picked-up unit is dropped 5.5 beats after that departure, at whatever station the kiv occupies then"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "simulated landed yields about 1.2x observed in forward far-load runs",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "simulated station-17 yield about 2x PAPER-F404 value",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A simulator combining normalised dwell N\u00b7\u03c4(a)/\u03a3\u03c4 with \u03c4(a)=(1+0.029a)^\u22120.72, saturating pickup probability, and a drop 5.5 beats after departure reproduces the observed landing sites and dwells but overpredicts landed yields."
+  }
+ },
+ {
+  "paper": "G04-P10_marchetti_a-new-far-load-geometry-the-ring-normali",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.037,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "dwell_s = \u03c4(a_s)/\u27e8\u03c4\u27e9 with \u03c4(a)=(1+0.029a)^\u22120.72"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "ring-normalised kiv dwell law, dwell_s = \u03c4(a_s)/\u27e8\u03c4\u27e9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up unit is carried for a fixed time after its kiv leaves the pickup station and dropped where the kiv then is"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u22120.49 \u00b1 0.23 deficit at station 16",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's kiv dwell equals \u03c4(a)/\u27e8\u03c4\u27e9 with \u03c4(a)=(1+0.029a)^\u22120.72, and a picked-up sarn unit is dropped where the kiv is a fixed time of about 5.66 beats after it leaves the pickup station."
+  }
+ },
+ {
+  "paper": "G05-P01_abiodun_where-the-dropped-unit-sits-time-resolve",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0497,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Stations 11\u201313 give dwell 0.68 beats (\u03c4(25)=(1.725)^\u22120.72=0.676 times the ring factor 1.006)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv's dwell is \u03c4(a_s)/\u27e8\u03c4\u27e9"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's dwell is \u03c4(a_s)/\u27e8\u03c4\u27e9"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup happens at departure with probability p(a); the picked-up unit is dropped 5.5 beats after departure at the station the kiv then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "landed sarn at station 17 below pickup count, with excess appearing at station 19",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs pick up sarn at departure with probability p(a) and drop it 5.5 beats later, and station dwell is \u03c4(a)/\u27e8\u03c4\u27e9 with \u03c4=(1+0.029a)^-0.72; landed sarn may move after it is dropped."
+  }
+ },
+ {
+  "paper": "G05-P03_larsen_landing-yield-at-station-17-equals-the-p",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0465,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell at station s is \u03c4(a_s)/\u27e8\u03c4\u27e9, with \u03c4(a) = (1+0.029a)^\u22120.72"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell at station s is \u03c4(a_s)/\u27e8\u03c4\u27e9 ... and \u27e8\u03c4\u27e9 the ring mean of current amounts"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Dwell at station s is \u03c4(a_s)/\u27e8\u03c4\u27e9 ... Kivs do not interact."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "When a kiv leaves a station holding a units, it picks up one unit ... A carried unit is dropped 5.5 beats after that departure"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA landed yield 0.52 vs simulator prediction 1.00 (2x overprediction)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-F8CB +0.65 excess at station 19",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's dwell time is (1+0.029a)^-0.72 normalised by the ring mean of that function; kivs leaving a station pick up one unit with probability 0.052\u00b7a/(a+1.1) and drop it 5.5 beats later, and following kivs can re-pick it."
+  }
+ },
+ {
+  "paper": "G05-P04_abiodun_one-kiv-one-unit-single-kiv-pickup-at-a",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.041,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The landing site is one station further than the empty-ring value of 16, consistent with the dwell shift from loaded stations 11\u201313"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The picked unit is deposited at station 17 with no measurable loss"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "bunch landed deficit at station 17 relative to pickup count (PAPER-CF53)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A single kiv picks up sarn from a loaded station with probability p = 0.052\u00b7a/(a+1.1) and carries it for a fixed time before depositing it, with sarn conserved in the carry."
+  }
+ },
+ {
+  "paper": "G05-P05_adeyemi_memoryless-pickup-in-one-kiv-a-single-ki",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0363,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The hidden state is the integer amount, the transition is one Bernoulli trial per pass"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kivs are not interacting here, and a single kiv has no bunch partner"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "They fit the re-pick picture in which other kivs take a freshly dropped unit."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each pass of a kiv at a station is an independent, memoryless Bernoulli pickup trial with probability p(a)=0.052\u00b7a/(a+1.1), set only by the current amount of sarn there."
+  }
+ },
+ {
+  "paper": "G05-P06_abiodun_two-multi-source-bunch-runs-pin-the-pick",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0331,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit dropped by a kiv from one source (carried about 5.5 beats, landing about 6 stations ahead)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "a=20 and a=5 drains below the P=0.05, K=1 prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "run A a=1 drain still 2\u03c3 above the best fit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each passing kiv picks up a unit of sarn with probability P\u00b7a/(a+K), with P\u22480.045 and K\u22480.9, and drops it a few stations ahead."
+  }
+ },
+ {
+  "paper": "G05-P07_adeyemi_four-high-repeat-single-source-drains-on",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.0381,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "I computed the exact distribution of the remaining amount for each design by a Markov chain over integer amounts"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gave remaining 7.575\u00b10.197 at station 10 and 0.96\u00b10.17 landed at 16"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA parameters and its a=5 drain (1.44) conflict with the new runs (1.57)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-pass probability that a kiv picks up a unit of sarn at a station holding a units is p(a)=P\u00b7a/(a+K), with P\u22480.049\u20130.050 and K\u22480.9\u20131.0."
+  }
+ }
+]

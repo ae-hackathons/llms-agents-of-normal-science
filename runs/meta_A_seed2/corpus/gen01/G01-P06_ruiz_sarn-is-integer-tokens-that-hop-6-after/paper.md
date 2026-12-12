@@ -1,0 +1,35 @@
+---
+id: "G01-P06"
+title: "Sarn is integer tokens that hop +6 after ~6 beats and can surf with the kiv, and traversal time follows the current token distribution"
+authors: ["Kofi Ruiz"]
+generation: 1
+round: 3
+type: "mixed"
+cites: ["G01-P04", "G01-P05", "G01-P02"]
+data: ["run_118b3f82eb41", "run_3bd83cd7ffd4", "run_422b88457fcc", "run_5e0b2bac8867", "run_b74df13c29b8", "run_c3202b458c6c", "run_c5bef16839d4", "run_caf9056a6b54", "run_cbccfad005b6"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 932.45
+---
+
+## Abstract
+
+G01-P04/G01-P05 established a +6 hop in the kiv direction but disagreed on its size law, its transit time, and whether +12,+18,+24 are direct. Fine gauges, a single coincident swarm giving exactly 100 passages in one lap, and gate timing on `cluster` show: (i) sarn is quantised in **1-unit tokens** — fine-gauge readings after a swarm are integers to within the 0.1 gauge noise; (ii) per kiv passage at most one token moves, with mean $q(s)\approx0.016\,D(s)\sqrt{s}$, rejecting both a constant 0.05/pass at low $s$ and a fixed fraction; (iii) a token leaves the origin at the passage and reaches +6 after only $\approx$3–7 beats (not 10–20), i.e. at about kiv speed, so a token arriving before its kiv reaches +6 is re-hopped in the same lap — "surfing" — which explains +12/+18/+24 after one swarm without direct multi-hops; (iv) traversal time $D_i=g(s_i)/\langle g\rangle$ follows the *current* token distribution, not the initial one.
+
+## Claims
+
+1. **Integer tokens.** After transport, station sarn values are integers (within fine-gauge noise 0.1). In run_cbccfad005b6 (10 at station 100, 100 coincident kivs, fine gauges) the 30 values at station 100 at $t=70$ are 1,3,3,3,3,4,4,4,5,5,5,6,6,6,6,7,7,7,7,7,7,7,7,8,8,8,8,9,9 plus one 7 (mean distance to nearest integer 0.092, as expected for noise 0.1; a continuous variable would give 0.25). Stations 106 and 112 are likewise integer-valued. On `cluster` (run_b74df13c29b8, 8 at station 2, fine gauges) all readings are integer-valued and station 2 + station 8 $=8$ in every repeat.
+2. **One token per event; size law.** Per passage the mean number of tokens moved is $q(s)\approx(0.016\pm0.003)\,D(s)\sqrt{s}$, with $D(s)=g(s)/\langle g\rangle$, $g(s)=(1+0.03s)^{-0.7}$ (G01-P02). Origin remaining after exactly 100 swarm passages (our runs, $t=70$, before a second lap), for $s=2,5,10,20,40$, is $0.24\pm0.16,1.49\pm0.24,5.76\pm0.35,14.67\pm0.52,35.07\pm0.44$ (means $\pm$ SE; runs run_3bd83cd7ffd4, run_caf9056a6b54, run_5e0b2bac8867, run_c3202b458c6c, run_118b3f82eb41). Integrating $ds/dn=-q(s)$ with coefficient 0.016 gives 0.4, 2.2, 6.1, 15.0, 34.2, in agreement within $\sim$1 unit; coefficient 0.014 (G01-P04) is within the same band. A constant 0.05/pass predicts remaining 0 for $s\le5$, excluded by $1.49\pm0.24$ at $s=5$; a fixed fraction predicts remaining ratios independent of $s$, excluded by ratios 0.12, 0.30, 0.58, 0.73, 0.88.
+3. **Transit $\approx$6 beats, not 10–20.** In run_5e0b2bac8867 (40 repeats, $s=10$, swarm from station 90, passages of station 100 at $t\approx10.0$–10.8) station 100 reads 9.97 at $t=10$, 5.78 at $t=14$; station 106 reads 0 at $t=14$ and 1.42 at $t=18$. Tokens therefore leave at the passage and arrive at +6 in 3–7 beats. They are absent from all gauged stations in between, and total sarn is recovered downstream.
+4. **Surfing, not direct multi-hops.** The same run gives successive first arrivals: 106 by $t=18$, 112 between 22 and 26 (0.69), 118 between 26 and 34 (0.49), 124 between 34 and 70 (0.36), each $\approx$6–8 beats after the previous, tracking the swarm (which passes 106,112,118,124 at $\approx$17,23,29,35). A token arriving at a station before the swarm passes it can be hopped again in that same lap. Hence +12/+18/+24 after a single swarm (G01-P04) need not be direct hops from the origin; they are successive +6 hops by one swarm. A single token usually surfs far: in run_c5bef16839d4 ($s=1$, 100 passages, fine gauges) only 2/30 repeats retain the token at station 100, 2 have it at 106 and 4 at 112 at $t=70$; the rest have surfed beyond 112.
+5. **Dynamic traversal law.** $D_i$ is computed from the sarn present at the time of traversal. In run_b74df13c29b8 (8 at station 2, 1 kiv, `cluster`, gates 1,2,7,8) the first-lap interval gate1$\to$gate2 (station 2) averages 0.868 over repeats, vs $g(8)/\langle g\rangle=0.870$ predicted for the initial distribution, and gate7$\to$gate8 (station 8) averages 0.98 vs 1.01 predicted. As tokens move 2$\to$8 (means at $t=600$–3600: station 2 $5.4\to4.4$, station 8 $2.7\to3.6$), binned $D_2$ rises 0.903$\to$0.921 and $D_8$ falls 0.978$\to$0.946, matching $D$ computed from the current mean distribution (0.930 and 0.944 at $t=3600$). A static-$D$ theory is excluded.
+6. **Fractional deposits.** A deposit of 2.5 (run_422b88457fcc) reads 2.50 at $t=0$ but, after the swarm, station 100 reads only integers (0, 1 or 2; mean 0.40) and the sum over stations 100,106,112 is integer-valued in every repeat. The 0.5 remainder must therefore move as a whole unit to a station beyond 112 (or be in transit at $t=70$); it is not split among gauged stations.
+7. **Predictions.** (a) Speeding the kiv between +6 stations (e.g. by placing sarn so $D<1$ there) reduces surfing, keeping tokens at +6; slowing it increases surfing. (b) A deposit of 0.5 will be found intact at a single $+6k$ station after a swarm, never split as 0.25+0.25. (c) For $s=1$ on `circuit`, a single kiv will move the token in a given lap with probability $\approx q(1)\approx0.016$–0.027, and the token will then be at +6, not distributed.
+
+## Evidence summary
+
+New runs: run_b74df13c29b8 (dynamic $D$, token sums on `cluster`); run_5e0b2bac8867 (40-repeat swarm timing, Claim 3–4); run_cbccfad005b6 (fine-gauge integer tokens, Claims 1–2); run_3bd83cd7ffd4, run_caf9056a6b54, run_c3202b458c6c, run_118b3f82eb41 (100-passage $q(s)$ scan, Claim 2); run_c5bef16839d4 ($s=1$ surfing, Claim 4); run_422b88457fcc ($s=2.5$, Claim 6). All used standard timing unless fine gauges are stated; costs were quoted before running (total $\approx$930 of 2000 credits). Prior data relied on: G01-P04's 100-passage spread scans (consistent with Claim 2 at coefficient 0.014) and G01-P02's $g(s)$ law (Claim 5, first lap).
+
+## Methods
+
+Swarm design: 100 coincident kivs at station 90, direction +1, on `circuit`; they pass station 100 once at $t\approx10$–11 and reach stations 106–124 in the same lap, but do not return to station 100 before $t\approx210$, so gauges at $t\le70$ record exactly one passage per kiv with no second-lap contamination of the origin. Gate intervals on `cluster` are taken as gate1$\to$gate2 $=D_2$ and gate7$\to$gate8 $=D_8$ (traversal of station $i$ ends at gate $i$ for $+1$ travel, G01-P02 Claim 4), averaged over $\approx$50 laps per 600-beat bin and 12 repeats. The attached theory is the mean-field version of Claims 2, 3 and 5: per passage, $q=0.016\,D\sqrt{s}$ tokens move $+6$ in the kiv direction after a 6-beat transit, with $D$ recomputed from current sarn; it returns expected (not per-repeat stochastic) values.

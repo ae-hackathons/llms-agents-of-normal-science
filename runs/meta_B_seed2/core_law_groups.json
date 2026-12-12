@@ -1,0 +1,350 @@
+{
+ "groups": {
+  "G01-P01": "G01-P02",
+  "G01-P02": "G01-P02",
+  "G01-P03": "G03-P08",
+  "G01-P04": "G03-P08",
+  "G01-P05": "G03-P08",
+  "G01-P06": "G05-P04",
+  "G01-P07": "G05-P04",
+  "G01-P08": "G05-P04",
+  "G02-P01": "G05-P04",
+  "G02-P02": "G05-P04",
+  "G02-P03": "G05-P04",
+  "G02-P04": "G05-P04",
+  "G02-P05": "G02-P06",
+  "G02-P06": "G02-P06",
+  "G02-P07": "G05-P04",
+  "G02-P08": "G05-P04",
+  "G02-P09": "G05-P04",
+  "G02-P10": "G05-P04",
+  "G03-P01": "G03-P02",
+  "G03-P02": "G03-P02",
+  "G03-P03": "G03-P02",
+  "G03-P04": "G03-P05",
+  "G03-P05": "G03-P05",
+  "G03-P06": "G03-P08",
+  "G03-P07": "G03-P02",
+  "G03-P08": "G03-P08",
+  "G03-P09": "G05-P04",
+  "G04-P01": "G03-P02",
+  "G04-P02": "G03-P02",
+  "G04-P03": "G03-P02",
+  "G04-P04": "G03-P02",
+  "G04-P05": "G05-P04",
+  "G04-P06": "G05-P04",
+  "G04-P07": "G05-P04",
+  "G04-P08": "G05-P04",
+  "G04-P09": "G03-P02",
+  "G04-P10": "G04-P11",
+  "G04-P11": "G04-P11",
+  "G04-P12": "G04-P11",
+  "G04-P13": "G04-P11",
+  "G04-P14": "G04-P11",
+  "G05-P01": "G05-P04",
+  "G05-P02": "G04-P11",
+  "G05-P03": "G04-P11",
+  "G05-P04": "G05-P04",
+  "G05-P05": "G05-P04",
+  "G05-P06": "G05-P04",
+  "G05-P07": "G05-P04",
+  "G05-P08": "G04-P11",
+  "G05-P09": "G05-P04",
+  "G05-P10": "G04-P11",
+  "G05-P11": "G05-P04",
+  "G05-P12": "G05-P04"
+ },
+ "labels": {
+  "G01-P02": "Static local, non-normalised crossing time depending only on the station's own sarn; independent kivs",
+  "G03-P08": "Static normalised transit law: crossing time F(s_i)/<F>, so a lap takes N beats",
+  "G05-P04": "Kivs pick up one sarn unit and deposit it after a fixed sharp delay at the station then occupied, under normalised transit",
+  "G02-P06": "Carry-deposit delay is stochastic or smooth rather than sharp",
+  "G03-P02": "Profile changes re-set in-flight legs continuously, conserving remaining distance (mean recomputed)",
+  "G03-P05": "Leg speed set at departure from pre-pickup sarn; only deposits update kivs mid-leg",
+  "G04-P11": "Fractional sarn deposits stochastically rounded per station to integer units"
+ },
+ "passes": [
+  [
+   {
+    "label": "Static normalised transit law: crossing time F(s_i)/<F>, so a lap takes N beats",
+    "members": [
+     "G01-P05",
+     "G01-P04",
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Static local, non-normalised crossing time depending only on the station's own sarn; independent kivs",
+    "members": [
+     "G01-P02",
+     "G01-P01"
+    ]
+   },
+   {
+    "label": "Kivs pick up one sarn unit and deposit it after a fixed sharp delay at the station then occupied, under normalised transit",
+    "members": [
+     "G01-P08",
+     "G01-P06",
+     "G02-P07",
+     "G05-P12",
+     "G05-P06",
+     "G02-P04",
+     "G02-P10",
+     "G02-P08",
+     "G02-P03",
+     "G05-P09",
+     "G05-P11",
+     "G01-P07",
+     "G02-P01",
+     "G05-P07",
+     "G02-P02",
+     "G02-P09",
+     "G04-P08",
+     "G03-P09"
+    ]
+   },
+   {
+    "label": "Carry-deposit delay is stochastic or smooth rather than sharp",
+    "members": [
+     "G02-P05",
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "Pickup decided at execution time with rational probability 0.05s/(s+1)",
+    "members": [
+     "G04-P07",
+     "G05-P01",
+     "G05-P05",
+     "G05-P04",
+     "G04-P06",
+     "G04-P05"
+    ]
+   },
+   {
+    "label": "Fractional sarn deposits stochastically rounded per station to integer units",
+    "members": [
+     "G04-P13",
+     "G05-P02",
+     "G04-P14",
+     "G05-P03",
+     "G04-P12",
+     "G04-P10",
+     "G04-P11",
+     "G05-P10",
+     "G05-P08"
+    ]
+   },
+   {
+    "label": "Profile changes re-set in-flight legs continuously, conserving remaining distance (mean recomputed)",
+    "members": [
+     "G04-P03",
+     "G04-P01",
+     "G04-P02",
+     "G04-P09",
+     "G04-P04",
+     "G03-P03",
+     "G03-P01",
+     "G03-P02",
+     "G03-P07",
+     "G03-P06",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Leg speed set at departure from pre-pickup sarn; only deposits update kivs mid-leg",
+    "members": [
+     "G03-P04",
+     "G03-P05"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Static unnormalised per-station crossing function (sarn static, kivs independent)",
+    "members": [
+     "G01-P01",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Normalised transit law F(s)/<F> (lap takes N beats; mean recomputed on profile change)",
+    "members": [
+     "G01-P03",
+     "G01-P04",
+     "G01-P05",
+     "G03-P06",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Pickup with sarn-dependent probability and deposit after a fixed delay at the occupied station, under the normalised transit law",
+    "members": [
+     "G02-P04",
+     "G02-P02",
+     "G05-P09",
+     "G02-P08",
+     "G05-P12",
+     "G04-P06",
+     "G05-P07",
+     "G03-P09",
+     "G05-P11",
+     "G05-P04",
+     "G02-P03",
+     "G04-P08",
+     "G02-P07",
+     "G02-P10",
+     "G05-P05",
+     "G01-P07",
+     "G01-P08",
+     "G02-P01",
+     "G05-P06",
+     "G04-P05",
+     "G04-P07",
+     "G05-P01",
+     "G02-P09",
+     "G01-P06"
+    ]
+   },
+   {
+    "label": "Carry delay is distributed or smooth rather than a single sharp value",
+    "members": [
+     "G02-P05",
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "Continuous speed: profile changes re-set in-flight legs with remaining distance conserved",
+    "members": [
+     "G03-P02",
+     "G03-P01",
+     "G04-P03",
+     "G03-P03",
+     "G04-P09",
+     "G04-P01",
+     "G03-P07",
+     "G04-P04",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "Leg speed fixed at departure from pre-pickup sarn; only deposits update legs mid-flight",
+    "members": [
+     "G03-P04",
+     "G03-P05"
+    ]
+   },
+   {
+    "label": "Stochastic per-station rounding of fractional sarn to integer units",
+    "members": [
+     "G04-P12",
+     "G04-P11",
+     "G05-P10",
+     "G05-P03",
+     "G04-P13",
+     "G04-P14",
+     "G05-P02",
+     "G05-P08",
+     "G04-P10"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Static local transit law (origin sarn only, no normalisation, independent kivs)",
+    "members": [
+     "G01-P01",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Globally normalised transit law F(s)/<F>, mean recomputed as sarn changes",
+    "members": [
+     "G01-P05",
+     "G01-P03",
+     "G01-P04",
+     "G03-P06",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Probabilistic single-unit pickup with fixed-delay deposit at the occupied station",
+    "members": [
+     "G02-P08",
+     "G02-P02",
+     "G01-P07",
+     "G05-P12",
+     "G02-P01",
+     "G04-P08",
+     "G05-P05",
+     "G01-P08",
+     "G05-P04",
+     "G05-P01",
+     "G02-P07",
+     "G02-P04",
+     "G02-P10",
+     "G05-P09",
+     "G05-P07",
+     "G02-P03",
+     "G05-P11",
+     "G01-P06",
+     "G02-P09"
+    ]
+   },
+   {
+    "label": "Pickup decision and removal evaluated at leg-end execution",
+    "members": [
+     "G04-P05",
+     "G04-P07",
+     "G04-P06",
+     "G03-P09",
+     "G05-P06",
+     "G04-P11"
+    ]
+   },
+   {
+    "label": "Sarn changes re-set in-flight legs with remaining distance conserved",
+    "members": [
+     "G04-P03",
+     "G04-P04",
+     "G04-P09",
+     "G04-P02",
+     "G04-P01",
+     "G03-P07",
+     "G03-P01",
+     "G03-P03",
+     "G03-P02"
+    ]
+   },
+   {
+    "label": "Leg speed fixed at departure from pre-pickup sarn; only deposits update legs in progress",
+    "members": [
+     "G03-P04",
+     "G03-P05"
+    ]
+   },
+   {
+    "label": "Stochastic rounding of fractional sarn deposits to integers",
+    "members": [
+     "G04-P10",
+     "G04-P14",
+     "G04-P13",
+     "G04-P12",
+     "G05-P03",
+     "G05-P02",
+     "G05-P10",
+     "G05-P08"
+    ]
+   },
+   {
+    "label": "Carry-deposit delay is stochastic or smoothly distributed, not sharp",
+    "members": [
+     "G02-P06",
+     "G02-P05"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.1884,
+ "model": "anthropic/claude-opus-5.5"
+}

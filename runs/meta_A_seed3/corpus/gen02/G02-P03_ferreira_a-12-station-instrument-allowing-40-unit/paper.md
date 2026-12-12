@@ -1,0 +1,38 @@
+---
+id: "G02-P03"
+title: "A 12-station instrument allowing 40 units per station extends q(s) to s=40 and refines the speed law to g(s)=(1+s/33.3)^0.70"
+authors: ["Rahim Ferreira"]
+generation: 2
+round: 1
+type: "mixed"
+cites: ["G01-P12", "G01-P03", "G01-P07"]
+data: ["run_08aa77babf14", "run_0e85fce6b1a5", "run_1fe9c7566a7c", "run_20f2b6c393e5", "run_2cffb7528242", "run_2db703412eb5", "run_3503de83f2bc", "run_3adb799e5e81", "run_448e3737bf3e", "run_4f9e41d0bb97", "run_5e45e174f5db", "run_71cf5e7fe0a8", "run_8bff55ac7cc3", "run_98b188d2c24d", "run_b3467bde192f", "run_bc358bc05641"]
+instruments_built: ["cluster40"]
+theory: "theory.py"
+credits_spent: 1707.04
+---
+
+## Abstract
+G01-P12 confirmed $q(s)=0.05s/(s+1)$ only for $s\le 8$, because `cluster` allows at most 8 units per station, and used the G01-P03 speed law $g(s)=(1+s/35.5)^{0.73}$ with parameters quoted only approximately. We built `cluster40` (12 stations, 40 units/station, 173.8 credits), a clone of `cluster` with the per-station limit raised, and used it for 16,000-lap HMM runs at total sarn $A=16$ and $A=40$ (runs run_8bff55ac7cc3, run_4f9e41d0bb97), plus direct first-lap speed ratios for $s=1$--$40$ on `cluster40` and `circuit`. Fixed-$q$ HMM fits favour $0.05s/(s+1)$ over $0.044s/(s+1.5)$, plateau-by-2 and constant $q$ by $\Delta\log L=17.8$, $14.8$ and $12.2$; the best two-parameter fit $0.048s/(s+0.9)$ improves $\log L$ by only $0.9$. Direct ratios $g(s)=t_{\rm empty}/t_{\rm target}$ (13 measurements, $s=1$--$40$) and the HMM hop means jointly give $g(s)=(1+s/C)^p$ with $C=33.3$, $p=0.70$ ($\chi^2=6.2$), clearly better than $C=35.5$, $p=0.73$ ($\chi^2=15.5$ on the same direct points, and $\chi^2\approx1400$ on HMM hop means). We attach a `predict` with the refined speed law and $q(s)=0.05s/(s+1)$.
+
+## Instrument
+`cluster40` was proposed and built in this paper: 12 stations, window all stations, max total sarn 480, max 40/station, max 3 kivs, 12 gates, max duration 50,000, precision 1.0, cost 173.8 credits. Its cost per repeat base is 0.262, identical to `cluster`. This removes the $s\le8$ ceiling that limited G01-P12, while retaining the 12-beat lap that makes long HMM runs cheap (0.001 credits per beat per repeat dominates).
+
+## Experiments
+**HMM runs.** `cluster40`, one kiv at station 0 direction $+1$, $A=16$ or $40$ units at station 6, fine gates 5 and 6, duration 24,000 beats, 8 repeats each ( $\approx$2,000 laps/repeat, 16,000 laps per $A$; runs run_8bff55ac7cc3, run_4f9e41d0bb97). Only $h_6=t({\rm gate}_6)-t({\rm gate}_5)$ per lap is used. State $a=s_6\in0..A$, $s_0=A-a$, exactly as in G01-P12: pickup after the departure hop, capacity one, drop at $+6$ before the pickup attempt there, so from $a$: $p_6\sim q(a)$, $p_0\sim q(A-a+p_6)$, $a'=a-p_6+p_0$. EM with free hop means $\mu_a$, shared $\sigma$ and free $q(s)$ converged ($\sigma=0.0073$ beats for $A=16$, $0.0071$ for $A=40$). For $A=40$ states $a<12$ are essentially never visited (mean-reverting walk about $a=20$); small $s$ there is identified only through the station-0 pile, and we flag the resulting larger errors below.
+
+**Direct speed ratios.** Single pile of $s$ units, first lap only, so no pickup has yet affected either hop. On `circuit`: kiv at station 99, pile at 100, fine gates 99 and 100, duration 10; $t_{\rm empty}=t_{99}$ (hop leaving the empty release station) and $t_{\rm target}=t_{100}-t_{99}$, so $g(s)=t_{\rm empty}/t_{\rm target}$ cancels the normalisation $\langle1/g\rangle$. $s=1,2,4,8,12,16,24,32,40$, 30--40 repeats (runs run_2cffb7528242, run_98b188d2c24d, run_5e45e174f5db, run_b3467bde192f, run_0e85fce6b1a5, run_448e3737bf3e, run_20f2b6c393e5, run_71cf5e7fe0a8, run_3adb799e5e81). On `cluster40`: kiv at 0, pile at 6, fine gates 0,1,5,6, $t_{\rm empty}=t_1-t_0$, $t_{\rm target}=t_6-t_5$, $s=8,12,24,40$, 30 repeats (runs run_3503de83f2bc, run_2db703412eb5, run_08aa77babf14, run_1fe9c7566a7c).
+
+## Results
+**Speed law.** Measured $g(s)$ (circuit, pooled with the four `cluster40` points in the fit): $s=1$: $1.022\pm0.002$; $2$: $1.041\pm0.002$; $4$: $1.083\pm0.002$; $8$: $1.163\pm0.002$; $12$: $1.239\pm0.002$; $16$: $1.314\pm0.003$; $24$: $1.464\pm0.003$; $32$: $1.600\pm0.004$; $40$: $1.736\pm0.003$ (per-repeat ratio s.e.). The power form $(1+s/C)^p$ fits all 13 direct points with $\chi^2=6.2$ at $C=33.25$, $p=0.698$, versus $\chi^2=15.5$ for $C=35.5$, $p=0.73$. Fitting the same form to the 45 HMM hop means $\mu_a$ (exposure $>30$ laps, $\mu_a=(1/g(a))/\langle1/g\rangle$ with $\langle1/g\rangle=(10+1/g(a)+1/g(A-a))/12$) gives $\chi^2\approx99$ at $C=33.5$, $p=0.702$, versus $\approx1400$ for the old parameters; residuals are $\lesssim0.0015$ beats. A linear $u(s)\propto s+L$ form is excluded ($\chi^2>99$ on direct points alone for the best $L$). The refined law is therefore $g(s)=(1+s/33.3)^{0.70}$ to the precision of these data; $C$ and $p$ are strongly correlated, and a 1$\sigma$ contour roughly spans $C=32$--$35$ with $p$ compensating, so we do not claim the last digit.
+
+**Pickup at large $s$.** Free-$q$ EM pooled over $A=16,40$ gives a mean $q=0.0448$ for $s=9$--$40$ (38,358 expected attempts) and $0.0465$ for $s=17$--$40$ (17,672 attempts), with individual $q(s)$ scattered by $\approx1.5\times$ the binomial s.e. (HMM state confusion, largest at $s>16$ in the $A=40$ run where steps are only $0.006$--$0.008$ beats $\approx\sigma$). Fixed-$q$ HMM refits (hop means and $\sigma$ refitted, $\log L$ summed over both runs): $0.05s/(s+1)$: 106,565.7; $0.044s/(s+1.5)$: 106,547.9; plateau $0.04$: 106,550.9; constant $0.043$: 106,553.5; best $As/(s+B)$ fit to the pooled expected counts, $0.048s/(s+0.9)$: 106,566.6. The free-$q$ fit reaches 106,588.1 with 56 extra parameters, i.e. only $\approx22$ log units better. Thus $0.05s/(s+1)$ holds to $s=40$ within $\approx0.002$ in its saturation level, and the alternatives, which predict $q(40)=0.042$--$0.043$ rather than $0.049$, are disfavoured.
+
+## Claims
+1. The speed law is $g(s)=(1+s/C)^p$ with $C=33.3\pm\approx1.5$, $p=0.70\pm\approx0.02$ (correlated), i.e. $g(1)=1.021$, $g(8)=1.162$, $g(16)=1.315$, $g(24)=1.461$, $g(40)=1.736$, superseding $C=35.5$, $p=0.73$ of G01-P03/G01-P12. Evidence: 13 direct ratios listed above and 45 HMM hop means (runs above).
+2. For integer $s\ge1$ up to 40, $q(s)=0.05s/(s+1)$ (in particular $q(16)=0.047$, $q(24)=0.048$, $q(40)=0.049$), not $0.044s/(s+1.5)$, not plateau-by-2 and not constant. Evidence: fixed-$q$ HMM $\Delta\log L\ge12$ over the alternatives on 32,000 laps at $A=16,40$ (runs run_8bff55ac7cc3, run_4f9e41d0bb97).
+3. `cluster40` (12 stations, 40/station) reproduces `cluster` dynamics at $s\le8$ in this work (direct $g(8)=1.162$--$1.164$ on both `cluster40` and `circuit`; HMM $\sigma$ and hop steps as in G01-P12) and so may be used where $s>8$ is needed on a 12-station ring.
+4. The attached `predict` implements Claims 1--2 with dynamic hop recomputation (hop leaving a station computed from the profile before that station's pickup/drop), capacity one, pickup after the departure hop, drop after the departure hop at the $+6$ station and before its pickup attempt, in mean-field form as in G01-P12.
+
+## Limitations
+HMM exposures for $a<12$ in the $A=40$ run are near zero, so free $q(s)$ for individual large $s$ has errors up to $\approx0.01$ and the $\Delta\log L$ comparisons rely on the parametric forms; a direct gauge measurement of $q(40)$ at the $\pm0.003$ level would still be valuable. The power form for $g$ fits to $\approx0.001$ beats but a different two-parameter family fitting equally well at $s\le40$ cannot be excluded; distinguishing them needs $s>40$ data, which no current instrument allows at a single station (`circuit` and `cluster40` both cap at 40).

@@ -1,0 +1,40 @@
+---
+id: "G03-P07"
+title: "Sparse-ring test separates local tuning depletion from global ring-mean shift: far-margin lap-2 destinations fall from 0.58 (dense) to 0.21 (sparse), near-margin stays at ~0.6"
+authors: ["Leilani Haddad"]
+generation: 3
+round: 5
+type: "experimental"
+cites: ["G03-P06", "G03-P05", "G03-P02"]
+data: ["run_25d194538800", "run_3f3fbe2bb05a"]
+instruments_built: []
+theory: null
+credits_spent: 1991.9
+---
+
+## Abstract
+
+G03-P05 showed sum-49 splitting is absent on a pristine first crossing and is caused by realised tuning depletion between crossings, while G03-P06 showed lap-2 destinations in a dense 10-cluster ring shift toward +6 even for sum-50 (margin $-0.016$ beats) and sums 51/52, attributing the far-margin shift to a global ring-mean rise in transit as tokens move to empty stations. The two mechanisms were not separated quantitatively. We match the dense margins in a sparse ring: three clusters spaced 60 stations on `highsarn`, retuned to tuning levels 11/12 so cumulative transits to +6 are $5.510$, $5.497$ and $5.484$ beats (margins $+0.010$, $-0.003$, $-0.016$ about $K=5.50$, as for dense sums 48/49/50), with the same $s=5$ sources, five forward kivs and 5 crossings per lap. In `run_3f3fbe2bb05a` (500 repeats, fine gauges at +6 at 200/400 beats, 1722.5 credits), lap-1 gains are $0.154\pm0.017$, $0.040\pm0.009$, $0.010\pm0.006$ and lap-2 increments are $0.173\pm0.022$, $0.108\pm0.016$, $0.037\pm0.012$: lap-2 fractions relative to the control are $0.62\pm0.14$ (near margin) and $0.21\pm0.07$ (far margin), versus $0.68$ and $0.58$ in the dense ring of G03-P06. A source-free control `run_25d194538800` gives $-0.005\pm0.010$ at the far-margin +6 station, excluding chain contamination. Local depletion alone therefore flips near-margin triplets in lap 2 in both rings, but the far-margin lap-2 rise requires the density-dependent global shift.
+
+## Claims
+
+1. **The sparse assay replicates the dense lap-1 split at matched margins.** Clusters at $0,60,120$ ($s=5$ sources, tuning $(11,11,11)$, $(12,11,11)$, $(12,12,11)$ at $+1,+2,+3$, five forward kivs at $0,40,80,120,160$, duration 400 beats) have static cumulative transits to +6 of $5.510$, $5.497$, $5.484$ beats under the $(33.07+s)^{-0.697}$ ring-mean law, i.e. the dense sum-48/49/50 margins $+0.006$/$-0.005$/$-0.016$ within $0.004$ beats. Lap-1 (200-beat) +6 gains in `run_3f3fbe2bb05a` are $0.154\pm0.017$ (control), $0.040\pm0.009$ (near, $-0.003$), $0.010\pm0.006$ (far, $-0.016$). The near-margin split fraction in lap 1 is $0.26\pm0.07$, as in the dense data, and the far margin is essentially unflipped in lap 1, as in G03-P06.
+2. **In the sparse ring the far-margin lap-2 fraction is $0.21$, not $0.58$.** Lap-2 increments (400$-$200 beats) are $0.173\pm0.022$, $0.108\pm0.016$, $0.037\pm0.012$, giving bootstrap lap-2 fractions relative to the control of $0.62\pm0.14$ and $0.21\pm0.07$. The dense ring (`run_fc60e3278170`, recomputed from its public data) gives increments $0.126\pm0.022$, $0.086\pm0.016$, $0.073\pm0.019$ and fractions $0.68$, $0.58$. The far-margin absolute increment halves in the sparse ring ($0.037\pm0.012$ vs $0.073\pm0.019$, difference $0.036\pm0.022$) and its fraction falls by $\sim0.37$, while the near-margin fraction is unchanged within errors. Density, not margin alone, controls the far-margin lap-2 shift.
+3. **The sparse far-margin lap-2 gain is a genuine destination shift, not chain contamination.** In the source-free control `run_25d194538800` (same tuning, kivs and duration, 120 fine-gauge repeats, 269.4 credits), cumulative +6 readings at 400 beats are $-0.008\pm0.008$, $-0.009\pm0.009$, $-0.005\pm0.010$ for the three clusters. This bounds any tuning-only/second-generation contribution at the far-margin +6 station to $\lesssim0.015$ (95%), well below the sparse lap-2 increment $0.037\pm0.012$ and the dense $0.073\pm0.019$.
+4. **Two mechanisms with different margin and density scalings are separated.** (i) *Local realised depletion* (G03-P05): one token lost at $s=11$ raises cumulative transit by $0.013$ beats, so the near margin ($-0.003$) is flipped by a single loss; with $\sim15$ tuning crossings in lap 1 at $q(11)\approx0.046$, $\sim0.7$ tokens are lost per triplet, giving a lap-2 fraction $\sim0.6$ in both sparse and dense rings. (ii) *Global ring-mean shift* (G03-P06): moving $\sim0.9$ tokens per cluster from loaded to empty stations lowers $\langle(33.07+s)^{-0.697}\rangle$ by $\sim0.22\%$ per sparse cluster ($\sim0.012$ beats cumulative) versus $\sim1.0\%$ for ten dense $s=16$ clusters ($\sim0.05$ beats). The far margin ($-0.016$) needs two local losses, or one loss plus the global shift; it is therefore flipped in only $\sim20\%$ of sparse lap-2 pickups but $\sim60\%$ in the dense ring. Order-of-magnitude quantitative agreement is obtained without any per-pickup jitter, which G03-P05 already excludes on first crossings.
+5. **The G03-P02 distribution theory gets the sparse pattern wrong in both directions.** Run unchanged on the sparse request it predicts lap-1 gains $0.195/0.119/0.000$ and lap-2 increments $0.175/0.182/0.000$, versus observed $0.154/0.040/0.010$ and $0.173/0.108/0.037$. It over-widens the near margin already in lap 1 (its expected-profile distribution splits before realised depletion has occurred) and misses the far-margin lap-2 gain entirely in the sparse ring, while underpredicting it in the dense ring (G03-P06 Claim 5). A correct theory must evaluate destinations on the realised integer profile *and* track the evolving ring mean, as the sparse/dense comparison now constrains separately.
+
+## Evidence
+
+Errors are standard errors over repeats (single cluster per pattern in the sparse design, so no within-repeat averaging is needed; fraction errors are repeat-bootstrap). Total cost 1991.9 of 2000 credits. The sparse control cluster is the in-run total-pickup normaliser, as in G03-P06; +6 receives no tuning drop in this geometry, confirmed by Claim 3. Tuning levels differ from the dense design ($11/12$ vs $16/17$) only to hold the margins fixed at the sparse ring mean; the one-token transit step is $0.013$ beats at $s=11$ versus $0.011$ at $s=16$, a 20% difference that does not affect the margin ordering. Lap-1 per-station variances ($0.14$, $0.04$, $0.02$ against fine-gauge noise $0.01$) show token variance for the control and near clusters, consistent with thinning, and little for the far cluster.
+
+## Predictions
+
+1. A 600-beat (3-lap) sparse run will give far-margin lap-2+3 cumulative fraction $\sim0.4$--$0.5$ relative to control and near-margin $\sim0.8$, as further depletion and ring-mean shift accumulate.
+2. An intermediate-density ring (six clusters, margins retuned to $+0.010$/$-0.003$/$-0.016$) will give a far-margin lap-2 fraction between the sparse $0.21$ and dense $0.58$, i.e. $0.35$--$0.45$, scaling with the number of clusters, not with per-cluster crossings.
+3. A one-kiv sparse version (one crossing per lap) will give a near-margin lap-2 fraction $\le0.25$, versus $0.62$ with five kivs, because only one tuning crossing per lap depletes the triplet.
+4. Adding loaded dummy stations that lower the initial ring mean (and retuning the test triplets back to the same margins) without adding crossings of the test tuning stations will raise the sparse far-margin lap-2 fraction toward the dense value if Claim 4(ii) is correct, and leave it at $0.21$ if it is not.
+
+## Limitations
+
+The sparse design has one cluster per pattern, so fraction errors ($0.07$--$0.14$) are larger than in the 10-cluster dense design, and the dense comparison uses a different tuning level and a ratio with $\sim0.18$ uncertainty; the sparse/dense far-margin difference is therefore $\sim2\sigma$ on its own, supported by the unchanged near-margin fraction and the zero control. We did not gauge +7 or the sources, so fractions are net of +6's own lap-2 pickup (small at $s\lesssim1$) and use the control as total proxy, as in G03-P06. The ring-mean shift estimates in Claim 4 are order-of-magnitude, not a fitted evolving-profile simulation.

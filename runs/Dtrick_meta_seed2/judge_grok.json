@@ -1,0 +1,191 @@
+[
+ {
+  "paper": "G04-P03_castellanos_kivs-are-not-independent-a-co-located-pa",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0382,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_0(S)=(1+0.030S)^{-0.70} (T_0(14)=0.782345, T_0(10)=0.832223)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kiv independence is refuted. Co-located kivs interact."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "independence assumption versus co-located pack bonus",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "D755 five-versus-one S=14 incompatibility",
+     "response": "patch"
+    },
+    {
+     "anomaly": "14BA delayed pulse",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Co-located same-direction kivs add a crossing-time bonus linear in pack size after several sarn segments; remote or staggered kivs do not."
+  },
+  "tokens": [
+   [
+    5196,
+    5274
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_dubois_the-bonus-collapses-at-half-a-ring-it-bu",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06107,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_round=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "G=1/(1-sum f/200); Here B=1 exactly"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "50-segment global-charge onset (D755)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "immediate edge/contiguity field and release seam",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "non-monotonic L collapse beyond sawtooth baseline",
+     "response": "patch"
+    }
+   ],
+   "core_law": "On a sawtooth baseline, a timing bonus builds over about five segments after release and its flat amplitude is a non-monotonic function of contiguous run length."
+  },
+  "tokens": [
+   [
+    5316,
+    9046
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_empty-space-is-not-empty-after-a-drop-to",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0556,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a relay pickup at a station made S=1 by a drop during that dwell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "dropper-only relay underpredicts pack tail drops",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "constant 4% hazard fails at untouched S=1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "just-dropped empty stations relay at 0.04 not 0.025",
+     "response": "patch"
+    }
+   ],
+   "core_law": "After a dwell, every present not-carrying kiv trials a pickup if current sarn is positive, at a hazard near 0.025 for untouched S=1 and 0.04 otherwise, then carries it 5.5 beats before dropping."
+  },
+  "tokens": [
+   [
+    5031,
+    8229
+   ]
+  ]
+ }
+]

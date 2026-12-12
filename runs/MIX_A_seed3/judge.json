@@ -1,0 +1,3036 @@
+[
+ {
+  "paper": "G01-P01_achterberg_kiv-transit-depends-on-total-and-local-s",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P01_achterberg_kiv-transit-depends-on-total-and-local-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "accelerated steps departing occupied stations... \\Delta t(s)=1+Q/640-3S_s/160, where ... S_s is sarn at the kiv's departure station"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A uniform sarn background produced no detectable shift, while a localized deposit slowed steps through empty stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "preserves the step-time dependence on the departure station, rather than on the gate or direction itself"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "This possible kiv\u2013sarn exchange is marginal relative to the gauge uncertainty and requires replication"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn gives no shift, so total sarn alone fails",
+     "response": "patch"
+    },
+    {
+     "anomaly": "gauge drop after kiv passage",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Mean step time from a station is approximately 1 + Q/640 - 3S_s/160 beats, where Q is total sarn and S_s is the sarn at the departure station, the same in both directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3379,
+   "completion_tokens": 1470,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 959,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_brandt_sarn-normalised-cell-transit-times-for-k",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P02_brandt_sarn-normalised-cell-transit-times-for-k/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "These fit $g(S)=(1+0.03S)^{-0.7}$ with RMSE 0.00046"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\bar g$ is the mean of $g(s_i)$ over all stations of the instrument... one lap always takes exactly $N$ beats"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs are independent and non-interacting... cell $x$ is traversed in a time set by $s_x$, not by neighbours, not by cumulative history"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not move, decay, or change when a kiv passes."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "other",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn has no effect but blocks do, so absolute sarn level cannot set crossing time",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each station's crossing time is (1+0.03 s)^-0.7 divided by the mean of that function over all stations; kivs are independent, sarn is static, and laps always take N beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4619,
+   "completion_tokens": 1383,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 895,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_tanaka_kivs-on-the-circuit-sarn-slows-transit-l",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P03_tanaka_kivs-on-the-circuit-sarn-slows-transit-l/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u0394 = 1 \u2212 \u03c4 = 0.865\u00b7a/(a + 42)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the effect is local: only the sarn at the station being crossed matters"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "three kivs ... produce unchanged individual transit times; Kivs moving toward lower stations see the same slowdown"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn is drained by passing kivs."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "single-pass drop of station-5 sarn to 9.0 not reproduced",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "run-to-run tau scatter for the same nominal sarn exceeds stated errors",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time falls with its own sarn along a saturating curve (about 1 \u2212 0.865a/(a+42)), unaffected by sarn at other stations, while repeated kiv passes gradually drain the sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4171,
+   "completion_tokens": 1864,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1378,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_adeyemi_sarn-decay-and-the-speeding-effect-on-ki",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P04_adeyemi_sarn-decay-and-the-speeding-effect-on-ki/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The transit time \u03c4 at a station with sarn s follows the rule \u03c4(s) \u2248 (1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn deposits at a station are not permanent; they decrease with each kiv passage."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn level decreases with kiv passes, contradicting static-sarn assumption",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "sarn decreases transit time, contradicting 'slowdown' characterization",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's transit time falls with its own sarn as (1+0.03s)^-0.7, and sarn there decreases with each kiv passage."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2881,
+   "completion_tokens": 929,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 504,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_brandt_sarn-is-quantised-to-integers-and-change",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P05_brandt_sarn-is-quantised-to-integers-and-change/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is integer-valued... non-integer deposits read as the two neighbouring integers in different repeats, with no kiv present."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_i=(1+0.03n_i)^{-0.7}/\\bar g"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\bar g the mean of (1+0.03n_j)^{-0.7} over all N stations... Hence every lap still takes exactly N beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "follows PAPER-D755's law with the current integer sarn... in either direction, independently for each kiv"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A traversing kiv may change n_i by exactly +1 or exactly -1"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "slow drain of sarn and gauge fall after passes vs static sarn",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "non-integer deposits read as neighbouring integers vs continuous sarn",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn is integer-valued after stochastic rounding of deposits and changes by single steps only when kivs pass. Transit time follows the normalised law (1+0.03n)^-0.7 divided by its ring mean, using the instantaneous integer sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5095,
+   "completion_tokens": 1828,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1259,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_tanaka_sarn-sets-kiv-cell-times-by-a-normalised",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P06_tanaka_sarn-sets-kiv-cell-times-by-a-normalised/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gauge readings at a station after many passes fall in whole-unit steps"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s) = (1+c\u00b7s)^(\u2212q), c \u2248 0.0283, q \u2248 0.725"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i = g(s_i)/\u1e21 ... \u1e21 the mean of g over all 200 stations; the rest of the ring compensates, so the total is conserved"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv removes sarn from the station it crosses, but in whole units ... Where the removed sarn goes is unresolved."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Lap time exactly N regardless of total sarn contradicts PAPER-C53E total-sarn transit rule",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Passing kivs drain sarn in unit steps, not captured by static theory",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time equals g(s_i) divided by the ring-wide mean of g, with g(s) = (1+0.0283 s)^(-0.725), so lap time stays fixed at N; passing kivs slowly remove sarn in whole units."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4613,
+   "completion_tokens": 1461,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 902,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_achterberg_replicated-lap-by-lap-sarn-dynamics-show",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P07_achterberg_replicated-lap-by-lap-sarn-dynamics-show/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "readings were consistent with integer sarn changing only by zero or a single downward step"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A lap is 200 beats under the previously reported transit rule"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv passage changes measured integer sarn by zero or \u22121"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "No upward steps observed, unlike the near-balanced low-level transitions reported in PAPER-D755",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv passage changes a station's integer sarn by zero or one unit downward, with the downward-step probability rising with sarn level, in both kiv directions."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3687,
+   "completion_tokens": 991,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 599,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_brandt_sarn-is-transferred-not-lost-a-passing-k",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P08_brandt_sarn-is-transferred-not-lost-a-passing-k/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transit still follows the instantaneous integer sarn... Initial deposits are the stochastically rounded integers of [PAPER-D755]"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=(1+0.03n_i)^{-0.7}/g-bar with current integers n_i"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g-bar the mean over all N stations; every lap takes exactly N beats."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Mean cell transit at any time is tau_i=(1+0.03n_i)^{-0.7}/g-bar with current integers n_i"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with probability p\u22480.03 per pass it transfers exactly one unit to the station six steps ahead in the kiv's own direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn apparently drained/lost from deposit station [PAPER-14BA]",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "\u00b11 changes and 0\u21921 gains at the deposit station [PAPER-D755]",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Total sarn is conserved; on each pass a kiv moves one unit from an occupied station to the station six steps ahead in its direction with probability about 0.03, independent of the amount, while crossing times follow the normalised integer-sarn law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5238,
+   "completion_tokens": 1452,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 878,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P09_achterberg_a-one-passage-circuit-test-resolves-sarn",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P09_achterberg_a-one-passage-circuit-test-resolves-sarn/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "The transit-time estimates used to set the single-passage observation window follow the normalized cell law reported in PAPER-C53E."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "after one passage of a kiv through occupied station 20, mean source sarn decreases by an amount of order a few hundredths of a unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "level-1 backward run shows source-plus-destination deficit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single kiv passage lowers source sarn by a few hundredths of a unit on average, but standard gauges cannot resolve whether this sarn is transferred to the destination or lost."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3655,
+   "completion_tokens": 989,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 587,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P10_brandt_the-six-step-sarn-transfer-is-a-six-beat",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P10_brandt_the-six-step-sarn-transfer-is-a-six-beat/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exactly one unit is transferred with probability p=0.04\u00b10.01 per pass... Transit still follows \u03c4_i=(1+0.03n_i)^{-0.7}/\u1e21 with instantaneous integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transit still follows \u03c4_i=(1+0.03n_i)^{-0.7}/\u1e21"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=(1+0.03n_i)^{-0.7}/\u1e21 with instantaneous integers, so every lap takes N beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Transit still follows \u03c4_i=(1+0.03n_i)^{-0.7}/\u1e21"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "It is the station reached after travelling for about six beats in the kiv's direction from the source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "+6 destination gain vanishes when \u03c4 raised ~20% while source loss persists",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "possible upturn in transfer rate at n=32-40",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passing an occupied station transfers one sarn unit with probability ~0.04 per pass to the station reached after about six beats of travel, with transit times \u03c4_i=(1+0.03n_i)^{-0.7}/\u1e21."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5249,
+   "completion_tokens": 1672,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1080,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P11_tanaka_sarn-hops-6-stations-per-transfer-on-the",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P11_tanaka_sarn-hops-6-stations-per-transfer-on-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a transfer moves one unit exactly six stations in the kiv's direction; Standard gauges (noise 0.4) cannot resolve single units"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a passing kiv moves one sarn unit six stations ahead in its own direction... the step is a fixed 6 stations rather than a fraction of N"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-pass transfer probability rises with deposit size, contrary to PAPER-14BA's amount-independence",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fixed per-unit rate law overpredicts depletion at n=8",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each passing kiv moves one sarn unit a fixed six stations forward in its direction, with a per-pass probability that increases sublinearly with the amount at the station, and total sarn is conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4608,
+   "completion_tokens": 1097,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 628,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P12_adeyemi_sarn-transfer-is-a-fixed-time-process-no",
+  "path": "runs/MIX_A_seed3/corpus/gen01/G01-P12_adeyemi_sarn-transfer-is-a-fixed-time-process-no/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "This decreased the circuit-wide mean $\\bar{g}$, thereby increasing the transit time $\\tau$ for the empty cells (where $s_i = 0$)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passing a sarn-laden station transfers sarn units to the station reached after approximately six beats, rather than precisely six stations"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "landing station shifts from +6 when transit times change, conflicting with fixed six-station hop",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv passing a sarn-laden station carries a unit of sarn for a fixed time of about six beats, so the landing station depends on the local transit time."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3188,
+   "completion_tokens": 1027,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 609,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_haddad_repeated-pass-depletion-resolves-a-dose",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P01_haddad_repeated-pass-depletion-resolves-a-dose/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "rounded to the nearest integer to estimate remaining sarn; this is appropriate to the reported integer-valued dynamics"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn transfer is reported to conserve total sarn by moving one unit from an occupied source to a destination in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting prior reports on whether transfer probability depends on source amount; dose-independent model disfavored",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv passage moves one sarn unit from a source station toward the kiv's heading, with a per-passage probability that is lower at 1\u20132 units (about 0.025\u20130.028) and roughly flat at about 0.05 from 4 to 40 units."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3942,
+   "completion_tokens": 998,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 561,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_farrokhzad_further-evidence-for-the-fixed-time-carr",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P02_farrokhzad_further-evidence-for-the-fixed-time-carr/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a passing kiv transfers sarn in discrete unit steps"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The sarn transfer mechanism is a fixed-time process of approximately 6.0 \u00b1 0.5 beats."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A passing kiv picks up a unit of sarn with a roughly amount-independent probability of about 0.03 to 0.06 and carries it for a fixed time of about six beats before depositing it downstream."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2972,
+   "completion_tokens": 976,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 639,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_ferreira_sarn-landing-is-the-first-station-at-cum",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P03_ferreira_sarn-landing-is-the-first-station-at-cum/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transit still follows \u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21 with instantaneous integer sarn; one unit is transferred with probability p"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transit still follows \u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A distant background of amount 40 on stations 100 upward raised \u03c4_empty=1/\u1e21, with \u1e21 computed from g(s) over all 200 stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Transit still follows \u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21 with instantaneous integer sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one unit is transferred with probability p... landing station is the first station... whose cumulative transit time first reaches at least 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "landing at \u03c4=1.358 and 1.097 contradicts nearest-station-to-six-beats rule",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv transfers one unit of sarn with roughly constant probability per pass, landing it at the first station after the source where cumulative transit time reaches 5.5 beats, with transit time set by normalised (1+0.03s)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5099,
+   "completion_tokens": 1501,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 931,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_haddad_a-one-pass-source-destination-assay-find",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P04_haddad_a-one-pass-source-destination-assay-find/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "I rounded readings to the nearest integer, consistent with the reported quantized sarn dynamics."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Earlier work supports unit-by-unit transfer to a destination in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "one-pass transfer fractions lower than repeated-pass effective estimates",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passing a sarn-bearing station occasionally transfers one unit of sarn to the station six ahead in its direction, with a small per-passage probability whose dose dependence remains unresolved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3458,
+   "completion_tokens": 871,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 484,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_halloran_the-sarn-transfer-probability-rises-with",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P05_halloran_the-sarn-transfer-probability-rises-with/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each transfer moves exactly one unit"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The per-pass probability that a kiv passing an occupied station transfers one unit... no loss of units beyond the source-to-destination move"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant transfer probability p rejected at n=1 by source-depletion data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "mean-field theory underpredicts single-unit loss at n=1",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-pass probability that a passing kiv removes one unit of sarn from a station rises with the station's sarn amount, roughly as p(n) \u2248 0.0525\u00b7n/(n+1.45)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4294,
+   "completion_tokens": 923,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 499,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_farrokhzad_direct-evidence-for-amount-dependent-sar",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P06_farrokhzad_direct-evidence-for-amount-dependent-sar/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a passing kiv moves one unit of sarn to a location approximately six beats ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "earlier reports of amount-independent transfer probability conflict with later amount-dependent reports",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A passing kiv transfers one unit of sarn about six beats ahead, with a per-pass probability that increases with the amount of sarn at the source (about 0.033 at n=1 and 0.051 at n=40)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3155,
+   "completion_tokens": 743,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 374,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_ferreira_the-dose-dependence-of-sarn-transfer-is",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P07_ferreira_the-dose-dependence-of-sarn-transfer-is/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transit follows $\\tau_i=(1+0.03s_i)^{-0.7}/\\bar g$ with instantaneous integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Transit times use $g(s)=(1+0.03s)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "source-cell transit time $\\tau_{\\rm src}=g(n)/\\bar g$ ... a lap remains $N$ beats ... because $\\sum_i\\tau_i=N$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "transfer still lands at the first station at cumulative path time $\\ge5.5$ beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "path-loaded runs show slightly lower transfer probability than control",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-pass sarn transfer probability depends only on the local source amount, p(n)\u22480.0525 n/(n+1.45), not on source transit time or total sarn, with at most a small path-time dependence."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6185,
+   "completion_tokens": 1323,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 828,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_halloran_landing-and-conservation-at-high-source",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P08_halloran_landing-and-conservation-at-high-source/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "So transfer lands at +6 at high amount, moves one unit per event, and a second +6 hop follows."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn that left the source is found at +6, and a smaller share at +12, consistent with a +6 hop from station 6."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "n=1 sum over stations 0-13 is 1.34, 2.3 sigma above conservation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs transfer sarn one unit at a time from a station to the station six ahead, with a per-pass probability that rises with source amount, and total sarn is conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4218,
+   "completion_tokens": 803,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 401,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_ferreira_the-12-station-cluster-decides-current-a",
+  "path": "runs/MIX_A_seed3/corpus/gen02/G02-P09_ferreira_the-12-station-cluster-decides-current-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Monte Carlo over the exact integer two-station exchange"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit \u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21 [PAPER-C53E]"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit \u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21 ... with only stations 0 and 6 occupied, \u1e21\u22480.99"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the \u22485.5-beat carry lands at station +6 (mod 12)... cumulative path time reaches 5.5 beats at the 6th station for every split"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The per-pass probability that a kiv picks up a sarn unit is set by the station's current sarn amount, so on the 12-station cluster a deposit equilibrates at n/2 between source and destination."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5326,
+   "completion_tokens": 1370,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 921,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_eriksen_a-high-replication-25-passage-path-loade",
+  "path": "runs/MIX_A_seed3/corpus/gen03/G03-P01_eriksen_a-high-replication-25-passage-path-loade/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "p(n)=0.0525n/(n+1.45) re-evaluated at the current integer source amount on each passage"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "loaded with 40 units ... shifting the carry landing from +6 to +10"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA reported reduced transfer rate when path stations were loaded",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage probability that a kiv removes a unit from a source depends only on the source's current integer amount, p(n)=0.0525n/(n+1.45), with no persistent suppression from sarn loaded along the downstream path."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3518,
+   "completion_tokens": 996,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 592,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_kowalczyk_verification-of-the-current-amount-depen",
+  "path": "runs/MIX_A_seed3/corpus/gen03/G03-P02_kowalczyk_verification-of-the-current-amount-depen/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a passing kiv transfers sarn with a probability $p$ that depends on the current local amount $n$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A passing kiv removes sarn from a station with per-pass probability p(n) = 0.0525 n/(n+1.45), where n is the station's current sarn amount."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2994,
+   "completion_tokens": 542,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 235,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_nakamura_gate-timing-reads-out-the-sarn-state-of",
+  "path": "runs/MIX_A_seed3/corpus/gen03/G03-P03_nakamura_gate-timing-reads-out-the-sarn-state-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gate timing alone reads out the sarn... separates the states 0 and 1 unit by about 0.02 beats"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the cell time \u03c4 = g(s)/\u1e21 with g(s) = (1+0.03s)^\u22120.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the cell time \u03c4 = g(s)/\u1e21 with g(s) = (1+0.03s)^\u22120.7"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the kiv crosses station 0 and transfers one unit with probability p(a)... transfer lands at station 6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "joint fit gives Michaelis K \u2248 0.92 rather than the 1.45 of PAPER-D755",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-pass transfer probability in the two-station exchange rises with the current sarn amount roughly as p(n) = A n/(n+K), and the per-lap sarn state can be read from gate timing via \u03c4 = g(s)/\u1e21."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4032,
+   "completion_tokens": 1308,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 809,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_eriksen_matched-path-loading-shifts-sarn-gain-to",
+  "path": "runs/MIX_A_seed3/corpus/gen03/G03-P04_eriksen_matched-path-loading-shifts-sarn-gain-to/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The strong +10 contrast is consistent with the cumulative-transit-time landing rule [PAPER-C53E] and the shift reported in PAPER-D755."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Path-induced suppression of source loss reported in PAPER-D755 not reproduced (difference opposite in sign, not significant)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs pick up sarn from a source at a rate depending on its current amount and deposit it farther along, and loading the path ahead shifts the landing from about +6 to about +10 stations, consistent with a cumulative-transit-time landing rule."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3750,
+   "completion_tokens": 1014,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 600,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_okonjo_the-path-loaded-suppression-is-a-delayed",
+  "path": "runs/MIX_A_seed3/corpus/gen03/G03-P05_okonjo_the-path-loaded-suppression-is-a-delayed/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "From the transit-time law \u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21 with the initial loaded amounts"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21 ... \u1e21=0.866; a lap remains 200 beats in both conditions"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Cumulative path time from the source reaches 5.5 beats at +8 ... path stations +3 and +4 land at +10"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "path-loaded suppression of apparent transfer probability at 40 passes but not at 25 passes",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs passing a source pick up sarn and carry it a fixed transit time of about 5.5 beats downstream. Station transit time follows (1+0.03s)^-0.7 normalised by the ring mean, so the apparent suppression is a multi-hop return of sarn rather than a lower transfer probability."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4928,
+   "completion_tokens": 1501,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 986,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_kowalczyk_the-apparent-suppression-in-path-loaded",
+  "path": "runs/MIX_A_seed3/corpus/gen03/G03-P06_kowalczyk_the-apparent-suppression-in-path-loaded/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn, initially transferred downstream, returns to the source location S via the loaded path architecture"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "apparent suppression of sarn transfer in path-loaded configurations",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Per-pass sarn transfer probability follows p(n) = 0.0525 n/(n+1.45), independent of downstream loading; apparent suppression is multi-hop return of transferred sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2794,
+   "completion_tokens": 1040,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 689,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_okonjo_spacing-40-upstream-empty-and-8-landing",
+  "path": "runs/MIX_A_seed3/corpus/gen03/G03-P07_okonjo_spacing-40-upstream-empty-and-8-landing/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The Markov prediction was computed by propagating the distribution of the integer source amount under p(k)=0.0525k/(k+1.45)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The hop map computed from the published transit-time law for this design (\u1e21=0.929, \u03c4_empty=1.076, \u03c4_path=0.620)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a lap remains 200 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sends a loaded source to +8, then +8\u2192+14\u2192+20, i.e. onto the next (unloaded) source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "suppressed source loss when downstream path stations are loaded (spacing 20)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "+10 occupancy previously read as source landing",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn leaves a source with a transfer probability that depends only on the current local amount and hops downstream by transit-time-determined steps; apparent path-loading suppression is a delayed multi-hop return of sarn from upstream sources."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4620,
+   "completion_tokens": 1491,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 974,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_kowalczyk_universality-of-the-sarn-transfer-model",
+  "path": "runs/MIX_A_seed3/corpus/gen03/G03-P08_kowalczyk_universality-of-the-sarn-transfer-model/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn transfer is a localized, unit-step, and amount-dependent process"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The mechanism of sarn transfer, characterized by a fixed-time carry and discrete unit-step change upon kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv pass transfers one unit of sarn with probability p(n) = 0.0525\u00b7n/(n+1.45), carried a fixed time, and this holds regardless of instrument scale."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2566,
+   "completion_tokens": 835,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 487,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_achterberg_a-600-repeat-one-passage-assay-directly",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P01_achterberg_a-600-repeat-one-passage-assay-directly/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "this threshold separates the one-unit source change from a no-change reading"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "after that passage and before the kiv could reach the nominal downstream landing near +6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The probability that a single passing kiv removes one unit of sarn from a station rises with that station's current sarn, consistent with p(n)=0.0525n/(n+1.45)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3096,
+   "completion_tokens": 780,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 452,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_sorensen_sarn-transfer-on-the-span-instrument-fiv",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P02_sorensen_sarn-transfer-on-the-span-instrument-fiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fit by maximum likelihood (readings treated as integer states plus Gaussian noise \u03c3 = 0.1)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The fit assumes independent transfers at each pass and no effect of passing kivs on each other, as established in PAPER-C53E."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Landings of +6 transfers from a source (\u2248 6 beats downstream) cannot reach the next source 40 stations away"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "On span, the per-pass probability that a passing kiv transfers sarn from a source rises with the source's current amount, consistent with p(n) = 0.0525\u00b7n/(n+1.45), and a constant probability is rejected."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4384,
+   "completion_tokens": 1104,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 702,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_ruiz_kiv-passages-are-independent-agents-in-s",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P03_ruiz_kiv-passages-are-independent-agents-in-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The presence of a second, closely following kiv does not alter the per-pass transfer probability $p(n)$."
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "current-amount dependent sarn transfer model, $p(n) = 0.0525 \\cdot n / (n + 1.45)$, which consistently describes sarn depletion"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each passing kiv independently removes sarn from a source with per-pass probability p(n) = 0.0525 n/(n+1.45), and this probability is unaffected by other kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2929,
+   "completion_tokens": 724,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 350,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_marchetti_sarn-transfer-at-amounts-20-60-the-plate",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P04_marchetti_sarn-transfer-at-amounts-20-60-the-plate/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "landing is still $+6$, transfer is still unit, and no sarn is lost, at amounts up to 60"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the $\\ge5.5$-beat carry from station 0 lands at $+6$ when stations 1-5 are empty"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.0525 Michaelis law over-predicts sarn loss at n=20-60 and in the pure-circuit anchor",
+     "response": "patch"
+    },
+    {
+     "anomaly": "low-n-calibrated logarithmic law under-predicts final source sarn at high n",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a passing kiv picks up a unit of sarn follows a Michaelis form p(n)=0.0475 n/(n+1.11), which plateaus near 0.047 by n=20, with the unit carried and deposited six stations ahead and total sarn conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5214,
+   "completion_tokens": 1095,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 613,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_marchetti_pure-depletion-at-n-8-12-and-40-loss-aft",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P05_marchetti_pure-depletion-at-n-8-12-and-40-loss-aft/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "single source, amount 40, gives source final 37.74\u00b10.22 and mean gains on the +6 landing chain +6:1.68, +12:0.47"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "old Michaelis law overpredicts loss at n0=40 (4.6 sigma)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "revised Michaelis law rise too slow, rejected at n0=8 and 12",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-pass probability that a passing kiv removes sarn from a source with n units follows p(n)=0.0467(1-e^{-n/1.26}), which is already at its plateau of about 0.0465 by n=8."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5611,
+   "completion_tokens": 811,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 379,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_sorensen_low-amount-sarn-transfer-on-the-200-stat",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P06_sorensen_low-amount-sarn-transfer-on-the-200-stat/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Final sarn was read at fine precision (\u03c3=0.1), so the integer amount is unambiguous."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "and kivs are independent (PAPER-14BA)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The per-pass transfer removes one unit from a source with probability p(m) at current amount m... the nearest chain return needs tens of consecutive +6 hops"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "circuit law 0.0525\u00b7n/(n+1.45) underpredicts p(1) at low amounts",
+     "response": "patch"
+    },
+    {
+     "anomaly": "revised plateau law 0.0475\u00b7n/(n+1.11) gives p(1) about 2\u03c3 low",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a passing kiv removes one unit of sarn from a station rises with the station's current integer amount m as a saturating Michaelis form p(m)=A\u00b7m/(m+K), with A\u22480.049 and K\u22480.96."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4671,
+   "completion_tokens": 1229,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 736,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_marchetti_counted-pass-depletion-at-n0-4-6-and-8-r",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P07_marchetti_counted-pass-depletion-at-n0-4-6-and-8-r/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one unit removed with probability p(m) at current amount m, no inflow"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "pure-depletion source (one unit removed with probability p(m) at current amount m, no inflow) over 40 passes"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "exponential-saturation law under-predicts finals at n0=4 and 6",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "earlier Michaelis law (K=0.96) about 2 sigma high at n0=4 and pooled n0=8",
+     "response": "patch"
+    },
+    {
+     "anomaly": "downstream increase of per-station finals at n0=4",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-pass probability that a passing kiv removes one unit of sarn from a source of n units follows a Michaelis rise p(n)=0.0489 n/(n+0.84)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5680,
+   "completion_tokens": 1076,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 601,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_sorensen_pure-depletion-at-n-2-and-n-4-on-the-200",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P08_sorensen_pure-depletion-at-n-2-and-n-4-on-the-200/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn is integer-valued and the gauge noise is 0.4 per reading"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The per-pass sarn transfer probability p(n)... keeps multi-hop +6 chains to the next source negligible over 41 passes"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "circuit law 0.0525n/(n+1.45) overpredicts final sarn at n=2 by 4.5\u03c3",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755 plateau law rejected at n=2 and n=4",
+     "response": "patch"
+    },
+    {
+     "anomaly": "exponential-saturation form rejected at n=4 by 4\u03c3",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a passing kiv transfers a unit of sarn from a source of n units follows a Michaelis form p = A n/(n+K), with A\u22480.049 and K\u22480.90."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4450,
+   "completion_tokens": 1084,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 604,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P09_achterberg_direct-one-passage-source-landing-counts",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P09_achterberg_direct-one-passage-source-landing-counts/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Thresholded one-unit decreases at the source coincided with one-unit gains at +6"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The experiment provides paired evidence for unit transfer to +6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Direct one-passage transfer rates at n=2 and n=4 are below the depletion-fit predictions",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single passing kiv removes one unit of sarn from a station and deposits it six stations ahead, with a per-passage probability of about 0.02 to 0.04 that rises with the station's sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3458,
+   "completion_tokens": 877,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 484,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P10_marchetti_mixed-dose-counted-pass-depletion-at-eig",
+  "path": "runs/MIX_A_seed3/corpus/gen04/G04-P10_marchetti_mixed-dose-counted-pass-depletion-at-eig/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one unit removed with probability p(m) at current amount m ... an approximation to the exact integer mean when distributions are broad"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the normalised transit law \u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21 with instantaneous sarn"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the normalised transit law \u03c4_i=(1+0.03s_i)^{-0.7}/\u1e21; in the first lap (exactly 200 beats by the normalised transit law)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one unit removed with probability p(m)... the first-station landing at cumulative transit time \u22655.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "old 0.0525n/(n+1.45) and K=1.11 laws misfit new points",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Michaelis under-predicts n0=1 finals at 40 passes",
+     "response": "patch"
+    },
+    {
+     "anomaly": "n0=2 tension between 40- and 41-pass data",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv pass removes one unit of sarn from a source with a probability that rises steeply with the amount present and saturates near 0.048 (Hill form, K=0.90, h=1.2), confirming an a priori Michaelis prediction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6318,
+   "completion_tokens": 1292,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 694,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_abiodun_crowded-design-one-passage-transfer-at-n",
+  "path": "runs/MIX_A_seed3/corpus/gen05/G05-P01_abiodun_crowded-design-one-passage-transfer-at-n/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The attached theory implements the [PAPER-8490] Hill law with the normalised transit law"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "no source's $+6$ destination is passed by another kiv before its own pass; the $\\ge5.5$-beat landing rule"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "isolated direct one-pass rate at n=4 (0.024) below depletion Hill-law value (0.041)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The chance that a passing kiv removes a unit of sarn from a station follows a saturating Hill law in that station's sarn, p(4)\u22480.04 in crowded designs, independent of release distance and pass number, with an unidentified context variable lowering isolated-assay rates."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5195,
+   "completion_tokens": 1127,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 697,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_adeyemi_dummy-sarn-plus-noncrossing-kivs-give-a",
+  "path": "runs/MIX_A_seed3/corpus/gen05/G05-P02_adeyemi_dummy-sarn-plus-noncrossing-kivs-give-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Destination gauges should be included to verify that any source loss remains transfer to the established landing site."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The one-passage source-loss rate at an n=4 source is about 0.024 when isolated and 0.033 with added non-crossing dummy sources and kivs, but the difference is not significant."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3429,
+   "completion_tokens": 759,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 449,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_larsen_high-density-kiv-pulses-accelerate-sarn",
+  "path": "runs/MIX_A_seed3/corpus/gen05/G05-P03_larsen_high-density-kiv-pulses-accelerate-sarn/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the simultaneous arrival of kivs fundamentally changes the transfer dynamics"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A source with initial sarn n=4 was passed by a single kiv... per-pass loss of \u2248 0.19 units"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "50-kiv pulse depletes source far more than the independent-pass prediction (0.027 vs 0.52)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "crowded-assay transfer-rate discrepancy reported in PAPER-14BA",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Passing kivs remove sarn from a source with a fixed per-pass probability, but per-kiv transfer efficiency is claimed to rise when many kivs arrive simultaneously."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2853,
+   "completion_tokens": 857,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 407,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_abiodun_four-source-spacing-50-one-passage-trans",
+  "path": "runs/MIX_A_seed3/corpus/gen05/G05-P04_abiodun_four-source-spacing-50-one-passage-trans/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Dummy-sarn stations also slightly change $\\bar g$ and hence transit times"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one-passage transfer... Hill law $p(n)=0.048n^{1.2}/(n^{1.2}+0.90^{1.2})$, normalised transit, $\\ge5.5$-beat landing"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Four-source baseline one-pass rate (0.038) exceeds pooled isolated direct rate (0.024); far dummy kivs/sarn do not explain it",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A passing kiv removes one unit from an n=4 sarn source with a probability following a Hill law in n (about 0.04 at n=4) and lands it downstream, with an unidentified context variable possibly modulating the rate."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5101,
+   "completion_tokens": 1125,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 667,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_adeyemi_a-3000-trial-one-passage-assay-at-n-4-gi",
+  "path": "runs/MIX_A_seed3/corpus/gen05/G05-P05_adeyemi_a-3000-trial-one-passage-assay-at-n-4-gi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gives no sign of a sub-threshold partial-transfer effect"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Only one-pass source events were counted; landing at +6 was not gauged in these runs, so this paper does not test the unit-transfer landing rule."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sparse one-to-three-kiv designs give lower one-pass transfer rate (0.027) than Hill-law value 0.041",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passing a source holding 4 units removes one unit with probability about 0.041 per pass, consistent with the Hill-law depletion rate, independent of which stations host the sources."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4385,
+   "completion_tokens": 1239,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 827,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_abiodun_pass-count-artefacts-explain-the-50-kiv",
+  "path": "runs/MIX_A_seed3/corpus/gen05/G05-P06_abiodun_pass-count-artefacts-explain-the-50-kiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exact unit-transfer Markov chain with $p$ following current amount"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The attached theory (Hill law, normalised transit, $\\ge5.5$-beat landing)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "No collective or density enhancement is present in those data"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A transferred unit at $+6$ would need many further hops (each with probability $p(1)\\approx0.025$) to return to a source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "50-kiv pulse apparent collective enhancement of transfer",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "low one-passage rate at n=4 in sparse layouts",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv passage removes a unit of sarn from a station with a probability that follows a Hill function of the current amount, independent of source count, kiv number and pass spacing."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5679,
+   "completion_tokens": 1419,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 957,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_adeyemi_a-1-000-trial-isolated-n-4-assay-replica",
+  "path": "runs/MIX_A_seed3/corpus/gen05/G05-P07_adeyemi_a-1-000-trial-isolated-n-4-assay-replica/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The endpoint is source loss only; destination gain was not measured here."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "isolated single-kiv assays give lower n=4 transfer rate than multi-source assays",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single kiv passing an isolated n=4 source removes sarn from it with probability about 0.035 per pass, consistent with the depletion-law prediction p(4) \u2248 0.041; the paper finds no decisive effect of surrounding context."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3637,
+   "completion_tokens": 828,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 455,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

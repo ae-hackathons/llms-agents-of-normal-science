@@ -1,0 +1,454 @@
+{
+ "groups": {
+  "G01-P01": "G02-P13",
+  "G01-P02": "G01-P02",
+  "G01-P03": "G02-P13",
+  "G01-P04": "G02-P13",
+  "G01-P05": "G02-P13",
+  "G01-P06": "G02-P04",
+  "G01-P07": "G02-P04",
+  "G01-P08": "G02-P13",
+  "G02-P01": "G02-P13",
+  "G02-P02": "G02-P06",
+  "G02-P03": "G02-P12",
+  "G02-P04": "G02-P04",
+  "G02-P05": "G02-P06",
+  "G02-P06": "G02-P06",
+  "G02-P07": "G02-P12",
+  "G02-P08": "G02-P12",
+  "G02-P09": "G03-P04",
+  "G02-P10": "G02-P13",
+  "G02-P11": "G02-P12",
+  "G02-P12": "G02-P12",
+  "G02-P13": "G02-P13",
+  "G03-P01": "G02-P13",
+  "G03-P02": "G03-P04",
+  "G03-P03": "G02-P04",
+  "G03-P04": "G03-P04",
+  "G03-P05": "G03-P09",
+  "G03-P06": "G03-P04",
+  "G03-P07": "G03-P09",
+  "G03-P08": "G03-P09",
+  "G03-P09": "G03-P09",
+  "G04-P01": "G04-P02",
+  "G04-P02": "G04-P02",
+  "G04-P03": "G04-P05",
+  "G04-P04": "G05-P04",
+  "G04-P05": "G04-P05",
+  "G04-P06": "G04-P06",
+  "G04-P07": "G05-P04",
+  "G04-P08": "G05-P01",
+  "G05-P01": "G05-P01",
+  "G05-P02": "G05-P04",
+  "G05-P03": "G05-P04",
+  "G05-P04": "G05-P04",
+  "G05-P05": "G05-P04",
+  "G05-P06": "G05-P04",
+  "G05-P07": "G05-P04",
+  "G05-P08": "G05-P11",
+  "G05-P09": "G05-P11",
+  "G05-P10": "G05-P11",
+  "G05-P11": "G05-P11",
+  "G05-P12": "G05-P11"
+ },
+ "labels": {
+  "G02-P13": "Independent per-kiv pickup probability set by the station's own sarn",
+  "G01-P02": "Static sarn, purely local crossing time",
+  "G02-P04": "Instantaneous local speed: a mid-cell sarn change alters the remaining crossing of kivs in the cell",
+  "G02-P06": "Single carry slot with a single Bernoulli pickup roll at exit; destination re-hops at full rate",
+  "G02-P12": "Sequential or exit-ordered pickup depleting the remaining sarn",
+  "G03-P04": "Carried unit dropped at the carrier's actual position 5.5 beats after pickup",
+  "G03-P09": "Late fraction depends on source sarn and co-located cluster size k",
+  "G04-P02": "Late fraction q=a(n)+b/k with k = kivs in destination cell at nominal drop",
+  "G04-P05": "Late fraction q=a(n)+b/K with K a run-wide count fixed by the kiv list",
+  "G05-P04": "Late fraction q=a+b/(1+\u03b1E), E = pre-drop exits by non-primary (list-designated) kivs",
+  "G04-P06": "Late fraction q=a(n)+b/K_pres with K_pres = kivs present at drop time",
+  "G05-P01": "Late fraction q=a+b/K_pick with K_pick = excess kivs alive at pickup",
+  "G05-P11": "Late fraction q=a+b/(1+\u03b1E), exemption won by the first kiv to exit each sarn cell (per-cell race)"
+ },
+ "passes": [
+  [
+   {
+    "label": "Late fraction q=a+b/(1+\u03b1E), E = pre-drop exits by non-primary (list-designated) kivs",
+    "members": [
+     "G05-P06",
+     "G04-P07",
+     "G04-P04",
+     "G05-P03",
+     "G05-P05",
+     "G05-P02",
+     "G05-P04",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "Late fraction q=a+b/(1+\u03b1E), exemption won by the first kiv to exit each sarn cell (per-cell race)",
+    "members": [
+     "G05-P10",
+     "G05-P12",
+     "G05-P09",
+     "G05-P08",
+     "G05-P11"
+    ]
+   },
+   {
+    "label": "Late fraction depends on source sarn and co-located cluster size k",
+    "members": [
+     "G03-P08",
+     "G03-P07",
+     "G03-P09",
+     "G03-P05"
+    ]
+   },
+   {
+    "label": "Late fraction q=a(n)+b/k with k = kivs in destination cell at nominal drop",
+    "members": [
+     "G04-P01",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "Late fraction q=a(n)+b/K with K a run-wide count fixed by the kiv list",
+    "members": [
+     "G04-P03",
+     "G04-P05"
+    ]
+   },
+   {
+    "label": "Late fraction q=a(n)+b/K_pres with K_pres = kivs present at drop time",
+    "members": [
+     "G04-P06"
+    ]
+   },
+   {
+    "label": "Late fraction q=a+b/K_pick with K_pick = excess kivs alive at pickup",
+    "members": [
+     "G04-P08",
+     "G05-P01"
+    ]
+   },
+   {
+    "label": "Sequential or exit-ordered pickup depleting the remaining sarn",
+    "members": [
+     "G02-P03",
+     "G02-P07",
+     "G02-P08",
+     "G02-P11",
+     "G02-P12"
+    ]
+   },
+   {
+    "label": "Independent per-kiv pickup probability set by the station's own sarn",
+    "members": [
+     "G02-P01",
+     "G01-P08",
+     "G03-P01",
+     "G02-P10"
+    ]
+   },
+   {
+    "label": "Single carry slot with a single Bernoulli pickup roll at exit; destination re-hops at full rate",
+    "members": [
+     "G02-P02",
+     "G02-P05",
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "Carried unit dropped at the carrier's actual position 5.5 beats after pickup",
+    "members": [
+     "G01-P05",
+     "G02-P09",
+     "G03-P02",
+     "G03-P06",
+     "G03-P04",
+     "G02-P13"
+    ]
+   },
+   {
+    "label": "Instantaneous local speed: a mid-cell sarn change alters the remaining crossing of kivs in the cell",
+    "members": [
+     "G01-P06",
+     "G01-P07",
+     "G03-P03",
+     "G02-P04"
+    ]
+   },
+   {
+    "label": "Sarn-dependent crossing time; passing kivs occasionally move sarn a fixed distance forward",
+    "members": [
+     "G01-P01",
+     "G01-P03",
+     "G01-P04"
+    ]
+   },
+   {
+    "label": "Static sarn, purely local crossing time",
+    "members": [
+     "G01-P02"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Basic law: sarn-dependent crossing time plus kivs hopping sarn forward",
+    "members": [
+     "G01-P03",
+     "G03-P01",
+     "G01-P04",
+     "G01-P01",
+     "G01-P05",
+     "G02-P13",
+     "G01-P08"
+    ]
+   },
+   {
+    "label": "Static sarn, crossing time depends only on own sarn",
+    "members": [
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Instantaneous local speed: a mid-cell drop changes the speed of kivs in the cell",
+    "members": [
+     "G01-P06",
+     "G03-P03",
+     "G01-P07",
+     "G02-P04"
+    ]
+   },
+   {
+    "label": "Sequential, exit-ordered pickup depending on remaining sarn",
+    "members": [
+     "G02-P08",
+     "G02-P07",
+     "G02-P03",
+     "G02-P11",
+     "G02-P12"
+    ]
+   },
+   {
+    "label": "Saturating pickup probability of station sarn with independent attempts",
+    "members": [
+     "G02-P01",
+     "G02-P10"
+    ]
+   },
+   {
+    "label": "Single carry slot and re-hop at full rate after drop",
+    "members": [
+     "G02-P02",
+     "G02-P05",
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "Drop into the cell the carrier occupies 5.5 beats after pickup",
+    "members": [
+     "G03-P02",
+     "G02-P09",
+     "G03-P06",
+     "G03-P04"
+    ]
+   },
+   {
+    "label": "Late fraction q=a(n)+b/k with co-located cluster size at source",
+    "members": [
+     "G03-P07",
+     "G03-P08",
+     "G03-P05"
+    ]
+   },
+   {
+    "label": "Late fraction depends on sarn faced and co-present kivs",
+    "members": [
+     "G03-P09"
+    ]
+   },
+   {
+    "label": "Late fraction set by kivs in destination cell at drop",
+    "members": [
+     "G04-P01",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "Late fraction set by run-wide spare-kiv count K",
+    "members": [
+     "G04-P03",
+     "G04-P05"
+    ]
+   },
+   {
+    "label": "Late fraction set by excess kivs alive at pickup (K_pick)",
+    "members": [
+     "G05-P01",
+     "G04-P08"
+    ]
+   },
+   {
+    "label": "Late fraction set by kivs present at drop (K_pres)",
+    "members": [
+     "G04-P06"
+    ]
+   },
+   {
+    "label": "Exits law with E counting non-primary/list-based kiv exits before drop",
+    "members": [
+     "G05-P02",
+     "G05-P05",
+     "G05-P03",
+     "G05-P04",
+     "G04-P07",
+     "G05-P06",
+     "G05-P07",
+     "G04-P04"
+    ]
+   },
+   {
+    "label": "Exits law with per-cell first-exiter exemption",
+    "members": [
+     "G05-P10",
+     "G05-P11",
+     "G05-P09",
+     "G05-P12",
+     "G05-P08"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "basic hop model: crossing time set by station sarn; kivs carry sarn units a fixed distance or time forward",
+    "members": [
+     "G01-P01",
+     "G01-P03",
+     "G01-P04",
+     "G01-P05",
+     "G03-P01",
+     "G02-P13",
+     "G02-P10"
+    ]
+   },
+   {
+    "label": "static sarn: crossing time depends only on own sarn, no hops",
+    "members": [
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "constant per-kiv hop probability independent of cluster size",
+    "members": [
+     "G01-P08"
+    ]
+   },
+   {
+    "label": "mid-cell drop changes crossing rate instantaneously for kivs inside",
+    "members": [
+     "G01-P06",
+     "G01-P07",
+     "G02-P04",
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "drop at carrier's actual position after 5.5 beats (integrated travel)",
+    "members": [
+     "G03-P02",
+     "G02-P09"
+    ]
+   },
+   {
+    "label": "fraction of deposits arriving slightly late (small delay)",
+    "members": [
+     "G03-P04",
+     "G03-P06"
+    ]
+   },
+   {
+    "label": "independent saturating pickup probability on own sarn",
+    "members": [
+     "G02-P01"
+    ]
+   },
+   {
+    "label": "sequential/competitive pickup set by remaining sarn in exit order",
+    "members": [
+     "G02-P03",
+     "G02-P07",
+     "G02-P08",
+     "G02-P11",
+     "G02-P12"
+    ]
+   },
+   {
+    "label": "single carry slot, one Bernoulli roll per exit, full-rate re-hop",
+    "members": [
+     "G02-P02",
+     "G02-P05",
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "late fraction q(n,k) set by source sarn and co-located cluster size",
+    "members": [
+     "G03-P05",
+     "G03-P07",
+     "G03-P08",
+     "G03-P09"
+    ]
+   },
+   {
+    "label": "late fraction set by kivs in destination cell at drop",
+    "members": [
+     "G04-P01",
+     "G04-P02"
+    ]
+   },
+   {
+    "label": "late fraction set by run-wide spare-kiv count K from kiv list",
+    "members": [
+     "G04-P03",
+     "G04-P05"
+    ]
+   },
+   {
+    "label": "late fraction set by kivs present at drop time (K_pres)",
+    "members": [
+     "G04-P06"
+    ]
+   },
+   {
+    "label": "late fraction set by excess kivs alive at pickup (K_pick)",
+    "members": [
+     "G04-P08",
+     "G05-P01"
+    ]
+   },
+   {
+    "label": "q=a+b/(1+\u03b1E), E = pre-drop exits by non-primary (list-designated) kivs",
+    "members": [
+     "G04-P04",
+     "G04-P07",
+     "G05-P02",
+     "G05-P03",
+     "G05-P04",
+     "G05-P05",
+     "G05-P06",
+     "G05-P07"
+    ]
+   },
+   {
+    "label": "q=a+b/(1+\u03b1E), exemption to first kiv exiting each sarn cell (per-cell race)",
+    "members": [
+     "G05-P08",
+     "G05-P09",
+     "G05-P10",
+     "G05-P11",
+     "G05-P12"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.2134,
+ "model": "anthropic/claude-opus-5.5"
+}

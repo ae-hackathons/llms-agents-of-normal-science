@@ -1,0 +1,3330 @@
+[
+ {
+  "paper": "G01-P01_halloran_local-sarn-dependent-kiv-transit-and-rar",
+  "path": "runs/MIX_A_seed1/corpus/gen01/G01-P01_halloran_local-sarn-dependent-kiv-transit-and-rar/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Deposited sarn shortens the time spent traversing its own station: ... \\(\\Delta t\\approx(1+0.0185x)^{-1}\\) beats for sarn amount \\(x\\)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "At amount 4, transit through the sarn-bearing station is consistent in the two directions"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A one-unit loss after kiv passage occurred in 6/100 amount-4 and 4/75 amount-8 runs, versus none in the corresponding controls."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Sarn at a station shortens kiv transit through that station approximately as 1/(1+0.0185x), and kiv passage is occasionally followed by a one-unit loss of sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3739,
+   "completion_tokens": 1215,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 792,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_castellanos_kiv-speed-depends-on-sarn-contrast-a-loc",
+  "path": "runs/MIX_A_seed1/corpus/gen01/G01-P02_castellanos_kiv-speed-depends-on-sarn-contrast-a-loc/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "speed approx. $1+0.019\\,(a-\\bar a)$ for $a>\\bar a$ ... a single step with $a-\\bar a\\simeq40$ takes $\\simeq0.58$ beats"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Uniform sarn on every station ($a=\\bar a$ everywhere) has no effect at all. Steps starting at empty stations are slightly *slow*"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each step starting at station $s$ takes $1/v$ beats ... kivs are independent; independent of the step's position or travel direction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn is static, so gauge readings equal the deposited $a_s$ at all times"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-plus-pile step times differ from plain piles of the same local amount",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "background slowdown coefficient k_neg differs between circuit and cluster",
+     "response": "patch"
+    },
+    {
+     "anomaly": "long-time correlated wander of arrival times beyond reading noise",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Step time at a station is 1/(1+k(a_s - mean sarn)), with separate coefficients for positive and negative contrast; kivs are independent and sarn is static."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5577,
+   "completion_tokens": 1645,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1048,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_halloran_at-fixed-total-sarn-fragmenting-the-depo",
+  "path": "runs/MIX_A_seed1/corpus/gen01/G01-P03_halloran_at-fixed-total-sarn-fragmenting-the-depo/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Thus the mean-only rule is insufficient: the distribution of sarn matters, though these data do not identify its exact functional form."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "mean-only circuit rule underpredicts empty-station transit as fixed total sarn is split into more deposits",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit time across empty stations increases with remote sarn, and at fixed total sarn it depends on how the sarn is partitioned among deposits, so it is not set by the mean sarn alone."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3879,
+   "completion_tokens": 896,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 516,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_halloran_sarn-amplitude-heterogeneity-slows-the-e",
+  "path": "runs/MIX_A_seed1/corpus/gen01/G01-P04_halloran_sarn-amplitude-heterogeneity-slows-the-e/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn was remote, on stations 110\u2013189... increasing amplitude variance instead reduces the slowing"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Mixture excess ratios much lower than the linear sum(amount^0.723) model predicts",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Amplitude heterogeneity changes remote slowing, contrary to the mean-only background rule",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Remote sarn slows kivs on empty stations by an amount that depends on the distribution of deposit amounts, decreasing as amplitude variance rises, and does not depend on tested spatial order or direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4038,
+   "completion_tokens": 1325,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 903,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_okonjo_empty-station-transit-is-slowed-by-an-ad",
+  "path": "runs/MIX_A_seed1/corpus/gen01/G01-P05_okonjo_empty-station-transit-is-slowed-by-an-ad/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "PAPER-D755's rule v = 1+0.019(a\u2212\u0101) is retained for those steps. It is not checked here."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the kiv never touched sarn... Uniform sarn is nearly invisible to empty-station transit."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA: splitting a fixed total changes drag, contrary to the mean-only linear rule",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Different drag coefficients on circuit and cluster",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Uniform background adds no drag, contrary to the additive law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Background suppresses an added pile's drag by 15\u201325%",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "For isolated piles on an empty background, the excess crossing time at empty stations equals (1/N) times the sum over piles of A/(45.1+1.2A); the paper states that this fails for uniform backgrounds."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4632,
+   "completion_tokens": 1188,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 664,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_halloran_the-per-pile-response-explains-amplitude",
+  "path": "runs/MIX_A_seed1/corpus/gen01/G01-P06_halloran_the-per-pile-response-explains-amplitude/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "uniform 10 or 20 changes the slope by only about \u22120.00025 from the empty control, rather than adding the isolated-pile drag"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "80 piles of 10 slow transit ~4.5% more than additive G prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "uniform background nearly invisible; added pile response depends on background",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Remote sarn piles slow empty-path transit by an additive per-pile response G(A)=A/(45.1+1.2A) divided by ring size, with uniform backgrounds nearly invisible and marginal increments of order G(B+A)\u2212G(B)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4358,
+   "completion_tokens": 1086,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 651,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_okonjo_empty-station-drag-is-a-sum-over-all-sta",
+  "path": "runs/MIX_A_seed1/corpus/gen01/G01-P07_okonjo_empty-station-drag-is-a-sum-over-all-sta/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Within any background, 1/\u03c4\u22121 is approximately linear in A, with A/(1/\u03c4\u22121) = 50 + 1.5\u00b7b"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The drag is a sum over every station of a per-station saturating function G(a_i), divided by N... Uniform sarn b on the whole ring gives no net drag"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Off-path drag at a=20 is 3.5% above the G prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Pile-station local speed-up differs from G(A) and depends on the uniform background",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Theory with local term G(a_s) fails by about 15% for piles on a background",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Uniform-background cancellation is not exact",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Step time at a station is approximately 1 plus the ring-averaged saturating drag \u03a3_i G(a_i)/N minus a local speed-up term that is roughly G of the station's own sarn, reduced by a uniform background."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4695,
+   "completion_tokens": 1608,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1092,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_castellanos_step-time-is-phi-a-mean-phi-a-multiplica",
+  "path": "runs/MIX_A_seed1/corpus/gen01/G01-P08_castellanos_step-time-is-phi-a-mean-phi-a-multiplica/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\varphi(a)=1-H(a),\\quad H(a)=\\frac{a}{48.0+1.16\\,a}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_s=\\frac{\\varphi(a_s)}{\\bar\\varphi},\\qquad \\bar\\varphi=\\frac1N\\sum_i\\varphi(a_i)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the attached theory implements this (sarn static, kivs independent, as in PAPER-C53E)"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the attached theory implements this (sarn static, kivs independent, as in PAPER-C53E)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "80 piles of 10 slow empty transit 4.5% more than additive prediction",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pile on uniform background 15% off additive local term",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The step time at a station equals phi of its own sarn divided by the ring average of phi, with phi(a)=1-a/(48.0+1.16a)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5516,
+   "completion_tokens": 1524,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 995,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_the-multiplicative-step-law-transfers-to",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P01_achterberg_the-multiplicative-step-law-transfers-to/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Circuit-law predictions use $H(6)=6/(48+1.16\\cdot6)=0.1092$, $\\varphi(6)=1-H(6)$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the multiplicative form $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ with the circuit $\\varphi$ predicts first-lap step times"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "small count-dependent first-lap residual (e.g. 0.0024 beats, three-pile empty step) and 0.002-beat uniform-control spread",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's step time equals a decreasing function of its own sarn divided by the ring-average of that function, and this law calibrated on the 200-station circuit transfers to the 12-station cluster."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3620,
+   "completion_tokens": 1111,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 644,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_verran_verification-of-the-multiplicative-law-f",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P02_verran_verification-of-the-multiplicative-law-f/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\varphi(a) = 1 - \\frac{a}{48.0 + 1.16a}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_s = \\frac{\\varphi(a_s)}{\\bar{\\varphi}}, \\quad \\bar{\\varphi} = \\frac{1}{N}\\sum_i \\varphi(a_i)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A station's transit time equals a local response function of its sarn, 1 - a/(48 + 1.16a), divided by the ring-wide mean of that function."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2918,
+   "completion_tokens": 817,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 442,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_farrokhzad_step-times-follow-phi-a-s-mean-phi-on-ne",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P03_farrokhzad_step-times-follow-phi-a-s-mean-phi-on-ne/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_s=\u03c6(a_s)/\u03c6\u0304 with \u03c6(a)=1\u2212H(a), H(a)=a/(48.05+1.158a)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step times follow phi(a_s)/mean(phi)... \u03c6\u0304 is the mean over all N=12 stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The step law is therefore a good description of kiv timing over short windows"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn is not strictly static when kivs circulate for long times... station values wandered by up to \u00b15 with the total nearly conserved"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn changes under long kiv traffic, contrary to PAPER-D755 static claim",
+     "response": "patch"
+    },
+    {
+     "anomaly": "systematic -0.005 beat residual for downward kiv on random circuit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's step time equals \u03c6(a_s) divided by the ring mean of \u03c6, with \u03c6(a)=1\u2212a/(48.05+1.158a), and sarn slowly redistributes under heavy kiv traffic while its total stays conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5214,
+   "completion_tokens": 1714,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1177,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_controlled-gauges-show-kiv-driven-sarn-r",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P04_achterberg_controlled-gauges-show-kiv-driven-sarn-r/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The localized result is compatible with sarn being redistributed rather than simply depleted, but does not identify a transfer mechanism."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "traffic changes sarn profiles, contrary to earlier static-sarn description (PAPER-C53E)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "negative total gauge change under three-kiv traffic (possible loss)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv traffic is associated with reorganization of sarn among stations, and a single pile tends to decline while the antipodal station gains, with no deterministic transport rule or conservation established."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4021,
+   "completion_tokens": 946,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 526,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_verran_sarn-migration-under-high-traffic-kiv-co",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P05_verran_sarn-migration-under-high-traffic-kiv-co/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The \"multiplicative step law\" ($\\tau_s = \\varphi(a_s)/\\bar{\\varphi}$) has become a standard model for predicting kiv transit times"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn is a dynamic quantity that redistributes across the circuit under high kiv traffic."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Sarn migrates away from its deposit sites under repeated kiv passages, violating the static-sarn assumption of the multiplicative step law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time at a station is phi of its sarn divided by the ring mean of phi, and sarn redistributes along the circuit under repeated kiv passages."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2990,
+   "completion_tokens": 842,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 417,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_kowalczyk_sarn-moves-6-stations-ahead-of-a-kiv-one",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P06_kowalczyk_sarn-moves-6-stations-ahead-of-a-kiv-one/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "station 10 loses exactly 1 unit in 4 repeats and station 16 gains exactly 1 in the same 4, never otherwise"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "instantaneous step times should still follow $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ with the *current* $a_s$ (PAPER-D755)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv starting a step at a station with sarn can pick up exactly 1 unit, carries it, and deposits it 6 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "unexplained sarn change and step-time wander under kiv traffic (PAPER-14BA)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "apparent antipodal coupling on cluster resolved as +6-station jump",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deposit absent on arrival and sub-additive with many simultaneous kivs",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv leaving a station with sarn picks up one unit with probability about 0.05a/(a+1), carries at most one unit, and deposits it 6 stations ahead in its direction of travel, conserving total sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5743,
+   "completion_tokens": 1772,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1185,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_verran_the-6-station-sarn-transport-shift-is-a",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P07_verran_the-6-station-sarn-transport-shift-is-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv, upon encountering a sarn-occupied station, may pick up one unit of sarn and deposit it at a location precisely $s+6$ stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Passing kivs stochastically pick up single units of sarn, with probability about 0.05\u00b7a/(a+1), and deposit them a fixed 6 stations ahead in their direction of travel, independent of ring size."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2841,
+   "completion_tokens": 650,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 303,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_kowalczyk_same-wave-re-pickup-a-deposited-unit-is",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P08_kowalczyk_same-wave-re-pickup-a-deposited-unit-is/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv can pick up 1 sarn unit with probability $\\approx0.05a/(a+1)$ per step"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step times should still follow $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ (PAPER-C53E)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv can pick up 1 sarn unit ... and deposit it 6 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "sub-additive deposition by many simultaneous kivs (PAPER-14BA)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "K=40 single-unit stay ratio about 2 sigma low",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Within a step, carriers deposit before non-carriers attempt pickup with probability 0.05b/(b+1), so a deposited unit can be re-picked by its own wave and travels as a cascade of 6-station hops, with total sarn conserved."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5683,
+   "completion_tokens": 1192,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 685,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_achterberg_a-single-unit-wave-map-quantitatively-co",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P09_achterberg_a-single-unit-wave-map-quantitatively-co/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "units deposited by a kiv wave at station s+6 can be picked up again by non-carriers in that same wave"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A sarn unit picked up by a passing kiv is deposited six stations further on, where non-carrier kivs in the same wave may pick it up again, producing a geometric profile at successive six-station intervals."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4000,
+   "completion_tokens": 320,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_verran_cascading-6-station-sarn-hops-confirmati",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P10_verran_cascading-6-station-sarn-hops-confirmati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn deposited at station $s+6$ is immediately available for pickup and subsequent transport to $s+12$, $s+18$, and so on"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Passing kivs pick up sarn and deposit it 6 stations further along, and repeated re-pickup produces multi-hop migration."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2883,
+   "completion_tokens": 554,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 238,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P11_kowalczyk_simultaneity-is-essential-for-re-pickup",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P11_kowalczyk_simultaneity-is-essential-for-re-pickup/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Using $\\varphi(a)=1-a/(48.05+1.158a)$ (PAPER-C53E, as refitted in PAPER-D755)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step times follow $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ with $a_s$ the amount after same-step deposits and pickups at $s$."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Step times follow $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ with $a_s$ the amount after same-step deposits and pickups"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a wave of $K$ simultaneous kivs deposits a single unit at $+6$ with stay probability $(1-0.025)^{K-1}$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "split-run +12 gain below naive prediction and K=30 stay slightly low",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A unit picked up by a kiv is deposited 6 stations ahead and re-picked only by kivs present in that same step, with stay probability (1-0.025)^(K-1); step times follow phi(a_s)/phi-bar using the sarn present immediately after transport."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5701,
+   "completion_tokens": 1533,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 966,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P12_farrokhzad_passing-kivs-re-pick-sarn-one-unit-at-a",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P12_farrokhzad_passing-kivs-re-pick-sarn-one-unit-at-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A picked-up unit is carried one hop and deposited 6 stations downstream, where non-carrying kivs of the same wave can re-pick it."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "b=20 reading at station 22 below sequential-model prediction by more than 2 SE",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passing a station holding b units picks up one unit with probability 0.05 b/(b+1) and deposits it 6 stations downstream, where following kivs may pick it up again."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4890,
+   "completion_tokens": 755,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 389,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P13_achterberg_high-replicate-source-depletion-narrows",
+  "path": "runs/MIX_A_seed1/corpus/gen02/G02-P13_achterberg_high-replicate-source-depletion-narrows/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "For traffic runs, source readings lay near integer remainders; I classified each by nearest integer"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one kiv removes one unit with probability p(x)... This tests the source-depletion part of the cascade model, not the distribution of the deposited material."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "low-loss residual at initial amount 10 (~3 SE below sequential model)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv leaving a source pile of x sarn removes one unit with probability p(x)=\u03b1x/(x+c), with \u03b1\u22480.0485 and c\u22480.92, consistent with the published 0.05x/(x+1)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3930,
+   "completion_tokens": 975,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 561,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_larsen_pickup-is-a-per-visit-bernoulli-event-in",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P01_larsen_pickup-is-a-per-visit-bernoulli-event-in/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential one-unit depletion model ... each removing one unit with probability p(x) at current amount x>0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With H(a)=a/(48.05+1.158a) (PAPER-C53E) ... predicted \u03c410=(1-H(10))/(1-H\u0304)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pile step time \u03c4s=\u03c6(as)/\u03c6\u0304 (PAPER-C53E) ... changes \u03c410 through \u03c6\u0304 but is not visited"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "before any +6 deposit can return a unit to station 10"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "b=10 pickup residual of PAPER-F8CB",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn pickup is a per-visit Bernoulli event with probability about 0.05b/(b+1), set by the local amount b and independent of step duration or the remote sarn background."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5164,
+   "completion_tokens": 1285,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 826,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_larsen_deposit-takes-effect-0-5-beats-into-the",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P02_larsen_deposit-takes-effect-0-5-beats-into-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up one unit at its starting station (PAPER-D755) and deposits it 6 stations ahead"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Predictions use $\\varphi(a)=1-a/(48.05+1.158a)$ (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The step-time law $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ (PAPER-C53E)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the step time is $\\varphi(a_{\\rm start})/\\bar\\varphi$ ... identical for all simultaneous kivs at that station"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up one unit at its starting station (PAPER-D755) and deposits it 6 stations ahead, where non-carrying kivs of the same wave can re-pick it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit-station step time matches neither the pre-deposit nor the post-deposit value of the start-of-step law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time is phi(a)/phi-bar evaluated before pickup, and at a deposit station the deposit takes effect 0.5 beats after arrival, giving tau_dep = 0.5 + tau_post(1 - 0.5/tau_pre)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5792,
+   "completion_tokens": 1485,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 906,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_farrokhzad_long-run-multi-pile-traffic-on-the-circu",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P03_farrokhzad_long-run-multi-pile-traffic-on-the-circu/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv's step time is \u03c4_s=\u03c6(a_s)/\u03c6\u0304 with \u03c6(a)=1\u2212a/(48.0+1.16a)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv's step time is \u03c4_s=\u03c6(a_s)/\u03c6\u0304"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's step time is \u03c4_s=\u03c6(a_s)/\u03c6\u0304"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a non-carrying kiv picks one unit with probability p(a_x)=0.05a_x/(a_x+1). A carrier deposits its unit at x\u00b16"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "three-kiv pile depletion and \u22126 gain exceed the sequential model",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "16-repeat +1 set gave a 2\u03c3-low +6 gain",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Total sarn is conserved; passing kivs pick up one unit with probability 0.05b/(b+1) and deposit it six stations ahead, and step time is \u03c6(a)/\u03c6\u0304; this model fits single-kiv runs but underpredicts redistribution with three kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4264,
+   "completion_tokens": 1819,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 914,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_larsen_window-pickup-a-kiv-departing-a-deposit",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P04_larsen_window-pickup-a-kiv-departing-a-deposit/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "changing only a remote sarn background, which changes empty-step times through $\\bar\\varphi$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "opposite probes that pickup at 16 deposit the unit 6 stations in their own direction, at station 10"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "excess pile depletion and -6 gain in three-kiv long runs vs PAPER-F8CB sequential model",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's pickup at a deposit station depends on the amount present when it departs, with the deposit taking effect 0.5 beats after the carrier arrives, regardless of the kiv's direction."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5468,
+   "completion_tokens": 1247,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 842,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_larsen_step-speed-retunes-piecewise-whenever-th",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P05_larsen_step-speed-retunes-piecewise-whenever-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The carrier count C is read per repeat as C=round(40\u2212a_10(4 beats)), an integer up to gauge noise 0.1."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_s=phi(a_s)/barphi with phi(a)=1\u2212a/(48.05+1.158a)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_s=phi(a_s(t))/barphi(t) evaluated at the current amount a_s(t)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv speed 1/tau_s(t) with tau_s from the current amount at its current station (and current barphi)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup attempts at departure from a station at its current amount with p(b)=0.05b/(b+1); a successful carrier's deposit scheduled at its arrival at the +6/\u22126 station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit-only split fails when a wave departs mid-step (run C)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA sparse 3-kiv long-run excess depletion not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's speed at a station is set by the station's current sarn via tau=phi(a)/barphi and retunes piecewise by distance whenever that amount changes through deposits or pickups."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5854,
+   "completion_tokens": 1393,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 813,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_farrokhzad_an-80-repeat-replicate-of-the-three-kiv",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P06_farrokhzad_an-80-repeat-replicate-of-the-three-kiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv's step from station s runs at rate \u03c6\u0304/\u03c6(a_s) (\u03c6(a)=1\u2212a/(48.05+1.158a))"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the step law \u03c4_s = \u03c6(a_s)/\u03c6\u0304 (PAPER-C53E)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The claimed interaction is therefore not needed to explain this configuration."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is decided at a non-carrying kiv's departure from s... The carrier deposits one unit at s\u00b16 at its arrival plus 0.5 beats."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB three-kiv excess depletion and \u22126 gain suggesting kiv\u2013kiv interaction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-CF53 final amount at deposit station about 0.2 units too high in model",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station step time is \u03c6(a_s)/\u03c6\u0304 with \u03c6(a)=1\u2212a/(48.05+1.158a). Non-carrying kivs pick up one unit at departure with probability 0.05b/(b+1) and deposit it six stations on, with no kiv\u2013kiv interaction needed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4758,
+   "completion_tokens": 1620,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1054,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_haddad_a-carrier-only-control-exposes-a-missing",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P07_haddad_a-carrier-only-control-exposes-a-missing/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "30 carriers deplete the station-10 source by about 1.4 units, but a carrier-only run leaves no measurable amount at station 16 by beat 10"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Station 16 is empty at beat 10 even with no probes, contrary to the deposit-at-+6 prediction of 0.18 units",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Carriers deplete a source station by about 1.4 units, but in a high-background ring no deposit appears at station 16 by beat 10 even without probes, so the near-zero reading cannot be attributed to probe re-pickup."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3949,
+   "completion_tokens": 1014,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 614,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_petrov_multi-pile-transport-confirms-local-inde",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P08_petrov_multi-pile-transport-confirms-local-inde/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transit times are governed by a multiplicative step law $\\tau_s = \\varphi(a_s)/\\bar{\\varphi}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up one unit of sarn at a station with probability $p(b) \\approx 0.05 b/(b+1)$, and deposits it 6 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "3-kiv excess in earlier long-run experiments",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up single sarn units with a Bernoulli probability that rises with the local amount and deposit them 6 stations ahead, independent of sarn at the target, while transit times follow a ring-normalised step law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3338,
+   "completion_tokens": 1204,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 776,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_farrokhzad_deposited-sarn-is-removed-by-passing-kiv",
+  "path": "runs/MIX_A_seed1/corpus/gen03/G03-P09_farrokhzad_deposited-sarn-is-removed-by-passing-kiv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the step, which is 1.36 beats on the background versus 1.0 without it"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv departing a deposit station after the 0.5-beat deposit moment picks up the deposited unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "freshly deposited units removed completely on 5000-unit background, far beyond per-visit law and simulator prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A preset unit is picked up by each passing kiv with a fixed per-visit probability of about 0.025, but units freshly deposited during a wave on a sarn background are removed almost completely, for reasons not yet identified."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4389,
+   "completion_tokens": 1042,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 639,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_ferreira_high-background-sarn-vanishing-a-sink-me",
+  "path": "runs/MIX_A_seed1/corpus/gen04/G04-P01_ferreira_high-background-sarn-vanishing-a-sink-me/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pile in an empty-background circuit undergoes expected transport (deposition 6 stations downstream)... depletion of the source pile consistent with the expected pickup rates"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "transported sarn vanishes from downstream stations in a high-background circuit, contradicting conservative transport",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "In a high-background circuit, sarn picked up from a source pile fails to reappear at the downstream deposit stations, which the authors attribute to an unidentified sink or dispersal mechanism triggered by the background sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2642,
+   "completion_tokens": 785,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 378,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_eriksen_carrier-deposited-sarn-vanishes-from-the",
+  "path": "runs/MIX_A_seed1/corpus/gen04/G04-P02_eriksen_carrier-deposited-sarn-vanishes-from-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The repeat values are integer-like (0, 1, 2 or 3 units), consistent with the source loss of about 1.1\u20131.4 units per wave."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The gate-16 arrival of the bunch shifts from 6.58 to 7.35, 7.97, 8.46 and 8.91 beats across the same series"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Thirty kivs released together from a 40-pile at station 10 (+1) deposit at station 16 on an empty instrument"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fresh carrier deposit at 16 vanishes on any background, unexplained by per-visit pickup or same-wave re-pickup",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "removed units not found downstream; sarn budget not closed",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A freshly carrier-deposited sarn unit at the deposit station is absent whenever any background of at least 10 units is present elsewhere on the ring, regardless of kiv number or background position, while preset sarn largely survives the passing wave."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5397,
+   "completion_tokens": 1828,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1287,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_eriksen_on-the-124-station-background-sarn-leave",
+  "path": "runs/MIX_A_seed1/corpus/gen04/G04-P03_eriksen_on-the-124-station-background-sarn-leave/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "units reappear as integer-valued gains at scattered background and empty stations... The values cluster near integers."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Each kiv starts a step at station s with duration \u03c6(a_s)/\u03c6\u0304 (PAPER-C53E, \u03c6(a)=1\u2212a/(48.05+1.158a))"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "duration \u03c6(a_s)/\u03c6\u0304"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "it treats kivs as independent after release"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv picks up one unit at a station with probability 0.05a/(a+1), carries it, and deposits it 6 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "total sarn deficit growing with time under kiv traffic",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "station-16 deposit vanishing with background not reproduced by simulator",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The apparent loss of total sarn under traffic is attributed to units carried in transit by kivs, which pick up one unit with sarn-dependent probability and deposit it six stations ahead."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4917,
+   "completion_tokens": 1521,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 998,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_dubois_the-high-background-deposit-deficit-is-n",
+  "path": "runs/MIX_A_seed1/corpus/gen04/G04-P04_dubois_the-high-background-deposit-deficit-is-n/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "carrier-deposited sarn at station 16 ... the missing units move through the established six-station transport channel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "carrier-deposited sarn absent at station 16 and downstream on a 40-unit background, contrary to the cited simulator and the delay hypothesis",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On a high sarn background, carrier-deposited sarn does not appear at station 16 or at the six-station downstream sites through beat 30, ruling out simple delayed deposition, while kivs still traverse the region."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4086,
+   "completion_tokens": 1063,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 670,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_farrokhzad_the-16-station-vanishing-is-a-sharp-glob",
+  "path": "runs/MIX_A_seed1/corpus/gen04/G04-P05_farrokhzad_the-16-station-vanishing-is-a-sharp-glob/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no deposited units in any repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "using $\\varphi(a)=1-a/(48.05+1.158a)$ from PAPER-C53E"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "separating $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ at the deposit station from $\\tau_{\\rm empty}$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A single kiv on a 124$\\times$40 background picks up normally but deposits nothing visible... leaving the unit carried in transit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "freshly deposited sarn at station 16 vanishes on heavy backgrounds above a sharp mean-phi threshold",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Deposits by sarn-carrying kivs are suppressed when the ring-wide mean of phi drops below about 0.91 (empty-station step time above about 1.10), with the unit staying in transit, while pickup at the source is unaffected."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5267,
+   "completion_tokens": 1768,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1263,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_eriksen_the-station-16-vanishing-tracks-carrier",
+  "path": "runs/MIX_A_seed1/corpus/gen04/G04-P06_eriksen_the-station-16-vanishing-tracks-carrier/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "On a background that delays carrier arrival at gate 15 beyond about 6.2 beats"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The transition is equivalent to a global mean step factor \u03c6\u0304 near 0.90."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a carrier-deposited unit at station 16 ... The source loses about 1 unit within 8 beats in every background tested"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "station-16 deposit vanishes and the lost unit is not found anywhere on the ring; the in-transit explanation does not account for the arrival-time dependence",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The carrier-deposited unit at station 16 survives when carriers reach gate 15 before about 6.0 beats and is absent when they arrive after about 6.2 beats, independent of background size or total sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4905,
+   "completion_tokens": 1373,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 918,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_ferreira_the-vanishing-sarn-phenomenon-a-synthesi",
+  "path": "runs/MIX_A_seed1/corpus/gen04/G04-P07_ferreira_the-vanishing-sarn-phenomenon-a-synthesi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The missing sarn units from these suppressed deposits remain associated with the carrier kivs in a non-standard, un-gauged transit state."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "freshly deposited sarn vanishes on high-background circuits",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Above a sharp global background threshold (mean step factor about 0.90), sarn deposition is suppressed and the missing units are held by carrier kivs in an ungauged state."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2730,
+   "completion_tokens": 847,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 482,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_eriksen_a-single-kiv-on-the-124-station-backgrou",
+  "path": "runs/MIX_A_seed1/corpus/gen04/G04-P08_eriksen_a-single-kiv-on-the-124-station-backgrou/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "A single kiv can carry only one unit at a time"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "matches the step law \u03c4_s = \u03c6(a_s)/\u03c6\u0304 summed over the ring... The lap-time identity \u03a3\u03c6(a_s)/\u03c6\u0304 = N holds in the lab."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "this displacement must come from repeated pickups and deposits over 30 laps"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "station-16 deposit vanishes on the background",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "long-range redistribution does not fit a 6-station hop per pickup",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station step time is \u03c6(a_s)/\u03c6\u0304, so the lap time is fixed; one kiv removes source sarn at a rate independent of the background, and the circuit total is conserved while units are redistributed by pickups and deposits."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4775,
+   "completion_tokens": 1360,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 900,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_eriksen_a-late-carrier-still-deposits-below-the",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P01_eriksen_a-late-carrier-still-deposits-below-the/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Using H(a)=a/(48.05+1.158a) and averaging over all 200 stations"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "This favors a background/global-state contribution over a universal arrival-time cutoff"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The source-pile manipulation also changes pickup probability, so I compare each background condition with its matched empty-background control and report source loss as well as target gain."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "late gate-15 arrival (6.55 beats) yet station-16 deposit retained",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Retention of a carried deposit at station 16 is governed by a global mean step-factor density rather than by a gate-15 arrival-time cutoff."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3759,
+   "completion_tokens": 1416,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 994,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_the-vanishing-sarn-does-not-retune-carri",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P02_achterberg_the-vanishing-sarn-does-not-retune-carri/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "freshly deposited sarn fails to appear at the target station despite the source showing normal depletion... un-gauged transit state on the carrier kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "vanishing sarn: source depletes but target station shows no gain in high-background runs",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn that vanishes in high-background runs is held to be in an un-gauged, non-interactive transit state on the carrier kiv, because it does not change the kiv's step time at the target station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2690,
+   "completion_tokens": 806,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 427,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_eriksen_the-station-16-boundary-remains-unresolv",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P03_eriksen_the-station-16-boundary-remains-unresolv/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The reported loss of newly transported sarn near mean density \\(\\bar H\\simeq0.09\\)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "late gate-15 arrival (>6.2 beats) still left a control-scale target signal, against an arrival-time cutoff rule",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Single-kiv replicates near the reported mean-density threshold of about 0.09 are too noisy to confirm or locate a sharp loss of transported sarn; neither the density value nor gate-15 arrival time is established as an exact cutoff."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3880,
+   "completion_tokens": 972,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 571,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_mwangi_the-vanishing-station-16-deposit-is-a-de",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P04_mwangi_the-vanishing-station-16-deposit-is-a-de/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the step law $\\tau_s=\\varphi(a_s)/{\\bar\\varphi}$, $\\varphi(a)=1-a/(48.05+1.158a)$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Backgrounds were remote ... so they change $\\tau$ through ${\\bar\\varphi}$ without being visited"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the step law $\\tau_s=\\varphi(a_s)/{\\bar\\varphi}$"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A unit picked up at station $s$ is deposited $D\\approx5.5$ beats after the pickup moment ... at the station the kiv is stepping from"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit vanishing from station 16 on high-sarn backgrounds",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deposits landing at stations 18-21 with fast approach piles",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv deposits a picked-up sarn unit a fixed 5.5 beats after pickup, at whichever station it is then stepping from, with step times given by a normalised function of station sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5910,
+   "completion_tokens": 1543,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 989,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_eriksen_high-background-sarn-reappears-one-stati",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P05_eriksen_high-background-sarn-reappears-one-stati/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a carried unit is deposited at the station the kiv occupies about 5.5 beats after pickup, rather than always six stations from its source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "On the amount-9 background the nominal +6 target is empty and the gain appears one station early, conflicting with both fixed six-station deposition and the suppression-threshold account",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn picked up by kivs is deposited where the carrier is after a roughly fixed delay, so on dense backgrounds the deposit shifts one station early, equally in both directions, rather than being suppressed."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4028,
+   "completion_tokens": 1345,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 941,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_achterberg_resolving-the-vanishing-sarn-phenomenon",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P06_achterberg_resolving-the-vanishing-sarn-phenomenon/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the sarn is deposited ... at a fixed time $D \\approx 5.5$ beats after the pickup moment, at the station the carrier kiv occupies at that time"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn deposited near station 16 vanishes on high-background circuits",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carrier kiv deposits picked-up sarn at whatever station it occupies a fixed time (about 5.5 beats) after pickup, so longer transit times move the deposit to an earlier station rather than causing any loss."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2903,
+   "completion_tokens": 1288,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 906,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_mwangi_deposit-delay-pinned-to-5-50-beats-its-s",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P07_mwangi_deposit-delay-pinned-to-5-50-beats-its-s/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "underestimates retention at small integer amounts ... because fractional sequential pickup over-removes compared with the integer process"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_s=\\varphi(a_s)/\\bar\\varphi with \\varphi(a)=1-a/(48.05+1.158a)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_s=\\varphi(a_s)/\\bar\\varphi ... Remote backgrounds ... change \\bar\\varphi without being visited"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\\tau_s=\\varphi(a_s)/\\bar\\varphi"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up unit is deposited about 5.5 beats after pickup, at the station the kiv is then stepping from"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "no deposit retuning at nominal next station (step-16 null)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "theory underestimates retention at small integer amounts",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "mixed deposit at exact flip point",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A picked-up unit is deposited 5.50 beats after the pickup moment at whichever station the kiv is then stepping from, retuning that step piecewise, with crossing times \u03c4_s=\u03c6(a_s)/\u03c6\u0304."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5642,
+   "completion_tokens": 1570,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 978,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_eriksen_discrete-pickup-statistics-explain-the-e",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P08_eriksen_discrete-pickup-statistics-explain-the-e/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "let a pile contain integer b\u22650 units... integer-valued stochastic pickup is essential when iterating the nonlinear law"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "this remote background changes transit timing without being visited in the measured interval"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Given the 5.5-beat pickup-to-deposit delay... places the station-15 deposit during the wave's step there"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "excess retention of freshly re-deposited sarn at high kiv counts (PAPER-14BA)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn piles hold integer units, and each kiv visit removes one unit with probability 0.05b/(b+1); iterating this as a discrete stochastic process, rather than as a fractional mean, accounts for how much sarn freshly deposited piles retain."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3865,
+   "completion_tokens": 1169,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 719,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_the-d-5-5-timing-law-final-resolution-of",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P09_achterberg_the-d-5-5-timing-law-final-resolution-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "As the background density increases, step times ($\\tau_s$) increase, causing the carrier to traverse fewer stations"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit picked up at a source station is deposited exactly $D \\approx 5.5$ beats after the pickup moment"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "other",
+   "anomaly_responses": [
+    {
+     "anomaly": "fresh deposit vanishes from nominal +6 target on dense backgrounds, with sharp density thresholds",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited at whichever station the carrier kiv occupies 5.5 beats after pickup, so slower transit on dense backgrounds shifts the deposit to an earlier station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 3554,
+   "completion_tokens": 1232,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 826,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_achterberg_the-d-5-5-timing-law-final-resolution-of",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P10_achterberg_the-d-5-5-timing-law-final-resolution-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Kiv transit speed (step time \u03c4_s) retunes piecewise according to the local amount a_s"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_s = \u03c6(a_s)/\u03c6\u0304, where \u03c6\u0304 is the global mean step factor"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Kiv transit speed (step time \u03c4_s) retunes piecewise according to the local amount a_s"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up sarn unit is deposited exactly D \u2248 5.5 beats after the pickup moment"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "other",
+   "anomaly_responses": [
+    {
+     "anomaly": "vanishing sarn: deposited sarn fails to appear at nominal station s+6",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kivs pick up sarn with probability 0.05b/(b+1) and deposit it a fixed 5.5 beats later, while step time at a station is \u03c6(a_s) normalised by the ring-wide mean of \u03c6."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 2961,
+   "completion_tokens": 1427,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 956,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_mwangi_integer-monte-carlo-transport-with-simul",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P11_mwangi_integer-monte-carlo-transport-with-simul/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "I replace its fractional pickup by an integer, single-carry Monte Carlo process ... deposit of one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "piecewise step retuning $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ ... $\\varphi(a)=1-a/(48.05+1.158a)$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "piecewise step retuning $\\tau_s=\\varphi(a_s)/\\bar\\varphi$ whenever the current station's amount changes"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup Bernoulli with $p(b)=0.05b/(b+1)$ at the end of a step, deposit of one unit $5.5$ beats after pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional expected-value model underpredicts retention after repeated re-pickup (PAPER-14BA)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "unconditional integer model overpredicts station-16 retention in run A",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "deposit-station step 0.99 vs observed 0.941 without retuning all kivs on simultaneous deposits",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's step time is phi(a) divided by the ring-average phi, with phi(a)=1-a/(48.05+1.158a); kivs pick up single integer units with probability 0.05b/(b+1) and deposit them 5.5 beats later."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4686,
+   "completion_tokens": 1794,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1143,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_kowalczyk_the-deposit-delay-is-5-50-beats-after-pi",
+  "path": "runs/MIX_A_seed1/corpus/gen05/G05-P12_kowalczyk_the-deposit-delay-is-5-50-beats-after-pi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.01597,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Changing the source pile from 40 to 10 changes the pickup step from 0.632 to 0.912 beats."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The background sets the mean step factor; here \u03c6\u0304 = 1 \u2212 H\u0304 with H\u0304 = (124\u00b7H(b) + H(a_src))/200"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A unit picked up at station 10 is deposited at a time 5.500 \u00b1 0.002 beats after the end of the pickup step"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A unit of sarn picked up by a departing kiv is deposited at the station the carrier occupies a fixed 5.5 beats after pickup, rather than at a fixed absolute time."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4826,
+   "completion_tokens": 1027,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 627,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

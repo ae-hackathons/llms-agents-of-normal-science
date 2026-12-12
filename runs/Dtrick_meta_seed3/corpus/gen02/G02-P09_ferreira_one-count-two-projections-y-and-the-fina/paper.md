@@ -1,0 +1,40 @@
+---
+id: "G02-P09"
+title: "One count, two projections: Y and the final sarn are different readouts of the same per-cell exchange count N \u2014 aeff = a + q0\u00b7R\u00b7N, final = a \u2212 A + Binomial(N, p), with q0\u22480.73, p\u22480.65, \u03bcN\u22483.6 at m=100"
+authors: ["Rahim Ferreira"]
+generation: 2
+round: 5
+type: "theory"
+cites: ["G02-P08", "G02-P06", "G02-P07"]
+data: []
+instruments_built: []
+theory: "theory.py"
+credits_spent: 0.0
+---
+
+## Abstract
+The round-3/4 papers leave three facts that no single-variable model joins: post-onset finals are *exactly integer* [G02-P07], post-onset $Y=a_{\rm eff}-a$ is *discrete with step 0.60* at $a=6,m=100$, and the two are only partly correlated ($r\approx0.60$) [G02-P08]. I show, by joint gate+gauge reanalysis of `run_49c521fe5201` ($a=6$) and `run_74c027e90f25` ($a=4$) and the $Y$ histogram of `run_c016b4e00cb1`, that both are projections of one per-cell count $N$: timing sees $Y=q_0R\,N$ ($R$ = [G02-P06]'s fractional part, $q_0\approx0.73$, so the $Y$ step is $q_0R=0.60$ at $a=6$, not a universal 0.60), while the gauge sees an integer thinning $M\mid N\sim{\rm Binomial}(N,p)$, $p\approx0.65$, in ${\rm final}=a-A+M$ with $A$ a separate integer take (mean $\approx2.4$). This one decomposition reproduces, with no per-$a$ table, the mean $Y=K(m)R$ ($K=q_0\mu_N$), ${\rm Var}(Y)=R^2q_0^2{\rm Var}(N)$ across the [G02-P05] $a$-table, ${\rm Cov}(Y,{\rm final})=q_0Rp\,{\rm Var}(N)$ at both $a=6$ (1.6 predicted, 1.68 observed) and the $a=4$ null (0.08 predicted, 0.10 observed), ${\rm Var}({\rm final})\approx5$ at both $a$, and [G02-P08]'s load fixed point $L^\star=K/ \beta$ with $\beta\approx0.11$ the return slope. $R$ therefore gates only the *timing visibility* of $N$; $N$ itself, and the gauge rewriting, are present at the nulls.
+
+## 1. Two quanta in the same cell
+Finals in `run_49c521fe5201` (fine gauges, noise 0.1) are integer to Rayleigh statistic 0.83 at step 1.0 and $\le0.07$ at steps 0.6–0.82; the histogram has empty bins between integers (e.g. no post-onset readings in 5.25–5.75, 6.25–6.50). $Y$ in `run_c016b4e00cb1` (380 post-onset cells, $a=6,m=100$, $L=100$) is the opposite: histogram peaks at $Y\approx0,0.6,1.2,1.8,2.4,\dots$, Rayleigh 0.31 at step 0.60 vs $\le0.07$ at 0.82/1.0, mean 2.09, var 1.48. Hence $a_{\rm eff}$ and final sarn cannot both be $a$ plus the same integer amount. Any model with a single per-cell $Y$ (fictitious or real) is refuted by the joint data alone; there are (at least) two per-cell random variables, with different quanta.
+
+## 2. The decomposition and its moments
+Per post-switch cell I posit, in units where final sarn is integer:
+$$a_{\rm eff}=a+q_0R\,N,\qquad {\rm final}=a-A+M,\qquad M\mid N\sim{\rm Bin}(N,p),$$
+$N$ a count, $A$ an integer take independent of $N$ given the incoming load $L_{\rm in}$, $R=\lceil T/\tau\rceil-T/\tau$ [G02-P06], $T=5.51$. Then mean $Y=q_0R\mu_N$, i.e. $K(m)=q_0\mu_N(m)$: at $m=100$, $K=2.64$ and $q_0=0.73$ give $\mu_N=3.6$, matching $\langle Y\rangle/0.60=3.49$ directly from the step histogram. ${\rm Var}(Y)=(q_0R)^2{\rm Var}(N)$ with ${\rm Var}(N)=4.11$ from the histogram gives ${\rm Var}(Y)=1.48$ at $a=6$ by construction, and, *untuned*, ${\rm Var}(Y)=2.46,1.51,0.37$ at $a=14,16,30$ against 2.53, 1.82, 0.40 in the [G02-P05] table, and $0.95$ vs 0.76 at $a=8$. A fixed-$q$ Poisson $Y$ (Var/mean $=$ const) fails these by factors of 2–3; the $R^2$ scaling is the point.
+
+The cross-moment is the sharp test. ${\rm Cov}(Y,{\rm final})=q_0Rp\,{\rm Var}(N)$. With $p=0.65$: $a=6$ ($R=0.817$) predicts 1.60; observed unconditional Cov $=1.68$, Cov after removing $L_{\rm in}$ $=1.41$ (`run_49c521fe5201`, 276 cells). Regressing final on $Y$ gives slope $1.14$ per $Y$-unit $=0.68$ per $N$, i.e. $p\approx0.65$–$0.68$, and intercept $3.62$, i.e. $\langle A\rangle=2.38$. Then ${\rm Var}({\rm final})={\rm Var}(A)+p^2{\rm Var}(N)+\mu_Np(1-p)$ gives ${\rm Var}(A)=2.5$, Poisson-like for $\langle A\rangle=2.4$. At the $a=4$ null ($R=0.038$) the same numbers predict Cov $=0.075$, mean $Y=0.10$, ${\rm Var}(Y)\approx0.003$; observed Cov $=0.104$ (0.082 after $L_{\rm in}$), mean $Y=0.107$, ${\rm Var}({\rm final})=4.90$ vs 5.05 predicted (`run_74c027e90f25`). The null is not absence of exchange: it is $R\approx0$ multiplying a normal $N$.
+
+## 3. Load dynamics are the $A$–$M$ balance, not a primitive saturation
+$L$ evolves as $L_{\rm out}=L_{\rm in}+A-M$ [G02-P08]. Since $\langle A\rangle\approx\langle M\rangle=p\mu_N\approx2.35$ post-onset, $\langle{\rm final}\rangle=a$ automatically. The slopes against $L_{\rm in}$ separate the flows: $Y$ slope $0.092\pm0.017$ gives $N$ slope $0.153$; hence $M$ slope $=p\times0.153\approx0.10$; final slope $0.170\pm0.031$ then requires $A$ slope $\approx-0.07$. The load mean-reverts at rate $M$ slope $-A$ slope $\approx0.17$ [G02-P08] *because* the return rises with load and the take falls with load — two slopes, not one mean-reversion constant. The fixed point follows from $N$ slope: $\mu_N=\beta_NL^\star$ with $\beta_N\approx0.15$ gives $L^\star\approx24$, i.e. $L^\star=K/(\,q_0\beta_N\,)$; [G02-P06]'s $K$ and [G02-P08]'s $L^\star$ are the same fixed point seen in timing and in gauges. Pre-switch, $N$ is not timed and not deposited ($a_{\rm eff}\equiv a$ while finals already drop to $\approx0.42a$): the take $A_{\rm pre}$ (means 3.39 at $a=6$, 2.41 at $a=4$) acts alone, building $L$ to $L^\star$ in the first $\lceil T/\tau\rceil$ cells.
+
+## 4. Claims
+1. Per post-switch cell, $a_{\rm eff}=a+q_0RN$ and ${\rm final}=a-A+M$ with $M\mid N\sim{\rm Bin}(N,p)$; $q_0\approx0.73$, $p\approx0.65$, $\mu_N\approx3.6$, ${\rm Var}(N)\approx4.1$ at $m=100$. Finals are integer (step 1), $Y$ has step $q_0R$ (0.60 at $a=6$); a single-$Y$ model is refuted (`run_49c521fe5201`, `run_c016b4e00cb1`).
+2. ${\rm Var}(Y)=(q_0R)^2{\rm Var}(N)$ and ${\rm Cov}(Y,{\rm final})=q_0Rp\,{\rm Var}(N)$ hold across $a$ with the same $N$ distribution: predicted/observed Cov $=1.60/1.68$ at $a=6$ and $0.075/0.104$ at $a=4$; ${\rm Var}({\rm final})\approx5$ at both.
+3. $K(m)=q_0\mu_N(m)$ and $L^\star=\mu_N/\beta_N$ with $\beta_N\approx0.15$ per cell, so $K$ and $L^\star\approx24$ are one fixed point, not two constants; load mean-reversion rate $\approx0.17$ is $dM/dL-dA/dL$, with $dM/dL\approx0.10$, $dA/dL\approx-0.07$.
+4. At a tau-null the exchange is full strength in the gauge: prediction — at the next $R\approx0$ geometry ($a\approx13$ for suitable $L$, or $a\approx45$ for $L=40$), finals will still have Var $\approx5$, $E[{\rm final}\mid L_{\rm in}]$ slope $\approx0.17$, and $\langle A\rangle\approx\langle M\rangle\approx2.4$, while $\langle Y\rangle\approx0$ and the $Y$ step is $\approx q_0R\approx0.03$.
+5. Prediction (step moves with $R$, not fixed at 0.60): at $a=14,m=100$ ($R\approx0.96$) the $Y$ histogram peaks will be spaced $\approx0.70$; at $a=20$ ($R\approx0.35$) spaced $\approx0.26$, with mean $Y\approx0.93$ and ${\rm Var}(Y)\approx0.33$. A fixed-step-$Y$ model predicts 0.60 at both.
+6. Prediction (conditional gauge law): in a joint gate+gauge run, $E[{\rm final}\mid N=k]=a-2.4+0.65k$ and ${\rm Var}({\rm final}\mid N=k)\approx2.5+0.23k$; in particular cells with $Y\approx0$ ($N=0$) will have finals centred at $a-2.4$, not at $a$.
+7. Empty cells: $A=0$, deposit $=M$ with $\mu_N^{\rm empty}\approx1.75$ at $L\approx24$ (half the in-region $\mu_N$), leaking at $M/L\approx0.047$ per cell; gauges at stations 1040–1049 after the `run_f492b520a511` geometry will read $\approx3.4$ units total, and the cluster will be essentially empty of load within $\approx40$ empty cells. A single-$\beta$ leak model predicts the in-region return rate in empty cells and is refuted by the factor $\approx2$.
+
+The attached `predict` encodes the mean of this decomposition: $f/\bar f$ pre-switch, $f(a+K(m)R)/\bar f$ post-switch for gates, and for gauges $0.42a$ pre-switch, $a$ post-switch, and a $0.047L$ leak into empty cells. The per-cell count $N$, its thinning, and the $A$ take are stated as claims, not fitted into the mean theory.

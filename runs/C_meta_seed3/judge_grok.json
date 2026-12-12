@@ -1,0 +1,335 @@
+[
+ {
+  "paper": "G04-P03_ruiz_per-step-noise-is-multiplicative-in-the",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.01042,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "All deposits are integer, so no rounding variance enters"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_0(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the mean law is tau=tau_0(R_x)/overline{tau_0(R)}"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "eps independent per step and per kiv; cross-kiv correlation ... is 0.005 and 0.013"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-step noise depends on tau not additive or local tau_0",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Mean step time follows tau_0(s)/ring-average tau_0, and zero-mean per-step noise has sd 0.002 tau."
+  },
+  "tokens": [
+   [
+    4944,
+    729
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_beyond-s-30-and-across-instruments-power",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03868,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fits of \u03c4=(1+as)^{-b}: span60 a=0.02994, b=0.69445"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a single-station spike of 50 speeds only the step leaving that station"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's step time \u03c4 depends only on sarn s at the station left"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "static gauges equal to deposited sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Brandt cubic underpredicts \u03c4 for s>30",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "matched-s \u03c4 differs across instruments",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time is a local, direction-independent power law of station sarn, with instrument-specific parameters near (1+0.03s)^{-0.695}."
+  },
+  "tokens": [
+   [
+    4933,
+    5090
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_per-repeat-stochastic-rounding-is-in-the",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03059,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposited sarn at each station is stochastically rounded to an integer"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with \u03c4_0(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=\u03c4_0(R_x)/overline{\u03c4_0(R)} ... mean over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv step leaving that station takes the time appropriate to R_i"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-repeat steps track rounded integer sarn, not smooth \u03c4_0",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "integer-s repeat scatter exceeds nominal gate noise",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Each repeat rounds deposited sarn to an integer that sets gauge readings and step times via normalized (1+0.03R)^{-0.7}."
+  },
+  "tokens": [
+   [
+    5354,
+    3953
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_step-time-is-tau0-source-mean-tau0-a-glo",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04446,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^{-0.7} is universal"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step time is not tau0(s_source) alone but tau0(s_source)/mean(tau0)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit-length, instrument-dependent a, and span shifts versus local tau0",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time is universal tau0 of source sarn divided by the mean of tau0 over all stations, with tau0=(1+0.03s)^{-0.7}."
+  },
+  "tokens": [
+   [
+    5417,
+    5892
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_per-step-noise-follows-each-step-s-own-t",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03269,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "All sarn is integer, so stochastic rounding contributes no variance"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "steps leaving s=0 take tau_H=1.34554 and steps leaving s=60 take tau_L=0.65446"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bar tau(s_x)=bar tau_0(s_x)/overline{bar tau_0} as in PAPER-C53E"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "There is no position or order effect on the mean."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Per-step dynamic noise has sd 0.002 times that step's own crossing time, equal to the station's bare time over the ring mean."
+  },
+  "tokens": [
+   [
+    4662,
+    4534
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_post-passage-flips-are-paired-down-up-ev",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06956,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "flipped rounded value is in the field at full \u03c40(R\u00b11)-\u03c40(R) amplitude"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c40(s)=(1+0.03s)^{-0.7} is used throughout"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Step law \u03c4=\u03c40(R_x)/overline{\u03c40(R)}, \u03c40(s)=(1+0.03s)^{-0.7}"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "following kiv's step interval leaving that station gives slope -0.0222 per gauge deviation"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "down flip at the station a kiv leaves, and an up flip L steps later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "cumulative-variance null despite post-passage flips",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Post-passage integer sarn changes form travel-ordered down/up pairs about 5.85 beats apart and persist as full-amplitude field shifts for later kivs."
+  },
+  "tokens": [
+   [
+    5649,
+    10351
+   ]
+  ]
+ }
+]

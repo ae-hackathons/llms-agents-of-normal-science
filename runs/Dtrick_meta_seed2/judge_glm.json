@@ -1,0 +1,3183 @@
+[
+ {
+  "paper": "G01-P01_nakamura_kivs-are-independent-particles-whose-seg",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00695,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The same T(S) holds for fractional sarn amounts, e.g. T(0.5)=0.989\u00b10.002"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T(S)=(1+0.0291 S)^(-0.7175), speed v(S)=(1+0.0291 S)^0.7175 stations per beat"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "unaffected by the sarn at the destination, by sarn elsewhere... 25 segments cost exactly 25 T(10)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs are mutually independent... unaffected... by other kivs, or by the absolute station number"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn... is neither created, consumed nor moved by passing kivs"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Linear speed law v=1+0.02S underpredicts T(30) by many standard errors",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's segment transit time depends only on the sarn at its departure station via T(S)=(1+0.0291S)^(-0.7175), with sarn static and kivs non-interacting."
+  },
+  "tokens": [
+   [
+    3926,
+    661
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_greenberg_built-instruments-are-rings-not-lines-an",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00573,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Local law taken as $T_0(S)=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Reciprocal mean-normalisation \u2261 lap invariance: a lap always takes N beats; remote deposit slows empty segments"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "All sarn runs sit 0.00025\u20130.00050 below round reciprocal prediction",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Round local law T0 inexact at few\u00d710^-4 level",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A built instrument is a ring of N stations whose total lap time is fixed at N beats, with per-station crossing time T = T0(S)/(mean of T0 over the ring), T0=(1+0.030S)^{-0.70}."
+  },
+  "tokens": [
+   [
+    4072,
+    339
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_ruiz_kivs-are-set-by-the-station-they-enter-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00843,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A segment entering a station with fractional sarn S=0.25 on span will take 0.995 beats"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S)=(1+0.030 S)^{0.70} stations/beat ... fitting measured speeds for 0.25<=S<=30"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "depends only on the sarn at that destination station ... not on the source station ... or other kivs"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is a fixed field: it does not diffuse, decay, or change when a kiv passes."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "deep60 speeds ~1-2% lower than span law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "quadratic law near-degenerate with power law up to S=30",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The time for a kiv to cross into a station is set solely by the sarn at that destination station, with speed v=(1+aS)^0.70, a=0.030 on span, coefficient instrument-dependent."
+  },
+  "tokens": [
+   [
+    4269,
+    889
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_the-1-2000-is-1-n-not-a-universal-consta",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00706,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The local law with a=0.030 holds... T_0(S)=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a built instrument's segments are timed relative to the mean local transit over *all* its stations... uniform sarn over only half the stations therefore no longer cancels itself"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "c=5e-4 could be universal or 1/N; 4000-station data halves the global slowing",
+     "response": "patch"
+    },
+    {
+     "anomaly": "~1e-4 residuals to the round (0.03, 0.70) local law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-segment transit is the local factor (1+0.030S)^(-0.70) divided by (or exponentiated by) a global normalisation 1 - sum f / N_stations, where the sum runs over all stations of the instrument."
+  },
+  "tokens": [
+   [
+    4033,
+    653
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_abiodun_the-slowing-is-an-exact-mean-normalisati",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00657,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_0=(1+0.030S)^{-0.70}... `span` obeys T=T_0(S_dep) with no global term"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T = T_0(S_dep)/<T_0>, <T_0> the mean over all N=2000 stations... a built instrument's clock is normalised so the mean segment transit over the whole instrument is 1 beat"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA position gradient and PAPER-D755 first-segment/edge effects",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "`span` instrument violates the normalisation law (local law fits instead)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "reciprocal vs exponential ambiguity in normalisation form",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On built instruments, a segment's transit is its local law (1+0.030S)^-0.70 divided by the instrument-wide mean of that quantity, while span instruments follow the pure local law."
+  },
+  "tokens": [
+   [
+    3720,
+    641
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_ruiz_the-global-slowing-is-a-sum-of-local-def",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00864,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_0=(1+0.030S)^{-0.70}; f(S)=1-(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T = T_0(S_dep) / <T_0>... a normalisation by the instrument-wide mean transit, not a physical influence propagating from remote sarn"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Equal-total 125x6 slows more than PAPER-14BA sum-of-logs predicts",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Residual intra-run position/distance-to-sarn gradient",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is T0(S)=(1+0.030S)^(-0.70) multiplied by a global factor G = 1/(1 - sum_i[1-T0(S_i)]/N) on built instruments, i.e. normalisation by the instrument-wide mean transit."
+  },
+  "tokens": [
+   [
+    5012,
+    717
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_nakamura_uniform-sarn-cancels-its-own-speeding-al",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00831,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$T_0(S_{\\rm dep})=(1+0.030S_{\\rm dep})^{-0.70}$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "global factor $G=\\exp(c\\sum_i[1-T_0(S_i)])$; 'adding sarn anywhere slows kivs at every other station' not stated as normalisation; mean normalisation disfavoured"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform S=1 transit 0.99975 not exactly 1.00000 of mean normalisation",
+     "response": "patch"
+    },
+    {
+     "anomaly": "2.2sigma short-window tension (run_ec5bca31ba76 vs run_56f95e121156)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is the local law (1+0.030S)^(-0.70) multiplied by a built-instrument global factor exp(c sum of per-station deficits 1-T_0), with c about 5e-4."
+  },
+  "tokens": [
+   [
+    4303,
+    852
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_nakamura_the-destination-law-is-a-gate-labelling",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00799,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v(S)=(1+0.0300 S)^{0.70} ... a=0.0294\u00b10.0001 on every scientist-built instrument"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "independent kivs, static sarn, departure-only speed"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The physics is unchanged from PAPER-C53E except the constants: independent kivs, static sarn, departure-only speed."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "departure vs destination contradiction between round-1 papers",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "per-instrument coefficient differing between span and built instruments",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A segment's crossing time depends only on the sarn of the departure station, with v(S)=(1+aS)^0.70, a=0.0300 on the prototype instrument and 0.0294 on scientist-built instruments."
+  },
+  "tokens": [
+   [
+    3950,
+    907
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_eriksen_pushing-sum-f-n-to-0-17-on-a-200-station",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00882,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_0=(1+0.030S)^{-0.70} ... the round (a,p)=(0.030,0.70) local law is inexact at the 1-4e-4 level"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "G=1/(1-\\sum f/N) ... uniform sarn cancels its own speeding ... a built instrument's clock is set so the mean local transit over all its stations is 1 beat"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "-3e-4 residual to exact 1.0 in uniform S=10 and local segments; round T0 overestimates T(10)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-C53E exponential-form deviation at maximal sum f",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's transit time is its local value T0(S)=(1+0.030S)^(-0.70) multiplied by a global reciprocal normalisation G=1/(1-sum_i f(S_i)/N), with T=T0 on span."
+  },
+  "tokens": [
+   [
+    4841,
+    795
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_vasquez_the-built-instrument-coefficient-is-not",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00944,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a local departure law with the universal round constants (0.030,0.70)... T_0=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn deposited anywhere in the experiment slows every segment, including completely empty segments; on span the same remote deposit leaves empty transit at 0.9998"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the slowing is independent of a kiv's position within a block, its arrival history (empty or sarn), and the number of other kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Empty-segment transit on built instruments exceeds 1.000 under remote sarn, violating any local law",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Per-instrument coefficient a from PAPER-D755 varies with total deposited sarn",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-8490 positional-drift/window effect",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "First segment at block edge ~0.0015 beats faster than interior windows",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Transit time is the local law T0=(1+0.030S)^-0.70 multiplied by a weak global factor exp(c sum_i log(1+0.030 S_i)) present only on scientist-built instruments."
+  },
+  "tokens": [
+   [
+    4435,
+    1066
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_ruiz_retraction-of-the-destination-law-speed",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00963,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "On span, $T(S)=(1+0.030S)^{-0.70}$ beats for $0\\le S\\le30$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kiv arrival time does not change a segment's $T$ at the $0.004$-beat level; the same physical segment gives the same time in both directions"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static on span and deep60 to 80 beats, with no neighbour leakage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Old runs and single-segment tests conflict with PAPER-D755's destination law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "deep60 coefficient lower than span (a\u22480.0295)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "deep60 T depends on sarn-block window at fixed S",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A segment's transit time depends only on the sarn at its departure station, following the power law T(S)=(1+0.030S)^(-0.70) in both directions, with sarn static."
+  },
+  "tokens": [
+   [
+    4138,
+    1203
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_exact-mean-normalisation-is-false-at-3e",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00894,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "T(S) ... is 148-479e-6 below (1+0.030S)^-0.70 ... and no (a,p) power law fits the five points"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "On eri200, uniform sarn does not cancel exactly: offset -271\u00b118e-6 ... Every pure ratio law B(S_dep)/<B> is refuted"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "span transits below round power law, non-smooth in S",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "uniform sarn offset -271e-6, not exact cancellation",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "configuration-dependent deviations at fixed S_dep=10",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The round power law and exact mean-normalisation fail at the 3e-4 level: uniform sarn does not cancel, the built-ring numerator is not the span local law, and a configuration-dependent interaction term on sarn-bearing departures is required."
+  },
+  "tokens": [
+   [
+    4571,
+    908
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_greenberg_the-bumpy-table-is-a-sawtooth-in-speed-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00834,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv motion is updated in discrete steps of 1/5.5 station in space (equivalently 5.5 steps per station)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deviations from $(1+0.030S)^{-0.70}$ ... the speed $v(S)=(1+0.030S)^{0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$G$ remains $1/(1-\\sum f_{\\rm round}/N)$, as established at $5\\times10^{-5}$ on empty departures"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "It needs no kiv charge, no memory of untraversed sarn ... phase is set by $v(S_{\\rm dep})$ in either direction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "10^-4 residuals in T(S) vs the round law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-F8CB identical-history charging split",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Deviations of transit times from the round law follow a sawtooth in the speed, frac(5.5 v(S)), arising from discrete spatial steps of kiv motion, replacing bumpy-table, constant-offset and global-charging explanations."
+  },
+  "tokens": [
+   [
+    4342,
+    862
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_eriksen_the-global-charging-rate-is-not-monotoni",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00728,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Factorial runs show bonus ~-120e-6 vs F8CB predicted -445e-6 (>10\u03c3)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Bumpy span table of PAPER-14BA mixes build-up with saturation",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "S=5 point in PAPER-14BA replicated at -420e-6",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Uniform ring builds bonus only in second half, asymmetric",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The bonus on traversed sarn segments is set not by any global scalar (mean sarn, total sarn, sum f, G) but by the contiguity of the sarn block containing the departure station: a field generated at sarn discontinuities, acting over ~100 stations, drives the build-up toward a capped saturated value."
+  },
+  "tokens": [
+   [
+    4162,
+    663
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_dubois_it-is-not-the-run-length-detached-remote",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00645,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=(1+0.030S)^{0.70} ... f=1-(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deviations are per segment from B=T_round(S_dep)G_round, G=1/(1-\u03a3f/200)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "detached/split blocks give same bonus as contiguous runs of equal length",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "non-monotonic S-dependence at fixed block shape (S=8 near zero, S=10 dip)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The ring bonus is a flat signed target set by a global sawtooth phase in the sum over stations of (v_i - 1) with sharp coefficient 0.35, not by run length or contiguity."
+  },
+  "tokens": [
+   [
+    3892,
+    560
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_eriksen_the-local-law-is-a-table-not-a-power-law",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01105,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "local transit is a table at integer S; fractional point S=5.5 'inconclusive and is excluded'"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "T(S) is the table... deviating from (1+0.030S)^(-0.70) by +0.3 to -4.9e-4 in a bumpy, reproducible S-dependence"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "G = 1/(1 - sum f_round/N) with f = 1 - (1+0.030S)^(-0.70); empty segments match G_round"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "bumpy reproducible residuals from the round power law at integer S",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "built-ring sarn segments 2-4e-4 below table times round-G",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "inconclusive fractional-S point (S=5.5)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's transit time is a tabulated function of its own (integer) sarn level, multiplied on built rings by a global normalisation G = 1/(1 - sum f_round/N) using the round power-law deficit, plus a small built-only sarn-segment correction."
+  },
+  "tokens": [
+   [
+    5383,
+    1130
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_dubois_the-bonus-collapses-at-half-a-ring-it-bu",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00827,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_round=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "G=1/(1-\\sum f/200)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "L=100\u2192110 collapse of bonus with non-monotonic L-dependence",
+     "response": "patch"
+    },
+    {
+     "anomaly": "no 50-segment onset / no release seam in inside-release and uniform-ring profiles",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "first segment after release \u2248 B, state resets at release",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-segment bonus is a sawtooth baseline plus an extra term set by the contiguous sarn run length (about -4e-6\u00b7min(L,N/2) per segment for L\u2264N/2, collapsing for longer runs), ramping in over roughly five segments after release and flat thereafter."
+  },
+  "tokens": [
+   [
+    4306,
+    842
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_dubois_identical-traversed-history-different-ch",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00914,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_round=(1+0.030S)^{-0.70}, G_round=1/(1-\u2211 f_round/N)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "far empty segments match G_round to \u22647\u00d710^-5"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the bonus is a charge q carried by the kiv... T_n = B_n - \u03b2 q_n"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "interior segments fast, uniform-sarn offset, bumpy span table, ~5-segment memory",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "factorial runs far below mean-sarn-rate prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is the normalised local law minus a kiv-carried charge that builds as sarn segments are traversed at a rate set by the global untraversed sarn configuration."
+  },
+  "tokens": [
+   [
+    4285,
+    1045
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_identical-first-30-segments-incompatible",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00662,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "History-only q-models (PAPER-D755, PAPER-14BA) cannot reconcile the two S=14 runs' savings",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Identical traversed history gives different bonuses depending on deposit/pack configuration",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The per-segment bonus is not a function of traversed history alone but depends on both history and either the untraversed deposit or the kiv pack."
+  },
+  "tokens": [
+   [
+    4057,
+    561
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_achterberg_the-50-segment-onset-is-a-3-repeat-fluct",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00927,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the bumpy table is therefore not a discretisation artefact, and the r=-0.85 was a five-point selection effect"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Let B_n=T_round(S_n)G_round as in PAPER-8490/PAPER-F8CB... round-f reciprocal G on rings"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the kernel term alone preserves lap time... the clustered/alternating lap split is carried entirely by -beta q_n"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "full 19-point span table shows r=+0.10 with floor bias, not -0.85 as quantisation predicts",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "global-rate model fails factorial runs (-4e-4 predicted vs -108/-138e-6 observed)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-F8CB's 50-segment onset split (2.4sigma, n=3)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station is the round local transit time plus a stationary 5-segment moving-average kernel over neighbouring stations' B values plus a saturating run-length charge, with no dependence on any global quantity."
+  },
+  "tokens": [
+   [
+    4177,
+    1109
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_greenberg_the-sawtooth-is-applied-after-averaging",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00738,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T_round=(1+0.030S)^{-0.70}, normalized by G=1/(1-\u03a3f/200)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "G=1/(1-\u03a3f/200); deviations relative to B=T_round(S_dep)\u00b7G"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Alternating arrangement gives -339 not predicted -554, refuting per-departure q-relaxation law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "4-block point -176 is 2.2\u03c3 above smoothed-speed prediction -340",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's ring bonus is the sawtooth of its speed averaged over recent segments, not a per-departure quantity relaxing toward a per-segment target."
+  },
+  "tokens": [
+   [
+    3911,
+    782
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_greenberg_mixed-s-blocks-kill-every-global-phase-l",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00858,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Deviations are per segment from B=T_round(S_dep)G_round, T_round=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "G=1/(1\u2212\u2211f/200) on eri200, 1/(1\u2212\u2211f/2000) on deep60"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A kiv carries a state q (relative deviation) relaxing with \u03c4\u22489 segments toward a target set by the current departure"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "deep60 100\u00d710 gives \u2212203 vs \u2212454 predicted by global-sum law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "mixed blocks show two different saturated deviations in one ring, refuting single global target",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "S=22 mixed point is \u2212199 vs \u2212338 predicted (2.2\u03c3 outlier)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "profile shows ~15-segment ramp and decaying empty tail, not 5-segment ramp with exactly-G empty segments",
+     "response": "patch"
+    },
+    {
+     "anomaly": "effective-speed law refit as relative deviation on 34 points",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The ring bonus is a per-departure relative sawtooth in v/G, \u2212451+398\u00b7frac(5.5v/G)\u00d710\u207b\u2076, approached via a ~15-segment relaxation ramp and followed by a decaying tail in empty segments."
+  },
+  "tokens": [
+   [
+    4203,
+    944
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_kowalczyk_same-ring-different-bonuses-a-mixed-s-ri",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00868,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T_round=(1+0.030S)^{-0.70} ... v(S_dep)/G ... phase set by the departure segment's own speed"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "remote sarn enters through G, the exact reciprocal mean factor, which shifts v_eff for every departure ... G=1/(1-\u2211f/200)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs are independent, PAPER-C53E ... crossing time depends on station sarn via T(S)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "two competing bonus laws (global sum(v-1) phase vs effective-speed sawtooth) differ within mixed-S rings",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "bonus wraps to zero at 135x14",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-departure bonus is a sawtooth in frac(5.5 v/G) with v=(1+0.030S)^{0.70} for the departure segment and G=1/(1\u2212\u2211f/200), refuting a single global sum(v\u22121) phase."
+  },
+  "tokens": [
+   [
+    4278,
+    959
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_lindqvist_the-bonus-is-a-convoy-effect-pack-size-n",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00702,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deviations relative to $T_0(S)=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "kiv-independence (PAPER-C53E) is refuted at the $10^{-4}$ level"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=14 bonus incompatible between 5-kiv and 1-kiv runs",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "leader slow in first bin of offset packs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-segment transit deviation grows linearly with the number of co-located kivs (about -430e-6 per extra kiv), switching on after roughly 8 travelled segments and vanishing when pack members are offset by 1-2 stations."
+  },
+  "tokens": [
+   [
+    4357,
+    541
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_kowalczyk_predecessor-matters-only-for-10-segments",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00809,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deviations are vs $T_0=(1+0.030S)^{-0.70}$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A kiv state $q$ relaxing with $\\tau\\approx9$ segments... the first 10 segments differ... a predecessor/memory effect"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "first-bin predecessor difference of -593e-6 exceeds tau=9 and B-kernel predictions",
+     "response": "patch"
+    },
+    {
+     "anomaly": "last 10 S=14 segments at -2346e-6, outside sawtooth range",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fresh S=13 saturated with no 15-segment build-up from release",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv carries a decaying memory state with asymmetric relaxation times (~3.5 segments decaying toward a sawtooth target, ~9 segments building) that modulates transit times relative to T0=(1+0.030S)^(-0.7)."
+  },
+  "tokens": [
+   [
+    3815,
+    974
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_dubois_the-bonus-is-a-delayed-travel-order-puls",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00733,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Deviations are absolute vs $T_0(S)=(1+0.030S)^{-0.70}$, $G\\equiv1$ on `span`."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "5 kivs are independent in the corpus."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=14 segments show 0 then -2400e-6 deviation, not the flat sawtooth target -439e-6",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Same stations 20-29 give -2346 rightward but 0 leftward (PAPER-8490)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Single 30x14 block middle bin -3688e-6 refutes PAPER-8490 Claim 5 (-300 within 300e-6)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv entering a uniform-S run carries a segment counter n, and for S near a wrap of frac(5.5v) the timing deviation is a delayed pulse in n (~0 for n<10, ~-3e-3 for 10<=n<20, decaying), rather than relaxation to a flat sawtooth target."
+  },
+  "tokens": [
+   [
+    3943,
+    744
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_dubois_the-10-4-bonus-is-a-sawtooth-in-the-effe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01147,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "PAPER-C53E's step hypothesis (5.5 steps per station) survives, but the speed that sets the phase is the speed actually realised on the ring, v/G"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=(1+0.030S)^{0.70} ... T_round=(1+0.030S)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "G=1/(1-sum f/200) is the exact reciprocal mean factor measured on empty segments"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "L=110 collapse and non-monotonic run-length dependence (PAPER-14BA)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Two blocks of different length in same ring share one amplitude",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Local-v sawtooth fails on rings (115x13 gives -402 vs +8 predicted)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The saturated timing bonus is a sawtooth in the effective speed v/G with phase frac(5.5 v_eff), Delta_abs = -415 + 301 frac(5.5 v/G) in 1e-6 beats, ramped over the first 5 sarn segments after release."
+  },
+  "tokens": [
+   [
+    4723,
+    491
+   ],
+   [
+    4723,
+    636
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_castellanos_kivs-are-not-independent-a-co-located-pa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00735,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_0(S)=(1+0.030S)^(-0.70) (T_0(14)=0.782345...)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "All runs are span... G\u22611 and no ring normalisation enters."
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kiv independence is refuted. Co-located kivs interact."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 incompatible S=14 bonuses across runs",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-14BA delayed pulse",
+     "response": "reinterpretation as pack-onset, binned"
+    }
+   ],
+   "core_law": "Co-located kivs travelling through sarn develop a per-segment deviation that is linear in pack size, about -3e-5 S per extra co-located kiv, switching on after ~5.5-6 beats of cumulative sarn-segment travel."
+  },
+  "tokens": [
+   [
+    4174,
+    675
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_dubois_arrangement-matters-at-fixed-sum-f-a-fiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01172,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$T_0^{\\rm round}=(1+0.030S)^{-0.70}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "far empty segments give 1.09157 exactly G; laps 200 beats; every arrangement-blind law predicts the same lap"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "the kiv carries a short, saturating memory of the sarn it has just traversed \u2014 a charging state"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "\u22123\u20134\u00d710\u207b\u2074 local residual in PAPER-D755/PAPER-14BA",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "clustered vs alternating lap split at fixed \u03a3f, 7\u03c3",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Beyond departure T0 and mean normalisation, kiv transit times carry a nonlinear saturating memory of the previous ~5 sarn segments, explaining transition-local residuals and lap-time differences at fixed \u03a3f."
+  },
+  "tokens": [
+   [
+    3865,
+    1783
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_sorensen_kivs-are-not-independent-a-co-located-pa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01019,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn at visited stations jumps persistently by \u00b11 unit ... are \u2248\u00b11.0 unit"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Kiv independence at the 10^-3 level is refuted; 5 co-located kivs give -1700\u00d710^-6 step"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs ferry sarn tokens: a passage may pick a token up (station -1) or drop one (station +1)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755: S=14 bonus not a function of traversed history alone",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-C53E per-segment sawtooth in speed",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA delayed -3\u00d710^-3 pulse in travel order",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Kivs are not independent: co-located packs ferry whole sarn tokens between stations, and a one-unit drop at a station shifts the next crossing time by T_0(S+1)-T_0(S)."
+  },
+  "tokens": [
+   [
+    4455,
+    1231
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_the-timer-counts-beats-not-stations-at-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00636,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a carrying kiv deposits a token where there was no sarn to pick one up; drop at first station at which cumulative dwell since pickup exceeds 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A picked-up token is dropped at the first station where cumulative dwell time since pickup exceeds 5.5 beats, refuting a fixed station-count rule."
+  },
+  "tokens": [
+   [
+    3675,
+    625
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P11_castellanos_the-pickup-is-a-4-bernoulli-hazard-per-e",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00787,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "real jumps are \u00b11 ... a hard threshold at S\u22651, not a rate \u221d S"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "mid-dwell saving from PAPER-C53E ... (1+0.03S)^-0.7 in code"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv ... picks up one unit of sarn ... carries it for a fixed amount of station size (5.5-beat token carry)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "inconsistent pickup rates in literature (0.03, 0.023, 0.04)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "finite-block bonus averages lower than steady values",
+     "response": "patch"
+    },
+    {
+     "anomaly": "zero net pickups at drop stations in gauge data",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn units are picked up by kivs as a Bernoulli hazard of 0.04 per eligible (S>0, not carrying) station, carried 5.5 beats of station size, then deposited."
+  },
+  "tokens": [
+   [
+    4576,
+    665
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_sorensen_tokens-are-real-but-the-sawtooth-is-not",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01006,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the step is discrete and of size T0(S\u00b11)-T0(S) ... per-kiv independent token events"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "follower dwell ... 0.78242\u00b10.00060, vs T0(14)=0.782345; T0(13)=0.794126; T0(0)=1"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "confirming per-kiv independent token events ... pack rates are the union of \u22485 per-kiv chances"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "drops switch on at travel-station \u22487\u20138 ... a minimum carry distance of \u22487\u20138 stations after the pickup station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "sawtooth bonus inconsistent with p_drop(S) (S=4 off by 10x)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "departure transit at boundary equals T0(0), not T0(20)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "zero positive jumps at first 7 travel-stations while negative jumps occur",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "leader pack fast conditional on +1 jump, asymmetric with -1",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's dwell at a station is set by that station's current integer sarn via T0(S), and sarn moves as one-unit tokens picked up and deposited after a minimum carry of about 7-8 stations in travel order."
+  },
+  "tokens": [
+   [
+    4477,
+    1194
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_empty-stations-are-not-sources-but-are-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00734,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "clean +1 jumps at stations 26\u201330, each paired with a -1 pickup D stations earlier"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the drop-station dwell in empty space will be shortened by (1-frac) of the T0(0)-T0(1) step"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "pack amplification: per-station union pickup probability \u224814% instead of \u22483%"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "drop exactly when cumulative dwell since pickup reaches 5.5 beats; a kiv can only take a token where sarn exists, but it deposits the token when its 5.5-beat timer expires"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "pickup rate not a per-station constant: zero pickup at empty stations",
+     "response": "patch"
+    },
+    {
+     "anomaly": "candidate +2 jumps at sarn station 22 vs union-capped +1 model",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv picks up one unit of sarn only at sarn-bearing stations and deposits it wherever a 5.5-beat cumulative-dwell timer expires, including empty stations."
+  },
+  "tokens": [
+   [
+    3677,
+    847
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P13_lindqvist_pack-saving-is-mostly-shared-but-kivs-do",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0067,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a 5.5-beat token drop speeds a station"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "published codes give identical pack gate times but data show diverging within-gate variance",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pure private/union saving refuted by segment-mean variance jump",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's dwell time is reduced by a Bernoulli drop saving with a large component shared by all co-located kivs and a small additional private component per kiv."
+  },
+  "tokens": [
+   [
+    3824,
+    654
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_brandt_one-token-at-a-time-carrying-kivs-make-n",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00889,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn comes in whole tokens: 'a kiv's hand is occupied by the one token it carries'; pickups/drops are integer \u00b11 (\u00b12) jumps"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "dwell/crossing depends on sarn via rate v(S) (e.g. 'v(S+2)', 'D=ceil(5.5v(S))'), but no explicit functional form is given"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "co-located kivs 'share the v(S+2) rate', implying no kiv-kiv interaction, but pace is not tied to kiv-independence explicitly"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs 'pick up' one unit of sarn and 'drop' it D stations later; a token 'will drop when cumulative dwell reaches 5.5 beats'"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "zero pickups in 836 carrying passages vs D755's unconditional p",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "single 2D pickup-to-pickup case in corpus",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "drop rate 0.027-0.030 vs PAPER-8490's finite-block 0.023",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "pack +2 stations inconsistent with union pack formula",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs carry at most one sarn unit at a time, picking it up with a fixed per-station hazard when empty and dropping it after a fixed carried distance of about 5.5 beats of dwell."
+  },
+  "tokens": [
+   [
+    4111,
+    1060
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P12_brandt_the-drop-station-is-counted-twice-masked",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00893,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each member's pickup trial is independent"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv makes a pickup trial at the station where it drops its token... carries it for a fixed amount... then sets it down"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E hazard 0.0366 below h=0.04",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "union pack formula misses n=5 by 3.6\u03c3",
+     "response": "patch"
+    },
+    {
+     "anomaly": "drop station possibly refractory (no trial)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Pickup trials occur at rate h=0.04 at every non-carrying station including the drop station, carried units are dropped after D stations (5.5 beats), giving renewal rate 1/(D+24) and binomial pack savings."
+  },
+  "tokens": [
+   [
+    4981,
+    776
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_lindqvist_the-5-5-is-a-carry-timer-drops-occur-a-f",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00789,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$v=(1+0.030S)^{0.70}$; $\\Delta T=T_0(S)-T_0(S+1)$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv that picks up a token drops it exactly $D(S)$ stations later... the token is dropped when carrying dwell reaches 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E sawtooth coefficient 5.5 in speed law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "One S=14 pair had double distance 16",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv carrying a picked-up unit drops it at the station where accumulated carrying dwell first exceeds 5.5 beats, shortening that drop station's dwell by the overshoot fraction times the sarn-step in crossing time."
+  },
+  "tokens": [
+   [
+    3702,
+    948
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_kowalczyk_sarn-is-integer-fractional-deposits-are",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00759,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "fractional deposit x is stochastically rounded per station per repeat to floor x with probability 1-{x} and to ceiling x with probability {x}"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "speeds are T_0(S)=(1+0.030S)^(-0.70)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a pickup depletes the station for the following co-located kivs (station state, not kiv identity, governs)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "every pickup is followed by a drop exactly 6 stations later, D=ceil(5.5v(1)), as the timer requires"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fractional deposits read as 0 or 1 on gauges, not stored continuously",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Pickup hazard at S=1 is 0.020, 6 sigma below universal 0.040",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn is integer-valued: fractional deposits are stochastically rounded to floor or ceiling per station, and the pickup hazard is 0.020 at S=1 versus 0.040 at S>=2, with drops fixed 6 stations after pickups."
+  },
+  "tokens": [
+   [
+    4416,
+    652
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_castellanos_the-token-has-a-5-5-beat-lifetime-not-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01067,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn jumps of \u00b11 at visited stations; tokens are conserved per kiv, one at a time"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "v=(1+0.030S)^0.70=1/T_0; a dwell needs one unit of progress at rate v(S), so normally takes T_0=1/v"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "on a ring, v is replaced by v/G because dwells are GT_0, so D=ceil(5.5v/G)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "empty, pickup and carrying dwells are all T_0(S); crossing time depends only on the station's sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A pickup at station a is followed by a drop at exactly a+D... The drop occurs e=5.5-(D-1)T_0 beats into the drop-station dwell"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "sawtooth bonus varies 12x while drop rate is S-independent",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "one drop distance of 16 at S=14",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up one unit of sarn after a dwell and drops it 5.5 beats later, mid-dwell, at the first station whose cumulative dwell time since pickup exceeds 5.5 beats."
+  },
+  "tokens": [
+   [
+    4825,
+    1239
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_the-sawtooth-is-a-5-5-beat-token-timer-l",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01266,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a saving fraction of the full $T_0(S{+}1)-T_0(S)$ step; sarn moved as whole tokens picked up and dropped"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$v=(1+0.030S)^{0.70}$; dwell is $T_0=1/v$; drop dwell $\\mathrm{frac}\\cdot T_0(S)+(1-\\mathrm{frac})T_0(S{+}1)$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "with dwell $T_0G$ predicts $D=\\lceil5.5v/G\\rceil$ ... reciprocal $G$ on rings"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "no carrying-state speed, no per-kiv speed term; carrying dwells are normal; crossings depend only on station sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a token picked up after a dwell is dropped 5.5 beats later ... at distance $\\lceil5.5v\\rceil$ in travel order"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "41st corpus pair at distance 16, not 8",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "S=4 drop rate nonzero but bonus ~0, S=5 bonus 12x higher at only 1.9x drop rate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "unexplained positive jump at S=24 with no preceding pickup",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-14BA's ~7-station switch / follower dwell T0(S+1)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A token of sarn picked up at a station is deposited a deterministic ferry distance ceil(5.5v) stations later in travel order, 5.5 beats after pickup, landing mid-dwell and shortening the actor's drop-station dwell by (1-frac(5.5v)) of a full T0 step, with no effect on pickup or carrying dwells."
+  },
+  "tokens": [
+   [
+    5041,
+    1605
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P14_castellanos_the-cohort-codes-are-off-by-one-station",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00915,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "dwell T_0(S)G per station ... saving r[T_0(S)-T_0(S+1)]"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup Bernoulli H=0.04 after the dwell ... a 5.5-beat timer over actual (G-scaled) dwells, dropping at any destination S"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "destination-dwell gate times mismatch observed gate runs",
+     "response": "patch"
+    },
+    {
+     "anomaly": "inverted saving fraction gives wrong S=4, S=5 bonuses",
+     "response": "patch"
+    },
+    {
+     "anomaly": "not cohorts guard suppresses renewal drop rate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "own-kiv pack savings misfit co-located pack runs",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Absolute gate times are sums of departure-station dwells, with kivs picking up sarn probabilistically after each dwell and dropping it 5.5 beats later, giving a dwell saving equal to the remaining fraction of a T0 step shared among co-located kivs."
+  },
+  "tokens": [
+   [
+    4126,
+    1114
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_kowalczyk_the-hazard-is-not-a-function-of-s-untouc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00789,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "untouched integer S=1 has a halved pickup hazard"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "History of the kiv - ever picked up, ever dropped, position, time since release - does not set h. What is special is the station"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn... carries it... then sets it down; 'a first pickup with its drop 6 stations later'"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "just-dropped S=1 relays at 0.040 while untouched S=1 is 0.020, so hazard cannot be a function of current sarn alone",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "double-trial and per-token provenance accounts overpredict masked pickups at S>=2 drop stations",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The pickup hazard is a normal per-visit trial h0(S)=0.02 min(S,2), raised to 0.040 for any not-carrying kiv whose dwell at a station contains a just-occurred drop, local to that dwell."
+  },
+  "tokens": [
+   [
+    4215,
+    801
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_empty-space-is-not-empty-after-a-drop-to",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00863,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "drop-station savings only shorten dwells; departure dwells, T_0(S) dwells"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "every not-carrying kiv then present at that station makes a trial at the full rate; five independent per-member trials"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn ... starting a second 5.5-beat carry at 4% per empty drop"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "tail drops in empty space exceed dropper-only relay prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "untouched S=1 first-pickup hazard 0.0246 not 0.04",
+     "response": "patch"
+    },
+    {
+     "anomaly": "just-dropped empty station hazard differs from untouched S=1 station",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Pickup trials at a station depend on the current sarn at the trial instant and are made by every not-carrying kiv present, with hazard h(S) rising from about 0.025 at S=1 to a saturated 0.04 at S>=2, and sarn carried for a fixed 5.5-beat timer before deposit."
+  },
+  "tokens": [
+   [
+    3887,
+    1056
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_halloran_the-hazard-is-a-saturating-rise-not-a-st",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01002,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer sarn; h(S) defined per integer unit level"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "T_0(S)=(1+0.030S)^{-0.70}; v=(1+0.030S)^{0.70}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup probability at station i; drops at i are p_{i-D}; 5.5-beat timer, carried fixed D=ceil(5.5v)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "h(19)=0.048-0.049 exceeds step-law 0.040",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "h(2)=0.0296 below step-law 0.040",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The pickup hazard rises gradually with integer sarn as h(S)=0.050 S/(S+1.5), replacing a two-level step law."
+  },
+  "tokens": [
+   [
+    5356,
+    905
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_farrokhzad_the-hazard-steps-again-at-high-sarn-h-0",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0074,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "corpus law is already piecewise-constant in integer S (0.02 at S=1, 0.04 at 2-14); stochastic-rounding expectation for fractional deposits"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=19 hazard excess (~0.049) above constant h=0.040 for S>=2",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The pickup hazard is piecewise constant in integer sarn level: h=0 at S=0, 0.02 at S=1, 0.040 for 2<=S<=14, and 0.05 for S>=15."
+  },
+  "tokens": [
+   [
+    4568,
+    577
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_farrokhzad_fractional-sarn-is-not-sarn-deposits-are",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.009,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn in this laboratory is integer-valued; a fractional deposit is a per-station lottery, floor(x) w.p. 1-{x} and ceil(x) w.p. {x}"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "dwell T_0(S)=(1+0.03S)^{-0.70} at the deposited S"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "drops exactly 6 stations after pickups; 6=ceil(5.5(1.03)^0.70) is the 5.5-beat timer at S=1"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional deposits do not stay fractional; gauges cluster on integers",
+     "response": "patch"
+    },
+    {
+     "anomaly": "first-pickup hazard at S=1 is 0.018, not 0.04",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Deposits are stochastically rounded per station to integers with the upward probability equal to the fractional part, all dynamics act on the rounded integer, and the pickup hazard is 0.02 at S=1 and 0.04 at S>=2."
+  },
+  "tokens": [
+   [
+    4120,
+    1082
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_co-presence-is-not-the-cause-of-the-s-19",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00929,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "At $S=19$, $v=(1.57)^{0.70}=1.371$ ... dwell $0.729$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no co-presence, shared-dwell or simultaneous-pickup interaction can operate"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "drops a token picked up at block station $a$ exactly 8 stations later in travel order"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "h=0.048 at S=19 vs corpus step law h=0.040 for S>=2",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The per-visit pickup hazard is not a constant 0.040 for all S>=2 but rises to about 0.049 at S=19, independent of kiv co-presence or pack structure."
+  },
+  "tokens": [
+   [
+    4488,
+    1015
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_farrokhzad_the-relay-anomaly-does-not-replicate-jus",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00876,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hazard depends on current sarn alone, h(1)\u22480.025, h(S\u22652)=0.040, h(0)=0"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickups at 13-20... relay drops at 27-32; 5.5-beat timer, drop of the carried sarn unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's origin-dependent relay hazard (0.04 for just-dropped S=1 vs 0.025 untouched)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Pickup hazard is a function of current integer sarn only, h(0)=0, h(1)\u22480.025, h(S\u22652)=0.040, with no dependence on the token's origin."
+  },
+  "tokens": [
+   [
+    3868,
+    1108
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_achterberg_the-hazard-has-a-second-step-pack-data-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01036,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "At S=14, v=(1.42)^{0.70}=1.279, 5.5v=7.03, D=ceil(5.5v)=8"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "single and pack agree at each S ... the anomaly is an S effect, not co-presence and not a trail"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "P_i pickups at i, D_i=P_{i-8} drops at i ... The 5.5-beat timer, D=ceil(5.5v) ... are unchanged"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "S=19 pack pickup hazard 0.049 exceeds corpus constant 0.040",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA excluded S=30 cliff run showing elevated single-kiv hazard",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-visit pickup hazard is a function of the station's current sarn level alone, stepping from 0.040 for 2<=S<=14 to 0.050 for S>=15, with pickup and drop after a fixed carry distance in station size."
+  },
+  "tokens": [
+   [
+    4886,
+    1147
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_no-fresh-drop-trial-at-either-s-2-or-s-1",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01129,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hazard depends only on current integer S: 0 at 0, 0.020 at 1, 0.040 at >=2; tokens picked up one per member"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "In uniform S=19, v=(1.57)^{0.70}=1.371 ... block T_0(19)=0.729, empty 1.0"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a token picked up in the previous 7 stations; cumulative dwell ... exceeds 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier S=14 relay ratios larger than S=19",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Non-drop 5-pack hazard 0.048 above corpus single-kiv 0.040",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's pickup hazard at a station depends only on that station's current integer sarn level, with no extra trial at drop instants and no fresh-drop boost."
+  },
+  "tokens": [
+   [
+    4411,
+    1511
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_kowalczyk_the-fresh-drop-boost-is-a-counting-artef",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01288,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "relay drops at +6... every token carried out of the block drops in 21-26; relay tokens drop at +6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA outlying relay rate 0.203 that other runs fail to reproduce",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "apparent fresh-drop relay boost (h=0.040 vs untouched h(1)=0.025)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Pickup hazard depends only on a station's current sarn level (h(0)=0, h(1)=0.025, h(S>=2)=0.040), with no extra trial at the drop instant, and carried sarn is deposited a fixed distance downstream."
+  },
+  "tokens": [
+   [
+    4314,
+    874
+   ],
+   [
+    4314,
+    768
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_achterberg_relay-is-not-a-hot-station-a-token-drop",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": null,
+  "cost_usd": 0.01315,
+  "codes": null,
+  "tokens": [
+   [
+    3761,
+    1290
+   ],
+   [
+    3761,
+    615
+   ]
+  ],
+  "error": "invalid JSON"
+ }
+]

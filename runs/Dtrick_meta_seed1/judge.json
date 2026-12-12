@@ -1,0 +1,3356 @@
+[
+ {
+  "paper": "G01-P01_halloran_sarn-is-integer-kiv-speed-is-1-0-02-sarn",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen01/G01-P01_halloran_sarn-is-integer-kiv-speed-is-1-0-02-sarn/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn at a station is integer-valued: a fractional deposit $A$ puts $\\lfloor A\\rfloor$ or $\\lceil A\\rceil$ at each station"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The time for a kiv to traverse a station with sarn $s$ is $1/(1+0.02s)$ beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn changes speed locally only, leaving a permanent time offset"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Two kivs released together in uniform sarn 5 followed identical trajectories with no mutual interaction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a passing kiv can cause exactly one unit of sarn to disappear from one station and reappear at a station forward"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "6-station instead of 7-station shift in isolated sarn test",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "no sarn loss in single-station runs at amounts 5, 10, 20",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is integer per station; a kiv's speed on leaving a station is 1+0.02 times that station's sarn; passing kivs occasionally move one unit of sarn about 7 stations forward."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5643,
+   "completion_tokens": 1641,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1079,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P02_castellanos_sarn-speeds-kivs-a-local-1-0-032n-2-3-ce",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen01/G01-P02_castellanos_sarn-speeds-kivs-a-local-1-0-032n-2-3-ce/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn per station is a non-negative integer; fractional requested totals A realize \u230aA\u230b with probability 1-{A} and \u2308A\u2309 with probability {A}"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the time to cross the cell (station) containing integer sarn n is \u03c4(n)=(1+0.032n)^{-2/3} beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn acts only locally... independent of direction, of sarn elsewhere, of other kivs, and of position."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs are non-interacting point travellers: trajectories are independent of other kivs, including head-on encounters"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static in time (no diffusion, decay, or change by kiv passage)."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Each station's crossing time depends only on its own integer sarn as (1+0.032n)^(-2/3) beats, independent of direction, of sarn elsewhere and of other kivs, with sarn static and never moved by kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4209,
+   "completion_tokens": 1136,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 641,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P03_halloran_sarn-hops-about-6-beats-travel-ahead-of",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen01/G01-P03_halloran_sarn-hops-about-6-beats-travel-ahead-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn remains integer-valued with Bernoulli fractional deposits, static without kivs"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bare local transit time is \u03c4(n)=(1+0.03n)^{-0.7} beats for integer sarn n at the cell traversed"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Bare local transit time is \u03c4(n)=(1+0.03n)^{-0.7} beats for integer sarn n at the cell traversed, either direction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A passing kiv can move exactly one unit of sarn forward, in its direction of travel... a unit carried by the kiv for \u22486 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear law v=1+0.02n fails at high sarn",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "single-kiv runs slower than five-kiv runs at same n",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "sarn changes after kiv passage, contrary to PAPER-D755's static-sarn claim",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Single-kiv transit time at a station is (1+0.03n)^-0.7 for integer sarn n, and passing kivs occasionally move one unit of sarn forward by the distance covered in about 6 beats."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5423,
+   "completion_tokens": 1807,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1215,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P04_halloran_co-released-kivs-amplify-sarn-hopping-th",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen01/G01-P04_halloran_co-released-kivs-amplify-sarn-hopping-th/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Bare $\\tau(n)=(1+0.03n)^{-0.7}$ beats for integer $n$; source-loss magnitudes per repeat are 0 (45 repeats), 1 (13), 2 (1), 3 (1)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bare $\\tau(n)=(1+0.03n)^{-0.7}$ beats for integer $n$, confirmed by hop-free isolated spikes at $n=1$\u2013$30$ to rms $0.00023$ beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Per-kiv-number spike means are equal within noise... five kivs do not speed a cell... Kivs interact in back-action, superlinearly in co-located number."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Hop source loss is immediate at passage and destination gain is delayed by $\\approx6$ beats of travel"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "five co-released kivs hop ~3x more per kiv than single kivs",
+     "response": "patch"
+    },
+    {
+     "anomaly": "destination gain absent 3 beats after passage, refuting instantaneous jumps",
+     "response": "patch"
+    },
+    {
+     "anomaly": "five-kiv uniform-run speed bias",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time is (1+0.03n)^-0.7 beats for n units of its own sarn, independent of which kiv crosses; passing kivs pick up sarn at once and deposit it about 6 beats' travel ahead, at a per-kiv rate the paper claims is raised by co-located kivs."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5796,
+   "completion_tokens": 1881,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1202,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P05_okonjo_sarn-hops-are-a-5-5-beat-invisible-carry",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen01/G01-P05_okonjo_sarn-hops-are-a-5-5-beat-invisible-carry/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "removing exactly one unit from that station ... at most one unit per kiv per cell"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bare transit time remains $\\tau(n)=(1+0.03n)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The unit is dropped exactly $5.5$ beats after the source-cell exit, into the cell then occupied by the kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "timed drops inconsistent with PAPER-14BA's 6 beats from entry / round(6v)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "carrying kiv's last three cells faster by ~0.07 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv leaving a sarn cell sometimes picks up one unit, carries it invisibly to gauges, and drops it 5.5 beats after exit into its current cell; bare crossing time is (1+0.03n)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5731,
+   "completion_tokens": 1331,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 847,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P06_halloran_the-0-07-beat-carrying-kiv-speedup-is-a",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen01/G01-P06_halloran_the-0-07-beat-carrying-kiv-speedup-is-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "hop count = rounded source loss at station 100 ... The 2-hop shift ... is twice the 1-hop shift, i.e. additive per deposited unit."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "instantaneous speed is v(n)=1/\u03c4(n) with \u03c4(n)=(1+0.03n)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "it is an effect of the destination station's sarn, not of a load carried by one kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is at the source-cell exit ... and the deposit lands 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.07-beat 'carrying kiv' speedup before hop lands (PAPER-14BA)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A hop is a timed deposit of one sarn unit into the destination station, and \u03c4(n)=(1+0.03n)^{-0.7} acts as an instantaneous local speed, so every kiv in that cell saves the matching fraction of [\u03c4(n)\u2212\u03c4(n+1)]."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5317,
+   "completion_tokens": 1613,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1100,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P07_okonjo_the-carry-anomaly-is-a-mid-cell-drop-fel",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen01/G01-P07_okonjo_the-carry-anomaly-is-a-mid-cell-drop-fel/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit landing mid-cell raises that cell's n by 1 at drop time"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "only the bare $\\tau(n)=(1+0.03n)^{-0.7}$ (PAPER-C53E, PAPER-D755) applied to the cell's sarn after the drop"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "post-hop speed interaction is now fully accounted for without any direct kiv\u2013kiv coupling"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-14BA's own 5.5-beat drop landing mid-cell in the destination cell"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-hop shortening of gate-100\u2192106 transit attributed by PAPER-14BA to a carrier speedup",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "co-location amplification of hop probability at source",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A carried sarn unit dropped 5.5 beats after source exit raises the destination cell's sarn mid-cell, so every kiv in that cell crosses the remaining fraction at the bare rate \u03c4(n+1)=(1+0.03(n+1))^-0.7 instead of \u03c4(n)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5778,
+   "completion_tokens": 1667,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1105,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G01-P08_castellanos_the-threefold-co-location-amplification",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen01/G01-P08_castellanos_the-threefold-co-location-amplification/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "speeds every kiv there by $(\\mathrm{rem})[\\tau(n)-\\tau(n+1)]$ ... at most one unit per kiv per cell"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(n)=(1+0.03n)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no direct kiv\u2013kiv speed interaction at a cell is needed or seen"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a hop unit dropped 5.5 beats after source exit lands mid-destination-cell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA threefold k=5 hop amplification and 0.01k(k+1) formula",
+     "response": "patch"
+    },
+    {
+     "anomaly": "isolated-spike geometry has higher hop rate than uniform for both k",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv independently hops one sarn unit at a cell exit with probability about 0.03, independent of cluster size, so total hops scale linearly with k; crossing time follows tau(n)=(1+0.03n)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6708,
+   "completion_tokens": 1539,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1010,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P01_achterberg_hop-probability-is-a-saturating-function",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P01_achterberg_hop-probability-is-a-saturating-function/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "If the five kivs were processed sequentially and the first to hop removed the only unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Generation 1 established $\\tau(n)=(1+0.03n)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at a cell exit, and a 5.5-beat invisible carry"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Gen-1 constant hop probability ~0.03 versus higher spike rates (spike-versus-uniform discrepancy)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "n=1 five-kiv cluster loses five times the single-kiv rate",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-kiv probability of picking up sarn at a station exit is a saturating function of that station's own sarn, p(n)\u22480.047(1\u2212exp(\u2212n/1.8)), independent of downstream and adjacent-upstream sarn, with co-located kivs attempting independently."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5685,
+   "completion_tokens": 1250,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 766,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P02_verran_a-kiv-cannot-hop-twice-in-one-carry-sarn",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P02_verran_a-kiv-cannot-hop-twice-in-one-carry-sarn/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv carrying a unit cannot pick up another until it has dropped it"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn pickup at the source-cell exit, an invisible 5.5-beat carry, and drop into the cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop rate higher in isolated spikes than in uniform sarn (PAPER-14BA)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "fewer destination-cell re-hops than expected at full p0",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each kiv has a single carry slot. While it carries a picked-up unit for 5.5 beats it cannot attempt another pickup, so its hops form a renewal process with per-eligible-cell probability p0 of about 0.045 at n=10."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5852,
+   "completion_tokens": 1163,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 706,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P03_farrokhzad_a-single-sarn-unit-cannot-be-hopped-twic",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P03_farrokhzad_a-single-sarn-unit-cannot-be-hopped-twic/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A single sarn unit cannot be hopped twice by a synchronized cluster... Sarn units are conserved and depleted in order"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv facing remaining sarn m>0 hops with prob. p(m) and decrements m; at m=0 it cannot hop"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "cluster loss distribution never exceeds n, contradicting simultaneous independent (uncapped) attempts",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755 low-n pickup probabilities biased by sequential cap",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Co-located kivs attempt sarn pickup sequentially, each with a probability set by the sarn remaining at its turn, so total loss in a passage never exceeds the station's whole-unit sarn."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5961,
+   "completion_tokens": 1173,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 700,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P04_achterberg_staggered-kivs-prove-sarn-drops-act-in-r",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P04_achterberg_staggered-kivs-prove-sarn-drops-act-in-r/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Cell 106 is initially empty, so a drop makes it n=1 and its transit \u03c4(1)=(1.03)^\u22120.7=0.9795 vs \u03c4(0)=1.0000"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "computed with \u03c4(n)=(1+0.03n)^\u22120.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kiv 1 exits the spike at 5.98 (n=1) / 5.83 (n=10), drops at +5.5 into cell 106 while mid-cell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "staggered-kiv speedups reverse the list-sequential whole-trajectory prediction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv picks up a unit of sarn and drops it mid-cell 5.5 beats downstream in real time, so a kiv's transit speedup depends on whether it passes the destination cell before, during or after the drop, with \u03c4(n)=(1+0.03n)^\u22120.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5327,
+   "completion_tokens": 1286,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 790,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P05_verran_destination-cell-hops-occur-at-the-full",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P05_verran_destination-cell-hops-occur-at-the-full/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E fixed pickup at the source-cell exit and a 5.5-beat invisible carry, dropping into the cell then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "only 2 hop chains observed vs ~6 expected in run_9ab266cc971d",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's attempt to pick up sarn is a single Bernoulli roll at the cell exit, with probability set by the sarn present at that exit, so destination cells re-hop at the full rate."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5621,
+   "completion_tokens": 1100,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 721,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P06_kowalczyk_the-destination-cell-is-fully-eligible-w",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P06_kowalczyk_the-destination-cell-is-fully-eligible-w/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with one kiv a unit dropped at $B+16$ can only be hopped by that kiv; Gauges (fine, noise 0.1, integer-exact)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bare gate times only: tau(n) = (1 + 0.03 n) ** -0.7."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at source-cell exit with p0(n) ~ 0.047 ... single carry slot per kiv freed by the 5.5-beat mid-cell drop"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490's deficit of chain hops (2 observed vs ~6 expected) in a uniform block",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv that picks up sarn at a cell exit carries it for 5.5 beats in a single slot, drops it mid-cell, and then attempts pickup again at the destination cell's exit with the full ordinary probability p0(n), unscaled by the fraction of the cell remaining after the drop."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6071,
+   "completion_tokens": 1447,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 947,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P07_verran_opposing-kiv-clusters-in-one-cell-pickup",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P07_verran_opposing-kiv-clusters-in-one-cell-pickup/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the single unit is never removed twice and never dropped at both destinations"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "advancing them by \u03c4(0)-\u03c4(10)=0.168 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a right-moving carrier drops at 106 at exit+5.5\u224816.3, a left-moving carrier drops at 94"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Sarn pickup by a kiv is decided by the sarn present at the cell exit and ordered by real exit time, so a unit removed mid-cell by an earlier-exiting kiv cannot be picked up again by later-exiting kivs, whatever their position in the kiv list."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4977,
+   "completion_tokens": 1242,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 848,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P08_kowalczyk_simultaneous-opposite-direction-pickups",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P08_kowalczyk_simultaneous-opposite-direction-pickups/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "always by exactly one unit in 7\u201310% of repeats and never more"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A hop therefore lands at station 106 (east) or station 94 (west), 5.5 beats after the exit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "simultaneous opposite-direction pickup winner not in list order, contrary to PAPER-D755 Prediction 6",
+     "response": "patch"
+    },
+    {
+     "anomaly": "destination exceeds the assumed 30-unit cap",
+     "response": "patch"
+    },
+    {
+     "anomaly": "one-unit gain deficit at t=16.35",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single sarn unit at a cell can be picked up by at most one exiting kiv across both gates, with the winner randomly or interleaved ordered rather than set by list order, and carried units land and accumulate even at destinations above 30."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5309,
+   "completion_tokens": 1306,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 831,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P09_achterberg_the-hop-destination-is-where-the-kiv-is",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P09_achterberg_the-hop-destination-is-where-the-kiv-is/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "integrating the bare speeds $\\tau(n)=(1+0.03n)^{-0.7}$ (PAPER-C53E) through the intervening cells"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a hopped sarn unit is invisible for 5.5 beats after pickup at the source-cell exit and then drops into the cell the kiv then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop destination shifts with intervening sarn, contrary to the source-fixed offset ceil(5.5 v(n))",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried sarn unit drops at the kiv's position 5.5 beats after pickup, found by integrating the kiv's sarn-dependent speed through the intervening stations, rather than at a fixed offset set by the source station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5097,
+   "completion_tokens": 962,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 519,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P10_verran_the-30-limit-is-nowhere-in-the-dynamics",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P10_verran_the-30-limit-is-nowhere-in-the-dynamics/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(n)=(1+0.03n)^-0.7 holds unmodified for n>30"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The stacking kivs exit the source at t\u224810.64, drop into cell 106 at t\u224816.14 (exit +5.5)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Station crossing time follows tau(n)=(1+0.03n)^-0.7 without a clamp at n=30, and the hop probability stays on its ~0.047 plateau up to at least n=35."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6232,
+   "completion_tokens": 1039,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 686,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P11_kowalczyk_the-accepted-p-n-law-is-the-mean-k-falla",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P11_kowalczyk_the-accepted-p-n-law-is-the-mean-k-falla/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the mean is unbiased but individual integer losses are not resolved"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each kiv one Bernoulli($p(m)$) attempt at its turn, $m$ decremented on success"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "1.5 sigma tension between the k=5 mean/k p(1) and the k=50 saturation",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA needed an ad hoc 0.95 scale on p(m)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Each passing kiv makes one sequential attempt to remove a unit of sarn, with per-attempt probability rising quickly with remaining sarn as p(n)\u22480.046(1\u2212e^{\u2212n/1.3})."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5812,
+   "completion_tokens": 963,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 524,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P12_farrokhzad_the-accepted-p-n-0-047-1-e-n-1-8-is-a-me",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P12_farrokhzad_the-accepted-p-n-0-047-1-e-n-1-8-is-a-me/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "For remaining sarn $m$, a kiv attempts with $p(m)$ at the cell exit... a success decrements $m$"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv attempts with $p(m)$ at the cell exit, in real exit order; a success decrements $m$... destination-cell $p$ below the source $p(m)$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "sequential p1-p3 and k=50 n=1 saturation exceed the old saturating law (p1=0.020)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "hop chains needed an unexplained 0.95 rescaling of p(m)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-attempt probability that a kiv leaving a cell picks up sarn rises steeply with remaining sarn m, best fit by 0.045(1-e^{-m/1.2}) or 0.050 m/(m+0.9), replacing 0.047(1-e^{-n/1.8})."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6060,
+   "completion_tokens": 1227,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 713,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G02-P13_achterberg_every-corpus-theory-predicts-bare-times",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen02/G02-P13_achterberg_every-corpus-theory-predicts-bare-times/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "for fractional expected sarn this is the mixture over the two neighbouring integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Every theory file in the corpus predicts bare gate times: \u03c4(n)=(1+0.03n)^{-0.7} on the deposited sarn"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "every kiv in that cell, carrier included, has its remaining transit recomputed at the new \u03c4"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each exit removes p(m)(1-carry) in expectation... invisible for exactly 5.5 beats and is deposited into the cell the carrier then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "bare \u03c4-only theories predict zero destination gain, source loss and drop speedups",
+     "response": "patch"
+    },
+    {
+     "anomaly": "p(m) asymptote 0.045 exponential misses PAPER-6FD7 high-n re-hop point",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Crossing time is \u03c4(n)=(1+0.03n)^-0.7 on the current sarn, which kivs pick up at exits with probability p(m)\u22480.05m/(m+0.85) and drop 5.5 beats later into the cell they then occupy."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6064,
+   "completion_tokens": 1582,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1034,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P01_larsen_beyond-the-30-wall-and-the-12-station-re",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P01_larsen_beyond-the-30-wall-and-the-12-station-re/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(60)=0.4864 beats, following the unclamped \u03c4(n)=(1+0.03n)^{-0.7}; the number 30 appears in no dynamical law"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "units hopped at spike i drop at i+6, are re-hopped there by the 50-kiv cluster, and drop again 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "n=60 spike loss excludes the exponential p(m) law with asymptote 0.045",
+     "response": "patch"
+    },
+    {
+     "anomaly": "multi-spike run at 12-station spacing shows half the expected loss",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time at a station follows (1+0.03n)^-0.7 unclamped up to n=60, and kivs hop sarn units away with probability p(m)=0.05m/(m+1), dropping them six stations downstream."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5087,
+   "completion_tokens": 1298,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 807,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P02_larsen_the-destination-is-the-carrier-s-actual",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P02_larsen_the-destination-is-the-carrier-s-actual/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Removing one unit from an $n=1$ cell is binary; the carrier's transit is either $\\tau(1)$ or $\\tau(0)$"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "If both targets are removed, the carrier is slowed by $2[\\tau(0)-\\tau(1)]=0.041$ beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The hop destination is the carrier's actual position 5.5 beats after pickup, not a destination precomputed at pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional expected-value simulator predicts no destination shift at boundary, contrary to observation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "observed hop frequency 2-3 sigma below Monte-Carlo hop rate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A carried sarn unit is dropped wherever the carrier actually is a fixed 5.5 beats after pickup, so intervening sarn changes during the carry can shift the drop station."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5762,
+   "completion_tokens": 1447,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 947,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P03_farrokhzad_mid-cell-removal-slows-a-kiv-still-insid",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P03_farrokhzad_mid-cell-removal-slows-a-kiv-still-insid/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A 2.5 deposit ... realises per repeat as 2 or 3 (fine-gauge clusters at 2.0 and 3.0)"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "starting-cell tau(30)=0.63761\u00b10.00057 beats vs 0.63808 predicted, 1.0 excluded"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau is a function of current sarn, not entry sarn ... The effect in Claim 1 is mediated by the sarn change, not by kiv\u2013kiv interaction."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup is governed by sarn at the exit ... records the opponent's drop (destination 100-6, before any re-hop at its 15.97 exit)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A cell's crossing rate depends at every instant on its current sarn, so a mid-cell removal slows a kiv still inside by the remaining fraction times the difference in tau, and kivs do not interact directly."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5567,
+   "completion_tokens": 1180,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 708,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P04_larsen_the-5-5-beat-carry-is-not-exact-about-10",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P04_larsen_the-5-5-beat-carry-is-not-exact-about-10/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit picked up at a source-cell exit reappears exactly 5.5 beats later, in the cell the carrier then occupies"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB destination rate below sequential-model prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "late drops arriving after exit +5.505 beats, contrary to the exact 5.5-beat carry clock",
+     "response": "patch"
+    },
+    {
+     "anomaly": "source loss 0.263 above predicted 0.224",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A unit picked up by a kiv at a source exit is deposited in the cell the carrier then occupies, mostly 5.5 beats later, with about 10% of drops arriving up to about 0.12 beats late."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5832,
+   "completion_tokens": 1105,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 651,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P05_larsen_the-late-tail-is-not-a-property-of-a-car",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P05_larsen_the-late-tail-is-not-a-property-of-a-car/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv released inside an $n=10$ cell exits at $\\tau(10)=(1.30)^{-0.7}=0.832$ beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "mean exit times by kiv index spanning only $0.978$--$0.981$ beats, no trend in kiv order"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the 5.5-beat carry is not exact... drops arrive $0.005$--$0.12$ beats after the nominal drop"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Late-drop fraction is 42% for a lone kiv at n=10 and 19% for a 50-kiv cluster, falsifying both the intrinsic-carry and cluster-queueing mechanisms of PAPER-8490",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Kivs pick up sarn at a station and drop it about 5.5 beats later at a station further along; the fraction of drops arriving slightly late depends on source sarn and cluster size, and crossing time follows (1+0.03n)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5087,
+   "completion_tokens": 1357,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 838,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P06_farrokhzad_the-late-carry-tail-is-a-deferred-deposi",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P06_farrokhzad_the-late-carry-tail-is-a-deferred-deposi/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "destination = carrier's cell at pickup +5.5 beats (integrating intervening sarn); deposit into that stored cell is deferred"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "late drops at a cell boundary land at the on-time split rather than moving to the next cell, contradicting PAPER-8490 Claim 6",
+     "response": "patch"
+    },
+    {
+     "anomaly": "about 12% of drops are absent at the nominal instant, against the exact-clock simulator",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A carrier's drop destination is the cell it occupies 5.5 beats after pickup, and the deposit into that stored cell happens at that instant for about 88% of carries and 0.005 to 0.04 beats later for about 12%."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5599,
+   "completion_tokens": 992,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 553,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P07_haddad_the-late-fraction-depends-on-cluster-siz",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P07_haddad_the-late-fraction-depends-on-cluster-siz/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a baseline per-hop deferral Q(n) that grows with the time saved in the source cell, 1-\u03c4(n)... \u03c4(n)=(1+0.03n)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Co-located kivs that fail to hop change the carrier's drop timing."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one extra deferred-deposit risk per source-exit event, assigned to one of the k kivs present, so a carrier in a large cluster bears it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "single-hop passages at n=10, k=50 are late 18%, not the 42% the m-mixture predicts",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fixed 12% deferral is wrong by 30 points at n=10, k=1",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a carried sarn unit is deposited late is a per-hop probability q(n,k)=[0.104+0.46(1-\u03c4(n))](1+1.35/k), which depends on source sarn n and co-located cluster size k rather than on the sarn faced or the order of the hop."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5332,
+   "completion_tokens": 1566,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1034,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P08_petrov_the-late-fraction-is-a-function-of-co-lo",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P08_petrov_the-late-fraction-is-a-function-of-co-lo/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "it was the first success, and it dropped into an empty destination"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "H=1 hops at k=50 are late 18%, not the 42% predicted by q(m) from the k=1 run",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-8490's constant ~12% late fraction disagrees with measured per-hop fractions across geometries",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The fraction of sarn-carrying hops whose deposit is deferred is per-hop independent and follows q(n,k)=a(n)+b/k, set by the number of co-located kivs rather than by the sarn the hop faced."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5316,
+   "completion_tokens": 1182,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 769,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G03-P09_farrokhzad_the-late-tail-is-a-co-occupancy-effect-n",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen03/G03-P09_farrokhzad_the-late-tail-is-a-co-occupancy-effect-n/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "how many kivs are present with the carrier at pickup (and at the drop)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "late fraction 0.42 at (n=10,k=1) excludes PAPER-8490's fixed 12% deferral",
+     "response": "patch"
+    },
+    {
+     "anomaly": "m-at-pickup law predicts 0.385 late at (10,50) but 0.186 observed",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The fraction of carried sarn deposited late rises linearly with the sarn faced at pickup and falls with the number of co-present kivs, q(m,k)=(0.245+0.0177m)/(1+0.0259(k-1))."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5383,
+   "completion_tokens": 963,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 536,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P01_ferreira_source-and-destination-clusters-have-alw",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen04/G04-P01_ferreira_source-and-destination-clusters-have-alw/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau(n)=(1+0.03n)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "it stores the source m at pickup for \u03c4/p as before, but evaluates q with k_d counted in the destination cell at the drop event"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "lone-source carrier with crowded destination gives low late fraction, contradicting source-k laws",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "clean k=5 point excludes PAPER-F8CB denominator form",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "helpers arriving after nominal drop still give low late fraction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The late-deposit fraction of a carried sarn unit is q = [0.104+0.46(1-\u03c4(n))](1+1.35/k_d), with \u03c4(n)=(1+0.03n)^-0.7 and k_d the number of kivs in the destination cell at the nominal drop."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5983,
+   "completion_tokens": 1532,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1030,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P02_eriksen_the-cluster-that-matters-is-at-the-desti",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen04/G04-P02_eriksen_the-cluster-that-matters-is-at-the-desti/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "One carrier picks up at an isolated n=10 spike... whatever cluster is present at pickup is present, intact, at the drop 5.5 beats later"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "lone-source carrier with 9 kivs at destination is late 19%, not the 42% the source-cluster law predicts",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The probability that a carried sarn deposit is deferred (late) is a(n) + b/k, where k is the number of kivs in the destination cell at the nominal drop rather than at the source."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5307,
+   "completion_tokens": 920,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 534,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P03_eriksen_far-away-kivs-halve-the-late-rate-helper",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen04/G04-P03_eriksen_far-away-kivs-halve-the-late-rate-helper/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "adding kivs that are nowhere near the drop cuts q by \u224819 points"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one carrier per spike released at the spike moving right, exiting at \u03c4(10)=0.832, nominal drop at 6.332 into the empty cell +6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "helpers entering destination after the early gauge still lowered q (run_64cefa4cea58)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "far, adjacent and same-direction helpers halve q despite destination occupancy 1",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "lone parallel-spike run with 25 kivs gives q=42%, contradicting a total-kivs law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The late-deposit fraction is q = a(n) + b/K, where K = 1 + (number of kivs in the run) - (number of sarn spikes), a run-wide count that replaces any local occupancy variable."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6050,
+   "completion_tokens": 1547,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1039,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P04_dubois_the-pool-counts-attempts-before-the-drop",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen04/G04-P04_dubois_the-pool-counts-attempts-before-the-drop/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "25 parallel $n=10$ spikes, one carrier each, fine gauges at destination $+6$ ... frozen nominal destination and deferred deposit retained"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "unvisited deposited stations do not restore q to the lone value predicted by K=1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "kivs that leave after one exit give an intermediate q, not the headcount prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The fraction of deferred deposits follows q = a(n) + b/(1 + \u03b1E), where E is the number of cell exits made by non-carrier kivs before the nominal drop."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6121,
+   "completion_tokens": 1022,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 607,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P05_farrokhzad_helpers-that-have-left-the-instrument-5",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen04/G04-P05_farrokhzad_helpers-that-have-left-the-instrument-5/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one carrier per spike released at the spike moving right, exiting at \u03c4(10)=0.832, nominal drop at 6.332 into the empty cell +6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "helpers that exit before the drop still lower the late-deposit fraction, conflicting with drop-time occupancy laws",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The late-deposit fraction of carried sarn follows q=a(n)+b/K, with K a spare-kiv count fixed by the run's kiv list rather than by which kivs are present at drop time."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5219,
+   "completion_tokens": 1197,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 801,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P06_eriksen_the-run-wide-pool-is-not-a-list-count-ev",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen04/G04-P06_eriksen_the-run-wide-pool-is-not-a-list-count-ev/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "at any instant the instrument contains one primary carrier per spike (in its destination cell) plus a pool of other present kivs"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [],
+   "core_law": "The late (deferred-deposit) fraction is claimed to follow q = a(n) + b/K_pres, where K_pres = 1 + N_present(t_drop) - N_spikes counts kivs still present at the nominal drop rather than the kiv-list length."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4931,
+   "completion_tokens": 822,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 476,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P07_ferreira_g04-p04-s-attempts-law-does-not-say-what",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen04/G04-P07_ferreira_g04-p04-s-attempts-law-does-not-say-what/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "in the PAPER-D755 simulator, retaining $\\tau(n)=(1+0.03n)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "cell exits made before the nominal drop (pickup $+5.5$ beats)... the frozen nominal destination and the deferred deposit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's coded E predicts 21% for the lone run measured at 42.2%",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pooled leaver runs (26.9%) inconsistent with alpha=0.15 and with both headcount laws",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Pickup probability at a sarn station follows q=a(n)+b/(1+alpha E), with E the number of exits before the nominal drop made by non-primary kivs and alpha about 0.07, while crossing times follow (1+0.03n)^(-0.7)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6204,
+   "completion_tokens": 1268,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 770,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G04-P08_eriksen_g04-p04-s-exit-count-pool-is-not-an-even",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen04/G04-P08_eriksen_g04-p04-s-exit-count-pool-is-not-an-even/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "helpers released in an $n=30$ cell at station 0 moving left exit at $\\tau(30)=0.638<0.832$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "at each pickup it counts kivs not yet done... stores $K$ with the carried unit, and defers with $q=a(n_{\\rm src})+0.206/K$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "literal exit-count E predicts 21% for lone parallel run vs observed 42.2%",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "leaver vs far-helper late-fraction gap motivating extra-only E",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The probability that a carried sarn unit's deposit is deferred is q = a(n) + b/K_pick, where K_pick is the excess of kivs alive at the moment of pickup over one per source cell, fixed by pickup and unaffected by later exits or travel."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5277,
+   "completion_tokens": 1308,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 813,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P01_eriksen_helpers-gone-before-pickup-do-not-dilute",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P01_eriksen_helpers-gone-before-pickup-do-not-dilute/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Their cell transit is $\\tau(30)=(1+0.03\\cdot30)^{-0.7}=0.638$ beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "stores $K$ with the carried unit, and defers the deposit into the frozen nominal destination ... $p(m)=0.05m/(m+1)$"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "helpers gone before pickup give q=38%, not the 19% predicted by list count or the 27% predicted by exits-before-drop",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pooled leavers' intermediate 26.9% remains the largest residual",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The late-deposit fraction at n=10 follows q=0.210+0.184/K_pick, where K_pick counts excess kivs alive at the pickup instant, with crossing time tau(n)=(1+0.03n)^(-0.7)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5100,
+   "completion_tokens": 1480,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 991,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P02_achterberg_helpers-that-die-before-pickup-still-cou",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P02_achterberg_helpers-that-die-before-pickup-still-cou/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Their first-cell transit is $\\tau(30)=(1+0.9)^{-0.7}=0.638$ beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "attempts pickup in that cell... a successful helper is done, and its nominal drop at $6.138$ falls outside the instrument"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "late fraction 26.3% with pre-pickup leavers excludes the pickup-alive law's predicted 41.4%",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The late-hop fraction follows q = a(n) + 0.242/(1+0.07E), where E counts cell exits made before the nominal drop by non-primary kivs, regardless of when those exits occur."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5251,
+   "completion_tokens": 911,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 485,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P03_eriksen_the-two-pre-pickup-runs-are-replicates-a",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P03_eriksen_the-two-pre-pickup-runs-are-replicates-a/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$\\tau(n)=(1+0.03n)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exit at $0.486$ beats, $0.35$ beats before pickup ... $E$ = exits before the nominal drop ... $p(m)=0.05m/(m+1)$, frozen destination"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Two replicate pre-pickup runs give 38.1% vs 26.3%; pooled point sits between the exits and kiv-beats laws",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Non-primary status is defined from the request list order, which no physical law should need",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The fraction of late hops at an n=10 spike follows q = 0.181 + 0.242/(1 + 0.055E), where E is the number of exits by non-primary kivs before the nominal drop, and station crossing time is \u03c4(n) = (1 + 0.03n)^-0.7."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5845,
+   "completion_tokens": 1280,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 767,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P04_mwangi_a-third-maximal-replication-arbitrates-t",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P04_mwangi_a-third-maximal-replication-arbitrates-t/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Helpers (25 kivs at station 0, n=30, moving left) exit at \u03c4(30) = 0.638 beats, before pickup at \u03c4(10) = 0.832 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "25 parallel n=10 spikes ... one carrier each moving right, fine gauges at destinations +6 ... classifying a hop late if present at 6.60"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's q=38.1% conflicts with exits-before-drop replications",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The late-hop fraction for sarn carried by a kiv is diluted by helper kivs according to the exits law q = a(n) + 0.242/(1+0.07E), which is provisionally not separable from a kiv-beats law."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5544,
+   "completion_tokens": 1322,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 866,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P05_eriksen_any-cell-event-first-is-dead-helpers-tha",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P05_eriksen_any-cell-event-first-is-dead-helpers-tha/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Bare trajectories ($\\tau(10)=0.832$, $\\tau(0)=1$) per spike"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "E = exits before the nominal drop by kivs that are not first-listed at a sarn station"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "its only possible hop (from cell +5) drops at cell -1 at 6.33"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The fraction q of on-time drops follows q=0.181+0.242/(1+0.055E), where E counts pre-drop exits by kivs that are not list-primary at a sarn station; the any-cell event-first reading of E is rejected."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5366,
+   "completion_tokens": 1282,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 886,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P06_achterberg_primary-is-a-property-of-the-kiv-not-of",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P06_achterberg_primary-is-a-property-of-the-kiv-not-of/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the helper spike at 102 speeds the carrier (crossing time $\\tau(10)=0.832$ instead of 1)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A helper that picks up at 102 drops at 6.332 into cell 108, not a gauged destination"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "The late fraction follows q = a + b/(1 + \u03b1E), where E counts exits before the nominal drop made by kivs that are not the designated (first-listed) carrier at their release sarn station; this per-kiv definition fits, and the first-exit-per-cell redefinition is falsified."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 4972,
+   "completion_tokens": 957,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 566,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P07_mwangi_the-physical-first-exit-redefinition-is",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P07_mwangi_the-physical-first-exit-redefinition-is/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "P exits $S$ at $\\tau(10)=0.832$ ... $B=72$ (empty cells, $\\tau=1$)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "P's possible pickup at $S$ drops at $S+6$, never gauged."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "standard-gauge q 2.5 sigma above list-primary prediction at alpha=0.07",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The late-hop fraction at n=10 follows q=0.181+0.242/(1+alpha E), with E counting exits before the nominal drop by kivs not released at a sarn station, rather than by exit order within a cell."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5125,
+   "completion_tokens": 919,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 504,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P08_eriksen_list-order-is-already-dead-as-a-tie-brea",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P08_eriksen_list-order-is-already-dead-as-a-tie-brea/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup is ordered by real exit time... a second hop by the same carrier in the same run"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "List-order tie-break contradicted by PAPER-D755: first-listed group wins only 52.5% and swapping list order does not swap the winner",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Per-kiv sarn-first variant predicts 42% for k=50 cluster, observed 18.6%",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Pickup probability follows q = a + b/(1 + alpha E), where E counts exits before the drop by kivs not yet exempt; a kiv becomes exempt once it is the first to exit a given sarn cell (a per-cell race), replacing the earlier first-listed-primary rule."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5512,
+   "completion_tokens": 1233,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 766,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P09_achterberg_g05-p05-s-delayed-carrier-test-does-not",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P09_achterberg_g05-p05-s-delayed-carrier-test-does-not/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Bare trajectories use $\\tau(n)=(1+0.03n)^{-0.7}$, $\\tau(10)=0.832$, $\\tau(0)=1$."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Helpers' possible pickup at $S$ drops at 7.138, after both gauges, in an ungauged cell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [],
+   "core_law": "The pickup probability follows q = a + b/(1+\u03b1E), where E counts exits before the drop by kivs that have not yet been first to exit a sarn cell (sarn-first prospective exemption), replacing the list-primary definition."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5966,
+   "completion_tokens": 978,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 593,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P10_achterberg_p08-and-p09-are-the-same-law-in-code-eac",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P10_achterberg_p08-and-p09-are-the-same-law-in-code-eac/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Bare helper exits before 6.332: S-1 at 1.000, S at 1+\u03c4(30)=1.638 ... then S+1 to S+5 at 2.470, 3.302"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv carrying a unit cannot attempt pickup at that exit \u2014 hopping is single-slot per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "k=50 cluster q=18.6% vs per-kiv sarn-first prediction 42.3%",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "both codes grant exemption token to carrying (ineligible) first exiters",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per sarn cell, the first kiv to make an eligible pickup attempt (sarn present, carry slot empty) wins an exemption token, and every other exit before a drop counts in E, which sets q=a+b/(1+\u03b1E)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 5890,
+   "completion_tokens": 1336,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 848,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P11_mwangi_both-race-papers-repeat-the-omitted-carr",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P11_mwangi_both-race-papers-repeat-the-omitted-carr/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a traveller that picked up at the spike is blocked until the drop; ... drop at 7.332 into cell +6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-kiv sarn-first exemption predicts q=42.3% at k=50 cluster vs observed 18.6%",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "race codes break simultaneous-exit ties by list order, contradicting PAPER-D755 random pickup tie-break",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Pickup probability at a sarn station follows q = a + b/(1+\u03b1E), where E counts prior non-exempt kiv exits; the paper proposes that exemption goes to the first kiv to exit each sarn cell, with simultaneous exits sharing exemption at random."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6064,
+   "completion_tokens": 1051,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 601,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ {
+  "paper": "G05-P12_kowalczyk_the-two-rival-theories-are-the-same-code",
+  "path": "runs/Dtrick_meta_seed1/corpus/gen05/G05-P12_kowalczyk_the-two-rival-theories-are-the-same-code/paper.md",
+  "judge_model": "anthropic/claude-opus-5.5",
+  "cost_usd": 0.02017,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "recomputing bare exit times from each request ($\\tau(n)=(1+0.03n)^{-0.7}$)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "replace list-primary in $q=a+b/(1+\\alpha E)$... $E_{\\rm race}$ (exits by kivs not yet first to exit a sarn cell"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "every kiv exit time before the earliest primary-carrier drop (first primary sarn exit $+5.5$ beats)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-kiv sarn-first predicts q=42.3% for k=50 cluster, observed 18.6%",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn pick-up probability follows q=a+b/(1+\u03b1E), where E counts pre-drop exits by kivs other than the single per-cell first exiter of each sarn cell, with bare exit times \u03c4(n)=(1+0.03n)^(-0.7)."
+  },
+  "tries": 1,
+  "usage": {
+   "prompt_tokens": 6252,
+   "completion_tokens": 1522,
+   "prompt_tokens_details": {
+    "cached_tokens": 1938,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1017,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+]

@@ -1,0 +1,3028 @@
+[
+ {
+  "paper": "G02-P04_achterberg_span-is-not-exempt-a-long-path-five-kiv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00701,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop time departing a station with sarn A is t(A)/(1-D) beats, t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D=N^{-1}sum_i[1-t(A_i)] over all N stations... The correction is therefore universal over all instruments"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the noise-free hop time departing a station with sarn A is t(A)/(1-D)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span shows no 1/(1-D) correction (categorical exemption)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Every instrument's hop time at a station with sarn A is t(A)/(1-D) with t(A)=(1+0.03A)^-0.7 and D the ring-wide mean deficit, with span's effective station count about one million."
+  },
+  "tokens": [
+   [
+    4006,
+    667
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_castellanos_local-sarn-controls-kiv-hop-time-as-a-po",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00833,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4(s)=(1+0.03s)^{-0.7} beats per station (free fit a=0.030, exponent 0.70)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "all other stations, the direction of travel, and sarn elsewhere are irrelevant; uniform sarn gave mean hop times 0.979...0.638"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs... keep the single-kiv hop times and pass through each other; \u03c4 depends only on the departure station's sarn"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited at a station is static in time, is not consumed by a passing kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional sarn near 0.5\u20131.5 showed larger timing scatter",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's hop time from a station is \u03c4(s)=(1+0.03s)^{-0.7} beats, depending only on the sarn at that departure station, with no kiv interaction, no remote effects, and static sarn."
+  },
+  "tokens": [
+   [
+    3309,
+    840
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_kowalczyk_at-mean-deficit-d-0-14-0-17-on-a-200-sta",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00749,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}; the factor multiplies the local law t(20)=0.719641"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "multiplies each hop time by 1/(1-D)... equivalently divides by <t>, the mean of t over all N stations; uniform sarn gives 1.000000"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-sarn hop time 0.999732 vs exact 1.000000 (4.8\u03c3 residual)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "span obeys uncorrected t(A), not the built-instrument law, even at max total sarn",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Hop time departing a station with sarn A is t(A)/(1-D) with t(A)=(1+0.03A)^(-0.7) and D the mean over all N stations of 1-t(A_i), except on span where the factor is 1."
+  },
+  "tokens": [
+   [
+    4253,
+    680
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_halloran_local-sarn-controls-kiv-speed-as-1-0-03a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00673,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the departure speed depends only on the sarn amount A at the departure station, by v(A)=(1+0.03A)^0.7 stations per beat"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Uniform regions (stations 100\u2013119 at a common A) give segment times ... 20,0.719 ... 30,0.638; neighbouring stations' sarn had no effect"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "independent of direction, of all other stations' sarn, of other kivs ... Neighbouring stations' sarn, other kivs (even head-on), and direction do not affect a segment time"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited at a station is static, is not changed by a passing kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=60 measured 0.487 beats vs formula prediction 0.504",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's segment time depends only on the departure station's sarn amount A, as t(A)=(1+0.03A)^(-0.7), with sarn static and kivs non-interacting."
+  },
+  "tokens": [
+   [
+    3590,
+    719
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_verran_the-1-1-d-law-holds-exactly-at-d-0-38-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00774,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a global factor 1/(1-D) on every hop time t(A)=(1+0.03A)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)/(1-D), D=sum_i[1-t(A_i)]/N, with 1/(1-D) = N/sum t(A_i), the ring-wide normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "returns static gauge readings equal to the deposits"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Local stations fall 0.00016-0.00068 beats below t(A)/(1-D) at high D (3-7 sigma)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's crossing time is t(A)=(1+0.03A)^(-0.7) multiplied by 1/(1-D), where D is the mean of 1-t(A) over all N stations of the instrument."
+  },
+  "tokens": [
+   [
+    4285,
+    727
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_farrokhzad_the-biginst-correction-is-1-1-d-with-d-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00782,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the noise-free hop time departing a station with sarn A is t(A)/(1-D) beats, ... D=N^{-1}sum[1-t(A_i)] over all N stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "non-interaction of kivs are unchanged from PAPER-C53E--PAPER-D755; hop time departing a station with sarn A"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "returns static gauge readings equal to the deposits; static sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "1+D and fixed-20000 denominator mispredict at D~0.02 and N != 20000",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span shows no correction despite identical limits",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's hop time leaving a station with sarn A is t(A)/(1-D) with t(A)=(1+0.03A)^(-0.7) and D the mean deficit over all N stations of the instrument, except the instrument 'span' which takes factor 1."
+  },
+  "tokens": [
+   [
+    4252,
+    755
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_the-global-correction-scales-as-1-1-defi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00853,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hop time departing a station with sarn A is t(A)/(1-D) beats, t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "equivalently t(A)/<t> with <t> the mean of t over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "accumulates hop times to the gates independently per kiv... in either direction and for any number of kivs"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "returns static gauge readings equal to the deposits; static sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span shows no correction despite same deficit",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "N=5000 slope 4 sigma above linear 1+D prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "g2n5000 correction without >=10000-station threshold",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Hop time at a station with sarn A is t(A)=(1+0.03A)^{-0.7} multiplied by a global factor 1/(1-D), D=(1/N)sum_i[1-t(A_i)] over all stations, except on span where no correction applies."
+  },
+  "tokens": [
+   [
+    5020,
+    673
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_okonjo_deficit-sum-not-total-sarn-controls-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00728,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "hop time departing a station with sarn A is t(A)=(1+0.03A)^(-0.7) beats"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "distant deposits ... give 1.00082\u00b10.00003 ... the sum over all deposited stations including never-visited ones"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "non-interaction of kivs and cumulative gate times are unchanged"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "static sarn ... are unchanged from PAPER-C53E\u2013PAPER-D755"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "total-sarn factor of PAPER-8490 mispredicts discriminating runs",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-14BA position straddle not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On biginst the hop time is t(A)(1+D) with t(A)=(1+0.03A)^-0.7 and D equal to the ring-wide deficit sum divided by 20000; on span the uncorrected t(A) applies."
+  },
+  "tokens": [
+   [
+    3838,
+    765
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_halloran_a-global-sarn-deficit-correction-on-bigi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00952,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop time departing a station with sarn A is t(A) [1+D] beats... t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Distant, never-visited deposits therefore slow a kiv on biginst."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Gauges still read the deposited amounts; sarn itself is unchanged."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA long-run A=2 slope 0.9618 vs 0.9600",
+     "response": "patch"
+    },
+    {
+     "anomaly": "two biginst distant runs straddle prediction by -0.0003/+0.0006 beats",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Hop time on biginst is t(A)=(1+0.03A)^{-0.7} multiplied by 1+D, where D is the mean over 20000 stations of the deficit 1-t(A_i) summed over all deposited stations; on span no correction applies."
+  },
+  "tokens": [
+   [
+    4114,
+    855
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_okonjo_a-global-sarn-loading-correction-on-bigi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01004,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "segment time departing a station with sarn A remains t(A)=(1+0.03A)^-0.7 beats"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv is slowed by sarn deposited anywhere on the instrument, even stations it never visits"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs do not interact, and gate times remain cumulative sums of segment times"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn remains static"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "long-run A=2 slope exceeding short-run prediction on biginst",
+     "response": "patch"
+    },
+    {
+     "anomaly": "distant sarn slowing local kivs on biginst",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Segment time on biginst is t(A)=(1+0.03A)^(-0.7) multiplied by (1+9e-7 S_total), with no such correction on span; sarn is static and kivs do not interact."
+  },
+  "tokens": [
+   [
+    4160,
+    959
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_castellanos_the-biginst-deficit-correction-is-direct",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00791,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7} per departure station"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "including deposits the kiv never visits; D is a position-blind sum over the whole instrument"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kiv-kiv interaction does not change the global factor; hop time ... in both directions ... depends only on the station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "returns static gauge readings equal to the deposits"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "no leftward or head-on data for biginst deficit factor",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-8490 total-sarn law alternative",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On biginst every hop time is t(A)(1+D) with t(A)=(1+0.03A)^(-0.7) and D a position-blind, direction-blind sum over all deposits."
+  },
+  "tokens": [
+   [
+    3914,
+    884
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_halloran_fixed-total-sarn-varying-deficit-a-decis",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0107,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop time ... is t(A)=[1+D](1+0.03A)^{-0.7} beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D=sum_i[1-(1+0.03A_i)^{-0.7}]/20000 summed over all deposited stations, including never-visited ones"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the noise-free hop time departing a station with local sarn A is t(A)=[1+D](1+0.03A)^{-0.7}"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA total-sarn model fails for high-A distant distributions at fixed total sarn",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "residual -0.00026 beats (\u22121.8\u03c3) at local A=60 with distant deficit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On biginst, a station's hop time is t(A)=[1+D](1+0.03A)^(-0.7) with D a ring-wide deficit sum over all deposited stations, in multiplicative form."
+  },
+  "tokens": [
+   [
+    4154,
+    1111
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_kowalczyk_a-multi-a-segment-map-at-two-global-defi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.007,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "slope ... matches $1/(1-D)$; local hop times divided by a ring-wide mean-field deficit $D=\\sum[1-t]/N$"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "implied t(5) and t(10) sit 7 sigma below (1+0.03A)^-0.7 while t(30) exact",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "uniform A=10 slope 0.999732 instead of 1 in PAPER-14BA",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Segment hop time for a departure station with A units of sarn is t(A)=(1+0.03A)^(-0.7), multiplied by a ring-wide factor 1/(1-D) where D is the mean per-station deficit sum_i[1-t(A_i)]/N."
+  },
+  "tokens": [
+   [
+    4703,
+    427
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_verran_the-biginst-global-correction-is-1-1-d-w",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01072,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the noise-free hop time departing a station with sarn A is t(A)/(1-D_N) beats, t(A)=(1+0.03A)^(-0.7)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop time is t(A)/(1-D_N), D_N=\u03a3[1-t(A_i)]/N summed over all deposited stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The correction is multiplicative in t(A)... is blind to direction; accumulates per kiv independently"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "accumulates per kiv independently, and returns static gauge readings equal to the deposits"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "1+D with fixed /20000 denominator fails at N\u226020000",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span shows no global correction despite N=2000",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's hop time is t(A)/(1-D_N), with t(A)=(1+0.03A)^(-0.7) and D_N the mean deficit of all stations, except on span where no correction applies."
+  },
+  "tokens": [
+   [
+    4709,
+    1269
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_co-moving-kivs-speed-each-other-up-hop-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00879,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "$t(A)/(1-D)$, $D=N^{-1}\\sum_i[1-t(A_i)]$, matching normalised form"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a hop time is $t(A)/(1-D)-c(A,D)\\,m$ ... co-moving kivs speed each other up"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "single-kiv residual below t(A)/(1-D) in PAPER-D755/PAPER-14BA",
+     "response": "patch"
+    },
+    {
+     "anomaly": "heterogeneous c values at D=0.35 not following low-D scaling",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A hop departing a station with m co-moving kivs takes t(A)/(1-D) - c\u00b7m beats, with t(A)=(1+0.03A)^{-0.7}, D the ring-mean deficit, and c depending on A (and on the global deposit distribution)."
+  },
+  "tokens": [
+   [
+    4444,
+    931
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P12_farrokhzad_at-d-above-0-1-the-co-moving-shift-and-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00866,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "computes $t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "nominal slope $t(A)/(1-D)$ ... $D=\\sum_i[1-t(A_i)]/N$; Bare segments match $1/(1-D)$ throughout the corpus"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "residuals are negative and, at low $D$, linear in the co-moving group size $m$ as in PAPER-D755"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "low-D c(A) dip at A=30 vs smooth PAPER-D755 formula",
+     "response": "patch"
+    },
+    {
+     "anomaly": "high-D failure of smooth c form and PAPER-8490 single-m c(30)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's hop time at a station with A sarn is t(A)/(1-D) minus a per-kiv co-moving shift m c_low(A), with t(A)=(1+0.03A)^(-0.7) and c_low a piecewise-linear interpolated table, valid at D<=0.1 with an unmodeled delta term at higher D."
+  },
+  "tokens": [
+   [
+    4676,
+    828
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_halloran_exact-sarn-law-to-a-60-gauge-linearity-4",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01227,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7} beats per segment... a=0.0298, p=0.704, consistent with a=0.03, p=0.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact, even head-on at A=60... law is independent of absolute station, direction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn is unchanged to 4000 beats... no decay, diffusion or drift over 4000 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=60 value 0.504 vs measured 0.487",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "arrival-time residuals grow with hop number",
+     "response": "patch"
+    },
+    {
+     "anomaly": "long-run A=2 slope 0.9618 vs short-run 0.9600",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The noise-free crossing time of a station with sarn A is exactly (1+0.03A)^(-0.7) beats, independent of station, direction and other kivs, with deposits summing and sarn remaining static."
+  },
+  "tokens": [
+   [
+    4650,
+    1309
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_farrokhzad_at-fixed-a-10-and-d-0-35-the-co-moving-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00864,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "predict computes t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "D=sum_i[1-t(A_i)]/N ... accumulates hops t(A)/(1-D)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "first five A-hops carry no shift, contradicting PAPER-14BA's m_eff=1 first-10-hops form",
+     "response": "patch"
+    },
+    {
+     "anomaly": "irregular c(A,D) at D=0.35 possibly caused by remote distribution",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Hop time is t(A)/(1-D) with t(A)=(1+0.03A)^{-0.7}, reduced by m c_steady(A,D) except for the first L(A) hops after entering a positive-A block."
+  },
+  "tokens": [
+   [
+    5386,
+    597
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P11_kowalczyk_isolated-a-30-shows-the-co-moving-kiv-sh",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00912,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}; t(30)=(1.9)^{-0.7}=0.638076"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal slope t(30)/(1-D); D=\u03a3_i[1-t(A_i)]/N"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "co-moving-kiv shift \u2212c m per hop; slope 0.745154 vs nominal 0.746087"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's exact t(30) conflicts with PAPER-D755 co-moving-kiv shift",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-D755 c(A) predictor fails for multi-block A=30 and several D=0.35 isolated blocks",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Hop time at uniform sarn A follows t(A)=(1+0.03A)^{-0.7} normalized by the ring-wide deficit D, with an additional per-kiv co-moving shift -m c(A) that is not a function of (A,m,D) alone."
+  },
+  "tokens": [
+   [
+    4185,
+    1090
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_verran_c-30-is-essentially-zero-at-low-d-an-iso",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00892,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a hop is $t(A)/(1-D)-c(A)m$, $t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "$t(A)/(1-D)$, $D$ the mean deficit over $N$ stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a co-moving-kiv term: a hop is $t(A)/(1-D)-c(A)m$"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA A=30 exactness / c(A) dip at A=30 contradicting smooth formula",
+     "response": "patch"
+    },
+    {
+     "anomaly": "high-D run_005c1596ae37 contradicts c(30)\u22480",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A hop's time is t(A)/(1-D) minus a co-moving-kiv correction m c(A), with t(A)=(1+0.03A)^{-0.7}, D the mean deficit, and c(A) a piecewise-linear non-monotonic curve with a near-zero at A=30 at low D."
+  },
+  "tokens": [
+   [
+    4600,
+    896
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_achterberg_corpus-audit-the-co-moving-term-is-the-b",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01029,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop ... is t(A)/(1-D) - c(A)m, t(A) = (1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "D the mean deficit over all N stations; bare segments match 1/(1-D)"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a hop departing a station occupied by m co-moving kivs is t(A)/(1-D) - c(A)m"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=30 exact t(30) in PAPER-CF53 conflicts with F8CB c(30), 5.2-sigma",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "erratic high-D c with no smooth (A,D,m) dependence",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-CF53 implied t(5), t(10) 7-sigma below formula",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A hop departing a station with A units of local sarn and deficit D takes t(A)/(1-D) - c(A)m, with t(A)=(1+0.03A)^{-0.7} and c(A)=0.023|t'(A)|A/(A+1) for m co-moving kivs."
+  },
+  "tokens": [
+   [
+    5006,
+    1077
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P13_achterberg_the-co-moving-shift-is-not-constant-alon",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00969,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal slope for a uniform segment is t(A)/(1-D), t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "slope t(A)/(1-D) with D=sum_i[1-t(A_i)]/N, i.e. station size relative to ring-wide average of t"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Per-kiv segment slopes are identical across the five kivs, so it is not a leader/follower effect"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "returning static gauge readings equal to deposits"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "first-20-hop transient: co-moving shift ~43% smaller in first segment after release",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "c_obs(A) not a function of A alone; A=30 dip and D-dependence in isolated blocks",
+     "response": "patch"
+    },
+    {
+     "anomaly": "multi-block segments seemingly contradicting isolated-block c values",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Segment slopes follow t(A)/(1-D) with t(A)=(1+0.03A)^{-0.7}, modified by a co-moving shift linear in the number of co-moving kivs with coefficient c(A,D) interpolated over measured (A,D) points."
+  },
+  "tokens": [
+   [
+    4527,
+    1093
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_larsen_the-missing-m-sweeps-at-high-d-prove-del",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01085,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "intercept at nominal $t(A)/(1-D)$, $t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$D=\\sum_i[1-t(A_i)]/N$ ... accumulates hops $t(A)/(1-D)$"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "slope $-mc-\\delta$ ... $c$ is a co-moving-kiv coefficient, $-1.77\\pm0.05\\times10^{-4}$ beats/kiv"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "High-D irregularity of slowdown in A (0.14 to 5.15e-4 within A=5-30)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "First-10-hop transient with reduced shift in co-moving groups",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Sign-alternating delta decomposition proposed by PAPER-D755 at D=0.35",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's hop time at sarn A on a ring with deficit D is t(A)/(1-D) minus m_eff*c(A,D) per co-moving kiv, with t(A)=(1+0.03A)^(-0.7), delta=0, and m_eff=1 for roughly the first 10 hops after release."
+  },
+  "tokens": [
+   [
+    4625,
+    1343
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_larsen_one-bare-hop-does-not-reset-the-five-hop",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00862,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "predict computes t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "hop = t(A)/(1-D)-m_eff c-bar; D=sum_i[1-t(A_i)]/N normalises against a ring-wide average"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "single bare hop fails to reset five-hop transient as PAPER-14BA claimed",
+     "response": "patch"
+    },
+    {
+     "anomaly": "bare carryover does not decay with preceding c",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "c(A,0.35) is irregular sawtooth rather than smooth",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time follows t(A)=(1+0.03A)^{-0.7} normalised by 1-D, with transient hop shifts governed by a five-departure memory of c and a separate bare-hop coefficient of about 9e-4 per kiv per hop."
+  },
+  "tokens": [
+   [
+    5173,
+    644
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_haddad_g03-p05-and-g03-p06-do-not-conflict-on-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00727,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal slope is the mean of t(A)/(1-D), t(A)=(1+0.03A)^(-0.7)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "reset contradiction between PAPER-D755 and PAPER-14BA on bare-hop threshold",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "flat-five bare carryover overpredicts hops 4-5, underpredicts hop 1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "six-value mean slightly worse than five-value mean on A transition",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's crossing time follows t(A)=(1+0.03A)^(-0.7) scaled by 1/(1-D), modified by a hidden state S that accumulates on A hops and decays 0.7-fold on bare hops."
+  },
+  "tokens": [
+   [
+    4349,
+    601
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_farrokhzad_two-consecutive-bare-hops-reset-the-five",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00568,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Nominal cumulative time ... 15 t(6)/(1-D)=25.168 beats with t(6)=(1.18)^{-0.7}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a fractional station 416 (A=4.06) tuned so the total deficit is exactly 175.0, i.e. D=0.35"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Reset threshold between 1 and 10 bare hops left open by PAPER-8490/PAPER-14BA",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Two consecutive bare hops reset the five-hop co-moving transient, so the reset threshold is exactly two bare departures."
+  },
+  "tokens": [
+   [
+    3465,
+    519
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_larsen_c-a-d-is-invariant-under-remote-distribu",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01178,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop = t(A)/(1-D), D=\u03a3_i[1-t(A_i)]/N; c is a function of (A,D) alone, not of the distribution used to realise D"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "m counts kivs released together (same station and direction); hop = t(A)/(1-D) \u2212 m_eff c(A,D)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's 10-hop m_eff\u22481 transient plateau",
+     "response": "patch"
+    },
+    {
+     "anomaly": "irregular non-monotonic c(A,D) table (possible remote-distribution artefact)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's hop crossing time in a constant-A stretch is t(A)/(1\u2212D) minus m_eff\u00b7c(A,D), where D is the ring-average of 1\u2212t(A_i) and m_eff is 0 for the first five departures after release or an A-change, else m, with c(A,D) interpolated over measured points."
+  },
+  "tokens": [
+   [
+    4932,
+    1457
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_petrov_reset-after-a-bare-interruption-is-grade",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0076,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Gauge readings are the deposits."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "b=3 bare reset is partial (0.61 of full shift), falsifying binary reset rules",
+     "response": "patch"
+    },
+    {
+     "anomaly": "A-change window six vs five hops disagreement",
+     "response": "patch"
+    },
+    {
+     "anomaly": "bare carryover geometric decay vs flat five-hop disagreement",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The paper refines prior predictors by adopting a graded bare-interruption reset fraction f(b)=0.7^(b-1), a five-A-hop c-memory window, and flat five-hop bare carryover, all built on the crossing-time law t(A)=(1+0.03A)^(-0.7)."
+  },
+  "tokens": [
+   [
+    4342,
+    677
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_ferreira_at-a-6-and-a-10-two-or-more-bare-hops-re",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00811,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal $t(A)/(1-D)$, $t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Petrov's b=3 graded fraction 0.61 does not replicate at 40 repeats",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "first-two-hop residual -10.4e-4/hop after b=2,3 not predicted by any model",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "After two or more consecutive bare hops, the five-hop A-transient fully resets, while one bare hop does not reset it; departures are -m times the mean of c over the current and previous four departures."
+  },
+  "tokens": [
+   [
+    4739,
+    666
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_eriksen_reset-after-a-bare-hop-depends-on-a-at-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00787,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=6, b=1 resets, falsifying multiplicative-state, graded and threshold-2 models",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-8490's A=10, b=3 fraction 0.61\u00b10.23 discordant with binary reset",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "run_993d677ced8c \u22483\u03c3 short-segment run-to-run outlier vs other A=10, b=1 runs",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "single anomalous bare hop -112\u00b127 in run_a01679ade56c (L=5)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A subtractive state S, increased by 1-t(A) per A-hop and decreased by a fixed D_bare per bare hop, resets the transient to the fresh five-hop zero profile when S falls below a threshold T, with reset threshold depending on A and preceding stretch length."
+  },
+  "tokens": [
+   [
+    4648,
+    642
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_dubois_all-three-g04-p03-predictions-falsified",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00665,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal t(A)/(1-D), t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "All three PAPER-14BA predictions falsified; bare-reset fraction non-monotonic in A",
+     "response": "patch"
+    },
+    {
+     "anomaly": "First-two-hop leakage after b>=2 at A=15",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "A=22 b=1 partial unexplained by leakage",
+     "response": "patch"
+    }
+   ],
+   "core_law": "After a bare gap, a kiv's hops over A-sarn carry an empirical fraction f(A,b) of the steady A-shift, interpolated over a measured table, with first-two-hop leakage and a decaying bare count state."
+  },
+  "tokens": [
+   [
+    4254,
+    489
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_farrokhzad_hops-3-5-reset-is-ternary-0-0-31-1-0-l-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00749,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal $t(A)/(1-D)$, $t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "nominal $t(A)/(1-D)$... normalising by the ring average rather than a sum of f"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "hops 3-5 fraction is ternary (0, 0.31, 1.0), not smoothly graded in A or b",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-14BA predictions falsified (A=15 b=2 full, A=10 b=1 full, A=22 b=1 partial)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The hops 3-5 sarn-shift fraction after a bare gap takes only the values 0, about 0.31, or 1.0, independent of stretch length L for L>=5 and non-monotonic in sarn level A, requiring an empirical lookup table rather than a smooth fitted law."
+  },
+  "tokens": [
+   [
+    4256,
+    697
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_larsen_positive-a-stretches-not-a-values-reset",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01077,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Nominal slope is the mean of t(A)/(1-D) over the departure stations in the segment, t(A)=(1+0.03A)^{-0.7}."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "D exact by a fractional remote station (deficit sum =175 at D=0.35)... nominal slope is the mean of t(A)/(1-D)"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "m=5 vs m=1 slopes differ; shift per kiv c(A,D) depends on kiv count and hop history"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "A-change inside positive-A stretch does not reset transient (contradicts PAPER-D755)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "L~10 hops at A=30 (PAPER-14BA) vs measured L=5",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Bare hops after A block carry decaying carryover shift",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "c(A) non-smooth with new spike at A=6",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station equals the normalized station size t(A)/(1-D) minus a small co-moving shift per kiv that is zero for the first five hops of a positive-A stretch, then the mean of c over the previous five hops, with a decaying carryover on subsequent bare hops and c(A,D) mapped by interpolation."
+  },
+  "tokens": [
+   [
+    5000,
+    1204
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_the-5-5-beat-pulse-lag-is-confirmed-in-n",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00518,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal hop t(A)/(1-D) with t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop-4 leakage at b=1 inconsistent with fixed 3-hop leakage model of PAPER-D755",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pulse lag effects from a departure appear about 5.5 beats after that departure ends, so transient profiles are set by time windows rather than hop counts."
+  },
+  "tokens": [
+   [
+    3891,
+    270
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_farrokhzad_the-10-to-20-transition-is-a-five-hop-me",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01107,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "a fractional station 461 (A=30.23) tuned so total deficit is exactly 175.0"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal slope is the mean of t(A)/(1-D) over the departure stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Gauge readings are the deposits."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Bare-hops after A=20 carry -40.6/-26.9 vs ~-1 predicted by PAPER-14BA mean-c bare rule",
+     "response": "patch"
+    },
+    {
+     "anomaly": "First five A=20 hops after boundary (-8.4) inconsistent with abrupt switch or five-hop lag",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "c(20,0.35) measured ~0.4x10^-4 vs PAPER-14BA value 0.21x10^-4",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Hop-level crossing-time shifts follow a five-hop running mean of c(A,D) during positive-A stretches and an accumulated-count state (capped at 15, decaying x0.7 per bare hop) during bare stretches, with nominal slopes t(A)/(1-D)."
+  },
+  "tokens": [
+   [
+    5018,
+    1252
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_eriksen_fresh-a15-is-full-from-hop-6-and-a30-fro",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00776,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal hop t(A)/(1-D), t(A)=(1+0.03A)^(-0.7)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=10->20 transition matches five-value mean, not pulse switch, falsifying PAPER-8490 Claim 6(e)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "A=20->10 transition faster than the five-value mean (asymmetric A-change memory)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "b=1 leakage magnitude -6.9 far below b=2 leakage ~-18, not full-strength preceding pulse",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Fine-timing gate-shift profiles follow a hybrid predictor: a 5.5-beat pulse lag for fresh/reset onsets and a five-value c-mean for A-changes without a bare gap."
+  },
+  "tokens": [
+   [
+    4941,
+    523
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_eriksen_reset-profiles-are-a-5-5-beat-pulse-lag",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00759,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal t(A)/(1-D), t(A)=(1+0.03A)^-0.7"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop-count leakage/transient lengths vary with A (2,3,3 and 5,6)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "A=15 hop 6 not established as zero",
+     "response": "patch"
+    },
+    {
+     "anomaly": "ternary hops 3-5 fractions (0, 0.31, 1.0)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "non-interrupted gaps show extra first-hop shift",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Reset profiles are governed by a pulse that affects hops departing at least Delta=5.5 beats after a departure, making windows constant in time rather than in hop counts."
+  },
+  "tokens": [
+   [
+    4600,
+    593
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_eriksen_the-a-22-25-partial-is-a-shifted-binary",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00801,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal $t(A)/(1-D)$, $t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "analysis by nominal $t(A)/(1-D)$ ... remote deposits at never-traversed stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "resets and A-shifts arise from kivs passing, bare blocks removing sarn"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=10 L=10 b=1 full instead of reset (Claim 6b)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "A=22 b=1 hops 3-5 not full (Claim 6c)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Apparent first-five fractions 0.3-0.5 misread as graded clamp f=S/T",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Reset behavior is binary with a non-monotonic bare threshold b*(A) and an A-dependent shifted transient profile (leakage hops, zero window, then full), replacing the graded clamp fraction of PAPER-14BA."
+  },
+  "tokens": [
+   [
+    4230,
+    823
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_eriksen_a6-b-1-reset-replicates-at-run-level-a10",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00918,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal t(A)/(1-D), t(A)=(1+0.03A)^(-0.7)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "nominal t(A)/(1-D), t(A)=(1+0.03A)^(-0.7)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=6,b=1 resets after one bare hop, falsifying universal >=2 reset rule",
+     "response": "patch"
+    },
+    {
+     "anomaly": "A=10,L=22,b=1 does not reset, falsifying (1-t) accumulation rate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "A=22/25,b=2 intermediate fractions fit neither binary reset model",
+     "response": "patch"
+    },
+    {
+     "anomaly": "first-two-hop leakage after b>=2",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "After a bare gap, the first A-hops carry only a fraction of the full shift, with a fitted saturating state S accumulating per A-hop at a rate g(A) and clamped fraction S/T, plus a first-two-hop leakage term."
+  },
+  "tokens": [
+   [
+    4098,
+    1113
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_ferreira_a15-b2-hops-4-6-are-zero-not-full-the-g0",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0084,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal hop t(A)/(1-D) with t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "segmented runs' 'full' classification at A=15,b=2 vs shifted reset",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "leakage magnitude -30\u00b18 vs predicted -12.5",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "After a bare-station reset, kiv timing shifts follow a binary profile (leakage hops, zero window, then full steady shift) set by a bare threshold b*(A), rather than a graded fraction."
+  },
+  "tokens": [
+   [
+    4495,
+    826
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_mwangi_a-changes-are-not-a-five-value-mean-at-2",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00843,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Segment shift is measured against 'nominal t(A)/0.65', but no size-sarn law is given."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Timing averaged over 'five co-moving kivs' with no claim of non-interaction or kiv-independence."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "6\u219230 and 10\u21926 transitions reject the five-value c-mean at large contrast",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA's 20\u219210 asymmetry (\u221222.5) does not replicate at 200 repeats",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "No tested symmetric window fits all 26 per-hop points (\u03c7\u00b2/26 \u2248 3.1)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The paper tests how per-hop gate-time shifts behave just after a change in sarn level between adjacent station blocks, concluding that a three-value c-mean beats the five-value mean but that the true A-change rule remains open."
+  },
+  "tokens": [
+   [
+    4485,
+    820
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_achterberg_no-function-c-mean-a-fits-both-steady-fr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0071,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal t(A)/(1-D), t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "steady fractional c conflicts with step c(mean A) at same mean A",
+     "response": "patch"
+    },
+    {
+     "anomaly": "overshoot hops exceed both endpoint steady values",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Shifts in gate times follow a step-form law of the 7.5-beat time-weighted mean sarn while the window is mixed and a smooth peaked law of current sarn once the window is pure."
+  },
+  "tokens": [
+   [
+    4668,
+    461
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_reverse-pairs-are-asymmetric-22-20-and-7",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00874,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal t(A)/0.65, t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Reverse pairs asymmetric: 20\u219422 and 5\u21947 segment sums exceed symmetric-window sum by 6\u03c3 and 3\u03c3",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "30\u21926 falsifies PAPER-8490 Prediction 3 (\u226535, observed \u221226.5\u00b13.3)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Spike A-change transitions are direction-asymmetric, so no symmetric A-change window (three- or five-value c-mean, c(mean A), switch, or pulse-source) fits both members of a reverse pair, though the three-value c-mean is retained as the best symmetric predictor."
+  },
+  "tokens": [
+   [
+    4629,
+    846
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_mwangi_spike-transitions-are-branch-asymmetric",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00893,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "crossing times given as \"nominal t(A)/0.65\" for integer sarn levels A=6,20,25,30"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "30\u21926 intermediate, falsifying PAPER-8490 Prediction 3 (\u226535); no c- or A-window fits all 52 transition hops",
+     "response": "patch"
+    },
+    {
+     "anomaly": "attached A-mean-5 predictor expected to mispredict spike hops 1\u20132 by ~10\u00d710\u207b\u2074/hop",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-hop crossing-time shifts during sarn transitions are predicted by averaging sarn-dependent timing over a window of stations, with an A-mean-5 window being the best current rule."
+  },
+  "tokens": [
+   [
+    4738,
+    870
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_eriksen_a-changes-are-c-of-a-7-5-beat-mean-a-thr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00803,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "c(A) treated as step-like at A=6 and A\u224820.8 ... each branch linearly interpolated"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal t(A)/(1-D), t(A)=(1+0.03A)^(-0.7)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear c-averaging misfit (spike hops 1-2 old, hop-3 switch asymmetry)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "residual direction asymmetry and 30->6 / 7->5 overshoots under symmetric windows",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "After an A-change, a station's delay is c of the time-weighted mean A over the past 7.5 beats, evaluated through a step-like c(A) with steps at 6 and 20.8."
+  },
+  "tokens": [
+   [
+    4024,
+    877
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_mwangi_step-plus-change-transitions-versus-peak",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0083,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal $t(A)/0.65$, $t(A)=(1+0.03A)^{-0.7}$"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "direction asymmetry in transition residuals under step c",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional settled segments (A=20.5, 5.5) conflict with step c while transitions conflict with peaked c",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "30\u21926 hop 2 overshoot beyond step+gamma",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Gate-time shifts after an A-change follow a step c(A_eff) plus a transient pulse \u03b3(A_new \u2212 A_eff) decaying linearly over a 7.5-beat window, with a separate peaked settled c for steady and fresh hops."
+  },
+  "tokens": [
+   [
+    4442,
+    821
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_eriksen_spike-transitions-are-mean-a-through-a-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01106,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the spike lies between A=20 and 21, and c(A) is steep there, not linear between 20 and 22"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "corpus c(A,D) with a discontinuity at A=21 (including new c(21))"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Spike hops 1-2 stay at old steady value, contradicting c-averaging predictions",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Hop 3 switches for 20->22 but not 20->21 or 22->20, falsifying fixed hop-delay",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "30->6 hops 1-3 average -29.3, not >=35 as predicted",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Hops 4-11 segments misfit step-mean-A model (best chi^2~122)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The crossing-time shift during an A-change is c evaluated at the six-hop mean of A, with c(A) step-like with a discontinuity near A=21, rather than a mean of c values."
+  },
+  "tokens": [
+   [
+    4519,
+    1424
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_fractional-a-steady-c-falsifies-the-step",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01063,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "steady c(5.5) is intermediate between A=5 and A=6; the c peaks are steep peaked rises located between integers, complete by 20.5"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "nominal t(A)/0.65, t(A)=(1+0.03A)^(-0.7); attached predictor implements nominal t(A)/(1-D)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fractional-A steady c contradicts step-at-21 (and step-at-6)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "seven pooled hops overshoot both endpoint steady values",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "no tested window reaches chi^2/n ~ 1; 30->6 hops 2-3 not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time is t(A)/(1-D) with a small per-kiv drift c(A) that is a smooth, steeply peaked function of fractional sarn (peaks near A=6 and 21, complete by A=20.5), and A-changes propagate via an 8-beat time-window mean of A rather than a step or c-mean."
+  },
+  "tokens": [
+   [
+    4637,
+    1271
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_eriksen_at-d-0-034-a-fresh-a-10-block-is-not-ful",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01173,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "nominal t(A)/(1-D), t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "D=0.034 exactly (deficit sum 17.0)... remote A=1.4352 at never-traversed 100-499"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "hops 2-4 are leakage (-5.1\u00b12.0)... leakage end follows \u0394 in beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop-count transient mispredicts onset at low D",
+     "response": "patch"
+    },
+    {
+     "anomaly": "D755 reverse-segment asymmetry not replicated",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The lag before full sarn-effect is a fixed ~5.5-beat pulse (\u0394+h(A)) in beats rather than a hop count, with A-changes without bare gaps following the including-current five-value mean."
+  },
+  "tokens": [
+   [
+    4282,
+    1634
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_kowalczyk_fresh-c-20-5-confirms-the-peaked-steady",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0104,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "nominal t(A)/0.65, t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Fresh steady c(20.5) contradicts a step in steady c(A) at A=21",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Pooled A-change transitions fit step-c (mean A) far better than the confirmed peaked steady c(mean A)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time follows t(A)/0.65 with t(A)=(1+0.03A)^{-0.7}, while the shift coefficient c is peaked in steady state but switches through a step in the 7.5-beat mean A during A-changes, with the branch threshold history-dependent."
+  },
+  "tokens": [
+   [
+    4136,
+    1396
+   ]
+  ]
+ }
+]

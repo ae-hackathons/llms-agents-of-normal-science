@@ -1,0 +1,2529 @@
+[
+ {
+  "paper": "G01-P04_adeyemi_locality-and-independence-in-the-span-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00266,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Brandt's f(A)=(1+0.03035 A)^(-0.694) ... effectively model the system within current experimental resolution"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn at a given station affects only the time taken by a kiv to cross that station, without influencing neighboring stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Multiple kivs traveling in opposite directions ... were observed to cross stations at the same time as single kivs; speed-up effect determined solely by the sarn amount at the station being crossed"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn acts as a deterministic factor on kiv crossing time per station (no mention of sarn movement; strict locality with static sarn)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Sarn at a station locally and deterministically reduces the crossing time of that station via a saturating power-law factor, with no effect on other stations or other kivs."
+  },
+  "tokens": [
+   [
+    1890,
+    334
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_tanaka_sarn-speeds-kivs-on-the-span-a-local-det",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00365,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau(A) = 1/(1 + aA/(1+bA)) with a \u2248 0.0209 and b \u2248 0.0037"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the kiv crosses station 1000 in 0.63 beats, matching tau(30)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact detectably with each other; a kiv crossing station s takes tau(A_s) beats, depending only on the sarn A_s at that station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is conserved and static over at least 3000 beats; kivs do not deposit or remove it."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn speeds kivs rather than slowing them, contrary to naive expectation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv crosses a station with sarn A in tau(A)=1/(1+aA/(1+bA)) beats, with static sarn and non-interacting kivs."
+  },
+  "tokens": [
+   [
+    2536,
+    355
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_kiv-step-times-are-normalised-by-the-cir",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00541,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "with $s(A)=(1+0.03035A)^{-0.694}$ over $0\\le A\\le60$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step time at station i is \u03c4_i = s(A_i)/\u27e8s(A_j)\u27e9; full-lap time exactly 1 beat/station for every sarn pattern"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "not on... direction, or (on current evidence) other kivs"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "may indicate slow sarn changes under repeated kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn at A=60 gives 1 beat/station instead of ~0.49 predicted by local law",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "residual interval scatter ~0.01 beats unexplained",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's step time is its own sarn response divided by the circuit-wide mean of the same response, so the mean step time and full-lap time are invariant."
+  },
+  "tokens": [
+   [
+    3775,
+    361
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_tanaka_power-law-sarn-slowdown-on-span-a-sharpe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00457,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(A) = (1 + 0.03006 A)^(-0.6992) on 0 \u2264 A \u2264 30"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tau depending only on A at that station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is additive and static"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "systematic residuals of earlier M\u00f6bius form at mid-range A",
+     "response": "patch"
+    },
+    {
+     "anomaly": "run-to-run gate-time scatter",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station depends only on that station's sarn level, following a power-law tau(A) = (1 + 0.03006 A)^(-0.6992)."
+  },
+  "tokens": [
+   [
+    2536,
+    580
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_baseline-kiv-motion-and-the-local-speedi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00527,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Positive sarn shortens the time spent at a loaded station: the effect is local to the station occupied during that interval"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the difference between consecutive gate times identifies the dwell at the loaded station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "No transport or measurable depletion of sarn was detected in this test"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "high-dose points deviate from a simple linear speed law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv traverses an unloaded station in about one beat, and deposited sarn at a station shortens the dwell there monotonically, with no measurable transport of sarn over 30 beats."
+  },
+  "tokens": [
+   [
+    2403,
+    764
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P11_tanaka_kiv-passage-moves-sarn-in-six-station-ho",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00459,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn leaves a loaded station and reappears as lumps at stations exactly six places downstream in the kiv's direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "hop lattice spacing of six not explained by manual",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "rate depends on loading and shows large stochastic scatter",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kiv passage transports sarn from a loaded station to the station six places ahead in the kiv's direction, in successive hops, conserving total sarn, with a loading-dependent loss rate."
+  },
+  "tokens": [
+   [
+    3431,
+    284
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P09_achterberg_early-passage-counts-resolve-the-onset-o",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00277,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "PAPER-C53E found passage-driven sarn redistribution on ring64 after long circulation"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Sarn redistribution on a ring accumulates with station-passage count at a variance rate of roughly 0.067 per station-passage, with single-passage changes below gauge noise."
+  },
+  "tokens": [
+   [
+    2096,
+    294
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P10_brandt_the-sarn-micro-rule-unit-zero-range-jump",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00831,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Sarn is integer-valued at all stations and times; a fractional deposit x is realised per repeat as floor or ceiling with stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i(t)=s(A_i(t))/<s(A_j(t))>, s(A)=(1+0.03035A)^(-0.694)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the lap time remains N beats; step-time law normalised by the ring-wide mean <s(A_j(t))>"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Each kiv passage is an independent trial; tau_i depends only on A_i(t)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "exactly one unit of sarn moves from i to i+6d with probability p=0.04"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span rate p~0.10 vs 0.04 on ring64 (6 events)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fine-gate run shows no resolvable single-event timing shift",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per kiv passage through a station holding at least one unit, a single integer unit of sarn jumps six stations ahead in the kiv's direction with probability 0.04, with fractional deposits stochastically rounded to integers."
+  },
+  "tokens": [
+   [
+    4446,
+    805
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_cross-circuit-ratios-isolate-the-sarn-re",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00425,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "power response s(A)=(1+0.03006A)^{-0.69919}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "predicted mean response is [60+s(10)+...+s(60)]/64... a step at dose A is s(A)/0.979313"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Step time at a station follows the power response s(A)=(1+0.03006A)^(-0.69919) normalized by the 64-station circuit mean of s."
+  },
+  "tokens": [
+   [
+    2412,
+    546
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_ferreira_the-six-station-jump-rate-rises-with-sou",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00598,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "at most one unit per passage, as expected for a per-passage Bernoulli unit jump"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage through a loaded station moves one sarn unit six stations ahead in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-passage rate p not constant at low source load",
+     "response": "patch"
+    },
+    {
+     "anomaly": "possible dependence of p on dwell/step time",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The six-station one-unit jump rate per passage is an occupancy-dependent saturating function p(A)=0.0433 A/(A+0.74), not a constant, and is independent of dwell time."
+  },
+  "tokens": [
+   [
+    3744,
+    500
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P12_adeyemi_universality-of-the-six-station-sarn-jum",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00285,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "total-conserving zero-range process where units jump six stations ahead"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "passage-driven, total-conserving zero-range process where units jump six stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Sarn on ring64 is redistributed by kiv passages via a zero-range process in which single units jump six stations ahead with probability about 0.04, conserving total sarn, for any load of at least one unit."
+  },
+  "tokens": [
+   [
+    1812,
+    419
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_brandt_sarn-speeds-kivs-a-local-additive-step-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00782,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "uniform sarn A=0.25, 0.5 measured with deterministic means; f(0.25)=0.99494, f(0.5)=0.98969"
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "More sarn makes the step faster... f(A)=(1+0.03035 A)^{-0.694}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "uniform sarn region gives (end-start)/L=f(A)\u22601, and effects of different stations add independently"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs do not interact: ... pass through one another with the single-kiv times; step time determined solely by sarn at the station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and immobile: no spread, decay, or change by kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Batch-to-batch differences ~2e-4 in f(A) estimates",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's step time leaving a station is (1+0.03035A)^{-0.694} beats depending only on that station's sarn, with gate times the cumulative sum of independent steps and non-interacting kivs."
+  },
+  "tokens": [
+   [
+    3518,
+    1005
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_brandt_sarn-is-not-static-under-kiv-passage-pas",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00856,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A values remain close to integers within gauge noise, suggesting unit-sized changes"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i(t)=s(A_i(t))/<s(A_j(t))> with s(A)=(1+0.03035A)^(-0.694)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the lap time stays 64 because the normalisation is applied to the current field; gate-0 lap intervals are 63.99 beats both early and late"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn is redistributed by kiv passage... conserves total sarn while individual A_i spread"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "unexplained interval wander in PAPER-D755 suggesting slow sarn changes",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "late-time tau values inconsistent with deposited (static) sarn field",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Step time at a station is s(A_i(t)) divided by the ring-average of s over the instantaneous sarn field, with s(A)=(1+0.03035A)^(-0.694), and sarn is redistributed conservatively by kiv passages."
+  },
+  "tokens": [
+   [
+    4518,
+    857
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_a-site-counterbalanced-one-source-assay",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00452,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "final readings cluster near integer occupancies"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the occupancy-one loss ... a kiv leaving a station sometimes picks up one unit of sarn (implied: source loss via passing kivs); six-station jump established in PAPER-C53E"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "High-load loss rate 0.0508 exceeds earlier estimate ~0.044 (PAPER-14BA)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A replication of one-source loss assays across six counterbalanced sites, finding per-passage source loss of ~0.0264 at occupancy one and ~0.0508 at occupancy sixty."
+  },
+  "tokens": [
+   [
+    2612,
+    528
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_haddad_a-one-lap-assay-suggests-a-lower-sarn-tr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00524,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "54 of 2,000 occupancy-one source-passages lost their unit; classifying a loss by a reading below 0.5 for initial 1"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv passage transfers one sarn unit six stations forward with probability about 0.04"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "loss rate at occupancy one (0.027) below universal p=0.04",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Each kiv passage transfers one sarn unit six stations forward with probability about 0.04 when the source is nonempty, and the paper reports evidence that the rate at occupancy one may be lower."
+  },
+  "tokens": [
+   [
+    2458,
+    756
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_counterbalanced-replication-on-ring64-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0061,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "six-station sarn jump... per kiv passage; loss probability rises with source occupancy A and saturates"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-passage jump probability p rejected; p lower at occupancy 1",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA's A=1 value 0.030 disagrees with new 0.0195 at station 0",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The per-passage probability that a kiv moving sarn from a source station over six stations is not constant but rises with source occupancy A, saturating as p(A)=p_max\u00b7A/(A+k) with p_max\u22480.048 and k\u22481.2."
+  },
+  "tokens": [
+   [
+    3303,
+    683
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_universality-of-the-six-station-sarn-jum",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00305,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn redistributes via a passage-driven, total-conserving zero-range process, where sarn units jump six stations forward in the direction of the kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Upon each kiv passage, sarn jumps a modular distance of j=6 stations forward around the ring, with destination i+6 mod N."
+  },
+  "tokens": [
+   [
+    2007,
+    387
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_eriksen_counter-propagating-kivs-drive-symmetric",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00443,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "rounding station 26 readings gives 0, 1, 2, or 3 units; one sarn unit transfers"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "does not establish independence of transfer trials or kiv interaction"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv transfers one sarn unit six stations in its travel direction, occupancy-dependent transfer probability"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Observed source loss 0.878 vs Markov prediction 0.951 (1.9 sigma)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passing a station picks up one unit of sarn with probability p(A)=0.05A/(A+1) and deposits it six stations ahead in its direction of travel."
+  },
+  "tokens": [
+   [
+    2418,
+    568
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_farrokhzad_experimental-validation-of-the-six-stati",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00536,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "individual sarn units jump six stations ahead; confirming the 1-unit jump magnitude"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn units move exactly six stations ahead in the direction of the kiv's travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Passing kivs carry individual sarn units six stations ahead in the direction of travel, conserving total sarn."
+  },
+  "tokens": [
+   [
+    2019,
+    319
+   ],
+   [
+    2019,
+    476
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_simultaneous-versus-half-lap-separated-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00354,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one-unit, occupancy-depleting Markov rule; rounding fine-gauge readings to integer occupancies"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "occupancy-depleting Markov rule, p(A)=0.05A/(A+1); passage outcomes depend only on current source occupancy"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "staggered loss (0.756) below occupancy-rule prediction and below synchronous mean",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each of a kiv's source passages independently removes one unit of sarn with probability depending only on the current source occupancy, p(A)=0.05A/(A+1)."
+  },
+  "tokens": [
+   [
+    2321,
+    397
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_universal-modular-jumps-and-kiv-independ",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00466,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": true,
+     "evidence": "a unit of sarn jumps six stations forward in the kiv's direction of travel"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kivs travel through the system largely independently"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "upon a kiv's passage through a station, a unit of sarn jumps six stations forward in the kiv's direction of travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Discrepancies among earlier Michaelis and square-root fits of p(A)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn is redistributed by kiv passage via a universal modular rule in which each unit jumps six stations forward in the kiv's direction with occupancy-dependent probability p(A) = 0.05A/(A+1), and concurrent kivs act independently."
+  },
+  "tokens": [
+   [
+    2039,
+    758
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_counterbalanced-eight-source-assay-on-ri",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0062,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "units jump to station (i+6) mod 7 = i\u22121 under a forward kiv; station i+1 is not a destination"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "square-root saturation (PAPER-14BA) fits poorly (\u03c7\u00b2\u224813)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "ring7 simulation over-predicts station 6 and under-predicts station 5",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage probability that a forward kiv removes a unit from a station rises with occupancy to a saturating value, and removed units are deposited six stations ahead modulo ring size."
+  },
+  "tokens": [
+   [
+    3359,
+    688
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_multi-source-counter-rotated-assay-the-j",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0092,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gauge noise is symmetric about the true integer occupancy, so the raw mean is unbiased"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the source step time is multiplied by 1.35 ... the normalised step-time law of PAPER-C53E"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the lap time is exactly 64 beats under the normalised step-time law"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a unit +6 jump at the fitted rate p(A) ... source loss counts the source's own sends"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "pooled rates reject the Michaelis form 0.05A/(A+1) and PAPER-14BA's fit",
+     "response": "patch"
+    },
+    {
+     "anomaly": "per-occupancy destination ratios heterogeneous (chi^2~15/5 d.o.f.)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage sarn jump probability at a source with occupancy A follows a square-root-saturating form p(A)\u22480.05\u221aA/(1+\u221aA), independent of dwell time and destination occupancy."
+  },
+  "tokens": [
+   [
+    4394,
+    1025
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_validation-of-the-universal-modular-jump",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv passage induces a zero-range jump of exactly one unit of sarn, j = 6 mod N ... in the direction of the kiv's motion"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv passage displaces exactly one unit of sarn by six stations ahead (mod N) in the direction of the kiv's motion."
+  },
+  "tokens": [
+   [
+    1917,
+    313
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_ferreira_exactly-counted-eight-source-assay-the-o",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01004,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the normalised step-time law of PAPER-C53E; K=0.03035, P=0.694 in _s(x)=(1+Kx)^(-P)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "mean_s = 1.0 + sum(_s(a) - 1.0) / stations; tau = _s(x)/mean_s"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a mean-field +6 unit jump at the rate p(A)=0.05A/(A+1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "square-root and Michaelis/exponential fits from PAPER-14BA, D755, 8490 disagree with each other and with new data",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-14BA's low mid-load losses at its own stations not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage probability of a sarn unit jumping six stations forward is p(A)=0.05A/(A+1), replacing earlier square-root, shifted-Michaelis and exponential fits."
+  },
+  "tokens": [
+   [
+    4876,
+    1061
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_okonjo_destination-occupancy-does-not-systemati",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0068,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "moves one sarn unit from station i to i+6d; consensus integer model"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "step times s(A_i)/<s> with s(A)=(1+0.03035A)^-0.694"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "step times s(A_i)/<s> ... total sarn and circuit-mean step time are constant across rotations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage moves one sarn unit from station i to i+6d with probability depending only on the source occupancy"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 per-occupancy heterogeneity suggesting destination-dependent p(A,D)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-passage jump probability p(A)=0.05A/(A+1) moves one sarn unit a fixed +6 displacement and depends only on source occupancy."
+  },
+  "tokens": [
+   [
+    3762,
+    679
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_coincident-kivs-give-two-independent-sar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00722,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the source can lose at most that unit; readings cluster at integers; one unit can move at most once"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Coincident kivs therefore act as two independent transfer trials"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a moved unit can hop onward from 16 under later passages; confirming the +6 destination of PAPER-C53E"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "pooled p(1)=0.0226 is 1.7\u03c3 below 0.025 implied by p(A)=0.05A/(A+1)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Each kiv passage at a source with sarn A is an independent Bernoulli sarn-transfer trial with probability p(A)=0.05A/(A+1), including for coincident and counter-propagating kivs."
+  },
+  "tokens": [
+   [
+    3416,
+    886
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_the-modular-jump-rule-j-6-mod-n-survives",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00452,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "readings clustered at integers, supporting integer units; jump is a zero-range move of one whole unit"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "each kiv passage through station i moves one unit, with probability p(A_i), from i to i+6d (mod N) when A_i \u2265 1"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A kiv passage moves one whole unit of sarn from station i to i+6 mod N with probability p(A)=0.05A/(A+1)."
+  },
+  "tokens": [
+   [
+    3033,
+    394
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_nakamura_eight-source-occupancy-assay-on-ring64-w",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00732,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Occupancies were integers."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step times s(A_i)/<s> with s(A)=(1+0.03035A)^(-0.694)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "step times s(A_i)/<s> ... and gate times of about 64 beats per lap"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage through a station holding A>=1 units moves one unit to station i+6 ... with per-passage probability p(A)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Prior papers (square-root vs Michaelis/exponential occupancy laws) disagree",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-passage loss probability from a station with A units follows a saturating Michaelis law p(A)=p_max A/(A+k) with p_max about 0.05 and k about 1, with jumped units landing six stations ahead in the kiv's direction."
+  },
+  "tokens": [
+   [
+    3115,
+    1021
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_achterberg_same-direction-kiv-timing-at-a-shared-so",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00404,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "independent occupancy-depleting model... subject to possible full-ring return effects"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "allowing at most one unit to leave per passage... sarn transferred to other sites can in principle return to the source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "coincident-minus-separated contrast opposite in sign to PAPER-D755's counter-propagating result",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "An occupancy-based independent model (p(A)=0.05A/(A+1), at most one unit per passage) predicts about 0.951 sarn loss over 20 visits at a 20-sarn source."
+  },
+  "tokens": [
+   [
+    2381,
+    508
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_confirmation-of-the-six-station-modular",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00433,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each kiv passage moves one unit of sarn exactly six stations"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "moves one unit of sarn exactly six stations in the direction of the kiv's travel"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv passage displaces one unit of sarn by six stations in the kiv's direction, following the modular rule j = 6 mod N on any N-station ring."
+  },
+  "tokens": [
+   [
+    1956,
+    694
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_counter-propagating-kiv-phase-on-ring10",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00551,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the source-only Markov chain with p(A)=0.05A/(A+1) ... at most one unit per passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755's +0.143 sarn synchronous excess not reproduced in sign or size on ring10",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Both arms ~0.10 sarn below source-only Markov prediction of 0.860",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Each kiv passage at a source acts as an independent transfer trial with probability p(A)=0.05A/(A+1) of moving at most one unit, independent of passage phase."
+  },
+  "tokens": [
+   [
+    3540,
+    458
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_ruiz_reduced-transfer-efficiency-in-nearly-co",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00398,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn units that jump six stations in the direction of a passing kiv"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn units that jump six stations in the direction of a passing kiv, following a rule j=6 mod N"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "dual-kiv loss (0.413) below additive independent expectation",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Sarn units transfer with probability p(A)=0.05A/(A+1) per kiv passage, jumping six stations in the kiv's direction, and coincident kiv passages are not independent but show reduced combined transfer efficiency."
+  },
+  "tokens": [
+   [
+    2005,
+    599
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_first-test-of-the-modular-jump-on-an-8-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00462,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a forward kiv carrying one unit from station i deposits it at station i + 6 (mod 8) = i \u2212 2... consistent with the occupancy law p(A) = 0.05A/(A+1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "On an 8-station ring a forward kiv deposits a carried sarn unit at station i+6 (mod 8) = i\u22122, with pickup probability p(A)=0.05A/(A+1)."
+  },
+  "tokens": [
+   [
+    2833,
+    481
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_marchetti_exact-count-ring10-test-coincident-kivs",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00609,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kiv passages are transfer trials; source loss and +6 destination gain reflect sarn picked up and deposited further along (PAPER-C53E model)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's reduced transfer for coincident kivs on ring10",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Coincident same-direction kivs on ring10 transfer sarn as independent occupancy-depleting trials with per-passage probability p(A)=0.05A/(A+1), and the reported coincident deficit is an artefact of unconditioned passage counts and a noisy additive benchmark."
+  },
+  "tokens": [
+   [
+    3389,
+    637
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_backward-sarn-transfer-on-ring8-ten-veri",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0042,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "each kiv passage at a station with occupancy A transfers at most one unit with probability p(A)=0.05A/(A+1), and a transfer moves it six stations in the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "observed station-2 gain below full-ring model's point prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv passing a station picks up at most one unit of sarn with an occupancy-dependent probability and deposits it six stations along its direction of travel."
+  },
+  "tokens": [
+   [
+    2442,
+    510
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_marchetti_circuit-mean-step-time-normalisation-on",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00605,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "s(A)=(1+0.03035A)^{-0.694} from PAPER-C53E, so s(10)=0.832"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the step time leaving station i is \u03c4_i=s(A_i)/\u27e8s(A_j)\u27e9, the mean being over all stations of the circuit ... every lap takes exactly one beat per station"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "ring6 \u03c40 residual ~2\u20133\u03c3 above exact power-law prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's step time equals its size function s(A_i) normalised by the mean of s over all stations of the circuit, so every lap takes one beat per station."
+  },
+  "tokens": [
+   [
+    3673,
+    555
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_long-run-ring9-assay-confirms-that-depos",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00321,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn deposited at station 6 after a transfer from station 0 is not permanently inert... strong evidence for onward transfer"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Source sarn lower than PAPER-14BA predictor's value at t=90",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Deposited sarn can be picked up again by later kivs and carried onward six steps to further stations."
+  },
+  "tokens": [
+   [
+    2414,
+    310
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_direction-symmetric-modular-jumps-and-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00685,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "at each kiv visit to station s with occupancy A_s, one unit moves to s+d*6 (mod N)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv moving in direction d=\u00b11 moves a unit from its station to i+6d (mod N) with probability p(A)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Backward long-run station 0 deviates ~2\u03c3 from mirror-image prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Passing kivs carry single units of sarn from a station to the station six steps ahead in their direction of travel, with probability p(A)=0.05A/(A+1) depending on the source station's occupancy."
+  },
+  "tokens": [
+   [
+    3533,
+    765
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_marchetti_backward-jump-on-ring8-and-the-first-rin",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00634,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "s(10)=(1+0.03035\u00b710)^(-0.694)=0.832, ratio \u03c40/\u03c4empty=0.831\u00b10.003 matching the power law"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=s(A_i)/\u27e8s(A_j)\u27e9 ... \u03c40=0.848, \u03c4empty=1.019, and a lap of 9.000 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn ... deposits sarn at station 2; source losses match p(A)=0.05A/(A+1)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "ring9 destination retention ~0.10 vs ~0.18 predicted by Bernoulli model, both directions, source loss matches",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A passing kiv picks up sarn at a station with probability p(A)=0.05A/(A+1) and deposits it at station shifted by j=6d mod N, while station crossing times follow the normalised law \u03c4_i = s(A_i)/\u27e8s(A_j)\u27e9 with s(A)=(1+0.03035A)^(-0.694)."
+  },
+  "tokens": [
+   [
+    3605,
+    643
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_multi-unit-capacity-of-the-kiv-mediated",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00333,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn units are carried by the kiv for six steps before being deposited"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Sarn transfer follows a modular jump rule j = 6d mod N with occupancy-dependent pickup probability p(A) = 0.05A/(A+1), and a kiv can carry multiple units from distinct sources simultaneously."
+  },
+  "tokens": [
+   [
+    1900,
+    485
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_abiodun_a-kiv-carries-at-most-one-sarn-unit-pick",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00608,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the unit is picked up at i, carried by the kiv for six steps, and deposited on arrival at i+6d; at most one picked-up unit is in transit per kiv"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "first-minus-last source loss difference (0.316\u00b10.075) vs unlimited-carry prediction of zero",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv picks up at most one sarn unit at a station with probability p(A)=0.05A/(A+1), carries it for six steps, deposits it on arrival at i+6d, and makes no further pickups while carrying."
+  },
+  "tokens": [
+   [
+    3565,
+    579
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_adeyemi_on-ring6-pickup-follows-the-return-stati",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00526,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the carried unit is back at the source before the departure passage ... a pickup opportunity on departure after deposit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit-then-immediate-pickup predicts source ~9.955 at t=6.4 but observed 9.998",
+     "response": "patch"
+    }
+   ],
+   "core_law": "On ring6, a carried unit returned to its source is deposited on arrival, and the next measurable pickup is synchronized with the kiv's subsequent gate passage, not with arrival."
+  },
+  "tokens": [
+   [
+    2810,
+    649
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_abiodun_deposit-then-pickup-favoured-over-pickup",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00743,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "stochastic integer simulations, not a fractional mean field"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "s(A) = (1+0.03035A)^(-0.694)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "normalised step-time law tau_i = s(A_i)/mean s"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a unit is picked up with probability p(A) = 0.05A/(A+1), carried for six steps, and deposited"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E multi-unit carry claim on ring10",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up single whole sarn units with probability p(A)=0.05A/(A+1), carry them six steps, and deposit them; deposit-then-pickup ordering is favoured over pickup-before-deposit."
+  },
+  "tokens": [
+   [
+    4053,
+    731
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_sarn-units-are-carried-six-steps-by-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00778,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "one sarn unit moves... a unit picked up at the source"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "s(A)=(1+0.03035A)^{-0.694}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the normalised step-time law \u03c4_i=s(A_i)/<s>"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "they are carried by the kiv for six steps and deposited on arrival at i+6d"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "destination-retention deficit on ring9/ring8 vs teleport prediction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn units are picked up with probability p(A)=0.05A/(A+1), carried by the kiv for six steps of travel, and deposited on arrival at station i+6d."
+  },
+  "tokens": [
+   [
+    4083,
+    818
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_station-0-and-block-edge-losses-on-ring1",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0077,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv carrying a unit makes no successful pickup ... the one-unit carry of PAPER-8490"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "all with the normalised step-time law"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposits arrive at 0 and 1 from stations 4 and 5 ... the one-unit carry of PAPER-8490"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA mean-field theory mispredicts station 0 and 1 losses (chi-squared 28)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Run B station-0 loss inconsistent with run A and poorly fit by both stochastic models",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv carrying one unit of sarn makes no further pickup, with pickup probability p(A)=0.05A/(A+1) and the normalised step-time law."
+  },
+  "tokens": [
+   [
+    2862,
+    1172
+   ]
+  ]
+ }
+]

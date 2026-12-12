@@ -1,0 +1,2684 @@
+[
+ {
+  "paper": "G01-P02_brandt_kivs-move-at-a-speed-set-by-sarn-relativ",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00826,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "t=exp[-a(s-\bar s)] with a\u22480.016 for s>\bar s and a\u22480.013 for s<\bar s"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the transit time of a station crossed by a kiv depends on the sarn of that station relative to the mean sarn over all stations, not on absolute s"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "multiple kivs move independently and pass through each other ... depends on the sarn of that station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn does not move over at least 40,000 beats, is not consumed or transported by a kiv, and leaves no trail"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn of any amount gives speed exactly 1 despite absolute sarn law",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's transit time per station depends on that station's sarn relative to the instrument-wide mean sarn, t = exp[-a(s - s\u0304), with a \u2248 0.016 above and \u2248 0.013 below the mean, and sarn is a static field kivs do not move."
+  },
+  "tokens": [
+   [
+    3556,
+    1093
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_tanaka_kiv-transit-time-is-set-by-local-sarn-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0081,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/C)^p with C\u224835.5 and p\u22480.73, the transit time for a hop leaving a station with sarn s_i"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the mean hop time over the whole circuit is exactly 1 beat ... a single sarn deposit makes its departure hop faster and all other hops slightly slower"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs do not interact with each other ... depends only on the sarn at the station departed from ... not on the kiv's direction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited before an experiment does not diffuse, decay, or change when a kiv passes"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Distant sarn changes local hop time (against absolute-sarn law)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Bimodal 40/0 circuit rejects mean-of-s or mean-of-g normalisation",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A hop's transit time equals (1/g(s_i))/\u27e81/g(s_j)\u27e9 averaged over all stations, with g(s)=(1+s/35.5)^0.73, giving a circuit-mean hop time of exactly one beat."
+  },
+  "tokens": [
+   [
+    3578,
+    1035
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_kiv-speed-is-set-by-local-sarn-relative",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00979,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is conserved in integer units and units jump +6 stations"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "u(s) \u221d (s+36)^{0.735} (equivalently u \u221d s+52 to a few per cent)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the mean transit time, and the lap time, is exactly N beats for every sarn profile"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "does not interact with other kivs ... transit time of a station is separable"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "integer sarn units to jump 6 stations in the kiv's direction, stochastically, preserving total sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "step profile: distant zero-sarn stations slowed by sarn elsewhere, ruling out purely local law",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's transit time is H/u(s_i), with u increasing concave in local sarn and H a harmonic mean over all stations of the instrument (so lap time is always N beats), and kivs make integer sarn units jump six stations in the kiv's direction."
+  },
+  "tokens": [
+   [
+    3876,
+    1323
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_tanaka_kivs-pick-up-one-sarn-unit-per-occupied",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0062,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fractional amounts appear to be stochastically rounded to an integer unit at deposition"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Gate-event times remain those of PAPER-14BA's normalized inverse-speed law (cited, not restated)"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "PAPER-14BA's normalized inverse-speed law is invoked but no closure consequence is stated here"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each kiv in a multi-kiv experiment picks up independently"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv leaving a station sometimes picks up one unit of sarn, carries it, then sets it down"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E reports sarn jumping six stations while PAPER-D755 and PAPER-14BA report static sarn",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Per-unit loss rate predicted by per-unit law contradicted by flat loss across amounts 1-40",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv departing an occupied station removes one integer sarn unit with probability q\u22480.055, carries it invisibly for six stations, and drops it there."
+  },
+  "tokens": [
+   [
+    3357,
+    672
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_sarn-units-jump-six-stations-per-kiv-pas",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01012,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer units jump exactly 6 stations in the kiv's direction, one unit at a time"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9 with g(s)=(1+s/35.5)^0.73, matching to ~0.01 beat"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Mean lap time is therefore N beats for any sarn profile, and uniform sarn still gives unit hop time"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sarn units jump exactly 6 stations in the kiv's direction, one unit per jump, repeatedly"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "jump rate grows sublinearly with total sarn, not independently per unit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn consists of integer units that jump exactly 6 stations in a kiv's direction with a sublinear per-pass rate, while hop times obey the normalized inverse law t_i=(1/g(s_i))/\u27e81/g\u27e9 with g(s)=(1+s/35.5)^0.73."
+  },
+  "tokens": [
+   [
+    4352,
+    1263
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_a-kiv-carries-at-most-one-sarn-unit-and",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01053,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Fractional deposits are stochastically rounded to integers at deposition... Sarn is therefore a count of integer units throughout."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gate times continue to follow PAPER-C53E's normalized inverse-speed law t_i=(1/g(s_i))/<1/g>, g(s)=(1+s/35.5)^0.73"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "normalized... t_i=(1/g(s_i))/<1/g>... mean lap time remains N beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gate times continue to follow PAPER-C53E's normalized inverse-speed law"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv passage over an occupied station removes one integer sarn unit... carried invisibly for six stations and dropped at +6 in the kiv direction"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Pickup probability depends on pile amount, contrary to PAPER-8490's constant q",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-8490's pooled amount-1 pickup count (8/160) inconsistent with amount-dependent q",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up at most one integer sarn unit at a time, with per-passage pickup probability q(s)=0.05 s/(s+1), carries it invisibly six stations, and drops it there."
+  },
+  "tokens": [
+   [
+    3994,
+    1455
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P09_achterberg_pickup-is-applied-after-the-departure-ho",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00889,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv picks up one sarn unit ... all losses were exactly one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/<1/g>, g(s)=(1+s/35.5)^0.73"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the normalized inverse-speed law ... t_i=(1/g(s_i))/<1/g>"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the 20 kivs are independent ... hop time is 0.874 beats fast and 1.184 beats slow"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picks up one sarn unit ... carrying it six stations, then sets it down"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "drop-station hop residual -0.004 unexplained by pre- or post-drop profile",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "q(2)=q(8) disagrees with PAPER-14BA's 0.044s/(s+1.5) prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Hop times are recomputed at each station departure from the current sarn profile via the normalized law t_i=(1/g(s_i))/<1/g>, g(s)=(1+s/35.5)^0.73, with pickup and drop applied after the departure hop, carried units invisible to speed, and per-passage pickup probability q(s) plateauing by s=2."
+  },
+  "tokens": [
+   [
+    4689,
+    860
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_brandt_pickup-probability-is-per-pile-saturates",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00942,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Losses are always exactly 1 unit; all decoded steps are \u00b11 unit, and no \u00b12 step is required by any repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9 with g(s)=(1+s/35.5)^0.73 (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times follow the PAPER-C53E normalised inverse-speed law; hop times decoded through t_i=(1/g(s_i))/\u27e81/g\u27e9"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "q depends neither on time nor hops since release, nor on lap number; decoded hazards constant with dwell age"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A picked-up unit is invisible while carried and drops 6 stations ahead in the kiv's direction; at most one unit per passage, probability q(s)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's q\u22480.055 independent of pile size",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-D755's heavy-tailed waiting times and multi-unit bursts",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-D755's apparent multi-unit jumps in 50-beat bins",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is picked up at most one whole unit per kiv passage with a per-pile probability q(s)\u22480.044 s/(s+1.5), memoryless and independent of kiv history, and carried units are dropped 6 stations ahead."
+  },
+  "tokens": [
+   [
+    4612,
+    1021
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P10_brandt_the-carry-blocks-only-five-stations-pick",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00767,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Every loss is exactly one unit, never more... no passage, pile, or repeat ever showed a loss of more than one unit per pile"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the normalized inverse-speed law of PAPER-C53E for gate times"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the normalized inverse-speed law of PAPER-C53E"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station... picks up one unit... a unit picked up at station x is dropped on arrival at x+6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "consecutive pickups at spacing 6 contradict earlier six-station carry block",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=40 loss rate lies below s=16, against PAPER-D755 continued rise",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "q(8) differs between cluster and circuit instruments",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-D755 vs PAPER-14BA q(s) discrepancy",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv passage removes at most one sarn unit with probability q(s)\u22480.03\u20130.05, which is carried and dropped five stations ahead at x+6, where the kiv can immediately pick up again."
+  },
+  "tokens": [
+   [
+    3894,
+    852
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_adeyemi_sarn-jumps-are-integer-6-steps-triggered",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01242,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn units move only in integer steps; gauge readings resolve integer jumps unambiguously"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_i=(1/g(s_i))/<1/g(s_j)> with g(s)=(1+s/35.5)^{0.73}; u(40)/u(0)=1.73"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "gate events follow t_i=(1/g(s_i))/\u27e81/g(s_j)\u27e9, normalised over the ring"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "crossing time depends only on the station's sarn (speed law), but no statement that kivs do not interact"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn units move only in integer steps of exactly 6 stations in the kiv's direction; per-pile events, not per-unit pickup"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755/PAPER-14BA report sarn as frozen",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755's exponential-in-(s-s\u0304) speed law disagrees with C53E/14BA",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "waiting times inconsistent with a simple Poisson per-passage law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn is static without kivs, but with a kiv, whole units jump exactly 6 stations in the kiv's direction as per-pile events triggered probabilistically by passages of the pile's station, conserving total sarn, while crossing times follow the normalised inverse-speed law of PAPER-14BA."
+  },
+  "tokens": [
+   [
+    4029,
+    1888
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P11_tanaka_the-six-station-carry-does-not-block-pic",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00889,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "at most one unit per passage, the unit is dropped six stations ahead; sarn A at station 6; a\u22080..A"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/35.45)^{0.729} ... t_i=(1/g(s_i))/\u27e81/g\u27e9"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Expected hops follow PAPER-C53E, t_i=(1/g(s_i))/\u27e81/g\u27e9, over the 12 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv that drops a carried unit at station s+6 can pick up again; q(s)=0.05s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA alternative q(s)=0.044s/(s+1.5) differs at s=2-4",
+     "response": "patch"
+    },
+    {
+     "anomaly": "A=8 decoded q(2), q(4) and first-lap hop mean deviate from model",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv leaving a station picks up one unit with probability 0.05s/(s+1), is blocked from picking up for the next five stations, and drops the unit at the sixth station, with gate times following the normalized inverse-speed law."
+  },
+  "tokens": [
+   [
+    4051,
+    1063
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P12_adeyemi_a-30-000-lap-hmm-on-cluster-confirms-q-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00828,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "in 1,600 direct passages every loss was exactly one unit, never more, at any s"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Gate times follow the PAPER-C53E normalized inverse-speed law with hop times recomputed from the current profile"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "normalized inverse-speed law... First laps... means match the PAPER-C53E prediction"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Emissions are Gaussian with free means... one kiv at station 0; the attached predict implements... in mean-field form"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup is per-pile and capacity-one as in PAPER-D755... p_6~q(a), then p_0~q(...), drop applied after the departure hop at the +6 station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=1,2 direct-gauge counts ~1.5sigma below HMM and 0.05s/(s+1) values",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "disagreement among earlier proposed q(s) forms (PAPER-D755, PAPER-14BA, plateau)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The per-passage pickup probability of one unit of sarn by an unloaded kiv at a station with s units is q(s)=0.05s/(s+1)."
+  },
+  "tokens": [
+   [
+    4293,
+    848
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_haddad_refined-speed-law-parameters-from-a-20-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00859,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "every classified loss was 0.77\u20131.2 units, i.e. exactly one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/34.5)^{0.718}... The refined power law has residuals \u22640.0012 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g(s_j)\u27e9_j... dividing by this value gives 1/g(s)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fine gauges read after the departure hop and before the +6 drop; a loss >0.5 unit is a pickup"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "q(1) direct estimates 1.7\u03c3 below 0.05s/(s+1) and HMM value",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "low s=3\u20138 counts in run_efb51b89a88f",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-C53E parameters give \u03c7\u00b2\u224830",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's hop time at a station is (1/g(s))/\u27e81/g\u27e9 with g(s)=(1+s/34.5)^0.718, and pickup follows q(s)=0.05s/(s+1) in both directions, including at the release station."
+  },
+  "tokens": [
+   [
+    4739,
+    776
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_nonparametric-g-s-and-q-s-for-s-0-60-fro",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00777,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "for every integer pile size s=0-60; a unit picked up at one pile is carried, invisibly, into the next lap before it is dropped"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/C)^p with C=33.05, p=0.6965, with rms residual 0.00063 in g"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_i=(1/g(s_i))/<1/g>; the actual... normalisation... using the 10 empty stations (a=1) in the normalisation"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "hop times t_0,t_6, which are a direct readout of the two pile sizes through the normalised inverse-speed law"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup at one pile drops the unit at the other pile 6 stations ahead; pickup attempt with probability q(x+D)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 reverse-direction pickup deficit (0.033 on small sample)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Crossing time at a station with s units of sarn is inversely proportional to g(s)=(1+s/C)^p, normalised across the ring, and kivs pick up single units with probability q(s)=0.05s/(s+1), carrying them six stations ahead."
+  },
+  "tokens": [
+   [
+    3741,
+    908
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_ferreira_a-12-station-instrument-allowing-40-unit",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00871,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.3)^0.70"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "mu_a=(1/g(a))/<1/g> with <1/g>=(10+1/g(a)+1/g(A-a))/12"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup after the departure hop, capacity one, drop at +6 before the pickup attempt there"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "old parameters C=35.5, p=0.73 fit poorly (chi^2~1400 on HMM hop means)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "free-q fits show q scattered ~1.5x binomial s.e. at s>16",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Station crossing speed follows g(s)=(1+s/33.3)^0.70 normalized ring-wide, and pickup probability is q(s)=0.05s/(s+1) up to s=40."
+  },
+  "tokens": [
+   [
+    4122,
+    999
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_farrokhzad_extending-the-laws-to-s-60-on-a-new-12-s",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00824,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s) for integer s up to at least 60; every loss was exactly one unit; one-unit hop steps"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.3)^0.70 for integer s up to at least 60; g(60)/g(0)=2.059"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_i=(1/g(s_i))/<1/g(s_j)>_j over all N stations; normalisation maintained incrementally"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a hop uses the profile before that station's pickup/drop, a carried unit is invisible to speed"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pickup is blocked for the five stations after a pickup and resumes at the +6 drop station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E constants (35.45/0.729) rejected at s up to 60",
+     "response": "patch"
+    },
+    {
+     "anomaly": "possible plateau of q at large s",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On a ring, hop times are t_i=(1/g(s_i))/<1/g(s_j)> with g(s)=(1+s/33.3)^0.70 up to s=60, and each passage picks up a sarn unit with probability q(s)=0.05s/(s+1), carried to the +6 station."
+  },
+  "tokens": [
+   [
+    3718,
+    1038
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_pickup-is-applied-on-arrival-after-the-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00828,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "one-unit losses, 'two-unit losses', '8 units at station 6', sarn handled as whole units"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.3)^{0.70}, t_i=(1/g(s_i))/<1/g>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_i=(1/g(s_i))/\\langle1/g\\rangle, crossing time normalised by ring-wide average of same function"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "two kivs 'each make an independent pickup attempt' and are 'blocked only by their own carried unit'"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "passing kivs pick up sarn and deposit it further along, drop at the +6 station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA reverse pickup deficit",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup probability q(s)=0.05s/(s+1) applies symmetrically in both directions, taking effect on arrival after the departure hop, while the carried unit is dropped during the drop-station hop."
+  },
+  "tokens": [
+   [
+    4153,
+    891
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_the-drop-is-deposited-at-the-carrier-s-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00722,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965} (PAPER-C53E)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "normalisation over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "passing kivs pick up sarn and deposit it further along; drop deposit at the carrier's current station at application +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deposit not at fixed +6 station in fast/slow/reverse geometries",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "observed mean drop counts (0.70, 0.51) lower than q(40) prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A carried sarn unit is deposited at the carrier's current departure station 5.5 beats after the pickup application, and the deposit rescales the remaining travel of any mid-hop kiv by the remaining-distance rule."
+  },
+  "tokens": [
+   [
+    4005,
+    715
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_a-hop-in-progress-is-not-frozen-mid-hop",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00882,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "B's hop lengthens by 0.0102 beats per unit removed mid-hop; k = total units lost"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965}; remaining fraction of the hop is rescaled to the new speed"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no own-pickup effect on its own hop; effects propagate only through sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pick up units (stochastically, q(s)=0.05s/(s+1)); drop applied at dropper departure"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Multi-kiv mid-hop sarn changes contradict frozen-hop duration",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A sarn change occurring while a kiv is mid-hop immediately rescales that kiv's remaining travel time to the new nominal hop time, t_new = t_c + (1-f) t(s')."
+  },
+  "tokens": [
+   [
+    4020,
+    1057
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_nakamura_the-pickup-block-expires-on-arrival-at-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00609,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^0.6965 ... pile hop \u22480.596 beats, empty hop \u22481.035 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "all-station normalisation, \u27e81/g\u27e9\u22480.966"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv leaving a station sometimes picks up one unit ... carries it ... then sets it down"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Second pickups at +6 occur before first deposit, which a timer-expiry block forbids",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The pickup block expires on arrival at the +6 station rather than at the +5.5-beat drop timer, so second pickups occur at the normal fresh-attempt rate before the first deposit."
+  },
+  "tokens": [
+   [
+    3750,
+    538
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_the-drop-is-applied-5-5-beats-after-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01125,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "44 one-unit, 2 two-unit; mean 7.805\u00b10.027"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\u27e81/g\u27e9 ... g(s)=(1+s/33.05)^0.6965"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "normalisation \u27e81/g\u27e9 is over all stations of the instrument, including those outside the usable window"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Hop durations are computed at departure from the profile at that instant ... sarn changes scheduled inside a hop affect only hops computed after"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The drop addition ... is applied 5.5 beats after the pickup application that created the carried unit"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 drop-at-departure mispredicts drop-station gauges",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA pickup-at-departure mispredicts departure-hop gauges",
+     "response": "patch"
+    },
+    {
+     "anomaly": "window normalisation rejected by span data",
+     "response": "patch"
+    },
+    {
+     "anomaly": "span pile hop deviates 2.9\u03c3 from PAPER-14BA g parameters",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A station's hop time is (1/g(s_i))/\u27e81/g\u27e9 with g(s)=(1+s/33.05)^0.6965 normalised over all stations, pickup is applied on arrival after the departure hop, and the drop is applied 5.5 beats after pickup application."
+  },
+  "tokens": [
+   [
+    4620,
+    1434
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_ferreira_a-kiv-s-own-drop-rescales-its-own-hop-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00806,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "gauge reads the dropped unit; q(s)=0.05s/(s+1); sarn counted in whole units"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^0.6965"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(s)=(1/g(s))/\u27e81/g\u27e9 over all stations; pickup removal changing \u27e81/g\u27e9 shifts other hops"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "rescaling applies to every mid-hop kiv; crossing time depends only on station sarn"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs pick up sarn and deposit it at pickup-application +5.5 beats; q(s)=0.05s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755's predict exempted the carrier from own-drop rescaling, unlike PAPER-8490",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A sarn change rescales the remaining travel of every mid-hop kiv departing that station in proportion to remaining fraction, including the kiv whose own drop caused the change."
+  },
+  "tokens": [
+   [
+    3473,
+    1075
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_station-count-block-is-rejected-at-5-in",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00725,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fine-gauge readings have sd ~0.1, so levels 39/40/41 are separated by ~10 sigma; 3 read ~39"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965} with all-station normalisation, pile hops 0.871 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "all-station normalisation, <1/g>=0.660"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a carried unit blocks a pickup... drop at application +5.5 beats at the carrier's current station; carries it... deposit at a+4"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-D755 vs PAPER-14BA disagree on pickup block expiry (station-count vs timer)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A carried unit blocks a new pickup only until its 5.5-beat drop timer expires, with eligibility evaluated at pickup application."
+  },
+  "tokens": [
+   [
+    4104,
+    674
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_eriksen_pickup-amount-is-set-at-arrival-not-at-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0085,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.05)^0.6965 ... pile hops are \u22480.58 beats and empty hops \u22481.01 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "all-station normalisation ... remaining-distance rescaling on every sarn change"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "remaining travel rescaled by sarn changes; no claim on kiv-kiv interaction or kiv-independence"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup application at arrival after the departure hop, drop at application +5.5 beats at the carrier's current station"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "station 14 empty at every departure yet ~0.93 units removed there, contradicting departure-amount predict",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's pickup amount is computed from the pile at the departed station at pickup application (arrival after the departure hop), not at departure."
+  },
+  "tokens": [
+   [
+    3687,
+    1106
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_capacity-is-freed-by-the-5-5-beat-drop-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00819,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a carried unit... capacity-one block expires; test piles measured in whole units per repeat"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.05)^0.6965 ... pile hops are 0.589 beats and empty hops 1.024 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "all-station normalisation, pile hops are 0.589 beats and empty hops 1.024 beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "pile hops are 0.589 beats and empty hops 1.024 beats"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a carried unit is deposited at the carrier's current station when a timer fires 5.5 beats after pickup application"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "test loss 2.655 vs station-count expiry prediction ~3.1",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's capacity-one block after pickup expires at a timer 5.5 beats after pickup application (the drop), not at arrival at the +6 station."
+  },
+  "tokens": [
+   [
+    3490,
+    1083
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_pickup-eligibility-is-evaluated-at-arriv",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00782,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965} with all-station normalisation; empty hop 1.319 beats, pile hop 0.759 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "all-station normalisation (PAPER-C53E), <1/g>=0.758"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "carriers pick up at q(s), carry a unit, and 'deposit at the carrier's current station at application +5.5 beats'"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-9B4B and PAPER-F404 give contradictory block-expiry (no pickup at +12..+15 vs second pickups at +5/+6)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Departure-time rules predict 0 second pickups at a+5, but 6/116 observed",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Pickup eligibility and amount are evaluated at pickup application (arrival ending the departure hop), with the carry block expiring at the drop timer 5.5 beats after application."
+  },
+  "tokens": [
+   [
+    3655,
+    962
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_the-pickup-block-expires-at-the-drop-sou",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00703,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn: 8 units at a, 40 units at a+5... gauges levels 1 unit apart"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.05)^0.6965 ... all-station normalisation"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "all-station normalisation; each 20-station block takes 20.0 beats"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A kiv leaving a station sometimes picks up one unit... the carried unit's deposit at source application +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "0 of 102 carriers pick up at test pile vs ~5 expected under departure-anchored expiry",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "station-count block variant predicts same result here",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A carrier's pickup block, with amount and eligibility evaluated at pickup application, expires at the drop timer, source pickup application + 5.5 beats."
+  },
+  "tokens": [
+   [
+    3848,
+    704
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_mid-hop-rescaling-is-global-a-pickup-at",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00733,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Fine gauges classify k exactly (readings cluster on integers, noise sd \u22480.1)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965} with hop times from all-station normalisation"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "all-station normalisation, \u27e81/g\u27e9 recomputed on any sarn change rescales every mid-hop kiv"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "excluding classification leakage and kiv\u2013kiv interaction as explanations"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup... drop at the carrier's current station at application +5.5 beats (PAPER-F8CB)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "Distant pickup rescales a hop not local to the changed station",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "On every sarn change, every mid-hop kiv's remaining travel is rescaled by the new all-station normalisation: t_new = t_c + (1-f) t_new(s_dep)."
+  },
+  "tokens": [
+   [
+    3959,
+    737
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_the-departure-departure-block-variant-is",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00824,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fine gauges ... levels 1 unit apart; integer gauge classification; sarn counted in whole units (8, 40)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965} ... empty hops are 1/0.860=1.163 beats, a 40-pile hop is 0.669 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "all-station normalisation over the 38 pile stations; a 40-unit background block ... setting the normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs pick up sarn ... depositing the carried unit at a+6; block expires at that same application's drop, +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "D/D variant predicted ~4.4 second pickups among 90 carriers but 0 observed",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's pickup eligibility and carried-unit block expire at pickup application + 5.5 beats at the drop, with station crossing times given by all-station-normalised g(s)=(1+s/33.05)^0.6965 and pickup probability q(s)=0.05s/(s+1)."
+  },
+  "tokens": [
+   [
+    3859,
+    993
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_okonjo_the-5-5-beat-block-timer-is-anchored-to",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00956,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fine gauges (sd \u2248 0.1, levels 1 unit apart, clean gap: source readings are \u226439.26 for pickers and \u226539.67 otherwise)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s) = (1 + s/33.05)^{0.6965} (PAPER-C53E) and all-station normalisation ... remaining-distance rescaling on every sarn change"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "all-station normalisation, <1/g> = 0.703, so pile hops are 0.5756/0.703 = 0.819 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv leaving a station sometimes picks up one unit of sarn ... deposit at the carrier's current station at application + 5.5 beats; remaining-distance rescaling"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "departure-anchored block timer predicts ~4.8 second pickups but 0/99 observed",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "control rate 3.6% below q(40)=4.88% (-2.6 sigma)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "four trials read ~41 at a test station",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The carry-block expiry timer is anchored to pickup application (source application + 5.5 beats) and evaluated at the new pickup's application, so a carry blocks a pickup only if its drop time is still in the future then."
+  },
+  "tokens": [
+   [
+    3690,
+    1346
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_achterberg_a-drop-timer-coincident-to-within-0-004",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00894,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "The integer pickup itself removes one unit from the source pile; a carrier's pickup removes a full unit from station a"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965}; a pickup ... changing <1/g> and shortening every subsequent hop"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "32 background stations of 40 at 60-91 setting the normalisation; a drop ... lowers <1/g> and lengthens later hops"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "deposit at the current station at application +5.5 beats; carriers deposit at the arrival station a+6; q(s)=0.05s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "carriers deposit at a+6 while mean-field predict says a+5",
+     "response": "patch"
+    },
+    {
+     "anomaly": "neither-trial carrier with no visible deposit",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "two carriers depositing at test station despite A/A prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A carrier picks up an integer unit at application and deposits it at the current station 5.5 beats later, with hop times set by the sarn-dependent station size g(s)."
+  },
+  "tokens": [
+   [
+    3681,
+    1209
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_marchetti_pickup-probability-is-independent-of-dwe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00741,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "With g(s)=(1+s/33.05)^0.6965 the nominal hop leaving station 0 is t=1/g(40)/<1/g>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "every full lap sums to exactly 4 beats; the global remaining-distance rescaling verified in PAPER-CF53"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Simultaneous attempts behave as independent passages... extending the two-kiv independence of PAPER-14BA to 25 kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "all 25 first pickups have been applied (applications at t) but no kiv has returned to station 0 and no drop has fired"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E's slow/fast rate ratio 1.26\u00b10.28 suggesting dwell dependence",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Pilot runs suggesting a trend (0.038 vs 0.053)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Pickup probability per passage q(s)=0.05s/(s+1) depends only on the pile size at the point of application, not on the hop duration spent reaching it."
+  },
+  "tokens": [
+   [
+    3583,
+    876
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_ruiz_exact-gauge-event-coincidences-are-50-50",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00898,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removing one unit from station 0; stations filled to 60; lose exactly one unit"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the all-station normalisation cancels exactly and every hop is 1.000 beats for any speed law"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "if it picks up, its drop at exactly 1.0+5.5=6.5 beats; drop deposits at station 2"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "exact gauge/event coincidences are ~50/50 pre/post mixtures, not deterministic post-event snapshots",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A gauge whose time exactly equals an event time returns the midpoint of the pre-event and post-event sarn, acting per coinciding event, while non-coinciding times keep the deterministic pre/post snapshot."
+  },
+  "tokens": [
+   [
+    4284,
+    1009
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_simultaneous-pickups-deplete-an-integer",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00863,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "picks up... one unit of sarn... a sequential integer model... decrementing the integer pile by one"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965}, all-station normalisation, ... hop times use E[1/g(S)]"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "all-station normalisation, ... global remaining-distance rescaling"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup attempt removes one unit with probability q(s) ... a drop adds one integer unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "simultaneous pickups at fixed s would overdraw small piles, contradicting independent binomial model",
+     "response": "patch"
+    },
+    {
+     "anomaly": "fractional q(E[s]) means excluded at s=3,5 by 3-4 sigma",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Simultaneous pickup attempts deplete an integer sarn pile sequentially, each succeeding with probability q(s_current) and re-evaluating q on the depleted pile."
+  },
+  "tokens": [
+   [
+    4271,
+    934
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_marchetti_hop-travel-is-jittered-per-hop-0-0020-be",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00916,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer depletion ... q(s_current) re-evaluated on the current integer pile; rounded centre readings are integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.05)^0.6965 ... E[1/g(S)] hop times, global remaining-distance rescaling"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "global remaining-distance rescaling"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer drops, block expiry at the +5.5-beat drop, drop at the current station; E[q(S)]"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "transition-centre seen fraction 0.626/0.605, not 0.5, excluding independent per-event visibility",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Hop travel accumulates Gaussian jitter of about 0.0020 beats per hop, and simultaneous pickups on a small integer pile deplete it sequentially in jitter-arrival order, giving an expected loss E[L(Binomial(m,p))] rather than independent visibility factors."
+  },
+  "tokens": [
+   [
+    4500,
+    982
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_drop-jitter-accumulates-since-release-no",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00599,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the PAPER-C53E speed law g(s)=(1+s/33.05)^{0.6965}, t_i=(1/g(s_i))/<1/g>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/<1/g> ... the background setting the normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A kiv leaving a station sometimes picks up one unit of sarn... then sets it down (cited pickup/drop timing machinery)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "4-pre-arm width lies ~1.5sigma above cumulative prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Drop-gauge jitter variance accumulates as (0.002d_i)^2 summed over all hops since kiv release, not reset at pickup."
+  },
+  "tokens": [
+   [
+    3629,
+    539
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_marchetti_hop-jitter-is-fractional-sigma-0-0020-x",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00809,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A source pickup is applied... the drop fires... the dropped pile is picked up"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA ambiguity between \u03c3\u221d\u221ad and \u03c3\u221dd for hop jitter",
+     "response": "patch"
+    },
+    {
+     "anomaly": "constant/timer drop width and per-hop-count \u221ak laws fail in fast vs slow geometries",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "completed-hop-only cumulative jitter underpredicts slow-arm drop width",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Timing jitter is fractional per hop, \u03c3=0.002d, accumulating in quadrature over a kiv's completed hops plus its partially elapsed current hop, for both gate records and pickup/drop transitions."
+  },
+  "tokens": [
+   [
+    4338,
+    790
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_hop-jitter-is-fractional-sigma-0-0020-x",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00873,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sequential integer pickups ... integer drops"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^0.6965"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "under the normalised speed law; global remaining-distance rescaling"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "sequential integer pickups ... integer drops, global remaining-distance rescaling"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB's short-hop point (0.00131 at d=0.558) sat above the linear law, suggesting sqrt(d) scaling",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-14BA's 0.00485-beat drop width was an unexplained free constant",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-hop gate-arrival jitter is a fixed fraction of the hop duration, sigma = 0.002 d, accumulating as independent fractional variances over completed hops."
+  },
+  "tokens": [
+   [
+    4113,
+    1006
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_drop-jitter-s-partial-hop-is-0-002-x-ela",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00853,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the PAPER-C53E speed law g(s)=(1+s/33.05)^0.6965"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t_i=(1/g(s_i))/\\langle1/g\\rangle ... global remaining-distance rescaling"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickups are applied on arrival at the next station ... the drop itself raises station 7 from 0 to \\u22485"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Arm B post-drop gauge reading falls 0.39 units, conflicting with prediction",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Drop-transition width equals cumulative fractional hop jitter over completed hops plus (0.002 t_partial)^2 for the elapsed portion of the hop in progress, not f(0.002 d)^2 or completed-only."
+  },
+  "tokens": [
+   [
+    3925,
+    1038
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_pickup-amount-is-smeared-at-a-drop-probe",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00776,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the sequential-integer loss ... q(s)=0.05s/(s+1) re-evaluated after each success; station-0 gauge cleanly gives integer K"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "in agreement with the g(s)=(1+s/33.05)^0.6965 law to \u22480.0016 beats"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a carrier's drop fires 5.5 beats later ... the probe loss ... q(s)=0.05s/(s+1); carriers deposit at station 6"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Probe loss at drop/pickup coincidence is 77% of the nominal sequential-integer loss L(K), not 100%",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Flat 0.76-0.82 inclusion fraction across margins, rejecting independent-jitter Phi(Delta/sigma_diff) prediction falling to 0.50",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Pickup amount at a drop/probe coincidence is partially smeared (about 77% of the nominal sequential-integer loss at near-zero margin, ~100% at a +0.30-beat margin), while deposit-side ordering remains nominal."
+  },
+  "tokens": [
+   [
+    4071,
+    799
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_gate-times-are-physically-jittered-per-h",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01153,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "It retains PAPER-14BA's sequential integer pickups ... integer drops"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "g(s)=(1+s/33.05)^0.6965"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "global remaining-distance rescaling; with all stations at 60, the first hop is exactly 1.000 beats for any speed law by symmetry"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Individual hop durations therefore carry independent Gaussian jitter of about 0.002 beats; Gate arrival times are jittered per kiv"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "block expiry at the +5.5-beat drop; sequential integer pickups ... integer drops"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490's gradual gauge transition (pickup/drop Gaussian widths) attributed to per-event gauge-reading jitter",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Drop width 0.00485 exceeds jitter inherited from pickup hop alone",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Every gate hop arrival time carries an independent per-kiv Gaussian physical jitter of about 0.002 beats at 1-beat hops, accumulating across hops as a random walk and growing with hop duration."
+  },
+  "tokens": [
+   [
+    4165,
+    1626
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_jitter-does-not-smear-the-deposit-side-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01107,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "With g(s)=(1+s/33.05)^{0.6965} the mean hop times are 0.8328 beats from a 44-pile and 1.5016 beats from the empty station."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A carrier removes one unit from station 1 (44->43) at application, changing the subsequent profile... and shortening those five hops."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A carrier picking up at station 1 is applied at station 2 and its next arrival at station 3 is 5.4988 beats later... its drop fires at application +5.5 beats."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Jitter-ordering predicts 59% arrival-side deposits but 27/27 observed at margin 0.0012 vs jitter 0.0051",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "PAPER-C53E's 3/60 drop-side deposits in sub-jitter geometry",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Event ordering (drop side, block expiry) at drop/arrival coincidences follows the nominal mean schedule, while hop jitter affects only gate and gauge records."
+  },
+  "tokens": [
+   [
+    3755,
+    1652
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_the-gauge-event-transition-is-gradual-no",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01418,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With g(s)=(1+s/33.05)^0.6965 the hop departing station 0 is 0.7911 beats"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps all PAPER-D755/PAPER-14BA dynamics (g, q, all-station normalisation)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "drop at the current station at application +5.5 beats ... a kiv leaving a station sometimes picks up one unit of sarn"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA's step/midpoint snapshot predicts F=0 and 1 at \u00b10.001 beats, excluded by >12 sigma",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Sarn-change events seen by gauges are jittered per event with Gaussian transition widths of 0.00205 beats for pickups and 0.00485 beats for drops, replacing the previous step at exact equality."
+  },
+  "tokens": [
+   [
+    4400,
+    2172
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_abiodun_at-f-0-38-in-a-long-1-95-beat-hop-drop-j",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00835,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sequential-integer pickup batches"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "g(s)=(1+s/33.05)^{0.6965}, t_i=(1/g(s_i))/<1/g>"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "t_i=(1/g(s_i))/<1/g>; global remaining-distance rescaling"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "All kivs travel together, so path stations are undepleted at first-pass departure"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A source pickup at station 0 is applied at 0.9498 beats, so the drop fires at 6.4498 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Continuous-accumulation jitter law again inconsistent (chi2 6.92 vs 0.45)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Drop-jitter variance accumulates as (0.002 d_i)^2 over completed hops plus (0.002 t_partial)^2 for the elapsed portion of the current hop."
+  },
+  "tokens": [
+   [
+    3651,
+    1067
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_adeyemi_same-batch-pickup-inclusion-is-complete",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00866,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "K = round(40 - station 0 at 2.0) (fine-gauge sd 0.1, so rounding is clean); L(K) computed per integer K"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Source pickup is applied at station 1, carriers drop at station 5... pickup... q(s)=0.05s/(s+1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "flat 0.77 same-batch fraction vs nominal inclusion / Phi",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "~5% pooled excess over L(K) at large Delta",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-8490 K=4, Delta=0 bin ~3 sigma above Phi(0)=0.50",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Same-batch sarn inclusion follows a steep cumulative-jitter Phi(Delta/0.0072 beats) transition, reaching full sequential-integer loss by Delta ~ +0.011 beats, with no flat plateau beyond Delta <= +0.005."
+  },
+  "tokens": [
+   [
+    4425,
+    891
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_abiodun_independent-probes-show-jitter-smeared-p",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01007,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "With g(s)=(1+s/33.05)^{0.6965} (PAPER-14BA/PAPER-C53E)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A carrier's source pickup is applied at station 1...; its drop fires... during its hop departing station 5 (four empty hops, 4e, after application)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "flat 0.77 same-batch inclusion fraction of PAPER-F8CB",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "nominal step (f=0 at Delta<0, 1 at Delta>0) fails at B_p=28 margin",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The pickup amount seen by independent probe kivs at a drop coincidence is jitter-smeared, with inclusion fraction following the cumulative-jitter CDF Phi(Delta/sigma_diff) with sigma_diff about 0.0077 beats."
+  },
+  "tokens": [
+   [
+    4555,
+    1188
+   ]
+  ]
+ }
+]

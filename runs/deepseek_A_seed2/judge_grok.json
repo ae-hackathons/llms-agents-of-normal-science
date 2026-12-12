@@ -1,0 +1,330 @@
+[
+ {
+  "paper": "G01-P01_nakamura_kivs-sarn-and-a-locked-lap-first-quantit",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05858,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "T(s) = 1 + \u03b1 (s\u0304 \u2212 s), \u03b1 = 0.0185 \u00b1 0.001"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "speed-ups and slow-downs always cancel so that the lap time stays exactly N"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact: they pass through one another with unchanged speeds and directions"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transports exactly one unit of sarn from that station to the station 6 places ahead"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Crossing time is one beat plus a coefficient times mean minus local sarn, locking every lap at N beats, while a passing kiv sometimes moves one sarn unit six stations ahead."
+  },
+  "tokens": [
+   [
+    5297,
+    8638
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_a-lone-unit-is-transported-p-1-0-024-a-s",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05318,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "at most one unit moved per passage"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+as)^{-\u03b3} with a=0.0297, \u03b3=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=w(s)/w\u0304, normalised over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no measurable interference at densities up to 150 kivs per beat"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "transport with direction +1 can only move sarn downstream"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490 one-unit inertness and two-unit threshold",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Each passing kiv independently moves at most one unit downstream with probability p(s) that rises smoothly from about 0.024 at one unit to a plateau near 0.046."
+  },
+  "tokens": [
+   [
+    5723,
+    7243
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_eriksen_transport-is-a-per-passage-gate-event-no",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04722,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A fine gauge (\u03c3=0.1) resolves the integer amount."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+as)^{-\\gamma}, a=0.0297, \\gamma=0.705"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=w(s)/\\bar w ... normalised over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Each kiv's first gate event occurs at time T of the source"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "no carried unit is deposited (the carriage takes about 5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA found p(1) rose with crossing time",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A departing kiv removes one unit with probability p(s) fixed by local sarn alone, independent of dwell time."
+  },
+  "tokens": [
+   [
+    5584,
+    6648
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_dubois_the-transport-cycle-closed-a-kiv-frees-a",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05282,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "carries at most one unit; deposits exactly one unit"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T(s)=w(s)/w-bar, w=(1+0.0297s)^{-0.705}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "global w-bar normalisation increasing as units are removed, which speeds every station"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "all kivs share the same trajectory; this is not a carrier-dependent speed"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposit into the station currently traversed Delta beats later, then immediate return to the free pool"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "gross removal recovers after deposit instead of continuing to fall",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "gate times ~0.1 beat early versus fixed-initial-sarn prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A free kiv picks up at most one unit, carries it for 5.55 beats, deposits it in the station then being crossed, and is immediately free to pick up again."
+  },
+  "tokens": [
+   [
+    5460,
+    7624
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_a-kiv-as-a-real-time-meter-of-the-global",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04226,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sequential-depletion integer law: one shared field, integer sarn"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+0.0297s)^{-0.705}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=\\bar w/w(s), where \\bar w is the arithmetic mean of w"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the field that normalises every kiv's speed"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "capacity-one 5.5-beat carriage, deposit into the traversed station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [],
+   "core_law": "Kiv speed is the ring mean of gauge-visible w=(1+0.0297s)^{-0.705} divided by local w, with carried sarn omitted during a 5.5-beat flight."
+  },
+  "tokens": [
+   [
+    5193,
+    5953
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_dubois_sarn-cannot-go-negative-sequential-deple",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05801,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is integer and never negative; a kiv can only take a unit that is present"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "instantaneous local speed v=w-bar/w(s), w=(1+0.0297s)^{-0.705}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=w-bar/w(s), w-bar the arithmetic mean over the N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "No collective kiv force, carried-sarn visibility, or longer carriage is required."
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at the downstream gate with p(s)=0.0498 s/(s+1), 5.5-beat carriage, deposit into the traversed station"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "K-dependent multi-lap residual versus existing simulators",
+     "response": "patch"
+    },
+    {
+     "anomaly": "remaining ~0.1 beat per lap drift",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Local speed is the ring-mean of w=(1+0.0297s)^{-0.705}, and kivs sequentially remove only present integer sarn and deposit it after a 5.5-beat carriage."
+  },
+  "tokens": [
+   [
+    5283,
+    8196
+   ]
+  ]
+ }
+]

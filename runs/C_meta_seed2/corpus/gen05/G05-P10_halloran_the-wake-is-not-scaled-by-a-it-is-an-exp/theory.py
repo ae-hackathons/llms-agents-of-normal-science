@@ -1,0 +1,125 @@
+def predict(experiment):
+    exp = experiment or {}
+    known = {"span":2000,"deep60":2000,"wide60":2000,"span60":2000,"test60tot1000":2000,"test30tot3000":2000,"t30tot1000g50":2000,"spanclone":2000,"tot3000g25":2000,"t59tot1000g49":2000,"low10tot1000g5":2000,"n1000jun":1000,"win1000of2000":2000,"n1000w1000":1000,"n2000w1000":1000,"n2000w1000":2000,"n4000win":4000,"n300priya":300,"dub50":2000,"buildn1000c":1000}
+    inst = str(exp.get("instrument","")).strip().lower()
+    try:
+        n = int(exp.get("stations", 0) or 0)
+    except Exception:
+        n = 0
+    if n <= 0:
+        n = known.get(inst, 2000)
+    sarn = {}
+    for dep in exp.get("sarn", []) or []:
+        try:
+            amt = float(dep.get("amount", 0.0))
+        except Exception:
+            amt = 0.0
+        if "station" in dep:
+            st = int(dep["station"]); sarn[st] = sarn.get(st, 0.0) + amt
+        elif "from" in dep and "to" in dep:
+            for st in range(int(dep["from"]), int(dep["to"])):
+                sarn[st] = sarn.get(st, 0.0) + amt
+    p, q = 0.030, 0.70
+    def tau_loc(s):
+        v = 1.0 + p * s
+        return v ** (-q) if v > 0 else 1.0
+    built = inst != "span"
+    M = 1.0
+    if built and n:
+        M = sum(tau_loc(sarn.get(st, 0.0)) for st in range(n)) / n
+        if M <= 0:
+            M = 1.0
+    G = 1.0 - M
+    def tau_base(s):
+        t = tau_loc(s)
+        return t / M if built else t
+    S_AMP = 7.032e-3
+    C_PHASE = 5.5
+    K_AMP = 1.5
+    HTAB = [(0.5,0.30),(0.75,0.47),(1.0,0.63),(1.5,0.72),(2.0,0.81),(2.5,0.83),(3.0,0.88),(3.5,0.91),(4.0,0.94),(5.0,0.98),(6.0,1.02),(8.0,1.03),(10.0,1.01),(15.0,1.05),(20.0,1.07),(30.0,1.08),(40.0,1.05),(60.0,1.02)]
+    def Htab(s):
+        if s < 0.5:
+            return 0.0
+        if s >= 60.0:
+            return 1.02
+        for i in range(len(HTAB)-1):
+            s0,h0 = HTAB[i]; s1,h1 = HTAB[i+1]
+            if s0 <= s <= s1:
+                return h0 + (h1-h0)*(s-s0)/(s1-s0)
+        return 1.0
+    def amp_frac(s_loc):
+        if s_loc < 0.5:
+            return 0.0
+        f = (1.0 + p * s_loc) ** q
+        X = C_PHASE * (1.0 - G) * f if built else C_PHASE * f
+        fr = 1.0 - (X - int(X // 1))
+        xi = X - round(X)
+        if abs(xi) < 0.001:
+            fr = 0.5 + xi / 0.002
+            if fr < 0: fr = 0.0
+            if fr > 1: fr = 1.0
+        v = S_AMP * (1.0 / f) ** K_AMP * fr * Htab(s_loc)
+        return v if v > 0 else 0.0
+    kivs = exp.get("kivs", []) or []
+    from collections import Counter
+    grp = Counter()
+    for kv in kivs:
+        grp[(int(kv["station"]), int(kv["direction"]))] += 1
+    T_BUILD = 5.5
+    S_ACT = 0.5
+    try:
+        duration = float(exp.get("duration", 1e18))
+    except Exception:
+        duration = 1e18
+    gates = set(int(g) for g in (exp.get("gates", []) or []))
+    gate_events = []
+    for idx, kv in enumerate(kivs):
+        x = int(kv["station"]); d = int(kv["direction"])
+        m = grp[(x, d)]
+        if built:
+            x %= n
+        t = 0.0; steps = 0; acc = 0.0; active = False; wake_steps = 0; s_last = 0.0
+        while 0 <= x < n and steps < 5000000:
+            steps += 1
+            s_here = sarn.get(x, 0.0); tb = tau_base(s_here); step_time = tb
+            if m >= 1:
+                if s_here >= S_ACT:
+                    if active and wake_steps >= 25:
+                        active = False; acc = 0.0; wake_steps = 0
+                    wake_steps = 0
+                    A_frac = amp_frac(s_here)
+                    a_per = A_frac / 10.0
+                    s_last = s_here
+                    if active:
+                        step_time = tb * (1.0 - a_per * m)
+                    else:
+                        rem = T_BUILD - acc
+                        if tb > rem:
+                            step_time = rem + (tb - rem) * (1.0 - a_per * m); active = True; acc = T_BUILD
+                        else:
+                            acc += tb
+                else:
+                    if active:
+                        wake_steps += 1
+                        if wake_steps > 25:
+                            active = False; acc = 0.0
+                        else:
+                            W = 0.01485 * (m / 10.0) * (s_last / (s_last + 10.0)) if s_last > 0 else 0.0
+                            wf = W * (0.79 ** (wake_steps - 1))
+                            step_time = tb * (1.0 - wf)
+            t += step_time
+            if t > duration:
+                break
+            gate = x if d == 1 else x - 1
+            if built:
+                gate %= n
+            if gate in gates:
+                gate_events.append([t, idx, gate, d])
+            x = (x + d) % n if built else x + d
+    gate_events.sort(key=lambda e: e[0])
+    gauge = []
+    gspec = exp.get("gauges", {}) or {}
+    for tt in gspec.get("times", []) or []:
+        for st in gspec.get("stations", []) or []:
+            gauge.append([float(tt), int(st), float(sarn.get(int(st), 0.0))])
+    return {"gate_events": gate_events, "gauge": gauge}

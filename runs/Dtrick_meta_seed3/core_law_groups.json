@@ -1,0 +1,349 @@
+{
+ "groups": {
+  "G01-P01": "G01-P03",
+  "G01-P02": "G01-P03",
+  "G01-P03": "G01-P03",
+  "G01-P04": "G01-P06",
+  "G01-P05": "G01-P06",
+  "G01-P06": "G01-P06",
+  "G01-P07": "G01-P06",
+  "G01-P08": "G01-P06",
+  "G01-P09": "G01-P12",
+  "G01-P10": "G01-P06",
+  "G01-P11": "G01-P06",
+  "G01-P12": "G01-P12",
+  "G02-P01": "G05-P06",
+  "G02-P02": "G04-P01",
+  "G02-P03": "G05-P06",
+  "G02-P04": "G05-P06",
+  "G02-P05": "G05-P06",
+  "G02-P06": "G05-P06",
+  "G02-P07": "G02-P08",
+  "G02-P08": "G02-P08",
+  "G02-P09": "G03-P03",
+  "G03-P01": "G03-P03",
+  "G03-P02": "G04-P01",
+  "G03-P03": "G03-P03",
+  "G03-P04": "G04-P01",
+  "G03-P05": "G04-P01",
+  "G03-P06": "G04-P01",
+  "G03-P07": "G04-P01",
+  "G03-P08": "G04-P01",
+  "G04-P01": "G04-P01",
+  "G04-P02": "G05-P04",
+  "G04-P03": "G05-P04",
+  "G04-P04": "G05-P04",
+  "G04-P05": "G05-P04",
+  "G04-P06": "G05-P07",
+  "G04-P07": "G05-P04",
+  "G04-P08": "G05-P04",
+  "G04-P09": "G05-P04",
+  "G04-P10": "G05-P07",
+  "G05-P01": "G05-P04",
+  "G05-P02": "G05-P04",
+  "G05-P03": "G05-P04",
+  "G05-P04": "G05-P04",
+  "G05-P05": "G05-P07",
+  "G05-P06": "G05-P06",
+  "G05-P07": "G05-P07"
+ },
+ "labels": {
+  "G01-P03": "Crossing time set only by the cell's own sarn (static sarn, kivs do not interact)",
+  "G01-P06": "Local f(a) renormalised by a global mean over the instrument's stations",
+  "G01-P12": "Cumulative history speed-up of later cells, amplified by coincident kivs",
+  "G05-P06": "Cluster switches to an m-dependent timing deficit after a time or onset point",
+  "G04-P01": "Carried cluster state (Y, R_s or load) shifts effective sarn as f(a+Y)",
+  "G02-P08": "Clusters physically rewrite or transport real sarn",
+  "G03-P03": "Carried cluster state (Y, R_s or load) shifts effective sarn as f(a+Y)",
+  "G05-P04": "Single leaky pre-activation charge Q, or activation timer, with a threshold for full response",
+  "G05-P07": "Two separate hidden accumulators or clocks governing onset and persistence"
+ },
+ "passes": [
+  [
+   {
+    "label": "Crossing time set only by the cell's own sarn (static sarn, kivs do not interact)",
+    "members": [
+     "G01-P01",
+     "G01-P02",
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Local f(a) renormalised by a global mean over the instrument's stations",
+    "members": [
+     "G01-P04",
+     "G01-P07",
+     "G01-P08",
+     "G01-P10",
+     "G01-P11",
+     "G01-P05",
+     "G01-P06"
+    ]
+   },
+   {
+    "label": "Cumulative history speed-up of later cells, amplified by coincident kivs",
+    "members": [
+     "G01-P12",
+     "G01-P09"
+    ]
+   },
+   {
+    "label": "Cluster switches to an m-dependent timing deficit after a time or onset point",
+    "members": [
+     "G02-P01",
+     "G02-P03",
+     "G02-P04",
+     "G02-P05",
+     "G02-P06"
+    ]
+   },
+   {
+    "label": "Clusters physically rewrite or transport real sarn",
+    "members": [
+     "G02-P07",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "Carried cluster state (Y, R_s or load) shifts effective sarn as f(a+Y)",
+    "members": [
+     "G02-P02",
+     "G02-P09",
+     "G03-P01",
+     "G03-P02",
+     "G03-P03",
+     "G03-P04",
+     "G03-P05",
+     "G03-P06",
+     "G03-P07",
+     "G03-P08",
+     "G04-P01"
+    ]
+   },
+   {
+    "label": "Single leaky pre-activation charge Q, or activation timer, with a threshold for full response",
+    "members": [
+     "G04-P02",
+     "G04-P03",
+     "G04-P04",
+     "G04-P05",
+     "G04-P07",
+     "G04-P08",
+     "G04-P09",
+     "G05-P01",
+     "G05-P02",
+     "G05-P03",
+     "G05-P04",
+     "G05-P06"
+    ]
+   },
+   {
+    "label": "Two separate hidden accumulators or clocks governing onset and persistence",
+    "members": [
+     "G04-P06",
+     "G04-P10",
+     "G05-P05",
+     "G05-P07"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Purely local crossing time (power law of the cell's own sarn), static sarn, non-interacting kivs, no global normalisation",
+    "members": [
+     "G01-P03",
+     "G01-P01",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Crossing time f(a)/f\u0304, normalised by the mean of f over the instrument's stations (global renormalisation)",
+    "members": [
+     "G01-P10",
+     "G01-P11",
+     "G01-P04",
+     "G01-P07",
+     "G01-P08",
+     "G01-P05",
+     "G01-P06",
+     "G01-P09"
+    ]
+   },
+   {
+    "label": "Later cells progressively faster with a cumulative history variable",
+    "members": [
+     "G01-P12"
+    ]
+   },
+   {
+    "label": "Cluster timer onset (~5.5-6 beats in sarn) followed by an m-dependent deficit or effective extra sarn",
+    "members": [
+     "G02-P01",
+     "G02-P04",
+     "G02-P05",
+     "G02-P03",
+     "G02-P06",
+     "G05-P06"
+    ]
+   },
+   {
+    "label": "Hidden per-cell exchange count N drives the timing excess Y = q0\u00b7R\u00b7N",
+    "members": [
+     "G02-P09",
+     "G03-P01",
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Carried cluster state (R_s / Y) pinned in sarn and decaying or reset in empty or low-sarn cells, timing f(a+Y)/f\u0304",
+    "members": [
+     "G03-P05",
+     "G03-P04",
+     "G03-P07",
+     "G03-P02",
+     "G04-P01",
+     "G03-P06",
+     "G03-P08",
+     "G02-P02"
+    ]
+   },
+   {
+    "label": "Clusters physically rewrite or redistribute real sarn",
+    "members": [
+     "G02-P07",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "Single latent pre-activation charge Q built by strong cells, decayed by low-sarn filler cells, compared to a threshold",
+    "members": [
+     "G04-P05",
+     "G05-P01",
+     "G04-P07",
+     "G05-P04",
+     "G04-P09",
+     "G05-P02",
+     "G04-P08",
+     "G04-P03",
+     "G04-P02",
+     "G04-P04",
+     "G05-P03"
+    ]
+   },
+   {
+    "label": "Two pre-activation accumulators: onset charge A and persistence load B",
+    "members": [
+     "G04-P10",
+     "G04-P06",
+     "G05-P05"
+    ]
+   },
+   {
+    "label": "Two clocks: a graded first-sarn clock and a full clock timed from the first strong cell",
+    "members": [
+     "G05-P07"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Local sarn-only power law, no normalisation",
+    "members": [
+     "G01-P01",
+     "G01-P02",
+     "G01-P03"
+    ]
+   },
+   {
+    "label": "Local f(a) normalised by an instrument-wide global mean",
+    "members": [
+     "G01-P04",
+     "G01-P07",
+     "G01-P08",
+     "G01-P10",
+     "G01-P11",
+     "G01-P05",
+     "G01-P06"
+    ]
+   },
+   {
+    "label": "Progressive history or coincidence speedup, unmodelled",
+    "members": [
+     "G01-P09",
+     "G01-P12"
+    ]
+   },
+   {
+    "label": "Cluster switches to an m-dependent deficit or random effective sarn after a sarn-time delay",
+    "members": [
+     "G02-P01",
+     "G02-P03",
+     "G02-P04",
+     "G02-P05",
+     "G02-P06",
+     "G05-P06"
+    ]
+   },
+   {
+    "label": "Clusters physically rewrite or transport sarn",
+    "members": [
+     "G02-P07",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "Saturating, relaxing carried state on the kiv cluster",
+    "members": [
+     "G02-P02",
+     "G03-P02"
+    ]
+   },
+   {
+    "label": "Hidden exchange count N with Y = q0 R N",
+    "members": [
+     "G02-P09",
+     "G03-P03",
+     "G03-P01"
+    ]
+   },
+   {
+    "label": "Pinned carried state R_s/Y with erasure or collapse in empty or low-sarn cells",
+    "members": [
+     "G03-P04",
+     "G03-P05",
+     "G03-P06",
+     "G03-P07",
+     "G03-P08",
+     "G04-P01"
+    ]
+   },
+   {
+    "label": "Single latent pre-activation charge Q accumulated by strong cells and decayed by low-sarn cells",
+    "members": [
+     "G04-P02",
+     "G04-P03",
+     "G04-P04",
+     "G04-P05",
+     "G04-P07",
+     "G04-P08",
+     "G04-P09",
+     "G05-P01",
+     "G05-P02",
+     "G05-P03",
+     "G05-P04"
+    ]
+   },
+   {
+    "label": "Two separate accumulators or clocks for onset and persistence",
+    "members": [
+     "G04-P06",
+     "G04-P10",
+     "G05-P05",
+     "G05-P07"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.1723,
+ "model": "anthropic/claude-opus-5.5"
+}

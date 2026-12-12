@@ -1,0 +1,406 @@
+[
+ {
+  "paper": "G04-P09_brandt_verification-of-the-discrete-5-5-beat-sa",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0168,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "consensus emerging on a discrete 1-unit sarn transport process"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposited 5.5 beats after the pickup step ends, specifically at the station occupied"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A carried sarn unit is deposited at the station the kiv occupies 5.5 beats after pickup ends, independent of local amount and without a carrying speedup."
+  },
+  "tokens": [
+   [
+    3370,
+    2316
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_eriksen_kiv-passages-remove-sarn-in-discrete-1-u",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05538,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "bimodal at 0 and 1 unit, not a continuous loss"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A)=(1+0.03016A)^{-0.6973}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_i=d(A_i)/\\bar d with \\bar d the mean of d over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "lost unit is redeposited elsewhere rather than the amount simply vanishing"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "laps shorter than static N-beat prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Step time follows mean-normalised d(A) on the current profile, while each departure removes one sarn unit with probability near 0.045 and that unit is redeposited elsewhere."
+  },
+  "tokens": [
+   [
+    5525,
+    8029
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_castellanos_drop-deposit-on-compact20-is-at-an-absol",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04296,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Arrival times use the mean-normalised step law T_i = d(A_i)/d\u0304"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A carried unit is deposited to the station the kiv occupies at the deposit time"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "30-unit station receives a deposited unit, against strict eligibility",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "landing station rejects any pickup-end-relative deposit delay",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried unit is deposited, with no amount eligibility, at the station occupied at an absolute time near 6.3 beats after release."
+  },
+  "tokens": [
+   [
+    4478,
+    6308
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_kowalczyk_the-drop-deposit-acts-before-the-drop-st",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06655,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removing 1 unit after that station's step"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "d(A)=(1+0.03016A)^\u22120.6973"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "denominator change in T_i=d(A_i)/d\u0304"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "no carrying speedup beyond the denominator change"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removing 1 unit after that station's step; carried 5.0 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "D755 carrying speedup and deposit-after drop step",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "uniform-ring lap deficit about twice predicted",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "later laps show smaller drop-station shortening",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Steps follow T_i=d(A_i)/d-bar; a kiv removes one unit after a step, carries it 5.0 beats, and the deposit acts before the drop station's step, with no extra carrying speedup."
+  },
+  "tokens": [
+   [
+    5110,
+    9676
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_farrokhzad_pickup-probability-rises-with-source-amo",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05428,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a pickup removes its unit at the end of the departure step"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "pickup rate rises with source amount against constant q",
+     "response": "patch"
+    },
+    {
+     "anomaly": "mixed and isolated 30-unit rates differ",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The per-departure probability that a kiv picks up one unit rises with the source amount."
+  },
+  "tokens": [
+   [
+    4357,
+    8234
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_halloran_a-one-unit-source-suppresses-apparent-fi",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05575,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "classifying noisy individual readings as integer losses"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a later deposit cannot mask it"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=1 effective pickup rate below ample-source rate",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Under an independent-opportunity model, effective per-departure pickup probability is lower from a one-unit source than from sources of 10 or 30 units."
+  },
+  "tokens": [
+   [
+    3670,
+    8709
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_kowalczyk_resolving-spontaneous-downstream-sarn-ga",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.08232,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickups at station 0 mapped to gains at station 6, while pickups at station 1 mapped to gains at station 7."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "spontaneous downstream gains without release-station depletion",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "apparent dual losses without dual gains",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv picks up at most one unit of sarn at any station and deposits it 5.5 beats after pickup ends."
+  },
+  "tokens": [
+   [
+    3223,
+    5193
+   ],
+   [
+    3223,
+    6954
+   ]
+  ]
+ }
+]

@@ -1,0 +1,293 @@
+[
+ {
+  "paper": "G01-P01_nakamura_kivs-move-at-unit-speed-are-slowed-or-sp",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05164,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "speed through a station is v=1+k(sarn-mean) with k\u22480.021 per unit"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a lap takes N beats for any fixed sarn distribution, although individual stations are traversed fast or slowly"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "motion is independent of other kivs (they coincide, chase and cross with no detectable change)"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A circulating kiv gradually redistributes sarn; total sarn is conserved."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn has no speed effect, against absolute-sarn dependence",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "circuit effective mean 0.12 rather than 0.20",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station speed is unit speed plus a term proportional to sarn minus ring-mean sarn, so laps take N beats, while kivs slowly conserve and move sarn toward the antipode."
+  },
+  "tokens": [
+   [
+    5420,
+    7440
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_spacing-15-replication-splits-by-run-set",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05213,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "exact integer Bernoulli value 32.702 ... one-token-carry ... Bernoulli token variance"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tokens landed from station 106 ... suppression longer than the 5.50-beat carry"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "standard-gauge spacing-15 excess over one-token theory",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "discordant westbound spacing-3 retention versus theory",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The retained one-token-carry theory has kivs pick up single tokens with probability q(k)=0.05k/(k+1) and set them down after a fixed 5.50-beat carry."
+  },
+  "tokens": [
+   [
+    4913,
+    7690
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_the-114-necessary-asymmetry-is-eastbound",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04872,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one-token-carry theory, q(k)=0.05k/(k+1) and carry time 5.50 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "west no-113 excess falsifies predicted +0.17",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "east no-113 excess and non-monotonic 113 dependence unpredicted by one-token-carry",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The no-113 station-115 token excess is eastbound-specific and requires station 114, and is not a direction-independent one-token-carry effect."
+  },
+  "tokens": [
+   [
+    5047,
+    7078
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_farrokhzad_slowing-empty-stations-moves-the-surf-ho",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05778,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "PAPER-C53E one-token-carry theory; a carried token lands"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "40 tokens at stations 0-49 and 150-199 lowers <g> to about 0.79"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D for an empty station is g(0)/<g> about 1/0.79 about 1.27"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a token carried for tau=5.50 beats lands about 4-5 stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "spacing-15 excess above one-token-carry prediction",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "One-token carry lasts a fixed 5.50 beats, and station traversal is D=g(s)/<g>, so landings shift when empty-station D changes."
+  },
+  "tokens": [
+   [
+    4607,
+    8383
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_farrokhzad_the-east-no-113-excess-is-location-speci",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05182,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "slopes of total downstream picks on blocker picks"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "translated east no-113 excess absent",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "translated west shows full excess against eastbound account",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The no-113 excess over one-token-carry theory is small and location-specific, not eastbound-specific or geometry-universal, while one-token blocking remains intact."
+  },
+  "tokens": [
+   [
+    4655,
+    7725
+   ]
+  ]
+ }
+]

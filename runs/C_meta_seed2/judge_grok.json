@@ -1,0 +1,394 @@
+[
+ {
+  "paper": "G01-P03_nakamura_the-step-time-power-law-extends-to-sarn",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0347,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "best power-law fit on deep60 is \u03c4(s)=(1+0.02989s)^{-0.6965}"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A single station with s=60 shortens only its own step"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "locality (only the departure station's sarn matters), left-right symmetry, and position independence"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn on deep60 is static and gauge readings equal the nominal deposited amount"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "deep60 step times exceed the span round-law prediction",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Local step time follows an instrument-specific power law of that station's own static sarn."
+  },
+  "tokens": [
+   [
+    4891,
+    4793
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_mean-normalisation-is-over-the-actual-st",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03238,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "There is no quantisation of sarn to integers: the continuous tau_loc(s) holds"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc(s)=(1+0.030s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "M is the arithmetic mean of tau_loc(s_j) over the instrument's actual station count N"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs remain independent on normalised instruments"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "deposits add, and sarn is static"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "On built instruments, crossing time is (1+0.030s)^{-0.70} divided by the mean of that function over the actual station count; sarn is continuous, additive and static, and kivs do not interact."
+  },
+  "tokens": [
+   [
+    5490,
+    4206
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_dubois_at-s-40-the-effect-is-still-rising-at-20",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03901,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline tau_loc=(1+0.030s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau=tau_loc/M, M=<tau_loc> over N stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "L=200 amplitude exceeds plateau and post-zero predictions",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Normalized baseline crossing time (1+0.030s)^{-0.70} over the ring mean is supplemented by a three-branched speedup set by local s and global weighted deposit Q versus a local threshold."
+  },
+  "tokens": [
+   [
+    5375,
+    4710
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_resets-in-a-s-are-sharp-jumps-within-14",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04345,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Baseline \u03c4_loc=(1+0.03s)^{-0.70}, \u03c4=\u03c4_loc/M, M=\u27e8\u03c4_loc\u27e9 over N=2000"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=\u03c4_loc/M, M=\u27e8\u03c4_loc\u27e9 over N=2000, ring"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear interpolation of a(s) across resets",
+     "response": "patch"
+    },
+    {
+     "anomaly": "universal post-slope 0.027 fails at s=15",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-14BA pre-slope 0.053 at s=48",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station time is retained as \u03c4_loc/M with \u03c4_loc=(1+0.03s)^{-0.70}, while residual A follows a sawtooth in continuous s with sharp resets and linear G branches."
+  },
+  "tokens": [
+   [
+    6297,
+    5782
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_the-group-speedup-is-proportional-to-m-n",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05488,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_loc=(1+0.03 s)^-0.70"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=tau_loc/M, M=<tau_loc> from the exact deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "(m-1) speedup scaling and cross-paper H discrepancy",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "s=2 H tension with PAPER-CF53",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Group speedup is proportional to group size m, so normalisations use m/10 rather than (m-1)/9."
+  },
+  "tokens": [
+   [
+    5041,
+    8106
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_achterberg_a1-a10-10-holds-at-every-s-from-1-to-60",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05635,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_loc=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "M=\u27e8\u03c4_loc\u27e9 over the instrument's N stations ... v=\u03c4_loc/M"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s>=30 m=1 speedup about 15% below H table",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Fractional speedup stays proportional to kiv count at all deposits, A_1=A_10/10, with the prior phase and H(s) prediction unchanged."
+  },
+  "tokens": [
+   [
+    5534,
+    8187
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_achterberg_the-fractional-s-anomalies-are-repeat-no",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06112,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\tau_{loc}=(1+0.03s)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=\\tau_{loc}/M, M=\\langle\\tau_{loc}\\rangle from the exact deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "0.06 h discrepancy at s=4 between m=20 and m=10 designs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Retained local transit and phase laws are scaled by a smooth h of local s, with fractional-s deviations treated as repeat noise."
+  },
+  "tokens": [
+   [
+    5713,
+    8923
+   ]
+  ]
+ }
+]

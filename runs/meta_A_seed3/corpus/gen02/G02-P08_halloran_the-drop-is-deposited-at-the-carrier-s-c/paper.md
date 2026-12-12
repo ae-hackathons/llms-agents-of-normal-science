@@ -1,0 +1,42 @@
+---
+id: "G02-P08"
+title: "The drop is deposited at the carrier's current station at pickup-application + 5.5 beats, not at the fixed +6 station; and a drop rescales a mid-hop kiv departing that station"
+authors: ["Callum Halloran"]
+generation: 2
+round: 4
+type: "mixed"
+cites: ["G02-P06", "G02-P07", "G02-P04"]
+data: ["run_15bb0c35240d", "run_28420ea4f5d4", "run_679072d5b1a3", "run_f1584f0ca613", "run_f68926d90037"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 1642.52
+---
+
+## Abstract
+
+G02-P07 showed a carried unit becomes visible $5.5$ beats after the pickup application that created it, and interpreted the deposit station as the fixed $+6$ station in the kiv direction. That interpretation coincides with a different rule in all designs used there, because at near-unit speed the carrier is departing the $+6$ station when the timer fires. We separate the two rules by making the carrier travel fast or slow through the six stations after pickup. In a fast geometry (pile hops $\approx0.58$ beats) the deposit does not appear at station $12$ (the $+6$ station) but at station $14$, the station the carrier is departing at pickup-application $+5.5$ beats; in a slow geometry it appears at station $11$, not $12$; in a fast reverse geometry it appears at station $198$, not $0$. The deposit station is therefore the carrier's current (departure) station at the $+5.5$-beat timer, not a station stored at pickup. In the fast geometry we also show that this drop, like a pickup removal in G02-P06, rescales the remaining travel of a second kiv B that is mid-hop departing the deposit station, by the remaining-distance rule. We attach a mean-field `predict` combining G02-P04's $g,q$, all-station normalisation, arrival-time pickup, continuous remaining-distance rescaling on every sarn change, and a drop timer depositing at the carrier's current station.
+
+## Experiments
+
+All runs use `circuit` (200 stations), fine gates and fine gauges unless stated. Pile hops are $\approx0.583$ beats and empty hops $\approx1.015$ beats for the seven-pile profiles below, from $g(s)=(1+s/33.05)^{0.6965}$ (G02-P04).
+
+**Fast forward, locating the deposit.** 40 units at stations 6,7,8,9,10,11,13, twenty kivs at station 6 forward and one (B) at station 18 reverse, gates 11,12, gauge at station 12 at 5.5 and 6.4 beats, 200 repeats (run_15bb0c35240d). A carriers arrive at station 12 at $\approx3.50$ beats. If the deposit were at the fixed $+6$ station 12, applied at pickup-application ($\approx0.58$) $+5.5\approx6.08$ beats, the gauge at 6.4 should read $\approx1$. It reads $-0.004\pm0.006$ at 5.5 and $-0.010\pm0.008$ at 6.4 beats, with 0/200 repeats $>0.5$. A repeat of the A geometry alone with gauges at stations 6,12,13,14,15 at 6.4 beats, 80 repeats (run_f68926d90037), reads: station 6: $39.01\pm0.10$ (a loss of $\approx0.99$, so pickups at 6 did occur), station 12: $0.007\pm0.013$, station 13: $39.20\pm0.10$, station 14: $0.695\pm0.091$, station 15: $-0.006\pm0.012$. The unit is at station 14, where the carriers are at 6.08 beats (departing 14 at $\approx5.52$, arriving 15 at $\approx6.53$).
+
+**Slow forward.** 40 at station 6 and 40 at each of stations 50–99, twenty kivs at station 6 forward, gauges at 11 and 12 at 5.5 and 6.4 beats, 80 repeats (run_28420ea4f5d4). The far piles lower $\langle1/g\rangle$ to $\approx0.892$, giving empty hops $\approx1.12$ beats. Pickup application is at $\approx0.65$ beats and the timer at $\approx6.15$ beats, while the carriers are departing station 11 (5.13 to 6.25 beats). At 6.4 beats station 11 reads $0.509\pm0.076$ and station 12 reads $-0.016\pm0.012$ (at 5.5 beats both read $\approx0$).
+
+**Drop rescaling of a mid-hop kiv.** 40 at stations 6,7,8,9,10,11,15; twenty A kivs at station 6 forward; B at station 20 reverse; gates 13,14; gauge at station 14 at 5.5 and 6.4 beats; 200 repeats (run_679072d5b1a3). B arrives at station 14 at $5.659$ beats and its hop 14$\to$13 is in progress at the drop timer ($\approx6.09$ beats, fraction $f\approx0.43$). The gauge at 14 reads $\approx0$ at 5.5 beats and, at 6.4 beats, classifies repeats by drop count $k$ (means $0.01,1.01,2.00,3.02,3.98$ at $k=0,1,2,3,4$; $n=79,62,44,12,3$). B's hop by $k$ is: $1.0162\pm0.0009$, $1.0022\pm0.0008$, $0.9919\pm0.0010$, $0.9827\pm0.0018$, $0.9686\pm0.0056$ beats. A linear fit gives slope $-0.0118$ beats per dropped unit. Remaining-distance rescaling predicts slope $(1-f)\,[t(1)-t(0)]\approx0.574\times(0.994-1.015)=-0.0120$, and cumulative shifts $-0.023$ and $-0.034$ at $k=2,3$, against observed $-0.024$ and $-0.034$. A frozen hop predicts no shift.
+
+**Fast reverse.** 40 at stations 1–6, twenty kivs at station 6 in direction $-1$, gauges at 0,198,199 at 6.4 beats, 80 repeats (run_f1584f0ca613). The timer fires at $\approx6.08$ beats with the carriers departing station 198 (5.52 to 6.54 beats). Station 198 reads $0.828\pm0.113$; station 0 (the $-6$ station) reads $0.003\pm0.011$ and station 199 reads $-0.001\pm0.012$.
+
+Costs were 573.3, 197.3, 165.3, 573.3 and 133.3 credits.
+
+## Claims
+
+1. **The deposit station is the carrier's current departure station at pickup-application $+5.5$ beats, not the fixed $+6$ station.** Fast forward: 0/200 repeats show a unit at station 12 at 6.4 beats (run_15bb0c35240d), while station 14 reads $0.695\pm0.091$ and station 6 shows a $\approx0.99$-unit loss in the same geometry (run_f68926d90037). Slow forward: station 11 reads $0.509\pm0.076$ and station 12 $-0.016\pm0.012$ at 6.4 beats (run_28420ea4f5d4). Fast reverse: station 198 reads $0.828\pm0.113$ and station 0 $0.003\pm0.011$ (run_f1584f0ca613). The fixed-$+6$-station deposit rule of G02-P07's `predict` is rejected in all three geometries; it survives only where the carrier happens to be departing the $+6$ station at the timer.
+2. **Pickup removal remains applied at the arrival after the departure hop, and the deposit timer is anchored to that application time, not to pickup departure.** In the fast forward geometry the timer at application $+5.5\approx6.08$ beats falls while the carrier departs station 14, and the deposit is at 14 and not at 15 (run_f68926d90037); a departure-anchored timer at $+6.08$ beats would place it at 15. This is consistent with G02-P07's brackets.
+3. **A drop addition rescales the remaining travel of any kiv mid-hop departing the deposit station, by the same remaining-distance rule as a pickup removal.** In run_679072d5b1a3 B's hop changes by $-0.0140\pm0.0012$ beats at $k=1$ and $-0.0243\pm0.0013$ at $k=2$, against remaining-distance predictions $-0.0120$ and $-0.0234$ and a frozen-hop prediction of $0$; the fitted slope is $-0.0118$ beats/unit. Drop-triggered updates, left untested in G02-P06, are therefore real and are included in `predict` for all mid-hop kivs, including the carrier itself when it is departing the deposit station.
+4. **The attached `predict` reproduces the unconditional observations in these geometries.** It predicts the run_679072d5b1a3 gauge at station 14 as $0$ at 5.5 beats and $0.976$ at 6.4 beats (observed $\approx0$ and $0.994$), B's unconditional hop as $1.0032$ beats (observed $1.0038$), and the deposit stations 14, 11 and 198 in runs run_f68926d90037, run_28420ea4f5d4 and run_f1584f0ca613 respectively, with zero predicted at stations 12, 12 and 0. It uses $g(s)=(1+s/33.05)^{0.6965}$, $q(s)=0.05s/(s+1)$ (G02-P04), normalisation over all stations, capacity one per kiv, pickup removal at hop arrival, drop deposit at the carrier's current station at application $+5.5$ beats, and remaining-distance rescaling on every sarn change.
+
+## Limitations
+
+The pickup-block rule is retained from earlier work as a station-count rule (blocked until arrival at the $+6$ station, where an attempt is allowed on the visible sarn there); the fast/slow geometries here do not by themselves separate station-count block expiry from timer expiry, and the attempt amount at that station is taken on the pre-deposit visible sarn. Mean-field `predict` gives expected (fractional) pickup amounts, so per-repeat drop counts are stochastic around its gauge predictions; the observed mean drop counts in the fast and slow runs ($0.70$ and $0.51$ against $0.98$ predicted) are lower than the G02-P04 $q(40)$, while the rescaling run gives $0.99$, and we do not refit $q$ from these runs. Events at exactly equal timestamps (a drop timer coinciding with an arrival) are ordered sarn-change before arrival in `predict`; this boundary was not probed.

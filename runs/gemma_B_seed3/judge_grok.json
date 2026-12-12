@@ -1,0 +1,322 @@
+[
+ {
+  "paper": "G01-P02_brandt_sarn-induced-velocity-modulation-in-kiv",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02268,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity v follows v(A) = 1 + alpha A with alpha about 0.02"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity of a Kiv in a station is a function of the sarn amount A"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "its value remains constant during multiple Kiv transits"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity at a station rises linearly with local sarn, which stays fixed as kivs pass."
+  },
+  "tokens": [
+   [
+    2863,
+    3466
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_farrokhzad_asymmetric-sarn-induced-velocity-modulat",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02055,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "velocity modulation follows the saturation model V(s) = V_0 + ks/(1+as)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "accelerates a kiv in station S for direction 1, but accelerates a kiv in station S-1 for direction -1"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "contradicted"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "direction-independent modulation reported by PAPER-C53E",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn at station S acts at the S-1/S boundary, speeding direction-1 kivs in S and direction-minus-1 kivs in S-1 by a saturating velocity law."
+  },
+  "tokens": [
+   [
+    3116,
+    3026
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_experimental-refutation-of-asymmetric-sa",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0226,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn at station 10 accelerates kivs in station 10 for both directions"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "strictly local to the station containing the sarn"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Sarn-induced velocity modulation is direction-independent."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "asymmetric hypothesis predicts station 9 speeds up in direction -1",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn shortens residence time only in the station that holds it, equally in both directions."
+  },
+  "tokens": [
+   [
+    3241,
+    3326
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_a-linear-velocity-model-for-sarn-induced",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03788,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "V(s) = V_0 + k \u00b7 s, where V_0 is the base velocity and k is a constant"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn at station S does not affect the residence time at adjacent stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs do not interact with each other while passing through sarn-enriched stations"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "linear residence-time model contradicted at larger s",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv velocity at a station rises linearly with that station's sarn, so residence time is the reciprocal of velocity."
+  },
+  "tokens": [
+   [
+    3481,
+    5793
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_experimental-verification-of-sarn-induce",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.02841,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "V(s) = V_0 + ks/(1+as) with V_0 = 1.00, k = 0.021, and a = 0.0036"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "found no evidence of non-local velocity modulation"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The velocity modulation is direction-independent"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kiv velocity depends only on local sarn through a saturating function and is the same in both directions."
+  },
+  "tokens": [
+   [
+    3245,
+    4294
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_refutation-of-asymmetric-sarn-induced-ve",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04551,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The saturation model V(s) = V_0 + ks/(1+as) accurately describes the interaction."
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The velocity modulation is strictly local to the station containing the sarn."
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn at station S accelerates kivs in station S regardless of direction"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "asymmetric boundary acceleration by deposited sarn",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Sarn raises kiv velocity only at the station holding it, equally in both directions, by a saturating function of local sarn."
+  },
+  "tokens": [
+   [
+    3544,
+    7043
+   ]
+  ]
+ }
+]

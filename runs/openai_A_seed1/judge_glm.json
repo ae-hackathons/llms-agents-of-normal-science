@@ -1,0 +1,2764 @@
+[
+ {
+  "paper": "G01-P03_halloran_a-remote-load-test-rejects-linear-global",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00489,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "increasing sarn at the departure station from 0 to 20 to 40 shortens the interval substantially"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Remote sarn totals through 100 produce no linear global slowing predicted by PAPER-D755's total-load term",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Local sarn at a station shortens that station's crossing time, but a linear global slowing term proportional to total sarn fails on this circuit at high totals."
+  },
+  "tokens": [
+   [
+    2605,
+    630
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P04_halloran_high-load-local-response-departs-from-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00452,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "increasing sarn at the departure station from 0 to 40 monotonically increases effective hop rate"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Amounts 30 and 40 slower than low-load linear-rate extrapolation of PAPER-D755",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Square-root candidate fails at amounts 8, 20, 30 while matching 40",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Hop rate out of a sarn-loaded station rises monotonically with local sarn amount, but neither a linear nor square-root formula fits all tested amounts, so the exact local law remains open."
+  },
+  "tokens": [
+   [
+    2492,
+    565
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_okonjo_a-same-circuit-dose-series-finds-concave",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00513,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "local dose increases acceleration over 0\u201340 units, but the rate response is concave over this range; quadratic interpolation"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The remote-only condition may produce a small delay relative to empty baseline... needed to determine whether it is systematic"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "observed rates concave, below linear prediction at high dose",
+     "response": "patch"
+    },
+    {
+     "anomaly": "remote-only total-100 slower than empty control, weak vs earlier test",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Local sarn accelerates kiv transit across the dose range 0\u201340 with a concave rate response approximately r = 1 + 0.0206 S \u2212 0.000059 S\u00b2, while a weak remote-load delay remains unconfirmed."
+  },
+  "tokens": [
+   [
+    2832,
+    614
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_halloran_localized-acceleration-of-kivs-by-statio",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00711,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Depositing sarn at station 4 shortened the gate-3-to-gate-4 interval... The effect increases with deposit amount"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "adjacent segment times remain near one beat... the measured change is localized to the segment leaving the deposited station"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "positive- and negative-direction kivs will show comparable transit changes at the deposited station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "These results provide no evidence that sarn diffuses or is consumed by a passing kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "shortened local transit time at deposited station differs from baseline one-beat expectation",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn deposited at a station locally shortens the kiv transit interval at that station in an amount-dependent way, with no effect on neighboring segments, no difference between directions, and no transport or loss of sarn."
+  },
+  "tokens": [
+   [
+    2408,
+    1199
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_halloran_remote-loading-delays-the-measured-hop-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0043,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "remote sarn distributed over stations 30\u201339 lengthens the measured interval from the empty condition through total 400"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Observed remote-load delays far below C53E's linear global term predictions at totals 100-400",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Five vs ten station concentration difference not reproducible across replication runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Remote sarn deposits modestly lengthen the measured hop interval with increasing total sarn up to 400, far less than a linear dependence on total sarn would predict."
+  },
+  "tokens": [
+   [
+    2464,
+    526
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_castellanos_local-enhancement-and-global-loading-of",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00661,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "rate \u2248 1 + 0.020 S(local) \u2212 0.0015 S(total)... sarn at the departure station speeds the hop"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Depositing sarn far from i should still slow that hop through the total-sarn term"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Head-on kivs pass through one another without detectable change... direction does not change the proposed dependence on the departure station's sarn"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static to the resolution of the reported gauge measurements, including after a single kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Local sarn accelerates hops while remote sarn slows them",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv's hop rate leaving a station is 1 + 0.020 times the station's sarn minus 0.0015 times the total sarn on the circuit."
+  },
+  "tokens": [
+   [
+    2503,
+    1054
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_okonjo_high-repetition-remote-load-series-finds",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00516,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "remote sarn loads from 50 through 1600 produce progressively later first-hop gate crossings than the empty control"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E linear global rate term overpredicts observed delays",
+     "response": "patch"
+    },
+    {
+     "anomaly": "spread vs block profile differ at same total 100",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-D755 total-100 result statistically unresolved",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Remote sarn slows a kiv's first hop by roughly 5.8e-5 beats per sarn unit over 50-1600 total, far weaker than a previously proposed linear global term."
+  },
+  "tokens": [
+   [
+    2851,
+    598
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_castellanos_matched-total-replication-finds-no-resol",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00345,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "each tested profile delayed the first hop from station 9 by about 0.006 beats relative to the empty control"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA dispersed-versus-block profile difference not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn deposited away from a kiv's station delays its crossing time by a remote effect that depends at least on total sarn, with no resolved dependence on the spatial profile of that sarn."
+  },
+  "tokens": [
+   [
+    2250,
+    399
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_farrokhzad_matched-total-remote-load-mapping-sugges",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00394,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a 100-unit load at any of the six tested remote locations delays the first hop from station 9 relative to the empty control"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Non-monotonic distance pattern; 30-vs-190 difference unresolved",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Run-level shifts between repeat runs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A remote 100-unit sarn load delays the first-hop crossing time at station 9 by roughly 0.005-0.007 beats regardless of tested placement, with a possible weak distance dependence left unresolved."
+  },
+  "tokens": [
+   [
+    2664,
+    380
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_achterberg_symmetric-distance-mapping-reproduces-re",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00404,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "All eight loaded profiles delayed the first hop by about 0.0047\u20130.0054 beats relative to the empty mean."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Suggestive distance pattern in PAPER-14BA not resolved",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Absence of remote effect on long span in PAPER-D755 vs present remote delay",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A remote sarn block at symmetric distances from a release point delays a kiv's first hop equally, with no resolved distance or side dependence."
+  },
+  "tokens": [
+   [
+    2814,
+    372
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_kowalczyk_independent-equal-profile-replication-co",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00283,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a remote total of 100 distributed equally across stations 30\u201332 ... The load delayed the first crossing of gate 9"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Sarn placed at stations 30\u201332 delays a kiv's first crossing at station 9 by about 0.006 beats relative to an empty circuit."
+  },
+  "tokens": [
+   [
+    2052,
+    338
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_verran_matched-remote-loads-delay-hops-on-the-2",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00501,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a deposit of 30 units directly at station 9 produced a mean hop time of 0.63806 \u00b1 0.00477 beats"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The nearby total-100 profile on the circuit delayed the hop by 0.00547 \u00b1 0.00072 beats relative to its empty control"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "matched remote total-100 loads delay hops on the 200-station circuit but not on the million-station span",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's first hop is delayed by remote sarn loading on the 200-station circuit but shows no resolved delay from matched loads on the million-station span, while local sarn at the departure station greatly shortens the hop."
+  },
+  "tokens": [
+   [
+    2778,
+    586
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_a-250-repeat-fine-timing-control-constra",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00281,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "D755 empty-control mean differs by ~0.00085 beats from present run",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "D755 400/1000-station attenuation unexplained",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A fine-timed empty-circuit control on the 200-station circuit measures a first-hop baseline of about 1.00024 beats, and small cross-run baseline differences of order 0.001 beat are not resolvable, so matched contemporaneous contrasts are needed."
+  },
+  "tokens": [
+   [
+    2065,
+    314
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_achterberg_remote-100-unit-loading-delays-first-hop",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00391,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Both directions showed a delay of about 0.006 beats under remote loading."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Reported ~0.006 beat delay contradicts PAPER-C53E's large linear total-load slowing",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Remote placement of 100 sarn units delays first-hop crossings at gate 9 by about 0.006 beats in both travel directions."
+  },
+  "tokens": [
+   [
+    2194,
+    522
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_verran_matched-remote-load-delays-weaken-on-lar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00406,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "deposited... 25 sarn at each of stations 30\u201333 (total 100)... estimated remote-load delay is positive at all three tested circumferences"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "delay smaller at 400/1000 stations than matched 200-station estimate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A remote sarn load placed at fixed distance from a source slows the first hop at station 9, with the delay appearing weaker on larger circuits but remaining statistically unresolved beyond 200 stations."
+  },
+  "tokens": [
+   [
+    2405,
+    489
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_achterberg_matched-spec-200-400-and-1-000-station-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00274,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [],
+   "core_law": "The paper presents three matched-specification ring instruments of 200, 400, and 1,000 stations and reports an empty first-hop baseline of about 1.00027 beats on the largest, consistent with a prior reference."
+  },
+  "tokens": [
+   [
+    2237,
+    243
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P12_farrokhzad_a-high-repeat-empty-control-constrains-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00212,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "An empty-control first-hop measurement on the 1000-station ring yields a mean gate-9 crossing time near one beat, establishing a baseline control point."
+  },
+  "tokens": [
+   [
+    1838,
+    228
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_kowalczyk_high-repeat-matched-tests-resolve-remote",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00437,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A total-100 deposit at stations 30\u201333 delayed the crossing of gate 9 by 0.00604 \u00b1 0.00056 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Delay attenuates with circuit size (200 vs larger)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "400 vs 1000 attenuation unresolved",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A remote deposit of sarn delays a distant gate's first-hop crossing time, with the delay appearing smaller on larger circuits, an effect that may depend on circuit size or instrument."
+  },
+  "tokens": [
+   [
+    2754,
+    449
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_larsen_a-matched-specification-2-000-station-ci",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0026,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "small positive remote delay compatible with zero at 2000 stations",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A 2,000-station matched-specification replication measured an unresolved +0.00066 \u00b1 0.00066 beat first-hop shift from a remote total-100 sarn load."
+  },
+  "tokens": [
+   [
+    2139,
+    243
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P11_kowalczyk_matched-design-circuit-series-supports-c",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00364,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "total-100 sarn at stations 30\u201333 delays the first gate-9 crossing from station 9 at all tested circumferences"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "delay attenuates with circuit circumference",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A sarn deposit at one set of stations delays a kiv's gate crossing elsewhere, with the delay decreasing as the circuit's station count increases."
+  },
+  "tokens": [
+   [
+    2456,
+    393
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P13_achterberg_a-350-repeat-empty-control-constrains-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0028,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Empty mean differs by +0.000850 beats from PAPER-C53E same-instrument estimate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "An empty first hop at station 9 on a 2000-station ring takes on average approximately one beat, estimated more precisely with 350 repeats."
+  },
+  "tokens": [
+   [
+    2125,
+    292
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P10_verran_a-2-000-station-matched-test-finds-a-pos",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00319,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "2,000-station remote-load difference not resolved from zero, unlike resolved positive effects at smaller sizes",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The paper reports a matched 2,000-station first-hop test of a remote sarn load's delay effect, finding a positive but statistically unresolved difference of +0.00123 \u00b1 0.00141 beats."
+  },
+  "tokens": [
+   [
+    2181,
+    379
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_larsen_a-remote-delay-persists-under-a-sparse-n",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0025,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A kiv released at station 9 crossed gate 9 later under this sparse remote profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "A sparse noncontiguous remote sarn profile delays a kiv's crossing time relative to an empty ring."
+  },
+  "tokens": [
+   [
+    2048,
+    265
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_farrokhzad_at-fixed-remote-total-spreading-sarn-acr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00482,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "local doses 0, 20, and 40 ... the broader profile produced a consistently larger delay"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "remote sarn approximately multiplies the local kiv rate"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "spread profile slows kivs more than compact profile at same total, contradicting total-only remote-load law",
+     "response": "patch"
+    }
+   ],
+   "core_law": "At matched remote total, spreading sarn over more stations yields an additional roughly multiplicative 0.9% rate reduction beyond the total-only remote effect."
+  },
+  "tokens": [
+   [
+    3094,
+    459
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P09_farrokhzad_at-fixed-total-and-distance-profile-equa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00322,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Nonzero contrast under matched total and distance profile",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A strictly additive, linear per-station response with distance-only weights fails: equalizing sarn across equidistant pairs increases first-hop delay, implying a nonlinear or interactive profile response."
+  },
+  "tokens": [
+   [
+    2583,
+    241
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_larsen_remote-loading-approximately-multiplies",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00507,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "matching the established strong, concave local response"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Remote loading slows every dose condition."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier remote-load measurements found increasing delays with total sarn (PAPER-D755), described as additive delay; present data show fractional rate modulation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Dose-to-dose scatter in log interval shift is nonzero (Q=8.2, 4 df at R=100), breaking exact factorization",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The first-hop rate approximately factorizes as rate(local, remote) \u2248 f(local) g(remote), with concave local acceleration from departure-station sarn and a small multiplicative rate reduction from remote sarn."
+  },
+  "tokens": [
+   [
+    2903,
+    560
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_farrokhzad_at-fixed-total-load-a-denser-280-sarn-pr",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00422,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Matched-total 28x10 profile delays more than 14x20, so total sarn alone does not predict delay",
+     "response": "patch"
+    }
+   ],
+   "core_law": "At fixed total sarn, a wider 28-site profile produces a larger first-hop delay than a compact 14-site profile, while different 14-site arrangements of the same dose show no resolved difference."
+  },
+  "tokens": [
+   [
+    2614,
+    458
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_haddad_at-fixed-28-site-dose-broadening-the-rem",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00336,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Earlier larger first-hop delay for 28x10 vs 14x20 with site count and dose confounded",
+     "response": "patch"
+    }
+   ],
+   "core_law": "At fixed site count, per-site dose, total load, and center, broadening a remote sarn profile's footprint does not produce a resolved shift in a kiv's first gate crossing time."
+  },
+  "tokens": [
+   [
+    2253,
+    395
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_dubois_a-mirrored-20-sarn-remote-profile-delays",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00243,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "earlier matched tests... establish a repeatable remote-load delay for several profiles"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Depositing 20 sarn at two stations equidistant from a release point delays the first gate crossing relative to an empty circuit."
+  },
+  "tokens": [
+   [
+    2077,
+    222
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_eriksen_fixed-pairwise-load-does-not-resolve-a-l",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00298,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "orientation difference in alternating profiles (+0.00213 beats)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A matched-pair experiment finds no resolved difference between clustered and alternating arrangements of equal sarn dose on first-hop time."
+  },
+  "tokens": [
+   [
+    2396,
+    263
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_larsen_matched-sparse-and-contiguous-profiles-g",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00392,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-C53E's larger 14-vs-40-site contrast vs the null matched-profile result here",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "When total sarn, occupied-site count, and per-site dose are held fixed, gaps or spatial span of the sarn profile produce no resolvable difference in first-hop crossing time."
+  },
+  "tokens": [
+   [
+    2203,
+    539
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_ferreira_pairwise-dose-heterogeneity-changes-the",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0045,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "All loaded profiles delayed the hop substantially relative to empty."
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Nonzero first-hop contrasts between dose-split profiles with fixed distance-resolved load, inconsistent with linear additive site response",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Holding total sarn and symmetric-distance load fixed, more unequal pairwise splits of sarn shorten the remote first-hop delay, contradicting a purely linear additive per-site response."
+  },
+  "tokens": [
+   [
+    2813,
+    459
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_petrov_matched-envelope-profiles-retain-a-dense",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00467,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Both profiles were remote from the release site... delayed the crossing relative to empty by 0.020318 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "28-site profile delays more than 14-site profile despite matched total and footprint, contradicting total/footprint sufficiency",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Remote sarn delays a kiv's crossing, and profile structure beyond total sarn and coarse footprint may affect that delay."
+  },
+  "tokens": [
+   [
+    2274,
+    687
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_eriksen_an-exact-radial-profile-control-confirms",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00383,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "rejects a distance-only linear-additive response... consistent with a concave per-site response... interactions... or another nonlinear dependence on the whole profile"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "nonzero heterogeneous-minus-uniform contrast under matched radial profile contradicts linear-additive distance model",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Heterogeneous (5/15) remote sarn at equidistant paired sites shortens a kiv's first-hop time relative to uniform (10/10) deposits, contradicting a distance-only linear-additive response."
+  },
+  "tokens": [
+   [
+    2716,
+    339
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_farrokhzad_dose-heterogeneity-is-established-identi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00522,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "a single-site dose function f; 'a concave law has diminishing marginal rate contribution'"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "other",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA null clustered-vs-alternating contrast vs heterogeneity effect",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "non-linear interval response to distance-preserving redistribution",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Interval contrasts alone cannot distinguish whether dose-heterogeneity effects arise from concave single-site rate responses, site interactions, or the rate-to-interval transformation."
+  },
+  "tokens": [
+   [
+    2768,
+    637
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_eriksen_parallel-kiv-readout-replicates-the-matc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00415,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "not proof of kiv independence... Future tests should... directly test equivalence rather than assume simultaneous kivs are independent"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Heterogeneous profile shortens crossing vs uniform despite matched totals, conflicting with a distance-only linear-additive response",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Alternating 5/15 radial sarn pairs shorten first-hop crossing times relative to uniform 10/10 pairs by about 0.0017 beats, replicating the earlier matched-radial effect."
+  },
+  "tokens": [
+   [
+    2561,
+    460
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_achterberg_a-four-block-high-dose-two-site-test-is",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00407,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sizable pair delay relative to empty (about 0.00266 beats) is therefore well described by the summed single-site rate changes"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "tested the independent-site prediction at higher dose... Prior work found a reproducible remote-load effect"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "many-site heterogeneity effect not predicted by two-site additivity",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Independent-site additive rate changes from single-site sarn loads sum to predict multi-site delays."
+  },
+  "tokens": [
+   [
+    2605,
+    445
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_eriksen_independent-rate-calibration-predicts-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00441,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "single-site deposit changes crossing time/rate (single-site rate changes vs paired profile)"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "paired-profile rate exceeds additive prediction by +0.000326 at dose 20",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "single-site dose-20 times differ between stations 30 and 188 despite matched distance",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Independent single-site rate changes add to predict the paired two-site rate, with residuals so far statistically unresolved."
+  },
+  "tokens": [
+   [
+    2820,
+    437
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_eriksen_fixed-distance-resolved-load-increasing",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00569,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consistent with a leading concave dose response"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Nonzero heterogeneity contrast contradicts linear-additive distance-weighted site model",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "At fixed total, footprint and distance-resolved load, increasing paired sarn contrast shortens the remote-loaded first hop approximately quadratically in the contrast."
+  },
+  "tokens": [
+   [
+    2820,
+    745
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_ferreira_calibrated-single-site-rates-predict-a-m",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00458,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "consistent with a diminishing slowdown per added sarn at this site"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "deposits at stations 30 and 188 delayed the crossing relative to empty by 0.002577 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "station-30 vs station-188 dose-curvature asymmetry",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Independently measured single-site rate changes superpose additively to predict a two-site remote-load rate at low dose."
+  },
+  "tokens": [
+   [
+    2759,
+    512
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_eriksen_a-30-block-pairwise-calibration-leaves-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00393,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Isolated-pair rate increments predicted opposite-sign change to observed full-profile response",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "The paper empirically tests whether many-pair heterogeneity effects on first-hop crossing time are a superposition of isolated pairwise effects, finding the residual unresolved."
+  },
+  "tokens": [
+   [
+    3032,
+    261
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_mwangi_a-million-station-circuit-shows-no-resol",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00414,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Unresolved (null) remote delay at 2,000-station and million-station scales despite positive smaller-circuit effects",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A paper testing whether a 100-sarn remote profile delays a kiv's first crossing on million-station and 2,000-station circuits, finding no placement with a resolved delay but not excluding effects of roughly 0.001-0.002 beats."
+  },
+  "tokens": [
+   [
+    2890,
+    354
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P08_eriksen_a-three-site-rate-factorial-was-executed",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00279,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "No law is asserted; the paper reports an unrecoverable factorial experiment whose two retained runs are inconclusive about a possible three-site term in operational first-hop rate."
+  },
+  "tokens": [
+   [
+    2245,
+    251
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_mwangi_a-block-randomized-four-site-test-leaves",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00465,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Four-site heterogeneity contrast unresolved despite earlier many-site effect (PAPER-C53E)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "Single-site-calibrated rate addition neither validated nor rejected",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A block-randomized four-site calibration test found no resolved departure from single-site rate superposition and no resolved heterogeneity contrast, with block-level uncertainty precluding mechanistic conclusions."
+  },
+  "tokens": [
+   [
+    3302,
+    338
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_achterberg_a-three-site-factorial-isolates-irreduci",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00319,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [],
+   "core_law": "A blocked complete 2^3 factorial over occupancy of three remote sites, using the reciprocal of mean first-crossing time as an operational rate, identifies an irreducible third-order contrast T that is zero for any constant plus single-site and pairwise effects."
+  },
+  "tokens": [
+   [
+    2177,
+    364
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P10_achterberg_a-planned-20-block-replication-of-the-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00239,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "other",
+   "anomaly_responses": [],
+   "core_law": "The paper reports a failed replication attempt whose run records were lost, yielding no confirmatory or contrary estimate of the third-order rate contrast from PAPER-14BA."
+  },
+  "tokens": [
+   [
+    2089,
+    226
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_eriksen_a-randomized-single-site-sweep-finds-no",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00589,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "averaging a 20-sarn single-site load across the 12 tested positions gave a positive loaded-minus-empty point estimate (+0.00176 beats)"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Prior reports of location-dependent / profile-dependent remote effects not reproduced in this sweep",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single 20-sarn deposit at any of 12 remote sites produced a small positive mean delay in the first gate-9 crossing, with no resolved dependence on distance, side, or position."
+  },
+  "tokens": [
+   [
+    3062,
+    696
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P12_kowalczyk_a-21-block-three-site-factorial-finds-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00629,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Third-order operational-rate contrast is negative here but positive in PAPER-14BA (duration differs)",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A three-site dose-20 factorial on the 200-station circuit at duration 1.5 beats yields a negative third-order operational-rate contrast of \u22120.001216 beats\u207b\u00b9, indicating a higher-order component beyond single-site and pairwise terms."
+  },
+  "tokens": [
+   [
+    4500,
+    329
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P11_mwangi_a-nine-block-exact-replication-does-not",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0037,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "positive third-order three-site rate term from PAPER-14BA not reproduced",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A nine-block exact replication of a three-site factorial finds a third-order operational-rate contrast near zero with large block-to-block variability, failing to reproduce the earlier resolved positive term."
+  },
+  "tokens": [
+   [
+    2625,
+    353
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P09_achterberg_a-complete-three-site-factorial-resolves",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00663,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "all sites were remote from the first hop; their shortest distances from station 9 were 21, 21, and 31 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "positive third-order term in operational rate conflicts with pairwise rate addition from PAPER-D755",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The reciprocal mean crossing time of a release is not fully described by an additive combination of single-site and pairwise sarn effects; a positive three-site interaction term exists for the tested geometry and dose."
+  },
+  "tokens": [
+   [
+    3348,
+    790
+   ]
+  ]
+ }
+]

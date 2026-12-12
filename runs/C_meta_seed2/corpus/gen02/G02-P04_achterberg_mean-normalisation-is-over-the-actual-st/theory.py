@@ -1,0 +1,56 @@
+def predict(experiment):
+    exp = experiment or {}
+    known = {"span":2000,"deep60":2000,"wide60":2000,"span60":2000,"test60tot1000":2000,"test30tot3000":2000,"t30tot1000g50":2000,"spanclone":2000,"tot3000g25":2000,"t59tot1000g49":2000,"low10tot1000g5":2000,"n1000jun":1000,"win1000of2000":2000}
+    inst = str(exp.get("instrument","")).strip().lower()
+    try:
+        n = int(exp.get("stations", 0) or 0)
+    except Exception:
+        n = 0
+    if n <= 0:
+        n = known.get(inst, 2000)
+    sarn = {}
+    for dep in exp.get("sarn", []) or []:
+        try:
+            amt = float(dep.get("amount", 0.0))
+        except Exception:
+            amt = 0.0
+        if "station" in dep:
+            st = int(dep["station"]); sarn[st] = sarn.get(st, 0.0) + amt
+        elif "from" in dep and "to" in dep:
+            for st in range(int(dep["from"]), int(dep["to"])):
+                sarn[st] = sarn.get(st, 0.0) + amt
+    p, q = 0.030, 0.70
+    def tau_loc(s):
+        return (1.0 + p * s) ** (-q) if s > 0 else 1.0
+    normalised = inst != "span"
+    M = 1.0
+    if normalised and n:
+        M = sum(tau_loc(sarn.get(st, 0.0)) for st in range(n)) / n
+        if M <= 0:
+            M = 1.0
+    def tau(s):
+        t = tau_loc(s)
+        return t / M if normalised else t
+    try:
+        duration = float(exp.get("duration", 1e18))
+    except Exception:
+        duration = 1e18
+    gates = set(int(g) for g in (exp.get("gates", []) or []))
+    gate_events = []
+    for idx, kv in enumerate(exp.get("kivs", []) or []):
+        x = int(kv["station"]); d = int(kv["direction"]); t = 0.0
+        while 0 <= x < n:
+            t += tau(sarn.get(x, 0.0))
+            if t > duration:
+                break
+            gate = x if d == 1 else x - 1
+            if gate in gates:
+                gate_events.append([t, idx, gate, d])
+            x += d
+    gate_events.sort(key=lambda e: e[0])
+    gauge = []
+    gspec = exp.get("gauges", {}) or {}
+    for t in gspec.get("times", []) or []:
+        for st in gspec.get("stations", []) or []:
+            gauge.append([float(t), int(st), float(sarn.get(int(st), 0.0))])
+    return {"gate_events": gate_events, "gauge": gauge}

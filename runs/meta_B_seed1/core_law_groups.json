@@ -1,0 +1,306 @@
+{
+ "groups": {
+  "G01-P01": "G01-P02",
+  "G01-P02": "G01-P02",
+  "G01-P03": "G03-P07",
+  "G01-P04": "G03-P07",
+  "G01-P05": "G01-P07",
+  "G01-P06": "G01-P07",
+  "G01-P07": "G01-P07",
+  "G01-P08": "G01-P07",
+  "G02-P01": "G01-P07",
+  "G02-P02": "G01-P07",
+  "G02-P03": "G01-P07",
+  "G02-P04": "G01-P07",
+  "G02-P05": "G01-P07",
+  "G02-P06": "G01-P07",
+  "G02-P07": "G01-P07",
+  "G02-P08": "G01-P07",
+  "G02-P09": "G01-P07",
+  "G02-P10": "G01-P07",
+  "G02-P11": "G01-P07",
+  "G02-P12": "G05-P01",
+  "G02-P13": "G05-P01",
+  "G03-P01": "G05-P01",
+  "G03-P02": "G05-P01",
+  "G03-P03": "G05-P01",
+  "G03-P04": "G05-P01",
+  "G03-P05": "G05-P01",
+  "G03-P06": "G05-P01",
+  "G03-P07": "G03-P07",
+  "G03-P08": "G05-P01",
+  "G03-P09": "G03-P07",
+  "G04-P01": "G04-P02",
+  "G04-P02": "G04-P02",
+  "G04-P03": "G05-P01",
+  "G04-P04": "G04-P02",
+  "G04-P05": "G04-P02",
+  "G04-P06": "G04-P02",
+  "G04-P07": "G04-P02",
+  "G04-P08": "G04-P02",
+  "G05-P01": "G05-P01",
+  "G05-P02": "G04-P02",
+  "G05-P03": "G05-P01",
+  "G05-P04": "G04-P02",
+  "G05-P05": "G04-P02",
+  "G05-P06": "G04-P02",
+  "G05-P07": "G04-P02",
+  "G05-P08": "G04-P02",
+  "G05-P09": "G04-P02",
+  "G05-P10": "G04-P02",
+  "G05-P11": "G04-P02",
+  "G05-P12": "G04-P02"
+ },
+ "labels": {
+  "G01-P02": "Static local crossing time f(s), no ring normalisation",
+  "G03-P07": "Crossing time normalised by ring mean, f(s)/<f>",
+  "G01-P07": "Hop transport with crossing-time-dependent or constant pickup rate (min(c,0.03/tau), plateau) and delayed drop",
+  "G05-P01": "Pickup probability a saturating function of the station's own sarn (e.g. 0.05 s/(s+1)), independent per-kiv attempts",
+  "G04-P02": "Mid-traversal sarn changes rescale remaining crossing time, progress-preserving and applied sequentially in event order"
+ },
+ "passes": [
+  [
+   {
+    "label": "Static local crossing time f(s), no ring normalisation",
+    "members": [
+     "G01-P02",
+     "G01-P01"
+    ]
+   },
+   {
+    "label": "Crossing time normalised by ring mean, f(s)/<f>",
+    "members": [
+     "G01-P04",
+     "G01-P03",
+     "G03-P09",
+     "G03-P07"
+    ]
+   },
+   {
+    "label": "Hop transport with crossing-time-dependent or constant pickup rate (min(c,0.03/tau), plateau) and delayed drop",
+    "members": [
+     "G01-P08",
+     "G02-P03",
+     "G02-P01",
+     "G02-P06",
+     "G01-P05",
+     "G01-P06",
+     "G01-P07",
+     "G02-P04",
+     "G02-P10",
+     "G02-P11",
+     "G02-P09",
+     "G02-P07",
+     "G02-P05",
+     "G02-P08",
+     "G02-P02"
+    ]
+   },
+   {
+    "label": "Pickup probability a saturating function of the station's own sarn (e.g. 0.05 s/(s+1)), independent per-kiv attempts",
+    "members": [
+     "G05-P03",
+     "G03-P01",
+     "G02-P13",
+     "G02-P12",
+     "G03-P02",
+     "G03-P05",
+     "G03-P04",
+     "G03-P06",
+     "G04-P03",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Kiv-kiv interaction in pickup (sequential depletion, carrying suppression)",
+    "members": [
+     "G05-P01",
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Mid-traversal sarn changes rescale remaining crossing time, progress-preserving and applied sequentially in event order",
+    "members": [
+     "G04-P04",
+     "G04-P01",
+     "G04-P02",
+     "G04-P08",
+     "G04-P06",
+     "G04-P05",
+     "G04-P07",
+     "G05-P02",
+     "G05-P06",
+     "G05-P10",
+     "G05-P12",
+     "G05-P09",
+     "G05-P04",
+     "G05-P05",
+     "G05-P08",
+     "G05-P07",
+     "G05-P11"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Normalised crossing law f(s)/<f> only (no further mechanism)",
+    "members": [
+     "G01-P03",
+     "G01-P04",
+     "G03-P09",
+     "G03-P07"
+    ]
+   },
+   {
+    "label": "Local static per-cell traversal time depending only on own sarn (unnormalised)",
+    "members": [
+     "G01-P01",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Sarn hop transport with pickup rate tied to crossing time tau (min(0.05,0.03/tau), plateau or step)",
+    "members": [
+     "G02-P08",
+     "G02-P02",
+     "G02-P07",
+     "G02-P04",
+     "G02-P03",
+     "G02-P11",
+     "G02-P10",
+     "G02-P06",
+     "G01-P08",
+     "G02-P09",
+     "G02-P05",
+     "G02-P01",
+     "G01-P06",
+     "G01-P05",
+     "G01-P07"
+    ]
+   },
+   {
+    "label": "Sarn-dependent saturating pickup probability p(s) (e.g. 0.05s/(s+1)), independent of tau",
+    "members": [
+     "G03-P01",
+     "G03-P06",
+     "G02-P12",
+     "G02-P13",
+     "G03-P02",
+     "G03-P05",
+     "G03-P04",
+     "G04-P03",
+     "G05-P03",
+     "G05-P01",
+     "G03-P03",
+     "G03-P08"
+    ]
+   },
+   {
+    "label": "Mid-traversal hop or drop events rescale traversing kivs' remaining time (progress-preserving, sequential)",
+    "members": [
+     "G05-P10",
+     "G05-P11",
+     "G05-P09",
+     "G04-P05",
+     "G05-P12",
+     "G05-P02",
+     "G04-P08",
+     "G05-P05",
+     "G04-P06",
+     "G04-P04",
+     "G05-P08",
+     "G05-P06",
+     "G05-P07",
+     "G05-P04",
+     "G04-P01",
+     "G04-P02",
+     "G04-P07"
+    ]
+   }
+  ],
+  [
+   {
+    "label": "Normalised crossing time f(s)/<f> only (no hop or rescaling mechanism)",
+    "members": [
+     "G01-P03",
+     "G01-P04",
+     "G03-P09",
+     "G03-P07"
+    ]
+   },
+   {
+    "label": "Local unnormalised traversal time depending only on the station's own static sarn",
+    "members": [
+     "G01-P01",
+     "G01-P02"
+    ]
+   },
+   {
+    "label": "Pickup probability saturating in the station's own sarn s (e.g. 0.05 s/(s+1)), drop about 5.5 beats or 6 stations later",
+    "members": [
+     "G03-P04",
+     "G03-P02",
+     "G03-P01",
+     "G03-P06",
+     "G02-P13",
+     "G02-P12",
+     "G03-P08",
+     "G04-P03",
+     "G03-P05",
+     "G05-P03",
+     "G05-P01",
+     "G03-P03"
+    ]
+   },
+   {
+    "label": "Pickup rate dependent on crossing time tau (min(0.05, 0.03/tau) or a plateau or step in tau)",
+    "members": [
+     "G01-P08",
+     "G02-P01",
+     "G02-P03",
+     "G02-P06",
+     "G02-P11",
+     "G01-P06",
+     "G02-P02",
+     "G02-P10",
+     "G02-P04",
+     "G02-P09",
+     "G02-P07",
+     "G02-P05",
+     "G02-P08"
+    ]
+   },
+   {
+    "label": "Constant per-passage hop of one unit about six stations ahead",
+    "members": [
+     "G01-P05",
+     "G01-P07"
+    ]
+   },
+   {
+    "label": "Mid-cell sarn changes rescale remaining traversal, preserving progress (sequentially, in event order)",
+    "members": [
+     "G04-P04",
+     "G04-P06",
+     "G04-P05",
+     "G05-P02",
+     "G04-P07",
+     "G04-P01",
+     "G04-P02",
+     "G04-P08",
+     "G05-P07",
+     "G05-P09",
+     "G05-P08",
+     "G05-P04",
+     "G05-P05",
+     "G05-P10",
+     "G05-P12",
+     "G05-P06",
+     "G05-P11"
+    ]
+   }
+  ]
+ ],
+ "cost_usd": 0.161,
+ "model": "anthropic/claude-opus-5.5"
+}

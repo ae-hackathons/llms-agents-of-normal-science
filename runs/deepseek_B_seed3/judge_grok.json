@@ -1,0 +1,234 @@
+[
+ {
+  "paper": "G02-P08_halloran_spatial-period-6-resonance-in-kiv-driven",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0341,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv transports at most one sarn unit a fixed six cells"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup at s is deposited at s+6d after six cell traversals"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform-chain pickup rate is not monotone to the blocking plateau",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "In a uniform chain, a kiv depositing six cells downstream is empty and can immediately re-pick, so apparent pickup rate oscillates with spatial period six rather than saturating."
+  },
+  "tokens": [
+   [
+    5156,
+    4605
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_distant-unvisited-sarn-decides-where-a-k",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05257,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70}; the multiplicative law predicts \u03c4=f(5)/F=1 exactly"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "F=N^{-1} sum_j f(a_j) global; empty-cell dwell \u03c4=1/F; zero-sum normalisation"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a picked-up sarn unit is released during the dwell at the first station s+d"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform dwell is 1, not local f(5)=0.907",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "distant unvisited sarn flips deposit though local count is zero",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A picked-up sarn unit is released where cumulative globally normalised dwell first reaches a fixed time threshold near 5.5 beats."
+  },
+  "tokens": [
+   [
+    5573,
+    8280
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_the-deposit-threshold-reads-the-evolving",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05703,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F_0=(sum_j f(a_j))/40"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "adding one unit at s+5 lowers it to 5.4843, crossing T^*=5.501(1)"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "fixed-initial-field rules predict no D=6",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "carrier-density effect ascribed to source depletion",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The deposit site is set by comparing the instantaneous f-based downstream window sum, normalised by the ring-average field, to a fixed threshold, so window deposits shift later drops from D=5 to D=6."
+  },
+  "tokens": [
+   [
+    5642,
+    7912
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_the-dense-field-deposit-law-is-one-carry",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05808,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s)=f(a_s)/F, f(a)=(1+0.03a)^{-0.70}, F=N^{-1}\u2211_j f(a_j)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(s)=f(a_s)/F, F=N^{-1}\u2211_j f(a_j); source sarn enters only through F"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate g\u2192g+1 is the dwell at g+1"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "released during the dwell at the first station s+d with sum f(a_{s+i})/F\u22655.51"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "5.15 vs 6.54 fixed carry times",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "uniform-chain ceiling violation",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A picked-up unit is released during the dwell at the first downstream station where the post-pickup sum of normalized dwells reaches 5.51 beats, excluding the source cell."
+  },
+  "tokens": [
+   [
+    5667,
+    8431
+   ]
+  ]
+ }
+]

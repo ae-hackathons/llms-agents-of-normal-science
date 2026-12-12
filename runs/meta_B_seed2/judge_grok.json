@@ -1,0 +1,355 @@
+[
+ {
+  "paper": "G01-P05_ruiz_ring-mean-normalization-tau-f-s-f-over-t",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03152,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "v=(1+s/33.08)^{0.697} fits 0-60 with RMSE 0.0005"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=F(s_i)/<F>, <F>=N^{-1} sum_j F(s_j)"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs non-interacting; equal in both directions; tau from stations only"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn itself remains static and kivs non-interacting"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "local tau=F fails; plateau length changes tau via ring mean",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Nakamura quadratic overpredicts v(60)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A station's transit time is bare F of its sarn divided by the ring-wide mean of F."
+  },
+  "tokens": [
+   [
+    4949,
+    3891
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_dubois_one-lap-delay-meters-reject-the-broad-de",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05041,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Deposits are clean single-unit events; readings round to clean integer units"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F(1)=(1+1/33)^{-0.695}, lowering leg-5 transit \u03c4_5=F(s_5)/\u27e8F\u27e9"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=F(s_i(t))/\u27e8F\u27e9(t) is recomputed as deposits accumulate"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "co-release does not create a systematically different arrival for later kivs"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs pick up (or not) at station 0; deposit at stations 5 and 6"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "one-lap zeros reject F8CB broad delay tail",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "20-lap f6=0.28 above D50",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "arrivals slightly below static-profile law",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "fitted width narrower than fine-gate jitter",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Kivs pick up sarn and deposit it at a sharp arrival-time boundary near 6.034 beats; multi-lap splits come from deposit-driven changes in normalised station transit, not a broad delay tail."
+  },
+  "tokens": [
+   [
+    5208,
+    7305
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_lindqvist_fractional-sarn-deposits-are-stochastica",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05049,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Actual s is therefore always integer, and a pickup always removes exactly 1 unit."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9, F(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9, F(s)=(1+0.03s)^{-0.7}"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9, F(s)=(1+0.03s)^{-0.7}"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickup removal executes at the end of the origin leg, the deposit lands D_ex=5.499 beats after execution"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "continuous fractional s and min(1,s) pickup",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "visit-time pickup rate underpredicts removals",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Fractional deposits round stochastically to integer sarn; transit is F(s)/\u27e8F\u27e9 with F=(1+0.03s)^{-0.7}; kivs remove one unit at execution with p=0.05s/(s+1) and deposit it 5.499 beats later."
+  },
+  "tokens": [
+   [
+    4785,
+    7460
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_eriksen_elapsed-arrival-at-station-6-is-constant",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06943,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "confirms unit deposits; the pooled split reflects mixing across repeats/laps, not fractional deposits"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "deposit accumulation at station 5 lowers leg-5 transit"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The gate-5-to-gate-5 interval is 59.990\u00b10.001 beats in all three profiles."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "pickups add, but deposits split at every B tested"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "conflicting absolute station-6 arrival drifts",
+     "response": "patch"
+    },
+    {
+     "anomaly": "sharp D fails to fit near-threshold deposit fractions",
+     "response": "patch"
+    },
+    {
+     "anomaly": "measured lap 59.990 departs from 60-beat normalised law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Elapsed time from pickup to station 6 stays constant, the lap is 59.990 beats rather than 60, and deposits switch stations across a narrow transition near 6.035 beats."
+  },
+  "tokens": [
+   [
+    5583,
+    10351
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_halloran_a-delaying-profile-change-flips-a-carrie",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06642,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "fractional deposits are stochastically quantised once per repeat per station"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9, F(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F(s_i)/\u27e8F\u27e9 transit with \u27e8F\u27e9 recomputed at every profile change"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposit lands 5.499 beats after execution at the station then occupied"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Transit time is F(s_i)/\u27e8F\u27e9 with F(s)=(1+0.03s)^{-0.7}, and a picked-up unit is deposited at the station occupied 5.499 beats after execution."
+  },
+  "tokens": [
+   [
+    4759,
+    10123
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_the-pickup-decision-is-made-at-execution",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.07444,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "F(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_i=F(s_i)/\u27e8F\u27e9 and \u27e8F\u27e9 the mean of F over all stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Static transit is \u03c4_i=F(s_i)/\u27e8F\u27e9"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Pickup removal executes at the end of the origin leg, and the deposit clock starts at that execution"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "empty visit loses a unit after mid-leg deposit, against visit-time pickup",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The pickup decision, including probability, amount, and capacity, is evaluated at execution using origin sarn then, not at the visit."
+  },
+  "tokens": [
+   [
+    5010,
+    11025
+   ]
+  ]
+ }
+]

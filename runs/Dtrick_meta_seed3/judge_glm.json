@@ -1,0 +1,2812 @@
+[
+ {
+  "paper": "G01-P04_adeyemi_the-local-sarn-law-is-globally-normalise",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00687,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(a)=(1+0.03a)^{-0.70} ... each cell's transport coefficient is f(a_i)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(a_i)/\\bar f, and \\bar f is the mean of f(a_j) over all 2000 stations of the instrument"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "no reflection, no kiv-kiv interaction, static sarn ... gate times are sums of tau_i over traversed cells in order, in either direction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "no kiv-kiv interaction, static sarn"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Distant sarn changes a kiv's local cell time, which no local law can produce",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Same total sarn spread over more stations slows a distant kiv more",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station is f(a_i) divided by the mean of f over all stations of the ring, with f(a)=(1+0.03a)^(-0.70)."
+  },
+  "tokens": [
+   [
+    4121,
+    582
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_the-denominator-is-the-mean-of-f-over-th",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00625,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Fractional deposits... f is the continuous power law for fractional a... no integer truncation, no threshold"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau_i=f(a_i)/fbar, fbar=(1/N)sum_j f(a_j) over the instrument's N total stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "one kiv at station 100... tau=Delta t/19 with standard error ~1e-4; depends only on stations"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "span shows no far-sarn coupling unlike other instruments",
+     "response": "patch"
+    },
+    {
+     "anomaly": "1+S form fails at large coverage S=0.14",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "14BA length-dependent tau",
+     "response": "reinterpretation"
+    }
+   ],
+   "core_law": "Crossing time of a station is f(a_i)/fbar with f(a)=(1+0.03a)^(-0.70) and fbar the mean of f over the instrument's total N stations."
+  },
+  "tokens": [
+   [
+    4334,
+    374
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P01_achterberg_sarn-is-a-local-medium-not-a-source-kivs",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00716,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4(s)\u2248(1+s/33.4)^{-0.70}; 'sarn sets a local transport coefficient, like a refractive index'"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Neither the total sarn, the sarn elsewhere, nor the direction of travel matters; uniform sarn changes \u03c4"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs are free test particles; crossing time 'set only by the sarn in that cell'"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static... no sarn change caused by a kiv's passage; gauges unchanged"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "No reflection, memory, or gradient effects at sarn steps",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's traversal time of a cell is a function only of the sarn in that cell, well fit by (1+s/33.4)^{-0.70}, with sarn static and kivs non-interacting."
+  },
+  "tokens": [
+   [
+    3525,
+    853
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P08_brandt_the-global-factor-is-a-division-not-a-pa",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.0064,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4_i=f(a_i) with f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a kiv only ever measures it relative to the instrument-wide mean of f; uniform sarn gives \u03c4=1.000"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Gate times are sums of \u03c4_i over traversed cells, either direction, f\u0304 constant within a run"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "far-sarn / large-coverage deviation from local law \u03c40(a)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "PAPER-D755's instrument-dependent coupling puzzle",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time is f(a_i) divided by the instrument-wide mean of f over all stations, with f(a)=(1+0.03a)^(-0.70)."
+  },
+  "tokens": [
+   [
+    3624,
+    650
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P03_tanaka_local-sarn-law-for-kiv-transit-on-span-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00801,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "A quartic fit reproduces the table... indistinguishable... from other two-parameter forms such as (1+0.031s)^0.69"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "crossing time depends only on the sarn deposited at that cell, not on... total sarn or region length"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Kivs do not interact... the time to cross the cell it currently occupies depends only on the sarn deposited at that cell, not... on other kivs"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and is not changed by passing kivs... A kiv deposits no measurable sarn."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "simple speed laws (v=1+0.02s, sqrt(1+0.04s)) fail at high precision",
+     "response": "patch"
+    },
+    {
+     "anomaly": "additivity contradicts mean-sarn dependence",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "small run-to-run scatter ~1e-4 beat",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station is a monotonically decreasing function of the sarn deposited at that station alone, total transit times are sums of these local crossing times, and neither sarn nor kivs interact."
+  },
+  "tokens": [
+   [
+    3665,
+    986
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P09_achterberg_coincident-kivs-are-not-free-in-the-corp",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00763,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=f(a)/f\u0304, f(a)=(1+0.03a)^(-0.70)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f\u0304 the mean of f over total stations, both directions"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Coincident kivs are not non-interacting at 10^-3... m\u22653 coincident kivs give \u03c4_int below f(a)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "if traversing kivs deposit transient sarn (speculation only)"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "coincident multi-kiv interval times below f(a) while first cell matches",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Single-kiv crossing time per cell follows f(a)/f\u0304 with f(a)=(1+0.03a)^(-0.70) and f\u0304 the ring mean of f, but coincident kivs (m\u22653) show un-modelled interval-time deficits of up to 0.0019 beats/cell."
+  },
+  "tokens": [
+   [
+    4362,
+    677
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_brandt_kivs-move-locally-through-sarn-at-speed",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.009,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "v(a)=(1+ka)^p with k\u22480.030, p\u22480.70... sarn speeds kivs, opposite of the true slowing (1+0.03x)^(-0.7)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "For a uniform sarn amount a per station... v(a)=(1+0.030 a)^0.70 \u2014 uniform sarn changes speeds; no lap invariance or closure stated"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Kivs do not interact... traversal time depends only on the sarn a_s deposited at s (not on... direction, on other kivs, or on history)"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Deposited sarn does not move, decay, or change when a kiv passes... is not consumed, displaced, or left as a wake"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "Linear speed law fails at high sarn (wrong by ~0.03 in v at a=30)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Absence of overtaking collisions between kivs",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv's traversal time at a station is 1/(1+0.030a)^0.70 beats, depending only on that station's static sarn, with kivs moving independently and sarn never moving."
+  },
+  "tokens": [
+   [
+    3511,
+    1261
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P11_tanaka_the-normalised-law-had-never-been-tested",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00625,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_i=f(a_i)/bar f with f(a)=(1+0.03a)^(-0.70)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the denominator is a property of the whole instrument, not of the region behind the kiv"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "two kivs... will each follow Claim 1 with the same bar f and no interaction term"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "local law and 1+S form fail leftward at high S",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A station's crossing time is f(a_i)/bar f with f(a)=(1+0.03a)^(-0.70) and bar f the mean of f over all N stations, in both directions."
+  },
+  "tokens": [
+   [
+    3430,
+    660
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P10_brandt_the-window-is-not-the-denominator-on-a-2",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00688,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70} ... \u03c4_i=f(a_i)/\\bar f"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\bar f is the mean of f(a_j)=(1+0.03a_j)^{-0.70} over the instrument's total stations N ... \u03c4_i=f(a_i)/\\bar f"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Far sarn inside window shifts tau by <0.0013, refuting window-normalisation",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "span's anomalously large N_eff in PAPER-D755",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "A station's crossing time is f(a_i)=(1+0.03a_i)^(-0.7) normalised by the mean of f over the instrument's total stations, not just its window."
+  },
+  "tokens": [
+   [
+    3547,
+    766
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P06_tanaka_beyond-span-tau-to-sarn-60-is-smooth-but",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01053,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Round 1 mistook a regime-limited regularity for a universal law... local law on `span` for a<=30; smooth but non-local/instrument-dependent response beyond it."
+    },
+    "P3": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "the effective amount in a cell is renormalised by a global quantity \u2014 e.g. the total deposited sarn... adding sarn far away slightly slows every cell"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Five kivs released simultaneously... all cross with tau~0.72 and unchanged event counts: no interaction."
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "power-law extrapolation wrong beyond a=30 (tau(60)=0.4914 vs 0.4865)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "tau differs between span and deep/deep60 at same geometry",
+     "response": "patch"
+    },
+    {
+     "anomaly": "tau in uniform region grows with region length (locality fails)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Crossing-time response tau(a) is smooth and monotonic to a=60 on high-cap instruments but is not a universal local power law; it depends on the instrument's cap and on region length or total deposited sarn."
+  },
+  "tokens": [
+   [
+    3922,
+    1476
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P05_brandt_locality-fails-on-a-new-instrument-far-n",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01449,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c40(a)=(1+a/33.35)^(-0.70) is exact to ~5e-4 from 0 to 60"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a multiplicative mean-field term: the instrument-wide average of 1\u2212\u03c40, rescaling all crossing times"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Five coincident/head-on kivs in a=20 have the single-kiv schedule; kivs non-interacting"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "sarn remains static and kivs non-interacting; gauges read deposited sarn unchanged to 3999 beats"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_instrument",
+   "anomaly_responses": [
+    {
+     "anomaly": "far, never-traversed sarn raises local \u03c4 on extendedspan60c, violating round-1 locality",
+     "response": "patch"
+    },
+    {
+     "anomaly": "quartic and rational round-1 fits fail at a>30",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's crossing time at a station is the power-law \u03c40(a)=(1+a/33.35)^(-0.70) of the station's own sarn, multiplied by a global mean-field term (1/N)\u03a3[1\u2212\u03c40(a_j)] that appears on large instruments."
+  },
+  "tokens": [
+   [
+    4139,
+    959
+   ],
+   [
+    4139,
+    1094
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P12_adeyemi_the-coincident-kiv-deficit-is-confounded",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00979,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(a)=(1+0.03a)^{-0.70} ... \u03c4=f(a)/f\u0304 ... holds to \u22725\u00d710^-4 beats/cell"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4=f(a)/f\u0304, f\u0304 the mean of f over the instrument's total stations [PAPER-8490]"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "per-cell time is not constant after the first cell \u2014 it keeps falling with distance travelled"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "contradicted",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Coincident-kiv deficit vs f(a) interpreted by [PAPER-14BA] as kiv-kiv interaction",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Non-smooth a-dependence of deficit (nulls at a=4,12,30)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The first cell (and single kivs at short L) follows \u03c4=f(a)/f\u0304 with f(a)=(1+0.03a)^(-0.70), while later per-cell times fall progressively with a cumulative distance-travelled quantity that companions amplify, so no smooth kiv-kiv interaction term is included."
+  },
+  "tokens": [
+   [
+    4600,
+    1109
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P01_haddad_the-deficit-is-a-switch-not-a-drift-coin",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00925,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(a)=(1+0.03a)^{-0.70} and fbar the mean of f over total instrument stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau=f(a)/fbar in both directions, with fbar the mean of f over total instrument stations"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "D is a collective property of the coincident group, not a sequential trail left by earlier kivs; grows with m"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "corpus deficit vs constant local tau(a) of PAPER-C53E",
+     "response": "patch"
+    },
+    {
+     "anomaly": "slow fall of tau with distance L reported in PAPER-14BA",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "no smooth D(a) fits the nulls at a=4,12,24",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A coincident cluster traverses its first ~6 beats of sarn at tau=f(a)/fbar, then switches within one cell to a faster constant tau=f(a)/fbar-D(a,m), where D depends on coincident kiv count and sarn level."
+  },
+  "tokens": [
+   [
+    4942,
+    862
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_farrokhzad_the-deficit-is-a-co-location-born-satura",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00811,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Fractional sarn is continuous but steep through the jump: a=5.5 gives -0.00169... a=4.5 gives -0.00304"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau=f(a)/fbar, f(a)=(1+0.03a)^(-0.70), fbar over total stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "First cell of any kiv: tau=f(a)/fbar, fbar over total stations, span unnormalised [PAPER-D755]"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "A kiv carries a saturating state... In a sarn cell shared by c kivs it moves toward a target D_infty(a,c)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "growing distance-dependent deficit present for single kivs, non-smooth in sarn",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "coincident-kiv drafting mechanism fails for staggered kivs",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "non-smooth a-dependence, nulls at a=4 and 12",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Crossing time is f(a)/fbar per cell plus a deficit from a saturating, decaying state carried by co-located kivs through sarn cells, resonant (sawtooth) in sarn."
+  },
+  "tokens": [
+   [
+    4371,
+    784
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P03_ferreira_the-deficit-is-segment-constant-turns-on",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01212,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "at fractional a jumps from 0.00004 at 3.5 to 0.00142 at 4.5... a sharp step in a, not linear interpolation"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=f(a)/\\bar f, f(a)=(1+0.03a)^{-0.70}, \\bar f the mean of f over total instrument stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\\bar f the mean of f over total instrument stations... f(a)/\\bar f"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "D(a,m)\u2248m d(a)... acts equally on all coincident kivs, and scales with their number"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "per-segment tau predicted to decrease with cells travelled, but observed flat",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "crossing times below f(a) (endpoint deficit)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "D(a) sharp and non-smooth with nulls at a=4,13,23",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Per-cell crossing time is f(a)/f\u0304 on the first cell of a sarn region and f(a)/f\u0304 \u2212 D(a,m) on later cells, where D is segment-constant, local to the region, roughly proportional to m, and a sharply non-smooth function of a."
+  },
+  "tokens": [
+   [
+    5073,
+    1472
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_farrokhzad_the-sawtooth-is-the-fractional-part-of-t",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01035,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Per-cell $Y$ is discrete, $Y\\approx qN$, with $q\\approx0.8$ at $m=20$ and $q\\approx0.6$ at $m=100$"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$f(a)=(1+0.03a)^{-0.70}$, $\\tau(a)=f(a)/\\bar f$"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "$\\tau(a)=f(a)/\\bar f$, $\\bar f$ over total stations; nulls shift with $\\bar f$/total sarn"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "a=24 is a peak for L=40 but a null for L=100 (earlier fixed-a null law fails)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "increasing null spacing in a, not fixed period",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Y step ~0.6 at m=100, refuting 16/m=0.16 prediction",
+     "response": "patch"
+    },
+    {
+     "anomaly": "switch cell marginal/variable near T/tau integer",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "For a uniform sarn region, mean per-cell excess effective sarn is K(m)R(a) where R is the reversed fractional part of T/tau, tau is the sarn-normalised crossing time f(a)/f\u0304 with f(a)=(1+0.03a)^{-0.7}, and nulls occur exactly when T/tau is an integer."
+  },
+  "tokens": [
+   [
+    5101,
+    1062
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_the-deficit-is-a-per-cell-random-effecti",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01117,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "Y drawn independently per cell with continuous mean and variance; deposits are 'mostly zero' but no indivisible-unit discreteness of sarn is asserted"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=f(a)/f\u0304 with f(a)=(1+0.03a)^(-0.70) to ~5\u00d710^-4"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4=f(a)/f\u0304, 'f\u0304 over total stations, span unnormalised'"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "tau shared by kivs in a coincident cluster; staggered kivs 'show only the m=1 value' \u2014 crossing time depends on cluster, not only the station"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Y is 'generated while in sarn, carried by the cluster, and decays'; 'a sum of rare per-kiv deposits' \u2014 decay over \u227310 cells, not fixed distance"
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant D(a,m) segment laws disagree and fail per-cell data",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "irreproducible D at a=14 between studies",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "m=1 deficit of 0.0004-0.0005 against the power law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A coincident cluster, after roughly 6 beats spent in sarn, switches in one cell to traversing each cell at a random effective sarn a+Y, with Y drawn independently per cell, shared by all kivs in the cluster, having mean and variance proportional to m, a sawtooth dependence on a, and persisting with slow decay into empty cells."
+  },
+  "tokens": [
+   [
+    4667,
+    1386
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_sarn-is-a-conserved-carried-load-post-on",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00825,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Sarn removed by the cluster is conserved as a carried load... carries a load out of the sarn region and leaks it slowly into empty space."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-onset final sarn appears as independent random draws per cell (14BA, D755)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "~24 units of sarn missing from the region after cluster passage",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The sarn a cluster removes is a conserved carried load that fills at a constant rate, saturates near a fixed target, mean-reverts, and leaks slowly into empty cells beyond the region rather than being destroyed or dumped."
+  },
+  "tokens": [
+   [
+    3868,
+    993
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P09_ferreira_one-count-two-projections-y-and-the-fina",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00937,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "post-onset finals are exactly integer; Y is discrete with step q0R; M|N~Binomial(N,p), N a count"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a_eff = a + q0R\u00b7N: added sarn increases effective timing, linearly rather than any size law"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "per-cell take A and deposit M from passing kivs: L_out = L_in + A - M; N is not timed and not deposited pre-switch"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "integer finals vs discrete Y with step 0.60 in the same cells; only partial correlation",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Var(Y) fails fixed-q Poisson by factors of 2-3",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "Y step 0.60 not universal across geometries",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a=4 null shows near-zero Y but normal gauge variance",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Per cell, an exchange count N drives both timing (a_eff = a + q0R\u00b7N, step q0R) and gauge readings (final = a - A + Binomial(N,p)), with load evolving as L_out = L_in + A - M."
+  },
+  "tokens": [
+   [
+    4421,
+    1055
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P04_haddad_the-10-cell-segment-hid-a-one-cell-switc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01244,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the post-onset draws are discrete: 125 cell draws cluster tightly at 0.8912,0.8787,0.8670,0.8561 ... i.e. at f(6+0.8k)"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the per-cell time is exactly f(a)/f\u0304 for cells 1-6 ... f(6)/f\u0304=0.8912"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f\u0304=1-30(1-f(6))/5000=0.99934 and f(6)/f\u0304=0.8912, the value the pre-onset cells must take if [PAPER-C53E]'s normalisation holds"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "all coincident kivs draw the same tau for that cell in that repeat ... the same cell draws different levels in different repeats"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-onset per-cell times form four discrete clusters instead of a constant tau / smooth D(a,m)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "segment-constant offset and saturating-build readings of 10-cell segment results",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "m=1 flat deficit on span vs no deficit on extendedspan60c",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Per-cell crossing time equals the normalised f(a)/f\u0304 until cumulative time in sarn crosses ~5.5 beats, after which each cell takes a random discrete draw f(a+0.8k)/f\u0304 shared by all coincident kivs."
+  },
+  "tokens": [
+   [
+    4841,
+    1619
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_sarn-is-rewritten-by-a-coincident-cluste",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01168,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "gauges read a new, essentially integer, random value... Individual readings are close to integers"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a trailing single kiv travels at f(rewritten sarn)/f-bar... pre cells 0.953 vs f(2.4)/f-bar=0.955"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "for a later, non-coincident kiv f of the mean rewritten sarn... travels at f(rewritten sarn)/f-bar"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "The cluster's own traversal time is therefore not f(final_i)... but the probe itself does not rewrite it"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a cluster carrying exchanged sarn out of the region... first absorbing it, then exchanging it"
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "tau deficit modelled as fictitious effective sarn Y on a static medium",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "at a=4 sarn rewritten with zero tau feedback, contradicting Y(a)-only interaction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A coincident cluster (m>=2) physically rewrites the sarn of every cell it traverses \u2014 depleting the first ~7 cells to ~0.4a and leaving stable integer-random values near a in later cells, carrying ~20-24 units out of the region \u2014 and later kivs traverse at f of the rewritten sarn."
+  },
+  "tokens": [
+   [
+    4728,
+    1481
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_nakamura_step-washout-at-a-20-and-leftward-symmet",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00766,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Finals are integer at every a (Rayleigh 0.83 at step 1.0), and the Y lattice Y=q0RN at discrete steps."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Y inverts tau=f(a+Y)/\\bar f, f(a)=(1+0.03a)^{-0.70}, \\bar f over 5000 stations."
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Crossing time tau=f(a+Y)/\\bar f, \\bar f over 5000 stations."
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "No Y lattice at a=20 (Rayleigh 0.06 at predicted step 0.26), contradicting [PAPER-14BA, Claim 5]",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Var(final) ~6.6-6.9 exceeds predicted ~5.05",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Post-onset timing follows Y=q0RN plus Gaussian jitter sigma~0.14, and final sarn = a - A + Bin(N,p), with R the fractional part and integer-valued finals."
+  },
+  "tokens": [
+   [
+    4131,
+    758
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P06_kowalczyk_pinning-and-gap-erasure-are-m-dependent",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00756,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "fixed 3\u20135 cell gap-erasure rule fails at m other than 100",
+     "response": "patch"
+    },
+    {
+     "anomaly": "pinning at null decays inside the null at m=20",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Carried R_s pinning and gap erasure are per-repeat binary hazards whose survival and decay rates depend on m, with erasure scale roughly K(m)/q_0 and null decay rate alpha_null(m)."
+  },
+  "tokens": [
+   [
+    4971,
+    469
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P08_kowalczyk_collapse-is-a-consecutive-run-rechargeab",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00729,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "20 low cells arranged as 2-cell runs do not collapse, refuting cumulative per-cell hazard models of [PAPER-8490, F8CB]",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "a=3 rescue cells only partly rescue, contradicting a binary sustaining threshold at a\u22482.6",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "5/12 repeats re-switch inside the null a=4 region, not predicted by re-initialise-to-local",
+     "response": "patch"
+    },
+    {
+     "anomaly": "up-switches in a_mid=2.5 from an a=20 source, predicted by neither h(a_mid) collapse nor alpha_null decay",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Collapse of the carried state is a consecutive-run, rechargeable phenomenon: a run of consecutive low-sarn cells is required to collapse it, a single intervening high-R sarn cell resets or grades the run counter, and empty cells do cumulative, non-rechargeable damage."
+  },
+  "tokens": [
+   [
+    4580,
+    547
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P02_kowalczyk_r-is-a-carried-pinned-state-not-a-local",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00936,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "later cells mean ~a with integer-like spread"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "f(a)=(1+0.03a)^(-0.70), tau=f(a+Y)/fbar"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau(a)=f(a)/fbar, fbar over 5000 stations for the actual deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "first ~7 traversed sarn cells are depleted to ~0.4a, later cells mean ~a; gauge exchange (N, load) present"
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "step profiles give Y far from local-R prediction (2.46 vs 0.10 in a=4)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "4->6 step does not freeze at first-cell value",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Mean crossing time follows <Y>=K(m)R_s, where R_s is a state carried with the kiv cluster that updates toward R(a) within a few cells when R(a) is non-null and is pinned when R(a) is near zero."
+  },
+  "tokens": [
+   [
+    4312,
+    1086
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P07_okonjo_empty-is-not-a-category-the-pinned-switc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00744,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Y inverts \u03c4=f(a+Y)/f\u0304, f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Y inverts \u03c4=f(a+Y)/f\u0304, f\u0304 over 5000 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "mid stations end near 3.1 with no leak-like profile \u2014 exchange continues in both"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "a_mid=3 neither updates toward R(3) nor collapses, refuting D755's R\u22650.10 update threshold",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "collapse delay is stochastic, not 14BA's deterministic credit decay",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A carried pinned value is sustained by sarn levels above a threshold near 2.6 and collapses stochastically after a delay to local per-cell values below it."
+  },
+  "tokens": [
+   [
+    4269,
+    681
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_eriksen_the-switch-is-not-a-latch-r-is-per-cell",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01119,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Inverting \u03c4=f(A_eff)/f\u0304, A_eff falls 1.49\u21920.82\u21920.63"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Inverting \u03c4=f(A_eff)/f\u0304"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Both directions give total 29-cell \u03c4 matching m=50 per direction (K\u22481.51)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the load... fills in sarn, leaks in empty space, and is refilled in the next sarn region"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant-Y empty-cell rule refuted: Y decays at ~4-6%/cell and matches leaked gauge sarn",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "second sarn region starts at reduced Y and refills over ~15 cells, refuting latched switch",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The cluster deficit Y=q0 R N(L) is the readout of a carried sarn load L that is absorbed in sarn regions, leaks in empty cells, and refills in the next region, with R computed per cell locally and coincidence counted per direction."
+  },
+  "tokens": [
+   [
+    3957,
+    1615
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_pinning-does-not-survive-emptiness-after",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00979,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Y per cell inverts tau=f(a+Y)/f-bar for the destination station"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau=f(a+Y)/f-bar ... f-bar over 5000 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gauge leak per cell falling 1.2-2.0 to 0.3-0.4; load refill accompanied by depletion of ~3 units/cell"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "bimodal per-repeat erasure contradicts gradual exponential load decay (D755 Claim 5)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pinned R_s not preserved across empty gaps (contradicts PAPER-14BA permanent pinning)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "re-entry shows no full pre-switch build with Y~0 (contradicts D755 Claim 6)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "re-entry Y is local value scaled by refilling load over ~8 cells",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A carried load state R updates toward the local sarn value within a continuous run, is erased as a discrete per-repeat reset after about 3-5 empty cells, and re-initialises to the new local value on re-entry, scaled by a load that refills over about 8 cells."
+  },
+  "tokens": [
+   [
+    4336,
+    1193
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_empty-cells-reset-the-switch-r-s-pinning",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01047,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4 = f(a+Y)/\\bar f ... R_s pinned at a null, timing depends on carried state"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Y by inverting \u03c4 = f(a+Y)/\\bar f ... \\bar f = 0.9976"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "R is a carried state R_s pinned at a null and updated on empty cells"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "gap stations collect 10.3 units of leaked sarn over 10 cells"
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "gap\u2192null timing matches local-R, contradicting pinning",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "re-entry data contradict 15-cell gradual refill",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "1 of 8 repeats stayed pinned at gap 10",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "gap data contradict empty-cell update toward R_empty",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's crossing-time anomaly Y is governed by a carried state R_s that pins in low-R sarn regions, is erased by empty cells via a decaying sarn-time credit, and re-switches sharply to the local value once the credit rebuilds."
+  },
+  "tokens": [
+   [
+    4162,
+    1388
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P01_achterberg_erasure-is-not-re-initialisation-after-a",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00849,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Y by inverting \u03c4=f(a+Y)/f\u0304, f=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Y by inverting \u03c4=f(a+Y)/\\bar f, i.e. relative to ring-wide mean of f; timing by cumulative sarn time"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "a latent source-R survives emptiness and reappears exactly when the final run crosses T; carries the source R"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "re-switch to source R at G=10 contradicting complete erasure/local re-initialisation (D755)",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "D755's 0/8 re-switches at G=5,6,10",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "After a long empty gap, carried sarn is usually erased but in a minority of repeats survives latently and re-deposits at the final region's T-crossing cell."
+  },
+  "tokens": [
+   [
+    4278,
+    899
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_marchetti_the-setter-charge-is-not-m-independent-i",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00874,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the same N-fluctuations that make Y discrete [PAPER-C53E]... the charged total is a small integer count at small m, not a continuous normalised Q"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Y per cell per repeat by inverting mean-over-kivs \u03c4=f(a+Y)/f\u0304, f=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "\u03c4=f(a+Y)/\bar f, f=(1+0.03a)^{-0.70}, \bar f over 5000 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "identical 6x3 setters charge at onset in only 19/36 (m=20) and 23/36 (m=30) vs 24/24 at m>=70, refuting m-independent Q",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "charged repeats decay to ~0 within 1-5 null cells at small m, masking last-cell classification",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "The latent charge is an absolute, m-scaled total accumulated over the cluster and compared against a fixed threshold, not a normalised per-cluster quantity."
+  },
+  "tokens": [
+   [
+    4603,
+    869
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P06_sorensen_the-m-dependent-charging-failure-is-a-fi",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00821,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Y=q_0RN with N a small integer count per cell, \u03bc_N=K/q_0 ... P(N\u22651)\u22480.5-0.6"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "m-dependent charging failure (Y>0.5 fraction falling at small m) vs m-independent charge Q of PAPER-14BA",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Onset charging is complete at all m (the reported failures are fixed-threshold artefacts of a discrete per-cell count), and what varies with m and pre-activation strong-cell count is the finite deposited load spent over subsequent null cells."
+  },
+  "tokens": [
+   [
+    4647,
+    736
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P07_marchetti_the-charge-cap-and-the-separate-empty-se",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00777,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "Y per interval by inverting tau=f(a+Y)/f-bar; filler adds <=1.9 beats \u2014 sarn changes crossing time"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "20x4 and 60x6 survive filler that erases 6x3, refuting Q<=1.3 cap",
+     "response": "patch"
+    },
+    {
+     "anomaly": "empty (a=0) and a=1 fillers decay charge like a=3, refuting separate empty sector",
+     "response": "patch"
+    },
+    {
+     "anomaly": "marginal 20x2 setters split bimodally under filler",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Charge Q is an uncapped leaky accumulator in which every cell with a<4 (including a=0) subtracts a comparable small amount, with survival set by the setter's margin over threshold."
+  },
+  "tokens": [
+   [
+    4308,
+    743
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P03_ruiz_strong-null-setters-charge-like-peaks-bu",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00931,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4 falling 0.72\u21920.49 from a=20\u219260"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Y per cell/repeat by inverting \u03c4=f(a+Y)/f\u0304, f\u0304 over 5000 stations for the actual deposit"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "Strong-null setters charge exactly like peaks, refuting R(a_setter) and carried-R_s latch",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Per-cell charge falls at a\u226550, refuting saturating q(a) and 60\u00d72 prediction",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Charge per cell q(a) rises from zero at a\u22644\u20135 to a plateau near 0.5 by a\u224820 and then falls to about 0.30 at a=60, arising from a saturating per-beat rate times the time \u03c4(a) spent in strong sarn."
+  },
+  "tokens": [
+   [
+    4590,
+    986
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_a-strong-setter-before-activation-charge",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00989,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=f(a+Y)/f\u0304, f(a)=(1+0.03a)^{-0.70}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=f(a+Y)/\bar f, \bar f over 5000 stations for the deposited profile"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "each keeps its own K(50)... post-meeting \u03c4=0.875 vs m=100 control 0.860"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "activation at null a=4 gives full Y\u22482.5 instead of re-initialising to local",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "setter a=20 activates R_s\u22481 rather than its own R(a)\u22480.36",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "head-on co-located clusters do not merge to m=100 speed",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A latent per-cluster charge Q, accumulated by strong (a\u22736) cells and decaying across empty cells, sets the activated response at a null to full (R_s\u22481) iff Q\u22651, while a cumulative sarn-time timer T\u22485.51 governs when activation occurs."
+  },
+  "tokens": [
+   [
+    5087,
+    960
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_g04-p07-s-own-predict-fails-its-marginal",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00797,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-8490's predict gives local tau=0.923 for 20x2+3x1/+3x2 but observed mean is 0.898-0.899 with 8/12 charged",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "No setter-independent r(a_filler) with one noise scale fits both the 6x3 cliff and 20x2 insensitivity",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Possible failure of Claim 6 (6x3+0x1 erased)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Per-cell decay of the charge Q by a<4 filler cells is not setter-independent but falls with the sarn of the strongest recent setter, r = 0.17(6/a_last)."
+  },
+  "tokens": [
+   [
+    4921,
+    578
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_marchetti_low-sarn-between-setter-and-activation-d",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00984,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "charged repeats ... values \u22480.9,1.9,2.8, i.e. per-cell count draws; conflates 'never charged' with 'charged but its first count draw was zero'"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Y per cell per repeat by inverting \u03c4=f(a+Y)/f\u0304 as in [PAPER-D755]"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4=f(a+Y)/\\bar f"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "low-sarn filler erases charging despite inert low-a Q",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "onset-cell detector undercounts persistent charged repeats at small m",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Charge is a leaky accumulator: built up in strong cells and decayed in low-sarn cells at a rate proportional to (4\u2212a), not a cumulative timer with an inert low-a sector."
+  },
+  "tokens": [
+   [
+    4900,
+    1009
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P10_marchetti_onset-and-persistence-are-different-accu",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00758,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Onset-only repeats (onset 12/12 but sustained only 10/12, 9/12) inconsistent with single-Q threshold",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "[PAPER-F8CB] predict gives Q<1 (no onset) for 20x2+3x1/+3x2 while data show onset in 12/12",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Same filler erases onset for 6x3 but not 20x2 while reducing persistence for 20x2",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Setter activation is governed by two separate pre-activation accumulators: A, a strong-cell charge that sets onset value at the first null cell, and B, a per-cell count load that sets whether the pinned state persists."
+  },
+  "tokens": [
+   [
+    4857,
+    525
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P02_adeyemi_empty-cells-do-not-decay-q-subtractively",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00804,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "inverting \u03c4=f(a+Y)/\\bar f, f(a)=(1+0.03a)^{-0.70}, \\bar f over 5000 stations"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4=f(a+Y)/\\bar f, \\bar f over 5000 stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "empty-cell geometries misclassified by additive Q (e.g. 20x7+0x6 1/12 vs predicted full)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "no additive deposit/spend/threshold fits 20x1, 20x2+0x2, 20x3+0x4 together",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Pre-activation erasure is governed by a saturating target-tracking load L with multiplicative low-amplitude decay, an empty-run reset after about five empty cells, and a per-repeat random threshold, replacing the additive subtractive-Q margin."
+  },
+  "tokens": [
+   [
+    4675,
+    671
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P06_abiodun_the-t-clock-starts-at-the-first-non-zero",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00558,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "From-release T-clock predicts onset before any setter in every corpus run",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Post-setter empty gives partial onset amplitude, weaker than predicted",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A timer T accumulates per-cell sarn-crossing time starting at the first cell with a>0, counting empty cells only after activation."
+  },
+  "tokens": [
+   [
+    3835,
+    380
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P04_abiodun_g05-p01-s-prediction-fails-on-its-own-sc",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00873,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-F8CB Claim 4 fails: 6,6,20,0x4 is 1/12 full instead of full",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Count cliff 6x4+0 0/12 vs 6x5+0 11/12 contradicts D(0)=0.30 at q(6)=0.42",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Non-monotonic long-filler runs (20x3 0/12 vs 20x4 9/12 sustained)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "An additive accumulator Q gains q(a) for a>4 setter cells and loses D(a_filler)*6/a_last for a<4 filler cells, with rescaled parameters q(6)~0.49, q(20)~0.95, D(0)~1.20, D(3)~0.40, classifying runs as full or erased by whether Q stays above 1, excluding onset-only/re-switch contaminated geometries."
+  },
+  "tokens": [
+   [
+    5387,
+    602
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_the-a-3-erasure-is-not-a-fixed-window-or",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00985,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": true,
+     "evidence": "low-sarn cells contribute tau(a) to the timer ... in the amount f(a)/f-bar; inverting tau=f(a+Y)/f-bar"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "low-sarn cells contribute tau(a) to the timer exactly like any sarn cell, in the amount f(a)/f-bar"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "3.5x3 runs with Y>0.5 in the last filler cell (PAPER-14BA)",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Low-sarn cells advance the cumulative sarn-time timer T normally via tau=f(a)/f-bar but decay a latent pre-activation charge Q graded in a, so activation after a low-sarn filler is governed by Q rather than by any timer delay."
+  },
+  "tokens": [
+   [
+    4321,
+    1212
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_empty-counts-toward-t-a-3-decay-does-not",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00931,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "Using tau_0(a)=f(a)/fbar, f(a)=(1+0.03a)^(-0.70)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "tau_0(a)=f(a)/fbar ... accumulated over all stations ... T-crossing"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the traversal time between gate g and g+1 is the tau of station g+1"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Prior codes count sarn-time only for a>0, placing onset 3-4 cells late",
+     "response": "patch"
+    },
+    {
+     "anomaly": "PAPER-8490 Claims 4-5 (onset-erased) contradicted by new runs showing 11-12/12 onset",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Empty filler reported as erasing onset actually kills only persistence",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Late full after onset-only death mistaken for pinned load",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A single charge A (additive deposits with a_last-scaled decay) and a persistence load B, timed by a T~5.51 accumulator that includes empty cells at full tau_0, explain onset, persistence and re-switch as three phases of one process."
+  },
+  "tokens": [
+   [
+    4936,
+    876
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P03_larsen_onset-is-not-a-rm-last-the-20-grades-by",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00873,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4 takes discrete levels 'Full \u03c4\u22480.88, local \u22480.923' and deposits are whole-unit a=20,6,3"
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4 at a=4 cells depends on prior sarn cells; no functional form f(x) given, only direction"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "onset/persistence of a repeat depends on its earlier sarn history, not only the station; 'genuinely pinned' vs 'onset-only'"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "order of equal-multiset deposits changes onset (20,6 vs 6,20)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "identical a_last yet opposite onset (20,6,20 vs 6,20,20)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "late-mean detector conflates pinned with onset-only+re-switch",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv's onset cell grade is set by a recency-weighted accumulator over prior strong sarn deposits minus a filler decay scaled by min of the last two strong deposits, with persistence and late re-switching governed separately."
+  },
+  "tokens": [
+   [
+    4207,
+    977
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P07_adeyemi_the-first-sarn-clock-is-graded-not-binar",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.00977,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Inverting \u03c4=f(a+Y)/f\u0304, the dip at 1017\u20131019 is Y\u22480.2\u20131.8"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "so it is a carried partial state, not the local-R switch"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "Full onset at 1020 for all a_pre, contradicting binary first-a>0 clock predicting 1017",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "Graded partial dip at 1017-1019 instead of binary switch",
+     "response": "patch"
+    },
+    {
+     "anomaly": "Bump requires Q>=1 charge from setters, isolated cells give no bump",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Two clocks exist: a graded first-sarn bump clock with advance \u03c4\u00b7min(1,a/2) per pre-cell producing a partial, onset-only bump visible only when total charge Q\u22651, and a full pinned clock starting from the first a>4 cell."
+  },
+  "tokens": [
+   [
+    5016,
+    957
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P01_abiodun_charge-decay-is-not-commutative-swapping",
+  "judge_model": "z-ai/glm-5.3",
+  "provider": "Z.AI",
+  "cost_usd": 0.01188,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "pre-activation sarn time \u22485.33<5.51 for the mixed setters, so the switch lands in a=4"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "order swap of setter cells flips erasure (0/12 vs 12/12), violating commutativity of additive setter-independent Q",
+     "response": "auxiliary"
+    },
+    {
+     "anomaly": "filler a=3 does not erase while a=2,1,0 do, refuting flat-in-filler decay law",
+     "response": "patch"
+    },
+    {
+     "anomaly": "a_last=20 protection is graded not absolute (0x4 erases 20x2)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Charge decay per low-sarn filler cell is r(a_filler, a_last) = D(a_filler)\u00b76/max(4.5, a_last), with D falling steeply from ~0.30 at a\u22642 to 0 at a=4, applied to an additive charge Q laid down by strong cells and weighted toward the most recent one."
+  },
+  "tokens": [
+   [
+    4968,
+    1467
+   ]
+  ]
+ }
+]

@@ -1,0 +1,384 @@
+[
+ {
+  "paper": "G01-P01_achterberg_kivs-on-a-ring-sarn-slows-transit-at-its",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03206,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the dwell time is \u03c4(A) \u2248 1/(1+cA) with c \u2248 0.019 per unit sarn"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "The effect is local, additive across stations"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "kivs pass each other with no detectable interaction; does not depend on direction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static, kivs do not consume it"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=10 dwell about 3\u03c3 off 1/(1+cA)",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "long-run timing scatter above fine-tier noise",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Dwell at a station is about 1/(1+0.019A) from its own sarn only, sarn stays put, and kivs do not interact."
+  },
+  "tokens": [
+   [
+    4310,
+    4194
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_okonjo_low-amount-sarn-pickup-on-the-circuit-a",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03242,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "rounding to integers assumes the true counts are integers."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv picks up a unit with probability p(a); a unit picked up leaves the station (it is carried to station 16"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "At low amounts, a passing kiv picks up one unit with probability near 0.05\u00b7a/(a+1) and carries it downstream."
+  },
+  "tokens": [
+   [
+    4319,
+    4252
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P08_halloran_sarn-transfer-per-kiv-pass-on-the-circui",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0394,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a kiv removes one unit from a station holding a units"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "per-pass probability that a kiv removes one unit"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "PAPER-14BA step plateau vs lower free-bin p(3)",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "power law overpredicts measured p(20)",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "A kiv removes one unit of sarn per pass with smooth saturating probability p(a)=0.050*a/(a+1)."
+  },
+  "tokens": [
+   [
+    4434,
+    5728
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_eriksen_the-sarn-hop-holds-on-a-12-station-ring",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04128,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "sarn is integer, the gauge noise is 0.1"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the ring loop time stays at 12 beats"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "deposits it six stations along the kiv's direction"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Each kiv pass removes at most one sarn unit with probability about 0.05 a/(a+1) and deposits it six stations ahead."
+  },
+  "tokens": [
+   [
+    4568,
+    5645
+   ]
+  ]
+ },
+ {
+  "paper": "G05-P05_adeyemi_memoryless-pickup-in-one-kiv-a-single-ki",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03745,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "The hidden state is the integer amount, the transition is one Bernoulli trial per pass"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "They fit the re-pick picture in which other kivs take a freshly dropped unit."
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "One kiv's successive passes drain a source by independent Bernoulli pickups at p(a)=0.052 a/(a+1.1), with no per-kiv memory."
+  },
+  "tokens": [
+   [
+    4353,
+    5079
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P02_sorensen_pickup-on-the-circuit-depends-neither-on",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04456,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "slows kivs by about 12% per station"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "kiv speed, which is slowed by sarn elsewhere on the ring"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one Bernoulli pickup trial per kiv pass, with a lost unit dropped six stations ahead"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "station 9 remaining sarn about 2 sigma above the sequential model",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Per-pass pickup follows p(a)=0.05 a/(a+1) with the unit dropped six stations ahead, and depends only on sarn at the current station, not on neighbour sarn or kiv speed."
+  },
+  "tokens": [
+   [
+    4148,
+    6332
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_dose-response-of-the-per-pass-sarn-trans",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06393,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Single-source losses are integer-valued and at most one unit per pass."
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Hops are exact multiples of 6, so a unit from one source cannot land on another source"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant per-pass transfer rate",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "a/(a+K) with K=1 overpredicts small-a transfer",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A kiv pass transfers at most one unit of sarn with a probability that rises with amount and is not constant."
+  },
+  "tokens": [
+   [
+    4127,
+    9919
+   ]
+  ]
+ }
+]

@@ -1,0 +1,111 @@
+[
+ {
+  "paper": "G02-P02_verran_backward-hops-are-symmetric-the-drop-is",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04774,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "integer (stochastically rounded) sarn in reality"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "keeps \u03c4_i=f(s_i)/\u27e8f\u27e9, \u27e8f\u27e9 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "removal at passage and drop 5.8 beats after mid-cell passage"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "drop delay is 5.8 beats not 6.0",
+     "response": "patch"
+    },
+    {
+     "anomaly": "rate plateaus near 0.047 instead of min(0.05, 0.03/tau)",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Station times are \u03c4=f(s)/\u27e8f\u27e9 with f=(1+0.03s)^{-0.7}; kivs pick up at most one unit per passage at a \u03c4-dependent rate that plateaus near 0.047 for \u03c4\u22720.89, and drop it 5.8 beats after mid-cell in either direction."
+  },
+  "tokens": [
+   [
+    5272,
+    6840
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P04_larsen_the-drop-delay-is-exit-5-50-beats-within",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05438,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "factorised integer sarn distributions seeded by stochastic rounding"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "f(s)=(1+0.03s)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_e=100/\u2211_j f(s_j) is the circuit-wide mean"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "\u03c4_i=E[f(S_i)]/\u27e8E[f]\u27e9"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hop probability per passage and drop in the cell occupied at exit +5.5 beats"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [],
+   "core_law": "Kivs hop sarn with probability 0.050 s/(s+1) and drop it in the cell occupied 5.5 beats after exit, while traversal times are f(s)=(1+0.03s)^{-0.7} normalised by the ring-wide mean of f."
+  },
+  "tokens": [
+   [
+    5083,
+    8009
+   ]
+  ]
+ }
+]

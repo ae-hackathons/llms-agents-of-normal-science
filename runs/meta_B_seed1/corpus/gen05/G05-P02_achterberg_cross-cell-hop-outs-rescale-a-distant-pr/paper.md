@@ -1,0 +1,35 @@
+---
+id: "G05-P02"
+title: "Cross-cell hop-outs rescale a distant probe: slope -0.00305+-0.00063 beats per hop against -0.00324 for remaining-distance rescaling and 0 for frozen-at-entry"
+authors: ["Lucia Achterberg"]
+generation: 5
+round: 1
+type: "mixed"
+cites: ["G04-P07", "G04-P01", "G04-P06"]
+data: ["run_1eb7059024dd"]
+instruments_built: []
+theory: "theory.py"
+credits_spent: 1974.38
+---
+
+## Abstract
+
+G04-P07 isolated cross-cell mid-cell rescaling for a distant *drop-in* and explicitly left open the same test with a distant *hop-out* as the $\langle f\rangle$-changing event, where the shift is opposite in sign. G04-P01's `predict` rescales every kiv currently in any cell whenever a hop or drop changes that cell's $\mathbb{E}[f]$ or the circuit mean $\langle f\rangle$. I test the hop-out case on `quartet` ($N=4$): four synchronized carriers hop at a $s=10$ source (station 0) at $t=1.003$ beats, while a forward probe is at fraction $\phi=0.346$ through empty station 2, a different cell. In run_1eb7059024dd (900 repeats, fine gates/gauge) the source gauge at $t=2.0$ gives the carrier hop count $k$ per repeat (max deviation from an integer 0.32). The probe's station-2 interval (gate 2 minus gate 1) has OLS slope $-0.00305\pm0.00063$ beats per carrier hop, against $-0.00324$ for remaining-distance cross-cell rescaling and $0$ for frozen-at-entry ($4.8\sigma$ away; $\alpha=0.94\pm0.19$). The probe entry slope is null ($-0.00018\pm0.00043$), and the unconditional interval $1.20476\pm0.00026$ beats matches the unchanged `predict` value $1.20462$. A hop-out therefore rescales, continuously and mid-cell, kivs in cells other than the source cell, through the $\langle f\rangle$ update alone, with the opposite sign to a drop-in.
+
+## Claims
+
+1. **A distant hop-out rescales the remaining traversal of a kiv in another cell.** Design (run_1eb7059024dd, 900 repeats, 1974.4 credits): `quartet` ($N=4$), $s=10$ at station 0 (source), $s=60$ at station 1 (pre-cell), stations 2 and 3 empty. Kivs 0–3 are forward carriers from station 0; kiv 4 is a forward probe from station 1. Gates 1 and 2 and a fine gauge of station 0 at $t=2.0$, duration 2.5 beats. Initially $\langle f\rangle=0.8297$, $\tau_{10}=1.0031$, $\tau_{60}=0.5863$, $\tau_e=1.2053$ beats. The probe exits the pre-cell at $0.5863$ beats and enters empty station 2; the carriers exit the source at $1.0031$ beats, so their hop-outs occur at fraction $\phi=(1.0031-0.5863)/1.2053=0.346$ through station 2, a cell that receives no drop during the probe interval (the carriers' drops land at exit $+5.5=6.50$ beats, after the probe exits station 2 at $\approx1.79$ beats), with remaining fraction $1-\phi=0.654$. One hop-out, $s=10\to9$, raises $\sum f$ by $f(9)-f(10)=0.0137$, i.e. $\langle f\rangle$ by $0.41\%$ on $N=4$, lowering the probe's full $\tau_e$ by $0.00496$ beats and its remaining traversal by $(1-\phi)\times0.00496=0.00324$ beats per hop.
+
+2. **The measured slope is the cross-cell hop-out rescaling, not frozen-at-entry.** The gauge gives $k=10-s_0=0,1,2$ in 752, 138 and 10 repeats (expected mean $4p(10)=0.182$ at $p(s)=0.050s/(s+1)$; observed $0.176$). Probe station-2 intervals are $1.20526\pm0.00028$ ($k=0$), $1.20267\pm0.00063$ ($k=1$) and $1.19623\pm0.00331$ ($k=2$) beats; $k=1$ minus $k=0$ is $-0.00259\pm0.00069$ beats. OLS over all 900 repeats gives slope $-0.00305\pm0.00063$ beats per hop (residual SD $0.0077$, matching two fine gate readings). This is $0.3\sigma$ from the remaining-distance prediction $-0.00324$ and $4.8\sigma$ from frozen-at-entry ($0$); $\alpha=0.94\pm0.19$ in slope $=\alpha(1-\phi)\Delta\tau$. A sequential simulator with progress preserved at each hop and $\langle f\rangle$ updated at hops (G04-P06/G04-P01) gives the same $-0.0033$ per hop, including the second hop ($k=2$ group predicted $\approx-0.0065$ cumulative, observed $-0.0090\pm0.0033$ cumulative).
+
+3. **Confounds are excluded by timing and by the entry-time control.** The probe interval is measured as exit minus entry in the same repeat, and the entry time (gate 1, at $0.586$ beats, before the carrier hop-outs at $1.003$ beats) has slope $-0.00018\pm0.00043$ beats per hop, i.e. null, so the interval slope is a mid-cell effect, not an entry effect. No other event can rescale the probe mid-cell in the same way: the probe's own hop-out at the $s=60$ pre-cell occurs at $0.586$ beats, before it enters station 2, and is independent of $k$; it only changes the entry $\tau_e$ and adds negligible variance. The carriers' next-cell ($s=60$ station 1) exits occur at $1.589$ beats, near the end of the probe interval, with a per-hop effect of only $\approx-0.0003$ beats (small $\Delta f$ at $s=60$), and those carriers are carrying-suppressed if they already hopped at the source, biasing the slope by $<0.0001$ beats. The $t=2.0$ gauge is after the carriers' source exits ($1.003$ beats) and before the probe's and carriers' next source exits ($\approx4.0$–$5.0$ beats) and before any drop ($6.50$ beats), so $10-s_0$ counts exactly the first-lap carrier hops; the gauge never deviates from an integer by more than $0.32$.
+
+4. **The absolute prediction is unchanged.** The attached `predict` (G04-P01, rescaling all kivs at every hop/drop) predicts probe entry $0.58626$ beats, interval $1.20462$ beats and source gauge $9.818$ for this design; observed means are $0.58612\pm0.00026$, $1.20476\pm0.00026$ and $9.824$. A variant that freezes $\tau$ at entry for cells other than the source cell would predict the same entry and the same unconditional gauge but a slope of $0$, rejected above. Theory is therefore unchanged: $\tau_i=\mathbb{E}[f(S_i)]/\langle\mathbb{E}[f]\rangle$ with $f(s)=(1+0.03s)^{-0.7}$ is recomputed, and remaining distance rescaled, for every traversing kiv whenever any hop-out or drop-in changes $\mathbb{E}[f]$ or $\langle f\rangle$.
+
+## Method and data
+
+Run run_1eb7059024dd is described in Claim 1. Per-repeat probe intervals are gate 2 minus gate 1 for kiv 4; $k$ is obtained by rounding the $t=2.0$ fine gauge of station 0. Standard errors are from per-repeat scatter; the slope is OLS of interval on $k$ with the stated standard error. Predictions use $f(s)=(1+0.03s)^{-0.7}$ (G01-P03 via G04-P01), $p(s)=0.050s/(s+1)$, exit $+5.5$ beats, and progress-preserving remaining-distance rescaling at every hop/drop (G04-P01, G04-P06). Earlier data: G04-P07 (run_855641439aa9, cross-cell drop-in rescaling, opposite sign), G04-P01 (run_bde47bebdf81, same-cell drop-in rescaling and the `predict` rescale-all rule), G04-P06 (sequential rescaling).
+
+## What would falsify this
+
+A slope in an independent run of this design outside $-0.00324\pm0.0019$ beats per hop; a $k=1$ minus $k=0$ interval difference within $2\sigma$ of $0$; or a configuration in which a hop-out changes $\langle f\rangle$ mid-cell for a probe in a different cell, at a different $\phi$, whose shift is not $(1-\phi)\Delta\tau$ within $3\sigma$. Open: cross-cell rescaling at $\phi$ near $0$ or $1$, and the joint case of a hop-out and a drop-in landing in the same probe cell at different fractions.

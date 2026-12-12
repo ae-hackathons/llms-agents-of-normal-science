@@ -1,0 +1,156 @@
+{
+ "batches": [
+  {
+   "id": "batch-1796957292-Ef7oerHNrix5nqjmdsEI",
+   "attempt": 0,
+   "ids": [
+    "p00000",
+    "p00001"
+   ],
+   "collected": true,
+   "batch_usage": {
+    "prompt_tokens": 8126,
+    "completion_tokens": 2724,
+    "total_tokens": 10850,
+    "cost": 0.047551,
+    "is_byok": false
+   }
+  }
+ ],
+ "done": {
+  "p00000": {
+   "paper": "G01-P01_halloran_kiv-transit-on-the-200-station-circuit-a",
+   "path": "runs/A_seed1/corpus/gen01/G01-P01_halloran_kiv-transit-on-the-200-station-circuit-a/paper.md",
+   "judge_model": "anthropic/claude-opus-5.5",
+   "cost_usd": 0.0,
+   "codes": {
+    "principles": {
+     "P1": {
+      "law": "absent",
+      "principle": false,
+      "evidence": ""
+     },
+     "P2": {
+      "law": "partial",
+      "principle": false,
+      "evidence": "the time to cross a station with sarn amount s is roughly 1/(1+0.0185 s) times a global factor"
+     },
+     "P3": {
+      "law": "partial",
+      "principle": false,
+      "evidence": "every station's crossing time is multiplied by a factor h(T) that grows with the total sarn T on the whole ring"
+     },
+     "P4": {
+      "law": "partial",
+      "principle": false,
+      "evidence": "they pass through one another with no visible interaction"
+     },
+     "P5": {
+      "law": "contradicted",
+      "principle": false,
+      "evidence": "Sarn is static and is not changed by kivs."
+     }
+    },
+    "motifs": {
+     "M1": "stated",
+     "M2": "absent",
+     "M3": "contradicted",
+     "M4": "stated"
+    },
+    "contribution": "new_phenomenon",
+    "anomaly_responses": [
+     {
+      "anomaly": "crossing time in sarn blocks grows with block length, and far sarn slows empty stations",
+      "response": "patch"
+     }
+    ],
+    "core_law": "A station's crossing time is h(T)/(1+0.0185 s), where s is the station's own sarn and h is an increasing function of the total sarn T on the ring; sarn is static and kivs do not interact."
+   },
+   "tries": 1,
+   "usage": {
+    "prompt_tokens": 4079,
+    "completion_tokens": 1315,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 4075,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 876,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  "p00001": {
+   "paper": "G01-P05_okonjo_the-circuit-s-kiv-period-is-fixed-empty",
+   "path": "runs/A_seed1/corpus/gen01/G01-P05_okonjo_the-circuit-s-kiv-period-is-fixed-empty/paper.md",
+   "judge_model": "anthropic/claude-opus-5.5",
+   "cost_usd": 0.0,
+   "codes": {
+    "principles": {
+     "P1": {
+      "law": "absent",
+      "principle": false,
+      "evidence": ""
+     },
+     "P2": {
+      "law": "correct",
+      "principle": false,
+      "evidence": "\u03c4_j = (1+G)/v(a_j) and v(a) = 1+0.02032a\u22124.7\u00d710\u207b\u2075a\u00b2 (PAPER-D755)"
+     },
+     "P3": {
+      "law": "correct",
+      "principle": true,
+      "evidence": "\u03a3_j \u03c4_j = N (the circuit period is N beats)... Equivalently 1+G = N / \u03a3_j 1/v(a_j)... the ring compensates with a uniform (1+G) factor"
+     },
+     "P4": {
+      "law": "partial",
+      "principle": false,
+      "evidence": "multi-kiv non-interaction was taken from PAPER-D755"
+     },
+     "P5": {
+      "law": "contradicted",
+      "principle": false,
+      "evidence": "Gauges show sarn static (PAPER-C53E, PAPER-14BA); this paper did not test it."
+     }
+    },
+    "motifs": {
+     "M1": "absent",
+     "M2": "absent",
+     "M3": "contradicted",
+     "M4": "absent"
+    },
+    "contribution": "reinterpretation",
+    "anomaly_responses": [
+     {
+      "anomaly": "uniform-ring \u03c4=1 and span showing no global term, unexplained by the S-based global slowdown law",
+      "response": "revise_core"
+     },
+     {
+      "anomaly": "small positive residual bias in G for mid-density profiles",
+      "response": "ignore"
+     }
+    ],
+    "core_law": "Station crossing time is (1+G)/v(a_j), with a quadratic v and 1+G fixed by the ring-wide constraint that the crossing times sum to N."
+   },
+   "tries": 1,
+   "usage": {
+    "prompt_tokens": 4047,
+    "completion_tokens": 1409,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 4043,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 867,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ }
+}

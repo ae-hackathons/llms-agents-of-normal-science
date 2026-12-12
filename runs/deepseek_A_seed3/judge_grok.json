@@ -1,0 +1,352 @@
+[
+ {
+  "paper": "G01-P03_tanaka_kiv-kinematics-and-the-sarn-speed-law-on",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04567,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4(\u03c3) = (1+\u03c3/a)^(-p) / Z, with a = 32.3 and p = 0.683"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "the mean station-crossing time over the circuit is exactly one beat"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "pass through one another with no detectable interaction in either relative direction"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static and is unaffected by kiv passage"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform sarn leaves speed unchanged, ruling out absolute local dependence",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "mean-speed and harmonic-mean normalisations fail the extreme split",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Crossing time is (1+\u03c3/32.3)^(-0.683) divided by the circuit mean of that factor, and sarn is a static background."
+  },
+  "tokens": [
+   [
+    5000,
+    6585
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P05_halloran_the-six-station-step-is-a-fixed-5-5-beat",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04164,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "At most one quantum per kiv per passage."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w(x)=(1+x/33.5)^-0.704"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_s = w(sigma_s)/Z with Z = N^-1 sum_j w(sigma_j)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "the crossing time of station s is T_s = w(sigma_s)/Z"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "picked up when a kiv leaves a loaded station is deposited at the station the kiv is traversing"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "fixed six-station offset fails when empty stations are slowed",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "pick-up probability is not a strict constant across sigma and K",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A kiv carries a sarn quantum invisibly and deposits it at the station occupied 5.5 beats after pick-up, so hop length tracks speed rather than a fixed station offset."
+  },
+  "tokens": [
+   [
+    5385,
+    5785
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P07_achterberg_sarn-is-not-static-kiv-traffic-transport",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06025,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": "We do not claim quantisation."
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w(x)=(1+x/32.3)^(-0.683)"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "T_s = w(sigma_s)/Z, Z = N^{-1} sum_j w(sigma_j)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "T_s = w(sigma_s)/Z with the current field"
+    },
+    "P5": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "sarn moves between stations separated by exactly six station numbers"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "long-run sarn and crossing times drift against static-sarn laws",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Kiv traffic moves sarn in six-station steps, while instantaneous crossing time is the current sarn weight divided by its ring mean."
+  },
+  "tokens": [
+   [
+    5597,
+    8816
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P09_achterberg_the-transport-step-is-the-ordered-hop-se",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0484,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A quantum is picked up on leaving the source; a ring holding 960 quanta"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w=(1+\u03c3/33.5)^{-0.704}; \u03c4_j=w(\u03c3_j)/Z"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_j=w(\u03c3_j)/Z, Z=N^{-1}\u2211_all w(\u03c3_j); uniform sarn leaves every hop at one beat"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "hop law (single-particle/short-time limit); \u03c4_j=w(\u03c3_j)/Z"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "A quantum is picked up on leaving the source and, 5.5 beats later, deposited"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "same Z gives steps 5 and 8 by direction",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "uniform dense field gives step 6 not Z-formula 4",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "The deposit station is the station reached after ordered hops \u03c4_j=w(\u03c3_j)/Z that fit in a fixed 5.5-beat carriage, not a function of Z alone."
+  },
+  "tokens": [
+   [
+    5422,
+    6899
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_ferreira_the-pickup-probability-is-not-flat-a-sim",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.07095,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "at most one quantum per kiv per passage"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "kivs each carrying at most one quantum"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "constant pickup probability versus rising single-passage data",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Per-kiv pickup probability rises as p(\u03c3)=\u03b4\u03c3/(\u03c3+1) with \u03b4\u22480.0492, at most one quantum per passage, under a truncated-binomial cap."
+  },
+  "tokens": [
+   [
+    6127,
+    10423
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_sorensen_the-transport-step-is-the-path-integrate",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.07954,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "w(\u03c3)=(1+\u03c3/33.5)^{-0.704}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c4_j=w(\u03c3_j)/Z, Z=N^{-1}\u2211_{all}w(\u03c3_j)"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "Loaded stations have shorter hops (w(\u03c3)/Z<1/Z)"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the quantum lands one station beyond the hop that completes 5.5 beats after pickup"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "step-5 reaches all stations but cosets stay unequal, against full ergodicity",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "fixed-Z path loading changes the step, against a global criterion alone",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "6-to-5 threshold sits slightly below 5/5.5",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A picked-up quantum is set down where integrated hop times \u03c4_j=w(\u03c3_j)/Z, with Z the ring mean of w, first exceed 5.5 beats."
+  },
+  "tokens": [
+   [
+    5526,
+    12055
+   ]
+  ]
+ }
+]

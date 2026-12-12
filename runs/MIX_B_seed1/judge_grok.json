@@ -1,0 +1,234 @@
+[
+ {
+  "paper": "G03-P06_farrokhzad_each-traversal-moves-at-most-one-unit-wi",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.0375,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Recipient gains are integer-valued (one-unit events)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "moves one unit to +6 in the kiv direction with probability p \u2248 0.037"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "saturating p(s) of PAPER-C53E",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "10% lone-traversal rate of PAPER-D755",
+     "response": "patch"
+    }
+   ],
+   "core_law": "A traversal of a station with sarn at least 1 moves one unit six stations ahead with flat probability about 0.037, while empty stations never transport."
+  },
+  "tokens": [
+   [
+    4301,
+    5105
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P07_verran_scaling-of-sarn-redistribution-frequency",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04234,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "move integer units of sarn forward by seven stations"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "shuffle is an emergent phenomenon driven by multi-kiv interactions"
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "one unit of sarn moving seven stations forward"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "N=5 shuffle rate far below PAPER-D755",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Sarn-shuffle probability rises with the number of co-released kivs as a collective interaction."
+  },
+  "tokens": [
+   [
+    3353,
+    6227
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P08_eriksen_single-traversal-transport-on-span-p-1-i",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03693,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "a recipient reading near 1 is a one-unit transport event from its donor"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "sarn-1 rate about half the s>=2 rate, against flat p",
+     "response": "patch"
+    },
+    {
+     "anomaly": "unexplained low PAPER-8490 replicate",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "A single kiv traversal moves at most one unit from a donor to a downstream recipient, with probability lower at sarn 1 and saturating near 0.046."
+  },
+  "tokens": [
+   [
+    4193,
+    5045
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P05_larsen_fractional-sarn-is-a-per-repeat-latent-i",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05147,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "A fractional deposit is, in each repeat, a latent integer (floor or ceil)"
+    },
+    "P2": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "the unit just delivered to an empty +6 station is itself transported onward to +12"
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "stated",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "transport rate does not plateau by s=5",
+     "response": "patch"
+    },
+    {
+     "anomaly": "donor loss without +6 gain",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Fractional sarn is a fixed per-repeat latent integer, and traversals move one unit to +6 at a saturating rate of that integer, sometimes chaining it to +12."
+  },
+  "tokens": [
+   [
+    5037,
+    7187
+   ]
+  ]
+ }
+]

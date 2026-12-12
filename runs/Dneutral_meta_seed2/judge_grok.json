@@ -1,0 +1,300 @@
+[
+ {
+  "paper": "G01-P02_ruiz_local-sarn-controls-kiv-speed-on-span-v",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03767,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "local speed is v(s)=(1+0.0304 s)^{0.694}"
+    },
+    "P3": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "depends only on the sarn of the station it is crossing, not on sarn gradients or its history"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn is static in time, is not changed by a passing kiv, and does not diffuse."
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "stated",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Local kiv speed is v(s)=(1+0.0304 s)^0.694, sarn is static and unaffected by kivs, and kivs do not interact."
+  },
+  "tokens": [
+   [
+    4520,
+    5412
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P02_greenberg_fractional-sarn-is-realised-as-independe",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04238,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "correct",
+     "principle": true,
+     "evidence": "realised, independently at each station ... as an integer sarn equal to the floor ... or the ceiling"
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "\u03c40(s)=(1+0.03s)^{-0.7} is the local traversal time"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "traversal time at a station is \u03c40(s_x)/\u03c4\u0304, with \u03c4\u0304 the mean of \u03c40 over all stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "a kiv's traversal time at a station is \u03c40(s_x)/\u03c4\u0304"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "reinterpretation",
+   "anomaly_responses": [
+    {
+     "anomaly": "continuous fractional sarn vs bimodal integer repeats",
+     "response": "revise_core"
+    },
+    {
+     "anomaly": "10^-4 integer residual bias versus retained law",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Fractional deposits become independent floor/ceil integers, and expected traversal time is the ring-normalised mixture mean of (1+0.03s)^{-0.7}."
+  },
+  "tokens": [
+   [
+    4671,
+    6147
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_sorensen_the-tau0-bartau-1-10-switch-is-confirmed",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04367,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau=(etau0(s)+dev x10^-6)/bartau so that empty stations remain at 1/bartau"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-switch slopes differ from PAPER-C53E",
+     "response": "patch"
+    },
+    {
+     "anomaly": "filler composition offset at fixed D/N",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "PAPER-D755 s=10 switch near 0.22",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "s=15 full300 magnitudes smaller than span60",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Station interval time is tau0(s)/bartau, with tau0(s)=(1+0.03s)^-0.7 and bartau the ring mean of tau0, plus a deviation that switches near D/N=1-tau0(s)/1.10 and then regrows linearly."
+  },
+  "tokens": [
+   [
+    5614,
+    6047
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P05_brandt_second-switches-for-s-20-30-40-at-tau0-b",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05262,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau0(s)=(1+0.03s)^-0.7"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Empty stations obey tau=1/bartau to within about 1 standard error"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "post-switch slope not a common 4000",
+     "response": "patch"
+    },
+    {
+     "anomaly": "s=50 and 60 do not regrow as predicted",
+     "response": "patch"
+    },
+    {
+     "anomaly": "possible second reset near ratio 1.45",
+     "response": "patch"
+    },
+    {
+     "anomaly": "high-D/N profile residual unexplained by s and D/N",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "On a ring-mean bartau base, deposited-station time ratios follow tau0(s)=(1+0.03s)^-0.7 with s-dependent post-switch slopes and caps and a provisional reset near tau0/bartau=1.45."
+  },
+  "tokens": [
+   [
+    5876,
+    7452
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P01_dubois_the-s-10-ratio-deviation-is-a-global-not",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06739,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "round law tau0(10)=(1+0.03*10)^-0.7=0.832223"
+    },
+    "P3": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "empty stations obey tau(0)=1/bartau with bartau the mean of tau0 over all stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "s=10 ratio below round law, not fixed by local neighbours, D or bartau",
+     "response": "patch"
+    }
+   ],
+   "core_law": "The round law tau0(s)=(1+0.03s)^-0.7 is kept as baseline, empty stations follow 1/bartau, and the s=10 ratio deficit is a sharp global function of A plus local s."
+  },
+  "tokens": [
+   [
+    5019,
+    10198
+   ]
+  ]
+ }
+]

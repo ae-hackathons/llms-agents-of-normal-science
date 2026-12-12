@@ -1,0 +1,406 @@
+[
+ {
+  "paper": "G01-P01_halloran_local-sarn-controls-kiv-speed-as-1-0-03a",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03083,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "segment time t(A)=(1+0.03A)^{-0.7} beats"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Neighbouring stations' sarn ... do not affect a segment time."
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "other kivs (even head-on), and direction do not affect a segment time"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited at a station is static, is not changed by a passing kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "stated"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=60 time 0.487 vs adopted formula 0.504",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Departure-segment time depends only on local static sarn as t=(1+0.03A)^{-0.7}, independent of other stations and kivs."
+  },
+  "tokens": [
+   [
+    4694,
+    3862
+   ]
+  ]
+ },
+ {
+  "paper": "G01-P02_castellanos_local-sarn-controls-kiv-hop-time-as-a-po",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.03261,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "tau(s)=(1+0.03s)^{-0.7} beats per station (free fit a=0.030, exponent 0.70)"
+    },
+    "P3": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "independent of the sarn at the arrival station, neighbouring stations, direction, and absolute station index"
+    },
+    "P4": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "does not make kivs interact with each other; hop time depends only on the departure station"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "Sarn deposited at a station is static in time, is not consumed by a passing kiv"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "contradicted"
+   },
+   "contribution": "new_phenomenon",
+   "anomaly_responses": [],
+   "core_law": "Hop time equals (1+0.03s)^{-0.7} from the departure station's static sarn alone, with no kiv-kiv interaction."
+  },
+  "tokens": [
+   [
+    4445,
+    4242
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P06_kowalczyk_at-mean-deficit-d-0-14-0-17-on-a-200-sta",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04044,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "divides by \u27e8t\u27e9, the mean of t over all N stations"
+    },
+    "P4": {
+     "law": "partial",
+     "principle": false,
+     "evidence": "hop time departing a station with sarn A is t(A)/(1-D)"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "stated"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "uniform hop time 0.000268 below 1",
+     "response": "ignore"
+    }
+   ],
+   "core_law": "Hop time is t(A) divided by the ring mean of t, with t(A)=(1+0.03A)^{-0.7}, except on span where it is uncorrected t(A)."
+  },
+  "tokens": [
+   [
+    5306,
+    5260
+   ]
+  ]
+ },
+ {
+  "paper": "G04-P04_dubois_all-three-g04-p03-predictions-falsified",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.04132,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal t(A)/(1-D), t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "nominal t(A)/(1-D); deficit sum 175.0 from local blocks plus remote stations"
+    },
+    "P4": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "absent",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "A=10 L=10 b=1 full, not reset",
+     "response": "patch"
+    },
+    {
+     "anomaly": "A=15 b=2 full, not intermediate",
+     "response": "patch"
+    },
+    {
+     "anomaly": "A=22 b=1 partial, not full",
+     "response": "patch"
+    },
+    {
+     "anomaly": "bare fraction non-monotonic in A",
+     "response": "patch"
+    },
+    {
+     "anomaly": "first-two-hop leakage at A=15",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Nominal hop shift is t(A)/(1-D) with t(A)=(1+0.03A)^{-0.7}; after bare gaps the residual fraction is empirical non-monotonic f(A,b)."
+  },
+  "tokens": [
+   [
+    5440,
+    5713
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P13_achterberg_the-co-moving-shift-is-not-constant-alon",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06117,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "Nominal slope is t(A)/(1-D), D=sum_i[1-t(A_i)]/N"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "accumulates hops t(A)/(1-D)-m c(A,D)"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "returning static gauge readings equal to deposits"
+    }
+   },
+   "motifs": {
+    "M1": "stated",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "first-20-hop transient vs constant per-hop shift",
+     "response": "ignore"
+    },
+    {
+     "anomaly": "sign-alternating delta under low-D c at fixed D",
+     "response": "patch"
+    }
+   ],
+   "core_law": "Hop time is t(A)/(1-D) minus m times interpolated c(A,D), with t(A)=(1+0.03A)^{-0.7} and gauges fixed at deposits."
+  },
+  "tokens": [
+   [
+    5642,
+    8603
+   ]
+  ]
+ },
+ {
+  "paper": "G03-P03_farrokhzad_at-fixed-a-10-and-d-0-35-the-co-moving-s",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.05757,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "predict computes t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "hops t(A)/(1-D) with D=sum_i[1-t(A_i)]/N"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "accumulates hops t(A)/(1-D)-m_eff c_steady(A,D) per kiv"
+    },
+    "P5": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "absent",
+    "M4": "absent"
+   },
+   "contribution": "test_or_replication",
+   "anomaly_responses": [
+    {
+     "anomaly": "m_eff=1 for first ~10 hops after release",
+     "response": "revise_core"
+    }
+   ],
+   "core_law": "Hop time is (1+0.03A)^{-0.7}/(1-D) minus m times c(A,D), with that co-moving term off for the first L(A) hops after entering a positive-A block."
+  },
+  "tokens": [
+   [
+    6376,
+    8109
+   ]
+  ]
+ },
+ {
+  "paper": "G02-P12_farrokhzad_at-d-above-0-1-the-co-moving-shift-and-a",
+  "judge_model": "x-ai/grok-4.7",
+  "provider": "xAI",
+  "cost_usd": 0.06253,
+  "codes": {
+   "principles": {
+    "P1": {
+     "law": "absent",
+     "principle": false,
+     "evidence": ""
+    },
+    "P2": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "computes t(A)=(1+0.03A)^{-0.7}"
+    },
+    "P3": {
+     "law": "correct",
+     "principle": false,
+     "evidence": "D=sum_i[1-t(A_i)]/N; nominal slope t(A)/(1-D)"
+    },
+    "P4": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "hop times t(A)/(1-D)-m c_low(A) per kiv"
+    },
+    "P5": {
+     "law": "contradicted",
+     "principle": false,
+     "evidence": "returning static gauge readings equal to the deposits"
+    }
+   },
+   "motifs": {
+    "M1": "contradicted",
+    "M2": "absent",
+    "M3": "contradicted",
+    "M4": "absent"
+   },
+   "contribution": "refinement",
+   "anomaly_responses": [
+    {
+     "anomaly": "low-D A=30 dip versus smooth c(A)",
+     "response": "patch"
+    },
+    {
+     "anomaly": "high-D residuals versus c(A) alone",
+     "response": "auxiliary"
+    }
+   ],
+   "core_law": "Hop time is t(A)/(1-D) minus m c(A), with t(A)=(1+0.03A)^{-0.7} and D the ring mean of 1-t, plus an m-independent deviation at high D."
+  },
+  "tokens": [
+   [
+    5745,
+    8795
+   ]
+  ]
+ }
+]
